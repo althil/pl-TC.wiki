@@ -1,0 +1,52 @@
+<!--{{Infobox_Total_Commander_for_Windows}}-->
+
+= Witaj na Polskiej Wiki Total Commander'a ! =
+<!--{{Infobox software-->
+{|
+|+ Total Commander®<br />dla Windows
+|-
+|colspan=2 | [[https://www.ghisler.ch/wiki/images/thumb/4/41/Total_Commander.gif/384px-Total_Commander.gif |ekran]]
+|-
+| developer        || [[Christian Ghisler]]
+|-
+| latest release   || [https://www.ghisler.com/download.htm 11.00] / 2 Sierpień 2023
+<!--| latest beta      = [https://www.ghisler.com/1100_beta.htm 11.00rc3] / 26&nbsp;Jul&nbsp;2023-->
+|-
+| license          || Shareware
+|-
+|  website         || [https://www.ghisler.com/ www.ghisler.com]
+|-
+| linki            || <!--
+-->[https://www.ghisler.ch/board/index.php Forum]<br /><!--
+-->[[Lista_zmian]]<br /><!--
+--> <!--[https://www.ghisler.com/history1050.txt History.txt (beta)]<br /> --> <!--
+-->[https://www.totalcommander.ch/help/tcmde1100_chm.zip Help (.chm)]<br /><!--
+-->[https://www.totalcommander.ch/help/tcmde1100_hlp.zip Help (.hlp)]
+<!--| product family   = [[:Category:Total Commander family|Total Commander family]]-->
+|}
+<!--}}
+<noinclude>
+{{Documentation}}-->
+
+Ta strona jest [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze plików [[Total Commander]]. <br />
+Nowi odwiedzający: odwiedź stronę [[O_tej_wiki]].
+
+== Tematy ==
+* [[About]] Total Komander: Historia, zrzuty ekranu, pliki etc...
+* [[FAQ]] - Często zadawane pytania.
+* [[Tutorials]] - Instrukcje krok po kroku dotyczące określonych zadań.
+* [[Internal_functions]] - Opis poszczególnych przycisków i MENU .
+* [[Plugins]] Lista możliwych dodatkowych rozszerzeń funkcjonalności.
+* [[Useful_tools]] inne przydatne narzędzia do użycia z Total Commander'em jako osobne programy
+* [[Konfiguracja]]: Wbudowana modyfikacja Total Commander'a.
+* [[Portale|Społeczności TC]] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
+* [[Develop]] - Informacje dla twórców dodatków/wtyczek.
+
+== familia Total Commander'a ==
+* [[Total Commander|Total Commander dla Windows]]
+* [[Total Commander do Android'a]]
+* ...
+
+&nbsp;
+<!-- under construction -->
+
