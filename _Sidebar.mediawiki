@@ -1,7 +1,7 @@
 [[home | strona 1️⃣]] <br>
 [[O programie | strona 2️⃣]] <br>
-[https://github.com/althil/pl-TC/wiki strona 3️⃣] <br>
-[https://github.com/althil/pl-TC/wiki strona 4️⃣] <br>
+[[FAQ | strona 3️⃣]] <br>
+[[Tutoriale | strona 4️⃣]] <br>
 [https://github.com/althil/pl-TC/wiki strona 5️⃣] <br>
 [https://github.com/althil/pl-TC/wiki strona 7️⃣] <br>
 [https://github.com/althil/pl-TC/wiki strona 8️⃣] <br>
