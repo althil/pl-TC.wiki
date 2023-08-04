@@ -19,8 +19,8 @@
 | strona           || [https://www.ghisler.com/ www.ghisler.com]
 |-
 | linki            || <!--
--->[https://www.ghisler.ch/board/viewforum.php?f=37 subForum PL]<br /><!--
--->[[zmiany]]<br /><!--
+-->[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]<br /><!--
+-->[https://www.ghisler.ch/wiki/index.php?title=List_of_changes Lista zmian]<br /><!--
 --> <!--[https://www.ghisler.com/history1050.txt History.txt (beta)]<br /> --> <!--
 -->[https://ghisler.fileburst.com/polish/polishhelp.zip Plik pomocy po polsku (.chm)]<br /><!--
 -->[https://www.totalcommander.ch/help/tcmde1100_hlp.zip Pomoc EN (.hlp)]
@@ -30,22 +30,22 @@
 <noinclude>
 {{Documentation}}-->
 
-Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze plików [[Total Commander]]. <br />
+Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze plików [https://www.ghisler.ch/wiki/index.php?title=Total_Commander Total Commander] . <br />
 [https://pl.wikipedia.org/wiki/Total_Commander Polska strona wikipedii] jest skróconym zbiorem .
 
 == Tematy ==
-* [[O programie]] Total Komander: Historia, zrzuty ekranu, pliki etc...
-* [[FAQ]] - Często zadawane pytania.
-* [[Tutoriale]] - Instrukcje krok po kroku dotyczące określonych zadań.
-* [[MENU]] - Opis poszczególnych przycisków i MENU .
-* [[Konfiguracja]] : Modyfikacje Total Commander'a.
-* [[Pluginy]] rozszerzające funkcjonalność.
-* [[Ulepszenia]] przydatne do użycia z Total Commander'em .
-* [[Portale|Społeczności TC]] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
-* [[Developing]] - rozwijanie nowych dodatków .
+* [https://www.ghisler.ch/wiki/index.php?title=About O programie] Total Komander: Historia, zrzuty ekranu, pliki etc...
+* [https://www.ghisler.ch/wiki/index.php?title=FAQ FAQ] - Często zadawane pytania.
+* [https://www.ghisler.ch/wiki/index.php?title=Tutorials Tutoriale] - Instrukcje krok po kroku dotyczące określonych zadań.
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_internal_functions MENU] - Opis poszczególnych przycisków i MENU .
+* [https://www.ghisler.ch/wiki/index.php?title=Configuration Konfiguracja] : Modyfikacje Total Commander'a.
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_64-bit_plugins_and_addons Pluginy] rozszerzające funkcjonalność.
+* [https://www.ghisler.ch/wiki/index.php?title=Tools Ulepszenia] przydatne do użycia z Total Commander'em .
+* [https://www.ghisler.ch/wiki/index.php?title=Configuration Portale TC] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
+* [https://www.ghisler.ch/wiki/index.php?title=Developer%27s_corner Developing] - rozwijanie nowych dodatków .
 
 == Familia Total Commander'a ==
-* [[Total Commander do Android'a]]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android Total Commander do Android'a]
 * ...
 
 &nbsp;
