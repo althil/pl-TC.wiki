@@ -45,7 +45,7 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 * [[Developing]] - rozwijanie nowych dodatków .
 
 == Familia Total Commander'a ==
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android Total Commander do Android'a]
+* [[android | Total Commander do Android'a]]
 * ...
 
 &nbsp;
