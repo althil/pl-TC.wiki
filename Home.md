@@ -1,4 +1,4 @@
-<1--{{Infobox_Total_Commander_for_Windows}}-->
+<!--{{Infobox_Total_Commander_for_Windows}}-->
 = Witamy na Total Commander Wiki! =
 Ta strona jest [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze plików [[Total Commander]]. <br />
 Nowi odwiedzający: odwiedź stronę [[O_tej_wiki]].
