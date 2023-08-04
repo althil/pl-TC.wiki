@@ -34,7 +34,7 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 [https://pl.wikipedia.org/wiki/Total_Commander Polska strona wikipedii] jest skróconym zbiorem .
 
 == Tematy ==
-* [https://www.ghisler.ch/wiki/index.php?title=About O programie] Total Komander: Historia, zrzuty ekranu, pliki etc...
+* [[O programie]] Total Komander: Historia, zrzuty ekranu, pliki etc...
 * [https://www.ghisler.ch/wiki/index.php?title=FAQ FAQ] - Często zadawane pytania.
 * [https://www.ghisler.ch/wiki/index.php?title=Tutorials Tutoriale] - Instrukcje krok po kroku dotyczące określonych zadań.
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_internal_functions MENU] - Opis poszczególnych przycisków i MENU .
