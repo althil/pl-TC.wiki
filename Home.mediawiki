@@ -1,6 +1,6 @@
 <!--{{Infobox_Total_Commander_for_Windows}}-->
 
-= Witaj na Polskim przekładzie Wiki Total Commander'a ! =
+= Polski przekład Wiki Total Commander'a =
 
 <!--{{Infobox software-->
 {|
