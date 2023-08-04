@@ -35,8 +35,8 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 
 == Tematy ==
 * [[O programie]] Total Komander: Historia, zrzuty ekranu, pliki etc...
-* [https://www.ghisler.ch/wiki/index.php?title=FAQ FAQ] - Często zadawane pytania.
-* [https://www.ghisler.ch/wiki/index.php?title=Tutorials Tutoriale] - Instrukcje krok po kroku dotyczące określonych zadań.
+* [[FAQ]] - Często zadawane pytania.
+* [[Tutoriale]] - Instrukcje krok po kroku dotyczące określonych zadań.
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_internal_functions MENU] - Opis poszczególnych przycisków i MENU .
 * [https://www.ghisler.ch/wiki/index.php?title=Configuration Konfiguracja] : Modyfikacje Total Commander'a.
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_64-bit_plugins_and_addons Pluginy] rozszerzające funkcjonalność.
