@@ -42,7 +42,7 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 * [[Pluginy]] rozszerzające funkcjonalność.
 * [[Ulepszenia]] przydatne do użycia z Total Commander'em .
 * [[Portale |Portale TC]] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
-* [https://www.ghisler.ch/wiki/index.php?title=Developer%27s_corner Developing] - rozwijanie nowych dodatków .
+* [[Developing]] - rozwijanie nowych dodatków .
 
 == Familia Total Commander'a ==
 * [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android Total Commander do Android'a]
