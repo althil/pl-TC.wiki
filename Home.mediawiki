@@ -40,8 +40,8 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 * [[MENU]] - Opis poszczególnych przycisków i MENU .
 * [[Konfiguracja]] : Modyfikacje Total Commander'a.
 * [[Pluginy]] rozszerzające funkcjonalność.
-* [https://www.ghisler.ch/wiki/index.php?title=Tools Ulepszenia] przydatne do użycia z Total Commander'em .
-* [https://www.ghisler.ch/wiki/index.php?title=Configuration Portale TC] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
+* [[Ulepszenia]] przydatne do użycia z Total Commander'em .
+* [[Portale |Portale TC]] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
 * [https://www.ghisler.ch/wiki/index.php?title=Developer%27s_corner Developing] - rozwijanie nowych dodatków .
 
 == Familia Total Commander'a ==
