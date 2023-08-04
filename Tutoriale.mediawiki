@@ -1,6 +1,15 @@
 == Oficjalne ==
 
- . . .
+Na [http://ghisler.com oficjalnej stronie] można znaleźć instrukcje dotyczące niektórych konkretnych zadań:
+
+* Początkujący: w [http://www.ghisler.com/beginners.htm "'''English'''"],
+
+* Zaawansowani użytkownicy: w [http://www.ghisler.com/advanced.htm "'''English'''"]
+
+Angielskie wersje powyższych tutorial'i dla początkujących i zaawansowanych oraz [https://www.ghisler.com/faq.htm FAQ] z kwietnia 2004 zostały skompilowane do formatów PDF i DOC do czytania offline przez użytkownika [https://www.ghisler.ch/wiki/index.php?title=User:Pdavit&action=edit&redlink=1 pdavit] i dostępne na [http://totalcmd.net/plugring/TC_FAQs.html totalcmd.net].
+
+
+. . .
 
 Więcej na :
 [https://www.ghisler.ch/wiki/index.php?title=Tutorials#Unofficial_tutorials]
