@@ -2,7 +2,9 @@
 
 . . .
 
-[https://www.ghisler.ch/wiki/index.php?title=FAQ_General inne]
+Statyczną wersję FAQ można znaleźć na stronie głównej [http://www.ghisler.com/faq.htm ghisler.com].
+
+* [https://www.ghisler.ch/wiki/index.php?title=FAQ_General inne - ogólne (EN)]
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=FAQ wersji angielskiej]
