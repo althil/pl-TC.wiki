@@ -39,7 +39,7 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 * [[Tutoriale]] - Instrukcje krok po kroku dotyczące określonych zadań.
 * [[MENU]] - Opis poszczególnych przycisków i MENU .
 * [[Konfiguracja]] : Modyfikacje Total Commander'a.
-* [https://www.ghisler.ch/wiki/index.php?title=List_of_64-bit_plugins_and_addons Pluginy] rozszerzające funkcjonalność.
+* [[Pluginy]] rozszerzające funkcjonalność.
 * [https://www.ghisler.ch/wiki/index.php?title=Tools Ulepszenia] przydatne do użycia z Total Commander'em .
 * [https://www.ghisler.ch/wiki/index.php?title=Configuration Portale TC] - Odnośniki do stron internetowych, forów etc związanych z Total Commander'em.
 * [https://www.ghisler.ch/wiki/index.php?title=Developer%27s_corner Developing] - rozwijanie nowych dodatków .
