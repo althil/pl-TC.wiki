@@ -61,7 +61,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 * [[android#kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
 * [[android#przemianować|Przemianować]] 
 * [[android#usunąć|Usunąć]] 
-* [[android#Edytuj jako tekst|Edytuj jako tekst]] 
+* [[android#edytuj jako tekst|Edytuj jako tekst]] 
 * [[android#nowy folder|Nowy folder]] 
 * [[android#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
 * [[android#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
@@ -162,7 +162,7 @@ Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostan�
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
 
-<a name="Edytuj-jako-tekst"></a>
+<a id="Edytuj-jako-tekst"></a>
 === Edytuj jako tekst ===
 
 Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
