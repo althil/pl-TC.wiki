@@ -162,7 +162,7 @@ Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostan�
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
 
-<a id="Edytuj-jako-tekst"></a>
+<a id="edytuj-jako-tekst"></a>
 === Edytuj jako tekst ===
 
 Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
