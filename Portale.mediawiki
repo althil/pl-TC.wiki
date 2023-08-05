@@ -7,7 +7,7 @@ Zawarto linki do '''portali społecznościowych''' i wszelkiego rodzaju zasobów
 * [https://www.ghisler.ch/wiki/index.php/Main_Page Total Commander Wiki]
 * [https://ghisler.ch/help/ Total Commander Pomoc Online (dla Total Commander 6.53)]
 
-==wiki==
+==Wiki==
 * [https://github.com/althil/pl-TC/discussions Dyskusje na tej wiki]
 * [https://www.ghisler.ch/wiki/index.php?title=Category:Wiki_projects Projekty na wiki].
 
@@ -36,7 +36,7 @@ Zawarto linki do '''portali społecznościowych''' i wszelkiego rodzaju zasobów
 * Total Commander Koreańskie WiKi (xpg.in/tc/wiki): offline po 2008 ([https://web.archive.org/web/20081006145809/http://xpg.in/totalcmd/wiki/index.php/대문 kopia zarchiwizowana])
 * [http://tccn.pbwiki.com/ Total Commander Chińska Wiki (简体中文)]
 
-== tutorial'e i dokumentacja ==
+== Tutorial'e i dokumentacja ==
 
 * [https://www.ghisler.ch/wiki/index.php?title=Tutorials Tutorial'e]
 * [https://xbeta.info/tc-help/ Total Commander 8.01 Pomoc online w języku chińskim] 
