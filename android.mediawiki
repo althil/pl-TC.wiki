@@ -59,7 +59,7 @@ Interfejs użytkownika jest podzielony na następujące elementy:
 Za pomocą programu Total Commander/Android można wykonywać następujące operacje na plikach:
 
 * [[android#Kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
-* [[android#Przemianować|Przemianować]] 
+* [[android#Przemianowac|Przemianować]] 
 * [[android#Usunąć|Usunąć]] 
 * [[android#Edytuj jako tekst|Edytuj jako tekst]] 
 * [[android#Nowy folder|Nowy folder]] 
@@ -174,7 +174,8 @@ Jeśli okno ''źródło'' zawiera listę zawartości wtyczki, wybrane pliki zost
 
 Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostaną przesłane.
 
-<a name="Przemianować"></a>
+<!--<a name="Przemianować"></a>-->
+<a name="Przemianowac"></a>
 === Przemianować === 
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
