@@ -1,5 +1,79 @@
+Zawarto linki do '''portali społecznościowych''' i wszelkiego rodzaju zasobów użytkowników [https://www.ghisler.ch/wiki/index.php?title=Total_Commander Total Commander].
 
- 
+== Oficjalne strony Total Commandera ==
+
+* [https://www.ghisler.com/ Total Commander Website]
+* [https://www.ghisler.ch/board/index.php Total Commander Forum]
+* [https://www.ghisler.ch/wiki/index.php/Main_Page Total Commander Wiki]
+* [https://ghisler.ch/help/ Total Commander Pomoc Online (dla Total Commander 6.53)]
+
+==wiki==
+* [https://github.com/althil/pl-TC/discussions Dyskusje na tej wiki]
+* [https://www.ghisler.ch/wiki/index.php?title=Category:Wiki_projects Projekty na wiki].
+
+== Centra wtyczek i dodatków ==
+* [https://www.ghisler.com/addons.htm Oficjalna strona dodatku] - Addons na oficjalnej stronie Total Commander. Wymienione tam dodatki zostały przetestowane przez [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler].
+* [https://www.totalcmd.net/ Totalcmd.net] (również w [https://wincmd.ru/ Rosyjskim]) - Główne źródło wtyczek, dodatków i narzędzi.
+* [http://totalcmd.pl/ Totalcmd.pl (Polskie)] - Zasób wtyczek, narzędzi, dokumentacji i tak dalej.
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_packer_plugins Lista "wtyczek pakera" - różne formaty kompresji]]
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_file_system_plugins Lista wtyczek systemu plików - np. do uzyskiwania dostępu do urządzeń z Androidem]
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_lister_plugins Lista "wtyczek listera" - do podglądu zawartości pliku]
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_content_plugins Lista "wtyczek kontentu" - np.metadane obazu]
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_unreleased_plugins Lista niewydanych wtyczek] - Lista niewydanych wtyczek, które obecnie nie są ani wymienione na totalcmd.net, ani oficjalnie wydane na ghisler.com.
+
+== Fora i konferencje ==
+
+* [https://forum.wincmd.ru/ Forum Rosyjskie]
+* [https://www.mysmth.net/nForum/#!board/totalcommander Forum Chińskie (简体中文)]
+* Forum Koreańskie (xpg.in/tc): offline od 2018 ([https://web.archive.org/web/20170920051400/http://xpg.in/forum/index.php?c=3 kopia zarchiwizowana])
+* Forum Polskie Dawne (totalcmd.pl/forum): offline od 2013 ([https://web.archive.org/web/20130726133509/http://totalcmd.pl/forum kopia zarchiwizowana]), zastąpiony przez Społeczność Google+ (offline po 2 kwietnia 2019 r.;[https://web.archive.org/web/20190402100546/https://plus.google.com/communities/101210152543468840450 kopia zarchiwizowana])
+* irc://irc.freenode.net/tcmd lub [https://webchat.freenode.net/?channels=tcmd webchat.freenode.net] - Angielski kanał IRC. Aby uzyskać więcej informacji, zobacz [https://www.ghisler.ch/wiki/index.php?title=IRC_channel Kanał IRC].
+* Rosyjska lista mailingowa Total Commander i forum dyskusyjne "Wincommander" na Yahoo! Groups (groups.yahoo.com/neo/groups/wincommander/info): offline ([https://wincommander.yahoogroups.narkive.com/ kopia zarchiwizowana])
+
+== Bazy wiedzy, Wiki ==
+
+* [https://www.tckb.ru/wiki/ Rosyjska baza wiedzy Total Commander]
+* Total Commander Koreańskie WiKi (xpg.in/tc/wiki): offline po 2008 ([https://web.archive.org/web/20081006145809/http://xpg.in/totalcmd/wiki/index.php/대문 kopia zarchiwizowana])
+* [http://tccn.pbwiki.com/ Total Commander Chińska Wiki (简体中文)]
+
+== tutorial'e i dokumentacja ==
+
+* [https://www.ghisler.ch/wiki/index.php?title=Tutorials Tutorial'e]
+* [https://xbeta.info/tc-help/ Total Commander 8.01 Pomoc online w języku chińskim] 
+* [https://web.archive.org/web/20201029000035/http://total-commander.eu/ceska-napoveda/index Total Commander 8.01 Czeska Pomoc Online (kopia archiwalna)] (4 sierpnia 2012)
+* [http://marmouset.atspace.com/helptc/ Total Commander 7.50a Angielska Pomoc online ] (25 września 2009, dostosowane przez [https://www.ghisler.ch/wiki/index.php?title=User:Clo Clo] )
+* [http://tamarin.atspace.com/aidetc/ Total Commander 7.50a — Francuska pomoc online] (25 września 2009, dostosowany przez [https://www.ghisler.ch/wiki/index.php?title=User:Clo Clo] )
+* [https://flint-inc.ru/tchelp/ Total Commander 9.51 Rosyjska pomoc online] (14 listopada 2020 r.)
+* [https://www.ghisler.ch/wiki/index.php?title=Plugins_interfaces Dokumentacja deweloperska wtyczek]
+
+== Ikony ==
+
+* [https://ghisler.fileburst.com/addons/wcicolib.zip Standardowe ikony TC]
+
+* [https://www.totalcmd.net/directory/iconpack.html Kolekcja Totalcmd.net]
+
+* [https://www.totalcmd.net/plugring/X-Qute.html Ikony X-Qute]
+
+== Strony użytkowników ==
+Lista w porządku alfabetycznym według nazwiska (nazwiska) lub pseudonimu na forum.
+
+* [http://tbeu.totalcmd.net tbeu (Thomas Beutlich)]
+* [https://www.ghisler.ch/wiki/index.php?title=User:Sombra&action=edit&redlink=1 Sombra (J.M. Breto)]: www.breto.net/totalcmd/, offline ([https://web.archive.org/web/20161018111717/http://breto.net/totalcmd/ zarchiwizowana kopia strony])
+** [https://web.archive.org/web/20160805094719/http://breto.net/totalcmd/mozilla-plugins.php '''Sombra's''' Wtyczka wyszukiwania Mozilli dla Total Commander forum&Wiki (zarchiwizowana kopia strony) ]
+* [https://www.ghisler.ch/wiki/index.php?title=User:Clo Clo (Claude Charries)]]: www.perso.wanadoo.fr/charries/download.htm#tcmd, offline ([https://web.archive.org/web/20100526120247/http://pagesperso-orange.fr/charries/download.htm#tcmd zarchiwizowana kopia strony])
+* [http://www.chelly.net/ fabiochelly (Fabio Chelly)]: www.totalcommander.free.fr/fabio/, offline ([https://web.archive.org/web/20070521173706/http://totalcommander.free.fr/fabio/ zarchiwizowana kopia strony])
+* [http://fg.tcplugins.free.fr/ fg_2002fr (François Gannier)]
+* [https://www.mp3tag.de/tc.html Florian Heidenreich]
+* [https://www.angelfire.com/sk/thehacker/addtime/ Hacker (Roman Korcek)]
+* [http://lefteous.totalcmd.net/ Lefteous]
+* [https://gitlab.com/pplupo/total-commander pplupo (Peter Lupo)]: Zewnętrzne integracje narzędzi i skrypty, które dodają funkcje do Total Commander.
+* [http://madsenworld.dk/index-uk.htm?wincmd/index-uk.htm petermad (Peter H. S. Madsen)]
+* [https://www.ghisler.ch/wiki/index.php?title=User:Shuriksoft&action=edit&redlink=1 Shurik]: www.wisefm.com, offline ([https://web.archive.org/web/20161202182144/http://wisefm.com/ zarchiwizowana kopia strony ])
+* [https://github.com/Alexey-T/  Alextp (Alexey Torgashin)]
+* [http://www.famlehm.de/deleteme/tychobarfy/tc/index_en.html TychoBarfy's Homepage] Pre-defined Searches, Colorsets, Menu-Files, multiarc.ini, [https://www.ghisler.ch/wiki/index.php?title=SynPlus SynPlus]-Files...
+* [https://flint-inc.ru/English/Programs.html Flint (Konstantin Vlasov}]
+
+<br>
 
 ----
 strony [https://www.ghisler.ch/wiki/index.php?title=TotalcmdWiki:Community_portal wersji angielskiej]
