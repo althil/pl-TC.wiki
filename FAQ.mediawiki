@@ -1,6 +1,27 @@
 ===Najczęściej zadawane pytania dotyczące programu Total Commander przez polskich użytkowników:===
 
-. . .
+- ''Jakie można streścić najważniejsze cechy programu Total Commander i co można z nich uzyskać ?''
+
+- Total Commander oprócz tego , że w pełni zastępuje Explorator (przeciąganie i upuszczaie), upraszcza w łatwy sposób:
+* Zmienianie nazw wielu plikom naraz , usuwanie całych drzew struktury katalogów, rozszerzone kopiowanie 
+* Okna z kartami (zakładkami) umożliwiają zarządzanie wieloma różnymi folderami jednocześnie.
+* Zarządzanie archiwami. Archiwa są traktowane jak podfoldery. Możesz bezpośrednio kopiować pliki do i z archiwów.
+* Wbudowany klient FTP. Plikami zdalnymi i podfolderami zdalnymi można zarządzać w taki sam sposób, jak plikami  lokalnymi. W tym możliwość pobrania listy plików.
+* Szybki dostęp do ulubionych programów i dokumentów za pomocą menu użytkownika, paska przycisków, menu podręcznego lub aliasów zdefiniowanych przez użytkownika wpisanych w wierszu poleceń programu Total Commander.
+* Wbudowana przeglądarka plików do przejrzenia i zawartości. Zintegrowana umożliwia od razu przeglądanie tekstu, Unicode, HTML, grafiki bitmapowej, multimediów i plików RTF. Umożliwia przeglądanie plików o niemal dowolnym rozmiarze (do 2^63 bajtów).
+* Ulepszona funkcja wyszukiwania z wyszukiwaniem pełnotekstowym w dowolnych plikach na wielu dyskach.
+* Narzędzie do porównywania dwóch plików. Zawiera funkcje do zarządzania różnicami i ręcznej edycji plików.
+* Wiersz poleceń do wykonywania poleceń wpisywanych przez użytkownika.
+* Bardzo wysoce konfigurowalny. Tak więc Total Commander można dostosować do własnych potrzeb (w tym wizualnie).
+* Rozszerzalna funkcjonalność dzięki wtyczkom i dodatkom. Wiele rozszerzeń jest dostępnych do wielu różnych celów.
+
+<br>
+
+- ''Czy to , że rejestracja obejmuje wszystkie przyszłe aktualizacje (do odwołania) oznacza , że kolejne nowsze wersje wliczone mogą być używane bezterminowo ?''
+
+- Tak
+
+[[https://www.ghisler.com/images/top.logo.gif|logo]]
 
 Statyczną wersję FAQ można znaleźć na stronie głównej [http://www.ghisler.com/faq.htm ghisler.com].
 
