@@ -67,16 +67,6 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 * [[android#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
 * [[android#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
 
-<!--
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Copy/Move #Copy/Przenieś|Kopiuj/Przenieś] 
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Rename #Rename|Zmień nazwę] 
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Delete #Delete|Usuń]]
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Edit_as_text #Edit jako tekst|Edytuj jako tekst]
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#New_folder #New folder|Nowy folder]
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Pack_with_ZIP #Pack z ZIP|Pakiet z kodem ZIP]
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Unpack_from_a_ZIP/RAR_file #Unpack z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Send_via_Bluetooth #Send przez Bluetooth|Wyślij przez Bluetooth]
--->
 
 == Menu główne ==
 
@@ -89,14 +79,6 @@ Menu główne zawiera następujące polecenia:
 * [[android#Nowy folder|Nowy folder]] 
 * [[android#Konfiguracja|Konfiguracja]] 
 
-<!--
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Directory_history #Directory historia|Historia katalogu] 
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Bookmarks #Bookmarks|Zakładki] 
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Search_(Find_files) #Search (Znajdź pliki)|Szukaj (Znajdź pliki)] 
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Exit #Exit|Wyjdź]
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#New_folder #New folder|Nowy folder] 
-* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Configuration #Configuration|Konfiguracja]
--->
 
 <a id='historia-katalogu'> </a>
 === Historia katalogu ===
@@ -105,7 +87,7 @@ Pokazuje ostatnio odwiedzone katalogi.
 
 Wystarczy dotknąć katalogu, aby tam przejść.
 
-<a id="Zakładki" name="Zakładki"></a>
+<a id='Zakładki'> </a>
 === Zakładki ===
 
 Pozwala na zapisywanie często używanych katalogów.
