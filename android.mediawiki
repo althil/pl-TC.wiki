@@ -65,7 +65,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 * [[android#nowy folder|Nowy folder]] 
 * [[android#pakowanie kodem zip|Pakowanie kodem ZIP]] 
 * [[android#rozpakowanie plików zip/rar|Rozpakuj z pliku ZIP/RAR]] 
-* [[android#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
+* [[android#wyślij przez bluetooth|Wyślij przez Bluetooth]] 
 
 
 == Menu główne ==
@@ -183,7 +183,7 @@ Umożliwia spakowanie wybranych plików i/lub podkatalogów za pomocą wbudowane
 
 Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[android#Kopiuj|skopiuj]] pliki do dowolnego katalogu.
 
-<a name="Rozpakowanie-plików-ZIP-RAR"></a>
+<a id="rozpakowanie-plików-zip-rar"></a>
 ===  Rozpakowywanie plików z pliku ZIP/RAR ===
 
 Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[android#Kopiuj|Kopiuj]].
@@ -200,7 +200,7 @@ Pokazuje właściwości wybranych plików i pozwala na zmianę daty/godziny. W p
 
 Ponownie ładuje bieżący katalog, aby odzwierciedlić wszelkie zmiany wprowadzone w innych programach.
 
-<a name="Wyślij-przez-Bluetooth"></a>
+<a id="Wyślij-przez-Bluetooth"></a>
 === Wyślij przez Bluetooth ===
 
 Umożliwia przesyłanie wybranych plików przez Bluetooth (standardowy protokół OBEX).
