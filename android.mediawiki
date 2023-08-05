@@ -73,7 +73,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 Menu główne zawiera następujące polecenia:
 
 * [[android#historia-katalogu|Historia katalogu]] 
-* [[android#Zakladki|Zakładki]] 
+* [[android#zakladki|Zakładki]] 
 * [[android#Szukaj (Znajdź pliki)|Szukaj (Znajdź pliki)]] 
 * [[android#Wyjście|Wyjdź]] 
 * [[android#Nowy folder|Nowy folder]] 
@@ -87,7 +87,7 @@ Pokazuje ostatnio odwiedzone katalogi.
 
 Wystarczy dotknąć katalogu, aby tam przejść.
 
-<a id='Zakladki'> </a>
+<a id='zakladki'> </a>
 === Zakładki ===
 
 Pozwala na zapisywanie często używanych katalogów.
