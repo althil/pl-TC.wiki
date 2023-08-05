@@ -3,24 +3,24 @@
 {|
 |+Total Commander for Android
 |-
-| screenshot       || [[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]
+| zrzut ekranu       || [[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]
 |-
 | developer        || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
 |-
 | latest release   || [https://www.ghisler.ch/board/viewtopic.php?t=76032 3.42] / 29 May 2023
 <!--| latest beta  || [https://github.com/chrisgch/tcabeta/raw/master/fdroid/repo/tcandroid-down342beta5d-universal.apk 3.42beta5] / {{Nowrap|6 Apr 2023}}-->
 |-
-| platform         || Android
+| O.S.               || Android
 |-
-| license          || Copyrighted freeware ([https://www.ghisler.com/android/license.htm view license])
+| licencja          || Freeware chronione prawem autorskim <br>([https://www.ghisler.com/android/license.htm widok licencji])
 |-
-| links            || <!--
--->[https://www.ghisler.com/android.htm Homepage]<br><!--
--->[https://www.ghisler.ch/board/viewforum.php?f=22 Forum]<br><!--
--->[http://ghisler.fileburst.com/android/history2.txt List of changes]<br><!--
+| linki            || <!--
+-->[https://www.ghisler.com/android.htm Strona główna]<br><!-- https://www.ghisler.ch/board/viewforum.php?f=22
+-->[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]<br><!--
+-->[http://ghisler.fileburst.com/android/history2.txt Lista zmian]<br><!--
 --><!--[http://ghisler.fileburst.com/android/history2beta.txt List of changes beta]<br>--><!--
--->[https://www.ghisler.com/android/help.htm Help]<br><!--
--->[https://www.ghisler.com/fdroid.htm F-Droid repositories]
+-->[https://www.ghisler.com/android/help.htm Pomoc]<br><!--
+-->[https://www.ghisler.com/fdroid.htm Repozytoria F-Droid]
 |}
 <!--| product family   = [[:Category:Total Commander family|Total Commander family]]
 }}--><!--
@@ -39,11 +39,539 @@ Total Commander na Androida działał również na [https://en.wikipedia.org/wik
 Osobna wersja Androida istniała dla smartfonów BlackBerry. Obsługiwane były BlackBerry z BlackBerry 10 lub BlackBerry Playbook. W tej wersji Androida pliki biblioteki binarnej zostały pominięte, ponieważ nie są obsługiwane w BlackBerry. Dlatego nie było obsługiwane szyfrowanie w telefonie BlackBerry. Ponadto plik .apk został ponownie spakowany do pliku .bar (instalator BlackBerry). [[https://totalcommander.ch/android/tcandroid2041.bar Ostatnia wersja] to 2.041 / 12 luty 2014.
 -->
 
-...
+== Interfejs użytkownika ==
 
- under construction
+Interfejs użytkownika jest podzielony na następujące elementy:
 
- 
+* Pasek tytułu, pokazujący liczbę wybranych i wszystkich plików/folderów.
+* Bieżąca ścieżka aktualnie wyświetlanego folderu
+* Jeden lub dwa panele plików (konfigurowalne) pokazujące listę plików/folderów
+* W trybie panelu wirtualnego dwa przyciski na krawędzi ekranu:
+: Przycisk strzałki, aby zamienić panele
+: Przycisk Znak równości, aby ustawić ten sam folder w innym panelu, co w aktywnym panelu
+* Górna pozycja na liście pozwala przejść do katalogu nadrzędnego, roota lub ponownie załadować bieżący katalog
+* Pasek przycisków (pasek narzędzi), który zawiera przyciski dla niektórych poleceń wewnętrznych, ale także umożliwia dodawanie zewnętrznych programów.
+* Menu główne, które jest wyświetlane po naciśnięciu przycisku menu.
+
+
+== Operacje na plikach ==
+
+Za pomocą programu Total Commander/Android można wykonywać następujące operacje na plikach:
+
+* [[#Kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
+* [[#Przemianować|Przemianować]] 
+* [[#Usunąć|Usunąć]] 
+* [[#Edytuj jako tekst|EEdytuj jako tekst]] 
+* [[#Nowy folder|Nowy folder]] 
+* [[#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
+* [[#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
+* [[#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
+
+<!--
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Copy/Move #Copy/Przenieś|Kopiuj/Przenieś] 
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Rename #Rename|Zmień nazwę] 
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Delete #Delete|Usuń]]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Edit_as_text #Edit jako tekst|Edytuj jako tekst]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#New_folder #New folder|Nowy folder]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Pack_with_ZIP #Pack z ZIP|Pakiet z kodem ZIP]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Unpack_from_a_ZIP/RAR_file #Unpack z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Send_via_Bluetooth #Send przez Bluetooth|Wyślij przez Bluetooth]
+-->
+
+== Menu główne ==
+
+Menu główne zawiera następujące polecenia:
+
+* [[#Historia katalogu|Historia katalogu]] 
+* [[#Zakładki|Zakładki]] 
+* [[#Szukaj (Znajdź pliki)|Szukaj (Znajdź pliki)]] 
+* [[#Wyjście|Wyjdź]] 
+* [[#Nowy folder|Nowy folder]] 
+* [[#Konfiguracja|Konfiguracja]] 
+
+<!--
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Directory_history #Directory historia|Historia katalogu] 
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Bookmarks #Bookmarks|Zakładki] 
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Search_(Find_files) #Search (Znajdź pliki)|Szukaj (Znajdź pliki)] 
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Exit #Exit|Wyjdź]
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#New_folder #New folder|Nowy folder] 
+* [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Configuration #Configuration|Konfiguracja]
+-->
+
+=== Historia katalogu ===
+
+Pokazuje ostatnio odwiedzone katalogi.
+
+Wystarczy dotknąć katalogu, aby tam przejść.
+
+
+=== Zakładki ===
+
+Pozwala na zapisywanie często używanych katalogów.
+
+Wystarczy dotknąć zapisanego katalogu, aby się tam dostać.
+
+Aby dodać katalog, nie przychodź tutaj przez ekran główny! Zamiast tego najpierw przejdź do katalogu, a następnie dodaj go za pomocą menu głównego.
+
+
+===  Szukaj (Znajdź pliki) ===
+
+Umożliwia wyszukiwanie określonych plików:
+
+; Wyszukaj:Nazwa pliku do wyszukania, również nazwy częściowe i symbole wieloznaczne *,? Dozwolone
+
+; Zawieranie tekstu:wyszukiwanie tekstu w plikach
+
+; Rozróżniana wielkość liter:Rozważ wielkie i małe litery
+
+; Unicode:wyszukiwanie tekstu w plikach Unicode
+
+; Nie starsze niż:Wyszukiwanie tylko plików młodszych niż określony czas
+
+; rozmiar:Ograniczanie wyników według rozmiaru
+
+
+=== Wyjście ===
+
+Zamyka program Total Commander dla systemu Android
+
+
+=== Nowy folder ===
+
+Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
+
+
+=== Konfiguracja ===
+
+Umożliwia zmianę ustawień programu Total Commander.
+
+;Informacje o/wersja: Pokazuje informacje o pudełku
+;Pomoc/Licencje: Wyświetla tę pomoc
+;Język: Wybierz język interfejsu użytkownika niezależny od Androida
+;Pokaż ukryte pliki/foldery: Pokaż pliki/foldery, których nazwa zaczyna się od kropki
+;Ukryj pliki (ignoruj): Ukryj pliki w zależności od ich nazwy, w całym systemie (podana jest tylko nazwa) lub tylko w określonych folderach
+;Czcionki i kolory: Wybierz czcionkę, kolor pierwszego planu i tła dla list plików. Możesz także zwiększyć minimalną wysokość linii, jeśli masz problemy z dotknięciem plików
+;Miniatury: Włącz/wyłącz miniatury plików jpg/gif/png/bmp. Wybierz, czy chcesz używać pamięci podręcznej, czy nie, wyczyść pamięć podręczną
+;Rozmieszczenie okien listy: Pokaż dwie listy obok siebie lub dwa wirtualne panele. Pokaż jeden lub dwa paski przycisków
+;Side scroll: W trybie z tylko jednym widocznym panelem plików możesz użyć gestu wycierania, aby zamienić dwa panele, gdy ta opcja jest zaznaczona. W przeciwnym razie można użyć tylko przycisku ze strzałką
+;Wyjdź przyciskiem BACK: Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
+
+
+===  Kopiowanie/przenoszenie === 
+
+Aby skopiować lub przenieść pliki, wybierz je, dotykając ich ikon lub przyciskiem wyboru, a następnie dotknij przycisku Kopiuj/Przenieś.
+
+W oknie dialogowym kopiowania możesz teraz wpisać katalog docelowy. Domyślnie jest to katalog panelu docelowego.
+
+Aby skopiować plik(i), kliknij ''Kopiuj'' lub aby je przenieść, kliknij ''Przenieś'' lub wyślij przez Bluetooth.
+
+Jeśli okno ''źródło'' pokazuje zawartość pliku ZIP lub RAR, wybrane pliki są rozpakowywane.
+
+Jeśli okno ''target'' pokazuje zawartość pliku ZIP, wybrane pliki są spakowane do tego pliku ZIP.
+
+Jeśli okno ''źródło'' zawiera listę zawartości wtyczki, wybrane pliki zostaną pobrane.
+
+Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostaną przesłane.
+
+
+=== Przemianować === 
+
+Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
+
+
+=== Edytuj jako tekst ===
+
+Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
+
+Zobacz [[#Internal editor|Edytor wewnętrzny]]
+
+
+=== Usunąć ===
+
+Za pomocą przycisku X możesz usunąć wybrane pliki.
+
+'''Ważna nota:''' Pliki NIE zostaną przeniesione do jakiegoś kosza, zostaną natychmiast usunięte!
+
+
+=== Pakowanie kodem ZIP ===
+
+Umożliwia spakowanie wybranych plików i/lub podkatalogów za pomocą wbudowanego pakera ZIP.
+
+Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[#Kopiuj|skopiuj]] pliki do dowolnego katalogu.
+
+
+===  Rozpakowywanie plików z pliku ZIP/RAR ===
+
+Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[#Kopiuj|Kopiuj]].
+
+Total Commander może rozpakować wszystkie pliki kompatybilne z ZIP i RAR.
+
+
+=== Właściwości ===
+
+Pokazuje właściwości wybranych plików i pozwala na zmianę daty/godziny. W przypadku folderów wyświetlane jest zajęte miejsce na dysku.
+
+
+=== Reload dir ===
+
+Ponownie ładuje bieżący katalog, aby odzwierciedlić wszelkie zmiany wprowadzone w innych programach.
+
+
+=== Wyślij przez Bluetooth ===
+
+Umożliwia przesyłanie wybranych plików przez Bluetooth (standardowy protokół OBEX).
+
+Standard OBEX jest używany przez urządzenia takie jak PocketPC, Palm (TM) i wiele telefonów komórkowych.
+
+
+=== Zaznaczanie/odznaczanie plików ===
+
+Umożliwia zaznaczanie lub odznaczanie plików określonych typów, np. wszystkich plików html za pomocą symboli wieloznacznych '''*.htm *.html''' .
+
+Wpisz symbole wieloznaczne, które chcesz lub wybierz poprzednio używane symbole wieloznaczne z listy rozwijanej i kliknij "wybierz" lub "odznacz". Pliki zostaną wybrane '''dodatkowo''' do już wybranych plików!
+
+
+== Menu kontekstowe ==
+
+Menu kontekstowe są wywoływane przez przytrzymanie palca/pióra przez około 1 sekundę. Istnieją one dla plików na liście plików i dla niektórych przycisków na pasku przycisków:
+
+Menu plików lokalnych zawiera polecenia Zmień nazwę, Właściwości, Kopiuj/Przenieś do schowka, Wklej tutaj.
+
+Wszystkie przyciski zdefiniowane przez użytkownika mają również menu kontekstowe, aby je zmienić lub usunąć
+
+
+== Skróty klawiaturowe ==
+
+Na urządzeniach z klawiaturą lub podczas korzystania z klawiatury Bluetooth program Total Commander obsługuje następujące skróty klawiaturowe:
+
+'''1''' PageUp <br />
+'''2''' Zmień nazwę <br />
+'''4''' Edytuj <br />
+'''5/6''' Kopiuj/Przenieś <br />
+'''7''' Nowy folder 8 Usuń <br />
+'''9''' Sortuj listę <br />
+'''0''' PageDown <br />
+'''SPACJA''' Wybierz pojedynczy plik +/- Wybierz okno dialogowe <br />
+'''+/-'''  Odwróć zaznaczenie (pliki + foldery) <br />
+'''ENTER''' Otwórz plik/folder <br />
+'''# / @''' Właściwości <br />
+'''ESC/Backspace''' w górę o jeden poziom <br />
+
+
+== Pasek przycisków ==
+
+Pasek przycisków zawiera kilka predefiniowanych przycisków, takich jak Kopiuj i Usuń, a także pozwala dodawać własne przyciski, dotykając przycisku "Dodaj" (ostatni za wszystkimi przyciskami użytkownika). Przycisk będzie zawsze dodawany na końcu paska przycisków, ale tuż przed przyciskiem "dodaj".
+
+
+=== Opis przycisków: ===
+
+[[https://www.ghisler.ch/wiki/images/6/62/Selbtn.png|]]Selbtn.png Zaznacz/odznacz pliki. Możesz także bezpośrednio dotknąć ikon plików, aby je wybrać.
+
+[[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png]]Copybtn.png Skopiuj lub przenieś wybrane pliki, wyślij przez Bluetooth.
+
+[[https://www.ghisler.ch/wiki/images/7/7c/Zipbtn.png]]Zipbtn.png Spakuj pliki za pomocą ZIP packera.
+
+[[https://www.ghisler.ch/wiki/images/4/48/Deletebtn.png]]Usuńbtn.png Usuń wybrane pliki.
+
+[[https://www.ghisler.ch/wiki/images/0/09/Sortnamebtn.png]]Sortnamebtn.png Sortuj aktywny panel według nazwy, rozszerzenia, rozmiaru lub znacznika czasu.
+
+[[https://www.ghisler.ch/wiki/images/c/c1/Secondarybtn.png]]Secondarybtn.png Otwórz pasek pomocniczy z przyciskami zdefiniowanymi przez użytkownika.
+
+[[https://www.ghisler.ch/wiki/images/7/77/Addnewbtn.png]]Addnewbtn.png Dodaj bieżący katalog do paska przycisków (domyślnie) lub pozwól użytkownikowi wybrać polecenie wewnętrzne lub aplikację zewnętrzną. Edytuj za pomocą opcji Dotknij+Przytrzymaj.
+
+
+Aby zmodyfikować przycisk zdefiniowany przez użytkownika, dotknij go przez ponad 1 sekundę. Spowoduje to otwarcie menu kontekstowego, które pozwala zmienić lub usunąć przycisk.
+
+
+=== Okno dialogowe zmiany przycisku ===
+
+To okno dialogowe pozwala zmienić ustawienia przycisku.
+
+
+==== Pola: ==== 
+
+* '''Typ funkcji:''' Wybierz, co ma robić przycisk:
+** Zmień katalog: Przejdź do katalogu wewnątrz programu Total Commander
+** Polecenie wewnętrzne: Uruchom polecenie w programie Total Commander
+** Uruchom aplikację: uruchamia inny program, zwykle bez parametrów
+** Wyświetl plik z aplikacją: Używa opcji WIDOK, aby uruchomić program, przekazać do niego pierwszy wybrany plik
+** Wyślij do aplikacji: Używa opcji SEND do uruchomienia programu i przekazania do niego pierwszego wybranego pliku
+** Wyślij polecenie powłoki: Wyślij polecenie do systemu operacyjnego. Polecenie musi być sh lub su (dla zrootowanych urządzeń), parametr rzeczywistego polecenia (poleceń). A ? Gdy pierwszy znak parametrów otwiera okno dialogowe umożliwiające zmianę polecenia powłoki. A * jako pierwszy znak (lub za ?) pokazuje wyniki w oknie dialogowym i pozwala skopiować je do schowka.
+* '''Polecenie:''' Stuknij przycisk >>, aby wybrać odpowiednie polecenie dla wybranego typu funkcji
+* '''Parametry:''' Parametr(y) przekazywane do programu. Poniżej znajduje się lista obsługiwanych parametrów
+* '''Ikona:''' Ikona wyświetlana na pasku przycisków
+
+
+==== Polecenia wewnętrzne: ==== 
+
+100 - Historia <br />
+101 - Zakładki <br />
+102 - Szukaj <br />
+103 - Wyjście <br />
+104 - Nowy folder <br />
+105 - Konfiguracja <br />
+106 - Właściwości <br />
+107 - Kopiuj do schowka <br />
+108 - Wytnij do schowka <br />
+109 - Wklej ze schowka <br />
+110 - Wybierz <br />
+111 - Kopiuj <br />
+112 - Paczka <br />
+113 - Usuń <br />
+114 - Sortuj <br />
+115 - Oblicz zajęte miejsce <br />
+116 - Nowy plik <br />
+117 - Katalog domowy <br />
+118 - Przeładuj <br />
+119 - Ponowne zamontowanie (wymaga dostępu administratora) <br />
+120 - Folder nadrzędny <br />
+121 - Skopiuj nazwy do schowka <br />
+122 - Pełne nazwy do schowka <br />
+123 - Zapisz nazwy do pliku <br />
+124 - Pełne nazwy do pliku <br />
+125 - Ignoruj listę włączoną / wyłączoną <br />
+126 - Wróć <br />
+127 - Idź do przodu <br />
+128 - Pokaż ukryte pliki / foldery <br />
+129 - Zmień nazwę <br />
+130 - Przeładuj (MTP + PC)<br />
+131 - Strona w górę 132 - Strona w dół 133 - Informacje o systemie <br />
+134 - Klawiatura do szybkiego wyszukiwania <br />
+135 - Rozpakuj wszystkie wybrane <br />
+136 - Nowy plik (UTF-8) <br />
+137 - TC Media Player <br />
+138 - Zagraj w wybrane <br />
+139 - Kolejka wybrana <br />
+140 - Wybrano grę (sortuj: kolejność losowa) <br />
+141 - Wybrano Play (Powtórz wszystko (pętla)) <br />
+142 - Zagraj wybrane (Sortuj: kolejność losowa, Powtórz wszystko (pętla))<br />
+143 - Wybrano kolejkę (Sortuj: kolejność losowa)<br />
+144 - Według nazwy, rosnąco <br />
+145 - Według nazwy, malejąco <br />
+146 - Przez rozszerzenie <br />
+147 - Przez rozszerzenie <br />
+148 - Według rozmiaru , rosnąco <br />
+149 - Według rozmiaru, malejąco <br />
+150 - Według daty/godziny, rosnąco <br />
+151 - Według daty / godziny, malejąco <br />
+152 - Również Sortuj foldery <br />
+500 - Menu główne
+
+
+==== Dostępne parametry: ====
+
+(Dozwolone wiele linii, jeden parametr na wiersz!)
+
+'''file:/path/name '''<br />
+Wyślij nazwę pliku jako adres URL
+
+'''url:http://www.example.com/ '''<br />
+Wyślij dowolny adres URL do aplikacji
+
+'''stream:/path/name '''<br />
+Wyślij nazwę jako pole dodatkowe STREAM
+
+'''type:text/plain '''<br />
+Ustawianie jawnego typu MIME
+
+'''extra:NAME:data '''<br />
+Ustaw dodatkowe pole nazwy android.intent.extra.NAME z danymi wartości
+
+'''extra0:NAME:data '''<br />
+Ustaw dodatkowe pole nazwy NAZWA z danymi wartości
+
+'''extra2:NAME:data '''<br />
+Dodatkowe pole wymagające listy ciągów znaków
+
+
+====  Parametry specjalne: ==== 
+
+'''%P''' nazwa bieżącej ścieżki (z końcowym ukośnikiem)
+
+'''%N''' nazwa pierwszego wybranego pliku
+
+'''%T''' bieżąca ścieżka w innym panelu
+
+'''%M''' nazwa pierwszego zaznaczonego pliku w innym panelu
+
+'''Przykład: Wyślij wiadomość e-mail z załącznikiem do 2 odbiorców:'''
+
+'''Polecenie:''' Wyślij do aplikacji: GMail
+'''Parametry:''' <br />
+stream:%P%N <br />
+extra2:EMAIL:x@y.com <br />
+extra2:EMAIL:z@y.com <br />
+extra:SUBJECT:File for you <br />
+extra:TEXT:Here is the file %N
+
+
+=== Edytor wewnętrzny ===
+
+Wewnętrzny edytor umożliwia edycję małych plików w formacie Ansi i Unicode.
+
+
+==== Menu główne: ====
+
+* '''Zapisz:''' Zapisz bieżący plik
+* '''Zapisz jako:''' Zapisz pod inną nazwą
+* '''Zamyknij:''' Zamknij edytor bez zapisywania
+* '''Ustawienia:''' Wybieranie czcionki, kolorów i zawijania wyrazów
+* '''Znajdź:''' Znajdowanie tekstu
+* '''Znajdź następny:''' Kontynuuj wyszukiwanie
+
+Nota: Kopiowanie/wklejanie można wykonać za pomocą menu kontekstowego
+
+
+== Wtyczki ==
+
+Dostęp do wtyczek można uzyskać za pośrednictwem ekranu głównego.
+
+Obecnie dostępne są następujące wtyczki:
+
+[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Installed_Apps_Plugin Zainstalowana wtyczka Apps (preinstalowana)]
+[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#FTP_Plugin Wtyczka FTP]
+[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#LAN_Plugin Wtyczka LAN]
+
+
+=== Zainstalowana wtyczka Apps ===
+
+Wtyczka Zainstalowane aplikacje wyświetla listę wszystkich zainstalowanych aplikacji innych firm
+
+Można na nich wykonać następujące operacje:
+
+* Odinstaluj, wybierając niektóre aplikacje i dotykając przycisku usuwania
+* Wyświetl ustawienia aplikacji, dotykając aplikacji
+* Tworzenie kopii zapasowych aplikacji na karcie SD za pomocą przycisku Kopiuj
+* Dodaj aplikacje z karty SD za pomocą przycisku Kopiuj
+
+=== Wtyczka FTP ===
+
+Wtyczka ftp pozwala na nawiązywanie połączeń z serwerami ftp.
+
+Stuknij w <Nowe połączenie> aby utworzyć nowe połączenie. Następnie wprowadź nazwę połączenia.<br />
+Możesz teraz określić nazwę i port serwera, użytkownika, hasło, zdalny katalog, polecenia wysyłane podczas łączenia (oddziel wiele poleceń przez ;), typ serwera, zaporę, tryb pasywny i kodowanie nazwy pliku.
+
+;Połączenie
+Stuknij w połączenie, aby się połączyć. Po nawiązaniu połączenia ikona programu pakującego zmieni się w ikonę połączenia. Użyj tej ikony, aby zmienić tryb przesyłania (binarny, tekstowy lub automatyczny) i rozłączyć. W tym samym czasie obsługiwane jest tylko jedno połączenie na panelu.
+
+;Typ serwera:
+Jeśli serwer nie zostanie wykryty, możesz zdefiniować typ serwera w programie Total Commander dla Windows i zaimportować go do wersji Android. Aby to zrobić, otwórz wcx_ftp.ini i poszukaj sekcji podobnej do tej: <br>
+[Unix1]<br>
+Template1=pppppppppp !S* TTT DDDDDDDD n*
+<br>
+Zapisz to w pliku o nazwie (w tym przykładzie) Unix1.ini, przenieś go na kartę SD urządzenia z Androidem, a następnie użyj opcji "load detect string".
+
+;Zapora
+Spowoduje to otwarcie kolejnego okna dialogowego dotyczącego konfiguracji zapory. Obsługiwane są wszystkie typy zapór programu Total Commander na pulpicie, z wyjątkiem typu HTTP. Pozostaw pola nazwy użytkownika i hasła, jeśli zapora ich nie obsługuje. Pierwszy typ jest najczęstszy, więc spróbuj najpierw.
+
+
+=== Wtyczka LAN ===
+
+Wtyczka LAN umożliwia dostęp do często odwiedzanych serwerów w sieci LAN (sieć lokalna) poprzez smb (udostępnianie plików Windows).
+
+# Stuknij w <nowiki><</nowiki>new server>
+# Wprowadź nazwę listy, np. Server1
+# Wprowadź nazwę serwera w sieci
+
+Aby móc się połączyć, potrzebujesz rzeczywistego połączenia LAN z siecią (np. przez WLAN).
+
+
+== Problemy+rozwiązywanie problemów ==
+
+Oto kilka znanych problemów i możliwych rozwiązań:
+
+;Q - Total Commander dla systemu Android nie uzyskuje dostępu do niektórych udziałów sieciowych.
+:A - Spróbuj użyć numerycznego adresu IP zamiast nazwy serwera
+;Q - Total Commander dla Androida nie wysyła pliku przez Bluetooth na mojej niestandardowej pamięci ROM.
+:A - Niektóre niestandardowe ROMy (np. Villarom 12.0.0 w HTC Hero) nie implementują poprawnie technologii Bluetooth. Spróbuj użyć innego programu Bluetooth, takiego jak Blueobex, czy tak jest. Skontaktuj się z nami, jeśli inne narzędzia Bluetooth działają, ale Total Commander nie.
+
+
+== Porady & wskazówki ==
+
+
+=== Pliki ustawień ===
+
+Pliki ustawień (xml) znajdują się w tym folderze: /data/data/com.ghisler.android.TotalCommander/shared_prefs/
+
+Jeśli nie masz uprawnień administratora:
+
+- utwórz nową zakładkę ze ścieżką /data/data/com.ghisler.android.TotalCommander, lub
+- utwórz nowy przycisk typu "Zmień katalog" za pomocą polecenia /data/data/com.ghisler.android.TotalCommander
+
+
+=== Resetowanie hasła głównego FTP lub LAN ===
+
+Jeśli zapomniałeś hasła głównego FTP lub LAN lub przez pomyłkę wprowadziłeś hasło główne, np. potwierdzając puste hasło:
+
+Przejdź do folderu /data/data/com.ghisler.android.TotalCommander/shared_prefs/ i otwórz plik TotalCommander.xml.
+
+Klucz "AESVerify" jest używany jako hasło główne. Możesz usunąć ten klucz lub cały plik TotalCommander.xml. Następnie musisz zamknąć i ponownie otworzyć TC.
+
+
+=== Usuwanie pliku z zaszyfrowanymi hasłami ===
+
+Przejdź do folderu /data/data/com.ghisler.android.TotalCommander/shared_prefs/ i usuń plik plugin_pass_WebDAV.xml
+
+Następnie musisz jakoś wyjąć Total Commandera z pamięci, na przykład za pomocą zabójcy zadań lub restartu.
+
+
+=== Tworzenie pliku dziennika FTP ===
+
+Możesz utworzyć plik dziennika, aby zobaczyć, co się dzieje podczas korzystania z wtyczki FTP.
+
+# Przejdź do ekranu głównego (dotknij ikony domu)
+# Stuknij w kartę SD
+# Sprawdź, czy folder .TotalCommander istnieje. Jeśli nie, utwórz go za pomocą przycisku "Utwórz nowy folder".
+# Otwórz ten folder
+# Przytrzymaj palec na linii znajdującej się najwyżej (..), aż pojawi się menu kontekstowe
+# Stuknij w "Nowy plik tekstowy"
+# Wpisz nazwę: log.txt
+# Zamknij program Total Commander za pomocą menu i uruchom go ponownie
+
+
+=== Zapis do chronionego systemu plików ===
+
+Aby móc zapisywać w chronionym systemie plików, takim jak /system/app, istnieją trzy warunki:
+
+* System plików musi być odczytywany/zapisywany. Aby zmienić go z tylko do odczytu, dodaj przycisk do paska przycisków:<br />
+'''Typ przycisku: Polecenie'''<br />
+'''wewnętrzne Polecenie: 119'''<br />
+Przycisk pokaże "r" dla systemów plików tylko do odczytu, "rw" dla odczytu + zapisu. Możesz go dotknąć, aby zmienić stan.<br />
+Zauważ, że Android używa oddzielnych systemów plików dla niektórych folderów, takich jak /data!
+
+* Folder, w którym pracujesz, musi również umożliwiać zapis! Możesz sprawdzić uprawnienia do folderu, przytrzymując palec na folderze, aż pojawi się menu kontekstowe, a następnie otwórz właściwości.
+
+* Aby zmodyfikować określony plik, musisz mieć prawa do zapisu do tego pliku. Możesz to sprawdzić we właściwościach pliku.
+Zobacz też: [http://www.androidpolice.com/2011/07/25/tip-how-to-enable-writing-to-read-only-partitions-remount-rw-in-total-commander-for-android/ Jak włączyć zapis na partycjach tylko do odczytu]
+
+
+=== Szybkie wskazówki ===
+
+Wielokrotny wybór: Aby skopiować lub przenieść, spakować lub rozpakować, pobrać lub przesłać wiele plików, wybierz je, dotykając ich ikon.
+
+
+Tworzenie nowego pliku TXT: przytrzymując ".." (katalog nadrzędny) na górze panelu może utworzyć nowy plik TXT.
+
+
+Możesz zastąpić niektóre domyślne skróty na ekranie głównym (karta SD, zdjęcia, pobrane pliki), przytrzymując palec na łączu, aż pojawi się menu kontekstowe z opcją "Zmień lokalizację". Nie można zmienić ikony.
+
+==Linki zewnętrzne==
+;Total Commander dla Androida
+* [https://www.ghisler.com/android.htm Official Oficjalna strona domowa Total Commander na Androida]
+** [https://www.ghisler.ch/board/viewtopic.php?t=76644 Total Commander dla Androida do pobrania bezpośrednio]
+** [https://www.ghisler.ch/board/viewforum.php?f=22 Forum pomocy technicznej Total Commander dla Androida (oferuje również obsługę wtyczek)]
+** [https://www.ghisler.com/android/help.htm Pomoc online programu Total Commander dla systemu Android]
+** [http://ghisler.fileburst.com/android/history2.txt Total Commander dla Androida historia zmian (dla wersji wydania)]
+** [http://ghisler.fileburst.com/android/history2beta.txt Total Commander dla Androida historia zmian (dla wersji beta)]
+* [https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander Commander dla Androida w Google Play]
+* [https://www.amazon.com/dp/B00H4IHJ8M Total Total Commander dla Androida w Amazon Appstore]
+
+;Wtyczki
+* [https://www.totalcommander.ch/android/plugins.htm Strona pobierania wtyczek Total Commander for Android]
+* [https://www.ghisler.com/androidplugins/googleplay/ Wtyczki Total Commander dla Androida w Google Play]
+;Beta
+* [https://github.com/chrisgch/tcabeta/tree/master/fdroid/repo Total Commander dla Androida do pobrania w wersji beta na GitHub]
+
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android wersji angielskiej]
