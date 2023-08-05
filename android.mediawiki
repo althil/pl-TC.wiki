@@ -135,7 +135,7 @@ Umożliwia wyszukiwanie określonych plików:
 
 Zamyka program Total Commander dla systemu Android
 
-
+<a ID='Nowy folder'></a>
 === Nowy folder ===
 
 Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
@@ -157,7 +157,7 @@ Umożliwia zmianę ustawień programu Total Commander.
 ;Wyjdź przyciskiem BACK: Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
 
 
-===  Kopiowanie/przenoszenie === 
+=== Kopiowanie/przenoszenie === 
 
 Aby skopiować lub przenieść pliki, wybierz je, dotykając ich ikon lub przyciskiem wyboru, a następnie dotknij przycisku Kopiuj/Przenieś.
 
