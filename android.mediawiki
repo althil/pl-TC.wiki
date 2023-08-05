@@ -58,7 +58,7 @@ Interfejs użytkownika jest podzielony na następujące elementy:
 
 Za pomocą programu Total Commander/Android można wykonywać następujące operacje na plikach:
 
-* [[android#Kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
+* [[android#kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
 * [[android#Przemianowac|Przemianować]] 
 * [[android#Usunąć|Usunąć]] 
 * [[android#Edytuj jako tekst|Edytuj jako tekst]] 
@@ -139,7 +139,7 @@ Umożliwia zmianę ustawień programu Total Commander.
 ;Side scroll: W trybie z tylko jednym widocznym panelem plików możesz użyć gestu wycierania, aby zamienić dwa panele, gdy ta opcja jest zaznaczona. W przeciwnym razie można użyć tylko przycisku ze strzałką
 ;Wyjdź przyciskiem BACK: Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
 
-<a name="Kopiowanie-przenoszenie"></a>
+<a id="kopiowanie-przenoszenie"></a>
 === Kopiowanie/przenoszenie === 
 
 Aby skopiować lub przenieść pliki, wybierz je, dotykając ich ikon lub przyciskiem wyboru, a następnie dotknij przycisku Kopiuj/Przenieś.
