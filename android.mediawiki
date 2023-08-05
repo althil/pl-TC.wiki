@@ -167,7 +167,7 @@ Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro
 
 Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
 
-Zobacz [[android#Edytor wewnętrzny|Edytor wewnętrzny]]
+Zobacz [[android#edytor wewnętrzny|Edytor wewnętrzny]]
 
 <a id="Usunąć"></a>
 === Usunąć ===
@@ -280,7 +280,7 @@ To okno dialogowe pozwala zmienić ustawienia przycisku.
 ** Uruchom aplikację: uruchamia inny program, zwykle bez parametrów
 ** Wyświetl plik z aplikacją: Używa opcji WIDOK, aby uruchomić program, przekazać do niego pierwszy wybrany plik
 ** Wyślij do aplikacji: Używa opcji SEND do uruchomienia programu i przekazania do niego pierwszego wybranego pliku
-** Wyślij polecenie powłoki: Wyślij polecenie do systemu operacyjnego. Polecenie musi być sh lub su (dla zrootowanych urządzeń), parametr rzeczywistego polecenia (poleceń). A ? Gdy pierwszy znak parametrów otwiera okno dialogowe umożliwiające zmianę polecenia powłoki. A * jako pierwszy znak (lub za ?) pokazuje wyniki w oknie dialogowym i pozwala skopiować je do schowka.
+** Wyślij polecenie powłoki: Wyślij polecenie do systemu operacyjnego. Polecenie musi być sh lub su (dla zrootowanych urządzeń), parametr rzeczywistego polecenia (poleceń).  ? gdy pierwszy znak parametrów otwiera okno dialogowe umożliwiające zmianę polecenia powłoki.  * jako pierwszy znak (lub za ?) pokazuje wyniki w oknie dialogowym i pozwala skopiować je do schowka.
 * '''Polecenie:''' Stuknij przycisk >>, aby wybrać odpowiednie polecenie dla wybranego typu funkcji
 * '''Parametry:''' Parametr(y) przekazywane do programu. Poniżej znajduje się lista obsługiwanych parametrów
 * '''Ikona:''' Ikona wyświetlana na pasku przycisków
@@ -383,12 +383,12 @@ Dodatkowe pole wymagające listy ciągów znaków
 '''Polecenie:''' Wyślij do aplikacji: GMail
 '''Parametry:''' <br />
 stream:%P%N <br />
-extra2:EMAIL:x@y.com <br />
-extra2:EMAIL:z@y.com <br />
+extra2:EMAIL:<tt>x@y.com</tt> <br />
+extra2:EMAIL:<tt>z@y.com</tt> <br />
 extra:SUBJECT:File for you <br />
 extra:TEXT:Here is the file %N
 
-<a name="Edytor-wewnętrzny"></a>
+<a id="Edytor-wewnętrzny"></a>
 === Edytor wewnętrzny ===
 
 Wewnętrzny edytor umożliwia edycję małych plików w formacie Ansi i Unicode.
@@ -412,9 +412,9 @@ Dostęp do wtyczek można uzyskać za pośrednictwem ekranu głównego.
 
 Obecnie dostępne są następujące wtyczki:
 
-[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Installed_Apps_Plugin Zainstalowana wtyczka Apps (preinstalowana)]
-[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#FTP_Plugin Wtyczka FTP]
-[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#LAN_Plugin Wtyczka LAN]
+[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Installed_Apps_Plugin Zainstalowana wtyczka Apps (preinstalowana)] <br>
+[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#FTP_Plugin Wtyczka FTP] <br>
+[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#LAN_Plugin Wtyczka LAN] <br>
 
 
 === Zainstalowana wtyczka Apps ===
