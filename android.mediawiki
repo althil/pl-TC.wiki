@@ -98,7 +98,7 @@ Menu główne zawiera następujące polecenia:
 * [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Configuration #Configuration|Konfiguracja]
 -->
 
-<a name="Historia-katalogu"></a>
+<a name="Historia-katalogu"> </a>
 === Historia katalogu ===
 
 Pokazuje ostatnio odwiedzone katalogi.
