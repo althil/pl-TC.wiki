@@ -1,7 +1,7 @@
 === [https://www.ghisler.ch/wiki/index.php?title=History Historia] ===
 
 Historia Total Commandera rozpoczyna się 25 września 1993 roku, kiedy [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler] wydał
-[http://en.wikipedia.org/wiki/Windows_3.1x 16-bitową aplikację] dla systemu Windows 3.1x o nazwie "Windows Commander". Ta początkowa wersja była w języku niemieckim. Językiem programowania był Turbo Pascal .
+[http://en.wikipedia.org/wiki/16-bit_application 16-bitową aplikację] dla systemu [http://en.wikipedia.org/wiki/Windows_3.1x Windows 3.1x] o nazwie "Windows Commander". Ta początkowa wersja była w języku niemieckim. Językiem programowania był Turbo Pascal .
 
 Wiele wydań będzie następować po początkowej wersji. Ta strona podkreśla kilka ważnych momentów w historii [https://www.ghisler.ch/wiki/index.php?title=Total_Commander Total Commander].
 
