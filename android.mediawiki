@@ -1,7 +1,47 @@
 
- 
+<!--{{Infobox software-->
+{|
+|+Total Commander for Android
+|-
+| screenshot       || [[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]
+|-
+| developer        || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
+|-
+| latest release   || [https://www.ghisler.ch/board/viewtopic.php?t=76032 3.42] / 29 May 2023
+<!--| latest beta  || [https://github.com/chrisgch/tcabeta/raw/master/fdroid/repo/tcandroid-down342beta5d-universal.apk 3.42beta5] / {{Nowrap|6 Apr 2023}}-->
+|-
+| platform         || Android
+|-
+| license          || Copyrighted freeware ([https://www.ghisler.com/android/license.htm view license])
+|-
+| links            || <!--
+-->[https://www.ghisler.com/android.htm Homepage]<br><!--
+-->[https://www.ghisler.ch/board/viewforum.php?f=22 Forum]<br><!--
+-->[http://ghisler.fileburst.com/android/history2.txt List of changes]<br><!--
+--><!--[http://ghisler.fileburst.com/android/history2beta.txt List of changes beta]<br>--><!--
+-->[https://www.ghisler.com/android/help.htm Help]<br><!--
+-->[https://www.ghisler.com/fdroid.htm F-Droid repositories]
+|}
+<!--| product family   = [[:Category:Total Commander family|Total Commander family]]
+}}--><!--
+-->'''Total Commander na Androida to wersja [https://www.ghisler.ch/wiki/index.php?title=Total_Commander Total Commander] na smartfony lub tablety z systemem Android.
 
- 
+Wymagania:
+
+* Obsługiwane procesory to: ARM, MIPS, X86 (rozpakowywanie RAR dostępne tylko w wersji ARM+X86)
+* Total Commander dla systemu Android w wersji 3.x wymaga systemu Android 2.2 lub nowszego (poziom interfejsu API 8)<sup>[https://www.ghisler.ch/board/viewtopic.php?p=350475#p350475 1]</sup>
+* Ostatnia wersja Total Commander dla Androida z obsługą Androida 2.0 (poziom API 5) to [https://totalcommander.ch/android/oldbeta/tcandroid292b1.apk 2.92 beta 1]
+* Ostatnia wersja Total Commander dla Androida z obsługą Androida 1.5 (poziom API 3) to [https://totalcommander.ch/android/old/tcandroid290.apk 2.90]
+
+<!---
+Total Commander na Androida działał również na [https://en.wikipedia.org/wiki/Ouya OUYA], obecnie wycofanej mikrokonsoli. Na OUYA pokazał inny interfejs użytkownika.
+
+Osobna wersja Androida istniała dla smartfonów BlackBerry. Obsługiwane były BlackBerry z BlackBerry 10 lub BlackBerry Playbook. W tej wersji Androida pliki biblioteki binarnej zostały pominięte, ponieważ nie są obsługiwane w BlackBerry. Dlatego nie było obsługiwane szyfrowanie w telefonie BlackBerry. Ponadto plik .apk został ponownie spakowany do pliku .bar (instalator BlackBerry). [[https://totalcommander.ch/android/tcandroid2041.bar Ostatnia wersja] to 2.041 / 12 luty 2014.
+-->
+
+...
+
+ under construction
 
  
 
