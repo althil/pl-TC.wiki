@@ -96,7 +96,7 @@ Wystarczy dotknąć zapisanego katalogu, aby się tam dostać.
 
 Aby dodać katalog, nie przychodź tutaj przez ekran główny! Zamiast tego najpierw przejdź do katalogu, a następnie dodaj go za pomocą menu głównego.
 
-<a name="Szukaj-(Znajdź-pliki)"></a>
+<a id='szukaj-(znajdź-pliki)'> </a>
 ===  Szukaj (Znajdź pliki) ===
 
 Umożliwia wyszukiwanie określonych plików:
