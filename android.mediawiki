@@ -101,17 +101,18 @@ Aby dodać katalog, nie przychodź tutaj przez ekran główny! Zamiast tego najp
 
 Umożliwia wyszukiwanie określonych plików:
 
-; Wyszukaj:Nazwa pliku do wyszukania, również nazwy częściowe i symbole wieloznaczne *,? Dozwolone
+<!--;-->'''Szukaj'''<!--:--><br>&nbsp;Nazwa pliku do wyszukania, także częściowe nazwy i symbole wieloznaczne *,? dozwolony
 
-; Zawieranie tekstu:wyszukiwanie tekstu w plikach
+<!--;-->'''Zawierający tekst'''<!--:--><br>&nbsp;Wyszukiwanie tekstu w plikach
 
-; Rozróżniana wielkość liter:Rozważ wielkie i małe litery
+<!--;-->'''Rozróżniana wielkość liter'''<!--:--><br>&nbsp;rozważ małe/duże litery
 
-; Unicode:wyszukiwanie tekstu w plikach Unicode
+<!--;-->'''Unicode'''<!--:--><br>&nbsp;Wyszukuje tekst w plikach Unicode
 
-; Nie starsze niż:Wyszukiwanie tylko plików młodszych niż określony czas
+<!--;-->'''Nie starsze niż'''<!--:--><br>&nbsp;Wyszukuj tylko pliki młodsze niż określony czas
 
-; rozmiar:Ograniczanie wyników według rozmiaru
+<!--;-->'''Rozmiar'''<!--:--><br>&nbsp;Ogranicz wyniki według rozmiaru
+
 
 <a id='wyjście'></a>
 === Wyjście ===
