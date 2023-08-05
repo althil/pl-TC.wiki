@@ -82,7 +82,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 
 Menu główne zawiera następujące polecenia:
 
-* [[android#Historia katalogu|Historia katalogu]] 
+* [[android#historia-katalogu|Historia katalogu]] 
 * [[android#Zakładki|Zakładki]] 
 * [[android#Szukaj (Znajdź pliki)|Szukaj (Znajdź pliki)]] 
 * [[android#Wyjście|Wyjdź]] 
@@ -98,7 +98,7 @@ Menu główne zawiera następujące polecenia:
 * [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Configuration #Configuration|Konfiguracja]
 -->
 
-<a name="Historia-katalogu"> </a>
+<a id='historia-katalogu'> </a>
 === Historia katalogu ===
 
 Pokazuje ostatnio odwiedzone katalogi.
