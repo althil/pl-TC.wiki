@@ -63,8 +63,8 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 * [[android#usunąć|Usunąć]] 
 * [[android#edytuj jako tekst|Edytuj jako tekst]] 
 * [[android#nowy folder|Nowy folder]] 
-* [[android#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
-* [[android#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
+* [[android#pakowanie kodem zip|Pakowanie kodem ZIP]] 
+* [[android#rozpakowanie plików zip/rar|Rozpakuj z pliku ZIP/RAR]] 
 * [[android#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
 
 
@@ -176,14 +176,14 @@ Za pomocą przycisku X możesz usunąć wybrane pliki.
 
 '''Ważna nota:''' Pliki NIE zostaną przeniesione do jakiegoś kosza, zostaną natychmiast usunięte!
 
-<a name="Pakowanie-kodem-ZIP"></a>
+<a id="Pakowanie-kodem-ZIP"></a>
 === Pakowanie kodem ZIP ===
 
 Umożliwia spakowanie wybranych plików i/lub podkatalogów za pomocą wbudowanego pakera ZIP.
 
 Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[android#Kopiuj|skopiuj]] pliki do dowolnego katalogu.
 
-<a name="Rozpakowywanie-plików-z-pliku-ZIP-RAR"></a>
+<a name="Rozpakowanie-plików-ZIP-RAR"></a>
 ===  Rozpakowywanie plików z pliku ZIP/RAR ===
 
 Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[android#Kopiuj|Kopiuj]].
