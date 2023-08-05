@@ -62,7 +62,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 * [[android#Przemianowac|Przemianować]] 
 * [[android#Usunąć|Usunąć]] 
 * [[android#Edytuj jako tekst|Edytuj jako tekst]] 
-* [[android#Nowy folder|Nowy folder]] 
+* [[android#nowy folder|Nowy folder]] 
 * [[android#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
 * [[android#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
 * [[android#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
