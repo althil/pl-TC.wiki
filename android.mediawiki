@@ -169,7 +169,7 @@ Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następni
 
 Zobacz [[android#Edytor wewnętrzny|Edytor wewnętrzny]]
 
-<a name="Usunąć"></a>
+<a id="usunąć"></a>
 === Usunąć ===
 
 Za pomocą przycisku X możesz usunąć wybrane pliki.
