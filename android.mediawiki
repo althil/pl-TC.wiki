@@ -98,13 +98,14 @@ Menu główne zawiera następujące polecenia:
 * [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Configuration #Configuration|Konfiguracja]
 -->
 
+<a name="Historia-katalogu"></a>
 === Historia katalogu ===
 
 Pokazuje ostatnio odwiedzone katalogi.
 
 Wystarczy dotknąć katalogu, aby tam przejść.
 
-
+<a name="Zakładki"></a>
 === Zakładki ===
 
 Pozwala na zapisywanie często używanych katalogów.
@@ -113,7 +114,7 @@ Wystarczy dotknąć zapisanego katalogu, aby się tam dostać.
 
 Aby dodać katalog, nie przychodź tutaj przez ekran główny! Zamiast tego najpierw przejdź do katalogu, a następnie dodaj go za pomocą menu głównego.
 
-
+<a name="Szukaj-(Znajdź-pliki)"></a>
 ===  Szukaj (Znajdź pliki) ===
 
 Umożliwia wyszukiwanie określonych plików:
@@ -130,12 +131,12 @@ Umożliwia wyszukiwanie określonych plików:
 
 ; rozmiar:Ograniczanie wyników według rozmiaru
 
-
+<a name="Wyjście"></a>
 === Wyjście ===
 
 Zamyka program Total Commander dla systemu Android
 
-<a name='Nowy-folder'></a>
+<a name="Nowy-folder"></a>
 === Nowy folder ===
 
 Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
@@ -156,7 +157,7 @@ Umożliwia zmianę ustawień programu Total Commander.
 ;Side scroll: W trybie z tylko jednym widocznym panelem plików możesz użyć gestu wycierania, aby zamienić dwa panele, gdy ta opcja jest zaznaczona. W przeciwnym razie można użyć tylko przycisku ze strzałką
 ;Wyjdź przyciskiem BACK: Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
 
-
+<a name="Kopiowanie-przenoszenie"></a>
 === Kopiowanie/przenoszenie === 
 
 Aby skopiować lub przenieść pliki, wybierz je, dotykając ich ikon lub przyciskiem wyboru, a następnie dotknij przycisku Kopiuj/Przenieś.
@@ -173,33 +174,33 @@ Jeśli okno ''źródło'' zawiera listę zawartości wtyczki, wybrane pliki zost
 
 Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostaną przesłane.
 
-
+<a name="Przemianować"></a>
 === Przemianować === 
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
 
-
+<a name="Edytuj-jako-tekst"></a>
 === Edytuj jako tekst ===
 
 Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
 
 Zobacz [[android#Edytor wewnętrzny|Edytor wewnętrzny]]
 
-
+<a name="Usunąć"></a>
 === Usunąć ===
 
 Za pomocą przycisku X możesz usunąć wybrane pliki.
 
 '''Ważna nota:''' Pliki NIE zostaną przeniesione do jakiegoś kosza, zostaną natychmiast usunięte!
 
-
+<a name="Pakowanie-kodem-ZIP"></a>
 === Pakowanie kodem ZIP ===
 
 Umożliwia spakowanie wybranych plików i/lub podkatalogów za pomocą wbudowanego pakera ZIP.
 
 Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[android#Kopiuj|skopiuj]] pliki do dowolnego katalogu.
 
-
+<a name="Rozpakowywanie-plików-z-pliku-ZIP-RAR"></a>
 ===  Rozpakowywanie plików z pliku ZIP/RAR ===
 
 Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[android#Kopiuj|Kopiuj]].
@@ -216,7 +217,7 @@ Pokazuje właściwości wybranych plików i pozwala na zmianę daty/godziny. W p
 
 Ponownie ładuje bieżący katalog, aby odzwierciedlić wszelkie zmiany wprowadzone w innych programach.
 
-
+<a name="Wyślij-przez-Bluetooth"></a>
 === Wyślij przez Bluetooth ===
 
 Umożliwia przesyłanie wybranych plików przez Bluetooth (standardowy protokół OBEX).
@@ -404,7 +405,7 @@ extra2:EMAIL:z@y.com <br />
 extra:SUBJECT:File for you <br />
 extra:TEXT:Here is the file %N
 
-
+<a name="Edytor-wewnętrzny"></a>
 === Edytor wewnętrzny ===
 
 Wewnętrzny edytor umożliwia edycję małych plików w formacie Ansi i Unicode.
