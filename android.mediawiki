@@ -76,7 +76,7 @@ Menu główne zawiera następujące polecenia:
 * [[android#zakladki|Zakładki]] 
 * [[android#szukaj-(znajdź-pliki)|Szukaj (Znajdź pliki)]] 
 * [[android#wyjście|Wyjdź]] 
-* [[android#Nowy folder|Nowy folder]] 
+* [[android#nowy-folder|Nowy folder]] 
 * [[android#Konfiguracja|Konfiguracja]] 
 
 
@@ -118,7 +118,7 @@ Umożliwia wyszukiwanie określonych plików:
 
 Zamyka program Total Commander dla systemu Android
 
-<a name="Nowy-folder"></a>
+<a id="nowy-folder"></a>
 === Nowy folder ===
 
 Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
