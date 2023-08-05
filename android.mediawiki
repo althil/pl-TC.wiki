@@ -58,14 +58,14 @@ Interfejs użytkownika jest podzielony na następujące elementy:
 
 Za pomocą programu Total Commander/Android można wykonywać następujące operacje na plikach:
 
-* [[#Kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
-* [[#Przemianować|Przemianować]] 
-* [[#Usunąć|Usunąć]] 
-* [[#Edytuj jako tekst|EEdytuj jako tekst]] 
-* [[#Nowy folder|Nowy folder]] 
-* [[#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
-* [[#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
-* [[#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
+* [[android#Kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
+* [[android#Przemianować|Przemianować]] 
+* [[android#Usunąć|Usunąć]] 
+* [[android#Edytuj jako tekst|Edytuj jako tekst]] 
+* [[android#Nowy folder|Nowy folder]] 
+* [[android#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
+* [[android#Rozpakowywanie plików z pliku ZIP/RAR|Rozpakuj z pliku ZIP/RAR]] 
+* [[android#Wyślij przez Bluetooth|Wyślij przez Bluetooth]] 
 
 <!--
 * [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Copy/Move #Copy/Przenieś|Kopiuj/Przenieś] 
@@ -82,12 +82,12 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 
 Menu główne zawiera następujące polecenia:
 
-* [[#Historia katalogu|Historia katalogu]] 
-* [[#Zakładki|Zakładki]] 
-* [[#Szukaj (Znajdź pliki)|Szukaj (Znajdź pliki)]] 
-* [[#Wyjście|Wyjdź]] 
-* [[#Nowy folder|Nowy folder]] 
-* [[#Konfiguracja|Konfiguracja]] 
+* [[android#Historia katalogu|Historia katalogu]] 
+* [[android#Zakładki|Zakładki]] 
+* [[android#Szukaj (Znajdź pliki)|Szukaj (Znajdź pliki)]] 
+* [[android#Wyjście|Wyjdź]] 
+* [[android#Nowy folder|Nowy folder]] 
+* [[android#Konfiguracja|Konfiguracja]] 
 
 <!--
 * [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Directory_history #Directory historia|Historia katalogu] 
@@ -181,9 +181,9 @@ Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro
 
 === Edytuj jako tekst ===
 
-Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
+Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
 
-Zobacz [[#Internal editor|Edytor wewnętrzny]]
+Zobacz [[android#Edytor wewnętrzny|Edytor wewnętrzny]]
 
 
 === Usunąć ===
@@ -197,12 +197,12 @@ Za pomocą przycisku X możesz usunąć wybrane pliki.
 
 Umożliwia spakowanie wybranych plików i/lub podkatalogów za pomocą wbudowanego pakera ZIP.
 
-Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[#Kopiuj|skopiuj]] pliki do dowolnego katalogu.
+Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[android#Kopiuj|skopiuj]] pliki do dowolnego katalogu.
 
 
 ===  Rozpakowywanie plików z pliku ZIP/RAR ===
 
-Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[#Kopiuj|Kopiuj]].
+Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[android#Kopiuj|Kopiuj]].
 
 Total Commander może rozpakować wszystkie pliki kompatybilne z ZIP i RAR.
 
