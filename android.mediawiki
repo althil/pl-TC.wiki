@@ -75,7 +75,7 @@ Menu główne zawiera następujące polecenia:
 * [[android#historia-katalogu|Historia katalogu]] 
 * [[android#zakladki|Zakładki]] 
 * [[android#szukaj-(znajdź-pliki)|Szukaj (Znajdź pliki)]] 
-* [[android#Wyjście|Wyjdź]] 
+* [[android#wyjście|Wyjdź]] 
 * [[android#Nowy folder|Nowy folder]] 
 * [[android#Konfiguracja|Konfiguracja]] 
 
@@ -113,7 +113,7 @@ Umożliwia wyszukiwanie określonych plików:
 
 ; rozmiar:Ograniczanie wyników według rozmiaru
 
-<a name="Wyjście"></a>
+<a id='wyjście'></a>
 === Wyjście ===
 
 Zamyka program Total Commander dla systemu Android
