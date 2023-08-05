@@ -175,7 +175,7 @@ Jeśli okno ''źródło'' zawiera listę zawartości wtyczki, wybrane pliki zost
 Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostaną przesłane.
 
 <!--<a name="Przemianować"></a>-->
-<a id="Przemianowac" name="Przemianowac"> </a>
+<a id="Przemianowac" name="Przemianowac"> &nbsp; </a>
 === Przemianować === 
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec / pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
