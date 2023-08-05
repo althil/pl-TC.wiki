@@ -442,8 +442,8 @@ Stuknij w połączenie, aby się połączyć. Po nawiązaniu połączenia ikona 
 Jeśli serwer nie zostanie wykryty, możesz zdefiniować typ serwera w programie Total Commander dla Windows i zaimportować go do wersji Android. Aby to zrobić, otwórz wcx_ftp.ini i poszukaj sekcji podobnej do tej: <br>
 [Unix1]<br>
 Template1=pppppppppp !S* TTT DDDDDDDD n*
-<br>
-Zapisz to w pliku o nazwie (w tym przykładzie) Unix1.ini, przenieś go na kartę SD urządzenia z Androidem, a następnie użyj opcji "load detect string".
+<br><br>
+Zapisz to w pliku o nazwie (w tym przykładzie) Unix1.ini, przenieś go na kartę SD urządzenia z Androidem, a następnie użyj opcji <span title='załaduj ciąg wykrywania'>"load detect string"</span>.
 
 ;Zapora
 Spowoduje to otwarcie kolejnego okna dialogowego dotyczącego konfiguracji zapory. Obsługiwane są wszystkie typy zapór programu Total Commander na pulpicie, z wyjątkiem typu HTTP. Pozostaw pola nazwy użytkownika i hasła, jeśli zapora ich nie obsługuje. Pierwszy typ jest najczęstszy, więc spróbuj najpierw.
