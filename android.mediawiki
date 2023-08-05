@@ -59,7 +59,7 @@ Interfejs użytkownika jest podzielony na następujące elementy:
 Za pomocą programu Total Commander/Android można wykonywać następujące operacje na plikach:
 
 * [[android#kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
-* [[android#Przemianowac|Przemianować]] 
+* [[android#przemianować|Przemianować]] 
 * [[android#Usunąć|Usunąć]] 
 * [[android#Edytuj jako tekst|Edytuj jako tekst]] 
 * [[android#nowy folder|Nowy folder]] 
@@ -156,7 +156,7 @@ Jeśli okno ''źródło'' zawiera listę zawartości wtyczki, wybrane pliki zost
 
 Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostaną przesłane.
 
-<!--<a name="Przemianować"></a>-->
+<!--<a id="Przemianować"></a>-->
 <a id="https://github.com/althil/pl-TC/wiki/android#Przemianowac" name="https://github.com/althil/pl-TC/wiki/android#Przemianowac"> &nbsp; </a>
 === Przemianować === 
 
