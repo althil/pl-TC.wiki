@@ -60,7 +60,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 
 * [[android#kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
 * [[android#przemianować|Przemianować]] 
-* [[android#Usunąć|Usunąć]] 
+* [[android#usunąć|Usunąć]] 
 * [[android#Edytuj jako tekst|Edytuj jako tekst]] 
 * [[android#nowy folder|Nowy folder]] 
 * [[android#Pakowanie kodem ZIP|Pakowanie kodem ZIP]] 
@@ -169,7 +169,7 @@ Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następni
 
 Zobacz [[android#Edytor wewnętrzny|Edytor wewnętrzny]]
 
-<a id="usunąć"></a>
+<a id="Usunąć"></a>
 === Usunąć ===
 
 Za pomocą przycisku X możesz usunąć wybrane pliki.
