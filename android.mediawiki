@@ -1,7 +1,7 @@
 
 <!--{{Infobox software-->
 {|
-|+Total Commander dla Android
+|+Total Commander dla Android'a
 |-
 |colspan=2 border=none align="center" | <span title='zrzut ekranu'>[[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]</span>
 |-
