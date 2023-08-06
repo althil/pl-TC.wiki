@@ -26,6 +26,7 @@
 }}--><!--
 -->'''Total Commander na Androida to wersja [https://www.ghisler.ch/wiki/index.php?title=Total_Commander Total Commander] na smartfony lub tablety z systemem Android.
 
+<br />
 Wymagania:
 
 * Obsługiwane procesory to: ARM, MIPS, X86 (rozpakowywanie RAR dostępne tylko w wersji ARM+X86)
@@ -60,7 +61,7 @@ Za pomocą programu Total Commander/Android można wykonywać następujące oper
 
 * [[android#kopiowanie/przenoszenie|Kopiowanie/przenoszenie]] 
 * [[android#przemianować|Przemianować]] 
-* [[android#usunąć|Usunąć]] 
+* [[android#Usuwanie|Usuwanie]] 
 * [[android#edytuj jako tekst|Edytuj jako tekst]] 
 * [[android#nowy folder|Nowy folder]] 
 * [[android#pakowanie kodem zip|Pakowanie kodem ZIP]] 
@@ -96,6 +97,7 @@ Wystarczy dotknąć zapisanego katalogu, aby się tam dostać.
 
 Aby dodać katalog, nie przychodź tutaj przez ekran główny! Zamiast tego najpierw przejdź do katalogu, a następnie dodaj go za pomocą menu głównego.
 
+<br />
 <a id='szukaj-(znajdź-pliki)'> </a>
 ===  Szukaj (Znajdź pliki) ===
 
@@ -113,18 +115,19 @@ Umożliwia wyszukiwanie określonych plików:
 
 <!--;-->'''Rozmiar'''<!--:--><br>&nbsp;Ogranicz wyniki według rozmiaru
 
-
+<br />
 <a id='wyjście'></a>
 === Wyjście ===
 
 Zamyka program Total Commander dla systemu Android
+
 
 <a id="nowy-folder"></a>
 === Nowy folder ===
 
 Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
 
-
+<br />
 === Konfiguracja ===
 
 Umożliwia zmianę ustawień programu Total Commander.
@@ -149,6 +152,7 @@ Umożliwia zmianę ustawień programu Total Commander.
 '''Wyjdź przyciskiem BACK''' <br>
 &nbsp;&nbsp;Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
 
+<br />
 <a id="kopiowanie-przenoszenie"></a>
 === Kopiowanie/przenoszenie === 
 
@@ -179,8 +183,8 @@ Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następni
 
 Zobacz [[android#edytor wewnętrzny|Edytor wewnętrzny]]
 
-<a id="Usunąć"></a>
-=== Usunąć ===
+<!--<a id="Usuwanie"></a>-->
+=== Usuwanie ===
 
 Za pomocą przycisku X możesz usunąć wybrane pliki.
 
