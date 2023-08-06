@@ -1,1 +1,1 @@
-<div align=center><span title=top>[ https://github.com/althil/pl-TC/wiki#top 🔝]</span> &nbsp; <!--<tt>-->[https://www.ghisler.ch/wiki/index.php?title=Main_Page <b>Totalcmd Wiki</b> EN  &nbsp; ↗ ]<!--</tt>--> </div>
+<div align=center><span title=top><!--[ https://github.com/althil/pl-TC/wiki#top 🔝]--><a href=#top>🔝</a></span> &nbsp; <!--<tt>-->[https://www.ghisler.ch/wiki/index.php?title=Main_Page <b>Totalcmd Wiki</b> EN  &nbsp; ↗ ]<!--</tt>--> </div>
