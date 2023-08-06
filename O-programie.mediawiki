@@ -15,7 +15,7 @@ W październiku 2002 roku została wydana wersja 5.50. Ta wersja została nazwan
 
 Total Commander miał już międzynarodowe wydania kiedy pojawiła się dystrybucja Polska. Od 32-bitowych kompilacji zastosowano środowisko programowania Delphi. W T.C. dla polskich użytkowników najlepsze było m.in. to, że program ten zużywał mniej zasobów sprzętu w porównaniu do innych tego typu narzędzi , co czyniło go mniej zawodnym na zawieszenia . Dodatkowo wybór kompatybilnych plugin'ów umożliwia dostosowanie do określonych zadań bez ich spowalniania. 
 
-Zawarte inne funkcje były wygodne w obsłudze . Zapotrzebowanie na programy przesyłowe i łączące w sieć bardziej komfortowo , było znacznie wcześniej . Kiedy przeważał DOS na polskim rynku istniały Norton Commander , później i Midnight Commander. Oparta na interfejsie tekstowym , dwu panelowa nakładka w jednym oknie to było coś czego brakowało systemowi operacyjnemu w pełnym trybie graficznym . 
+Zawarte inne funkcje były wygodne w obsłudze . Zapotrzebowanie na programy przesyłowe i łączące w sieć bardziej komfortowo , było znacznie wcześniej . Kiedy przeważał DOS na polskim rynku istniały N. Commander , później i Midnight C. Oparta na interfejsie tekstowym , dwu panelowa nakładka w jednym oknie to było coś czego brakowało systemowi operacyjnemu w pełnym trybie graficznym . 
 
 Ponadto program można wypróbować około miesiąca za darmo, przed uzyskaniem klucza odblokowującego startowy monit. Numer rejestracyjny może obejmować jedno lub więcej stanowisk . Sklepy internetowe zapewniają , że można korzystać na zapasowym komputerze, jeśli korzysta z niego w tym czasie tylko posiadacz licencji .
 
