@@ -259,19 +259,19 @@ Pasek przycisków zawiera kilka predefiniowanych przycisków, takich jak Kopiuj 
 
 === Opis przycisków: ===
 
-[[https://www.ghisler.ch/wiki/images/6/62/Selbtn.png|]]Selbtn.png Zaznacz/odznacz pliki. Możesz także bezpośrednio dotknąć ikon plików, aby je wybrać.
+[[https://www.ghisler.ch/wiki/images/6/62/Selbtn.png|Selbtn.png]] Zaznacz/odznacz pliki. Możesz także bezpośrednio dotknąć ikon plików, aby je wybrać.
 
-[[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png]]Copybtn.png Skopiuj lub przenieś wybrane pliki, wyślij przez Bluetooth.
+[[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png|Copybtn.png]] Skopiuj lub przenieś wybrane pliki, wyślij przez Bluetooth.
 
-[[https://www.ghisler.ch/wiki/images/7/7c/Zipbtn.png]]Zipbtn.png Spakuj pliki za pomocą ZIP packera.
+[[https://www.ghisler.ch/wiki/images/7/7c/Zipbtn.png|Zipbtn.png]] Spakuj pliki za pomocą ZIP packera.
 
-[[https://www.ghisler.ch/wiki/images/4/48/Deletebtn.png]]Usuńbtn.png Usuń wybrane pliki.
+[[https://www.ghisler.ch/wiki/images/4/48/Deletebtn.png|Usuńbtn.png]]Usuńbtn.png Usuń wybrane pliki.
 
-[[https://www.ghisler.ch/wiki/images/0/09/Sortnamebtn.png]]Sortnamebtn.png Sortuj aktywny panel według nazwy, rozszerzenia, rozmiaru lub znacznika czasu.
+[[https://www.ghisler.ch/wiki/images/0/09/Sortnamebtn.png|Sortnamebtn.png]] Sortuj aktywny panel według nazwy, rozszerzenia, rozmiaru lub znacznika czasu.
 
-[[https://www.ghisler.ch/wiki/images/c/c1/Secondarybtn.png]]Secondarybtn.png Otwórz pasek pomocniczy z przyciskami zdefiniowanymi przez użytkownika.
+[[https://www.ghisler.ch/wiki/images/c/c1/Secondarybtn.png|Secondarybtn.png]] Otwórz pasek pomocniczy z przyciskami zdefiniowanymi przez użytkownika.
 
-[[https://www.ghisler.ch/wiki/images/7/77/Addnewbtn.png]]Addnewbtn.png Dodaj bieżący katalog do paska przycisków (domyślnie) lub pozwól użytkownikowi wybrać polecenie wewnętrzne lub aplikację zewnętrzną. Edytuj za pomocą opcji Dotknij+Przytrzymaj.
+[[https://www.ghisler.ch/wiki/images/7/77/Addnewbtn.png|Addnewbtn.png]] Dodaj bieżący katalog do paska przycisków (domyślnie) lub pozwól użytkownikowi wybrać polecenie wewnętrzne lub aplikację zewnętrzną. Edytuj za pomocą opcji Dotknij+Przytrzymaj.
 
 
 Aby zmodyfikować przycisk zdefiniowany przez użytkownika, dotknij go przez ponad 1 sekundę. Spowoduje to otwarcie menu kontekstowego, które pozwala zmienić lub usunąć przycisk.
