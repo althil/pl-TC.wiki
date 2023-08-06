@@ -429,9 +429,10 @@ Obecnie dostępne są następujące wtyczki:
 
 [[android#Zainstalowana wtyczka Apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br>
 [[android#Wtyczka FTP| Wtyczka FTP]] <br>
-[[android#WWtyczka LAN| Wtyczka LAN]] <br>
+[[android#Wtyczka LAN| Wtyczka LAN]] <br>
 
 <br />
+<a id="Zainstalowana-wtyczka-Apps"></a>
 === Zainstalowana wtyczka Apps ===
 
 Wtyczka Zainstalowane aplikacje wyświetla listę wszystkich zainstalowanych aplikacji innych firm
@@ -444,6 +445,7 @@ Można na nich wykonać następujące operacje:
 * Dodaj aplikacje z karty SD za pomocą przycisku Kopiuj
 
 
+<a id="Wtyczka-FTP"></a>
 === Wtyczka FTP ===
 
 Wtyczka ftp pozwala na nawiązywanie połączeń z serwerami ftp.
@@ -465,6 +467,7 @@ Zapisz to w pliku o nazwie (w tym przykładzie) Unix1.ini, przenieś go na kart�
 Spowoduje to otwarcie kolejnego okna dialogowego dotyczącego konfiguracji zapory. Obsługiwane są wszystkie typy zapór programu Total Commander na pulpicie, z wyjątkiem typu HTTP. Pozostaw pola nazwy użytkownika i hasła, jeśli zapora ich nie obsługuje. Pierwszy typ jest najczęstszy, więc spróbuj najpierw.
 
 
+<a id="Wtyczka-LAN"></a>
 === Wtyczka LAN ===
 
 Wtyczka LAN umożliwia dostęp do często odwiedzanych serwerów w sieci LAN (sieć lokalna) poprzez smb (udostępnianie plików Windows).
