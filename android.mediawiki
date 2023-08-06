@@ -402,12 +402,13 @@ extra2:EMAIL:<tt>z@y.com</tt> <br />
 extra:SUBJECT:File for you <br />
 extra:TEXT:Here is the file %N
 
+<br />
 <a id="Edytor-wewnętrzny"></a>
 === Edytor wewnętrzny ===
 
 Wewnętrzny edytor umożliwia edycję małych plików w formacie Ansi i Unicode.
 
-
+<br />
 ==== Menu główne: ====
 
 * '''Zapisz:''' Zapisz bieżący plik
@@ -430,7 +431,7 @@ Obecnie dostępne są następujące wtyczki:
 [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#FTP_Plugin Wtyczka FTP] <br>
 [https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#LAN_Plugin Wtyczka LAN] <br>
 
-
+<br />
 === Zainstalowana wtyczka Apps ===
 
 Wtyczka Zainstalowane aplikacje wyświetla listę wszystkich zainstalowanych aplikacji innych firm
@@ -441,6 +442,7 @@ Można na nich wykonać następujące operacje:
 * Wyświetl ustawienia aplikacji, dotykając aplikacji
 * Tworzenie kopii zapasowych aplikacji na karcie SD za pomocą przycisku Kopiuj
 * Dodaj aplikacje z karty SD za pomocą przycisku Kopiuj
+
 
 === Wtyczka FTP ===
 
@@ -496,7 +498,7 @@ Jeśli nie masz uprawnień administratora:
 - utwórz nową zakładkę ze ścieżką /data/data/com.ghisler.android.TotalCommander, lub
 - utwórz nowy przycisk typu "Zmień katalog" za pomocą polecenia /data/data/com.ghisler.android.TotalCommander
 
-
+<br />
 === Resetowanie hasła głównego FTP lub LAN ===
 
 Jeśli zapomniałeś hasła głównego FTP lub LAN lub przez pomyłkę wprowadziłeś hasło główne, np. potwierdzając puste hasło:
@@ -505,14 +507,14 @@ Przejdź do folderu /data/data/com.ghisler.android.TotalCommander/shared_prefs/ 
 
 Klucz "AESVerify" jest używany jako hasło główne. Możesz usunąć ten klucz lub cały plik TotalCommander.xml. Następnie musisz zamknąć i ponownie otworzyć TC.
 
-
+<br />
 === Usuwanie pliku z zaszyfrowanymi hasłami ===
 
 Przejdź do folderu /data/data/com.ghisler.android.TotalCommander/shared_prefs/ i usuń plik plugin_pass_WebDAV.xml
 
 Następnie musisz jakoś wyjąć Total Commandera z pamięci, na przykład za pomocą zabójcy zadań lub restartu.
 
-
+<br />
 === Tworzenie pliku dziennika FTP ===
 
 Możesz utworzyć plik dziennika, aby zobaczyć, co się dzieje podczas korzystania z wtyczki FTP.
@@ -526,7 +528,7 @@ Możesz utworzyć plik dziennika, aby zobaczyć, co się dzieje podczas korzysta
 # Wpisz nazwę: log.txt
 # Zamknij program Total Commander za pomocą menu i uruchom go ponownie
 
-
+<br />
 === Zapis do chronionego systemu plików ===
 
 Aby móc zapisywać w chronionym systemie plików, takim jak /system/app, istnieją trzy warunki:
@@ -542,7 +544,7 @@ Zauważ, że Android używa oddzielnych systemów plików dla niektórych folder
 * Aby zmodyfikować określony plik, musisz mieć prawa do zapisu do tego pliku. Możesz to sprawdzić we właściwościach pliku.
 Zobacz też: [http://www.androidpolice.com/2011/07/25/tip-how-to-enable-writing-to-read-only-partitions-remount-rw-in-total-commander-for-android/ Jak włączyć zapis na partycjach tylko do odczytu]
 
-
+<br />
 === Szybkie wskazówki ===
 
 Wielokrotny wybór: Aby skopiować lub przenieść, spakować lub rozpakować, pobrać lub przesłać wiele plików, wybierz je, dotykając ich ikon.
