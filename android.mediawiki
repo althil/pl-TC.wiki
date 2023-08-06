@@ -427,9 +427,9 @@ Dostęp do wtyczek można uzyskać za pośrednictwem ekranu głównego.
 
 Obecnie dostępne są następujące wtyczki:
 
-[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#Installed_Apps_Plugin Zainstalowana wtyczka Apps (preinstalowana)] <br>
-[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#FTP_Plugin Wtyczka FTP] <br>
-[https://www.ghisler.ch/wiki/index.php?title=Total_Commander_for_Android#LAN_Plugin Wtyczka LAN] <br>
+[[android#Zainstalowana wtyczka Apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br>
+[[android#Wtyczka FTP| Wtyczka FTP]] <br>
+[[android#WWtyczka LAN| Wtyczka LAN]] <br>
 
 <br />
 === Zainstalowana wtyczka Apps ===
