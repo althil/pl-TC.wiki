@@ -265,7 +265,7 @@ Pasek przycisków zawiera kilka predefiniowanych przycisków, takich jak Kopiuj 
 
 [[https://www.ghisler.ch/wiki/images/7/7c/Zipbtn.png|Zipbtn.png]] Spakuj pliki za pomocą ZIP packera.
 
-[[https://www.ghisler.ch/wiki/images/4/48/Deletebtn.png|Usuńbtn.png]]Usuńbtn.png Usuń wybrane pliki.
+[[https://www.ghisler.ch/wiki/images/4/48/Deletebtn.png|Usuńbtn.png]] Usuń wybrane pliki.
 
 [[https://www.ghisler.ch/wiki/images/0/09/Sortnamebtn.png|Sortnamebtn.png]] Sortuj aktywny panel według nazwy, rozszerzenia, rozmiaru lub znacznika czasu.
 
