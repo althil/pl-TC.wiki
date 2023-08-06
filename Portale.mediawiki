@@ -19,7 +19,7 @@ Zawarto linki do '''portali społecznościowych''' i wszelkiego rodzaju zasobów
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_file_system_plugins Lista wtyczek systemu plików - np. do uzyskiwania dostępu do urządzeń z Androidem]
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_lister_plugins Lista "wtyczek listera" - do podglądu zawartości pliku]
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_content_plugins Lista "wtyczek kontentu" - np.metadane obazu]
-* [https://www.ghisler.ch/wiki/index.php?title=List_of_unreleased_plugins Lista niewydanych wtyczek] - Lista niewydanych wtyczek, które obecnie nie są ani wymienione na totalcmd.net, ani oficjalnie wydane na ghisler.com.
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_unreleased_plugins Lista niewydanych wtyczek] - Zestawienie, które obecnie nie jest ani wymienione na totalcmd.net, ani oficjalnie wydane na ghisler.com.
 
 == Fora i konferencje ==
 
