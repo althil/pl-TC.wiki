@@ -444,7 +444,7 @@ Można na nich wykonać następujące operacje:
 * Tworzenie kopii zapasowych aplikacji na karcie SD za pomocą przycisku Kopiuj
 * Dodaj aplikacje z karty SD za pomocą przycisku Kopiuj
 
-
+<br />
 <a id="Wtyczka-FTP"></a>
 === Wtyczka FTP ===
 
@@ -466,7 +466,7 @@ Zapisz to w pliku o nazwie (w tym przykładzie) Unix1.ini, przenieś go na kart�
 ;Zapora
 Spowoduje to otwarcie kolejnego okna dialogowego dotyczącego konfiguracji zapory. Obsługiwane są wszystkie typy zapór programu Total Commander na pulpicie, z wyjątkiem typu HTTP. Pozostaw pola nazwy użytkownika i hasła, jeśli zapora ich nie obsługuje. Pierwszy typ jest najczęstszy, więc spróbuj najpierw.
 
-
+<br />
 <a id="Wtyczka-LAN"></a>
 === Wtyczka LAN ===
 
