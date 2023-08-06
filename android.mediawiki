@@ -427,9 +427,9 @@ Dostęp do wtyczek można uzyskać za pośrednictwem ekranu głównego.
 
 Obecnie dostępne są następujące wtyczki:
 
-[[android#Zainstalowana wtyczka Apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br>
-[[android#Wtyczka FTP| Wtyczka FTP]] <br>
-[[android#Wtyczka LAN| Wtyczka LAN]] <br>
+[[android#zainstalowana wtyczka Apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br>
+[[android#wtyczka FTP| Wtyczka FTP]] <br>
+[[android#wtyczka LAN| Wtyczka LAN]] <br>
 
 <br />
 <a id="Zainstalowana-wtyczka-Apps"></a>
