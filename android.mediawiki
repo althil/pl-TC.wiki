@@ -429,9 +429,9 @@ Obecnie dostępne są następujące wtyczki:
 
 [[android#zainstalowana wtyczka apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br>
 [[android#wtyczka ftp| Wtyczka FTP]] <br>
-[[android#wtyczka lan| Wtyczka LAN]] <br>
+[[android#wtyczka lan| Wtyczka LAN]] <br />
 
-<br />
+
 <a id="Zainstalowana-wtyczka-Apps"></a>
 === Zainstalowana wtyczka Apps ===
 
