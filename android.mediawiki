@@ -76,7 +76,7 @@ Menu główne zawiera następujące polecenia:
 * [[android#historia-katalogu|Historia katalogu]] 
 * [[android#zakladki|Zakładki]] 
 * [[android#szukaj-(znajdź-pliki)|Szukaj (Znajdź pliki)]] 
-* [[android#wyjście|Wyjdź]] 
+* [[android#wyjście|<span title="Wyjdź">Wyjście</span>]] 
 * [[android#nowy-folder|Nowy folder]] 
 * [[android#Konfiguracja|Konfiguracja]] 
 
