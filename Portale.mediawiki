@@ -60,7 +60,7 @@ Lista w porządku alfabetycznym według nazwiska (family) lub pseudonimu na foru
 * [http://tbeu.totalcmd.net tbeu (Thomas Beutlich)]
 * [https://www.ghisler.ch/wiki/index.php?title=User:Sombra&action=edit&redlink=1 Sombra (J.M. Breto)]: www.breto.net/totalcmd/, offline ([https://web.archive.org/web/20161018111717/http://breto.net/totalcmd/ zarchiwizowana kopia strony])
 ** [https://web.archive.org/web/20160805094719/http://breto.net/totalcmd/mozilla-plugins.php '''Sombra's''' Wtyczka wyszukiwania Mozilli dla Total Commander forum&Wiki (zarchiwizowana kopia strony) ]
-* [https://www.ghisler.ch/wiki/index.php?title=User:Clo Clo (Claude Charries)]]: www.perso.wanadoo.fr/charries/download.htm#tcmd, offline ([https://web.archive.org/web/20100526120247/http://pagesperso-orange.fr/charries/download.htm#tcmd zarchiwizowana kopia strony])
+* [https://www.ghisler.ch/wiki/index.php?title=User:Clo Clo (Claude Charries)]: www.perso.wanadoo.fr/charries/download.htm#tcmd, offline ([https://web.archive.org/web/20100526120247/http://pagesperso-orange.fr/charries/download.htm#tcmd zarchiwizowana kopia strony])
 * [http://www.chelly.net/ fabiochelly (Fabio Chelly)]: www.totalcommander.free.fr/fabio/, offline ([https://web.archive.org/web/20070521173706/http://totalcommander.free.fr/fabio/ zarchiwizowana kopia strony])
 * [http://fg.tcplugins.free.fr/ fg_2002fr (François Gannier)]
 * [https://www.mp3tag.de/tc.html Florian Heidenreich]
