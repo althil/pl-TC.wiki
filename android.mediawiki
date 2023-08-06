@@ -394,7 +394,7 @@ Dodatkowe pole wymagające listy ciągów znaków
 
 '''Przykład: Wyślij wiadomość e-mail z załącznikiem do 2 odbiorców:'''
 
-'''Polecenie:''' Wyślij do aplikacji: GMail
+'''Polecenie:''' Wyślij do aplikacji: GMail<br />
 '''Parametry:''' <br />
 stream:%P%N <br />
 extra2:EMAIL:<tt>x@y.com</tt> <br />
