@@ -15,7 +15,7 @@ Zawarto linki do '''portali społecznościowych''' i wszelkiego rodzaju zasobów
 * [https://www.ghisler.com/addons.htm Oficjalna strona dodatku] - Addons na oficjalnej stronie Total Commander. Wymienione tam dodatki zostały przetestowane przez [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler].
 * [https://www.totalcmd.net/ Totalcmd.net] (również w [https://wincmd.ru/ Rosyjskim]) - Główne źródło wtyczek, dodatków i narzędzi.
 * [http://totalcmd.pl/ Totalcmd.pl (Polskie)] - Zasób wtyczek, narzędzi, dokumentacji i tak dalej.
-* [https://www.ghisler.ch/wiki/index.php?title=List_of_packer_plugins Lista "wtyczek pakera" - różne formaty kompresji]]
+* [https://www.ghisler.ch/wiki/index.php?title=List_of_packer_plugins Lista "wtyczek pakera" - różne formaty kompresji]
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_file_system_plugins Lista wtyczek systemu plików - np. do uzyskiwania dostępu do urządzeń z Androidem]
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_lister_plugins Lista "wtyczek listera" - do podglądu zawartości pliku]
 * [https://www.ghisler.ch/wiki/index.php?title=List_of_content_plugins Lista "wtyczek kontentu" - np.metadane obazu]
