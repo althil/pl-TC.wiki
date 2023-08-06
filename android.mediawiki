@@ -3,7 +3,7 @@
 {|
 |+Total Commander for Android
 |-
-| zrzut ekranu       || [[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]
+|colspan=2 border=none align="center" | <span title='zrzut ekranu'>[[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]</span>
 |-
 | developer        || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
 |-
