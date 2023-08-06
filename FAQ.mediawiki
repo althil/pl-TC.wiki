@@ -2,7 +2,7 @@
 
 - ''Jakie można streścić najważniejsze cechy programu Total Commander i co można z nich uzyskać ?''
 
-- Total Commander oprócz tego , że w pełni zastępuje Explorator (przeciąganie i upuszczaie), upraszcza w łatwy sposób:
+- Total Commander oprócz tego , że w pełni zastępuje Explorator (przeciąganie i upuszczanie), upraszcza w łatwy sposób:
 * Zmienianie nazw wielu plikom naraz , usuwanie całych drzew struktury katalogów, rozszerzone kopiowanie 
 * Okna z kartami (zakładkami) umożliwiają zarządzanie wieloma różnymi folderami jednocześnie.
 * Zarządzanie archiwami. Archiwa są traktowane jak podfoldery. Możesz bezpośrednio kopiować pliki do i z archiwów.
