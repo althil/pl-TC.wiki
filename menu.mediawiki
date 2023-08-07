@@ -258,7 +258,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
-<a id="Ciemny----Normalny"></a>
+<a id="Ciemny---Normalny"></a>
 =====Ciemny<->Normalny=====
 
 ...
