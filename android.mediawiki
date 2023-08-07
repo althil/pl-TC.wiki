@@ -5,16 +5,16 @@
 |-
 |colspan=2 border=none align="center" | <span title='zrzut ekranu'>[[https://www.ghisler.ch/wiki/images/a/a2/Total_Commander_for_Android.gif|Total Commander for Android screenshot]]</span>
 |-
-| Developer        || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
+| Developer :            || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
 |-
-| Najnowsza wersja || [https://www.ghisler.ch/board/viewtopic.php?t=76032 3.42] / 29 May 2023
-<!--| latest beta  || [https://github.com/chrisgch/tcabeta/raw/master/fdroid/repo/tcandroid-down342beta5d-universal.apk 3.42beta5] / {{Nowrap|6 Apr 2023}}-->
+| Najnowsza wersja:      || [https://www.ghisler.ch/board/viewtopic.php?t=76032 3.42] / 29 May 2023
+<!--| latest beta        || [https://github.com/chrisgch/tcabeta/raw/master/fdroid/repo/tcandroid-down342beta5d-universal.apk 3.42beta5] / {{Nowrap|6 Apr 2023}}-->
 |-
-| <span title="Platform">S.O.</span>             || Android
+| <span title="Platform">S.O.:</span>             || Android
 |-
-| Licencja         || <sub>chronione prawem autorskim</sub><br>Freeware ([https://www.ghisler.com/android/license.htm widok licencji])
+| | Licencja: || <sub>chronione prawem autorskim</sub><br>Freeware ([https://www.ghisler.com/android/license.htm widok licencji])
 |-
-| Linki            || <!--
+|valign="top"| Linki:    || <!--
 -->[https://www.ghisler.com/android.htm Strona główna]<br><!-- https://www.ghisler.ch/board/viewforum.php?f=22
 -->[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]<br><!--
 -->[http://ghisler.fileburst.com/android/history2.txt Lista zmian]<br><!--
