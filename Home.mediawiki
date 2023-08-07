@@ -9,16 +9,16 @@
 |-
 |ekran standardowy ||colspan=2 | [[https://www.ghisler.ch/wiki/images/thumb/4/41/Total_Commander.gif/384px-Total_Commander.gif |ekran]] <!--&nbsp;-->
 |-
-| developer        || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
+| developer :       || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
 |-
-| ostatnie wydanie || [https://www.ghisler.com/download.htm 11.00] / 2 Sierpień 2023
+| ostatnie wydanie: || [https://www.ghisler.com/download.htm 11.00] / 2 Sierpień 2023
 <!--| latest beta      = [https://www.ghisler.com/1100_beta.htm 11.00rc3] / 26&nbsp;Jul&nbsp;2023-->
 |-
-| licencja         || Shareware
+| licencja:         || Shareware
 |-
-| strona           || [https://www.ghisler.com/ www.ghisler.com]
+| strona:           || [https://www.ghisler.com/ www.ghisler.com]
 |-
-| linki            || <!--
+|valign="top"| linki:            || <!--
 -->[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]<br /><!--
 -->[https://www.ghisler.ch/wiki/index.php?title=List_of_changes Lista zmian]<br /><!--
 --> <!--[https://www.ghisler.com/history1050.txt History.txt (beta)]<br /> --> <!--
