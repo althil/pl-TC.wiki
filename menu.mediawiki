@@ -247,7 +247,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ...
 
-
+<a id="Edytuj-pasek-przycisków-2-(pionowy)"></a>
 =====Edytuj pasek przycisków 2 (pionowy)=====
 
 ...
@@ -258,6 +258,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+<a id="Ciemny----Normalny"></a>
 =====Ciemny<->Normalny=====
 
 ...
