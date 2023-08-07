@@ -33,26 +33,135 @@ Przed edycją, by zmienić swoje menu należy zrobić kopie .
 Standardowo na tzw. listwie menu od lewej strony ustawione są następujące elementy :
 
 {|
-| [[menu#Plik|Plik]]  || [[menu#Zaznacz|Zaznacz]]  || [[menu#Widok|Widok]]  || [[menu#Polecenia|Polecenia]] || [[menu#Zakładki|Zakładki]] || [[menu#Sieć|Sieć]] || [[menu#Konfiguracja|Konfiguracja]] || ...
+| [[menu#Pliki|Pliki]]  || [[menu#Zaznacz|Zaznacz]] || [[menu#Polecenia|Polecenia]] || [[menu#Sieć|Sieć]] ||  [[menu#Widok|Widok]] || [[menu#Konfiguracja|Konfiguracja]] || [[menu#Start|Start]] || &nbsp; || [[menu#Pomoc|Pomoc]]
 |}
 
 
-====Plik====
+===== Podmenu =====
+
+W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrótem klawiszowym):
+
+====Pliki====
+
+{|&nbsp;border=none
+|+border=none|
+|-
+| [[menu#Zmień Atrybuty|Zmień Atrybuty ...]]                                                 
+|-
+| [[menu#Spakuj|Spakuj ...]]                                             ||Alt+F5
+|-
+| [[menu#Rozpakuj|Rozpakuj ...]]                                         ||Alt+F9
+|-
+| [[menu#Test Archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
+|-
+| [[menu#Porównaj w/g zawartości]]                                
+|-
+|[[menu#Skojarz|Skojarz ...]]                                             
+|-
+|[[menu#Wewnętrzne skojarzenia Total Commandera|Wewnętrzne skojarzenia Total Commandera ...]]             
+|-
+|[[menu#Właściwości|Właściwości ...]]                                    ||Alt+Enter
+|-
+|[[menu#Oblicz zajmowaną przestrzeń|Oblicz zajmowaną przestrzeń]]                             
+|-
+| [[menu#Narzędzie wielokrotnej zamiany|Narzędzie wielokrotnej zamiany]] ||Ctrl+M
+|-
+|[[menu#Edytuj komentarz|Edytuj komentarz ...]]                          ||Ctrl+Z
+|-
+|Drukuj                                                                  || >     || [[menu#Drukuj Listę plików|Listę plików ...]]                 
+|-
+| colspan=2 border=none| &nbsp;                                          || [[menu#Listę plików z podkatalogami|Listę plików z podkatalogami]] ... 
+|-
+| colspan=2 border=none| &nbsp;                                          || [[menu#Zawartość pliku pod kursorem|Zawartość pliku pod kursorem ...]] ||Ctrl+F9
+|-
+|________________________________________________________
+|-
+| [[menu#Podziel plik|Podziel plik ...]]                                       
+|-
+| [[menu#Scalaj pliki|Scalaj pliki ...]]                                       
+|-
+| [[menu#Zakoduj plik(i) (MIME, UUE, XXE)|Zakoduj plik(i) (MIME, UUE, XXE) ...]]                   
+|-
+| [[menu#Dekoduj plik(i) (MIME, UUE, XXE, BinHex)|Dekoduj plik(i) (MIME, UUE, XXE, BinHex) ...]]          
+|-
+|[[menu#Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)|Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1) ...]]   
+|-
+| [[menu#Weryfikuj sumy kontrolne (z plików sum kontrolnych)|Weryfikuj sumy kontrolne (z plików sum kontrolnych)...]] 
+|-
+|________________________________________________________
+|-
+|[[menu#Zakończ|Zakończ]]                                                 ||Alt+F4
+|}
+
+=====Zmień Atrybuty=====
+
+=====Spakuj=====
+
+=====Rozpakuj=====
+
+=====Test Archiwum(a)=====
+
+=====Porównaj w/g zawartości=====
+
+=====Skojarz=====
+
+=====Wewnętrzne skojarzenia Total Commandera=====
+
+=====Właściwości=====
+
+=====Oblicz zajmowaną przestrzeń=====
+
+=====Narzędzie wielokrotnej zamiany=====
+
+=====Edytuj komentarz=====
+
+=====Drukuj Listę plików=====
+
+=====Drukuj Listę plików z podkatalogami=====
+
+=====Drukuj Zawartość pliku pod kursorem=====
+
+=====Podziel plik=====
+
+=====Scalaj pliki=====
+
+=====Zakoduj plik(i) (MIME, UUE, XXE)=====
+
+=====Dekoduj plik(i) (MIME, UUE, XXE, BinHex)=====
+
+=====Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)=====
+
+=====Weryfikuj sumy kontrolne (z plików sum kontrolnych)=====
+
+=====Zakończ=====
+
 
 ====Zaznacz====
 
-====Widok====
+...
+
 
 ====Polecenia====
 
-====Zakładki====
+...
+
 
 ====Sieć====
 
+...
+
+
+====Widok====
+
+...
+
+
 ====Konfiguracja====
 
+...
 
-====Startmenu====
+
+====Start====
 
 Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej pozycji na pasku menu głównego. Jeśli jednak pominiesz ten element menu, zostanie on wstawiony, ale na końcu menu. Jeśli chcesz wyłączyć wyświetlanie startera menu, wstaw ''klucz RestrictInterface'' w [https://www.ghisler.ch/wikide/index.php?title=Ini-Einstellungen .ini wincmd] i ustaw jego wartość na 1.
 
@@ -60,17 +169,12 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 
 Za pomocą polecenia HELP_BREAK można spowodować, że wszystkie elementy menu znajdujące się za HELP_BREAK będą wyświetlane wyrównane do prawej. Uwaga: Jeśli STARTMENU zostanie umieszczone bezpośrednio po HELP_BREAK, Starter będzie wyświetlany tak, jakby był ostatnim elementem menu '''przed''' HELP_BREAK! Jeśli wstawisz element MENU bezpośrednio po HELP_BREAK zamiast POPUP/END_POPUP, kolejne wpisy '''nie''' będą wyświetlane wyrównane do prawej.
 
-=== Podmenu ===
 
-W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrótem klawiszowym):
-
-.
-
-..
+====Pomoc====
 
 ...
 
-....
+
 
 === Przyciski ===
 
@@ -81,9 +185,8 @@ Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , 
 ...
 
 
-[https://www.ghisler.ch/wiki/index.php?title=Menu Menu]
+<tt>www.ghisler.ch/wiki/index.php?title=Menu</tt>
 
- ...under constuction:
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=List_of_internal_functions  wersji angielskiej]
