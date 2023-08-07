@@ -397,8 +397,8 @@ Dodatkowe pole wymagające listy ciągów znaków
 '''Polecenie:''' Wyślij do aplikacji: GMail<br />
 '''Parametry:''' <br />
 stream:%P%N <br />
-extra2:EMAIL:<tt>x@y.com</tt> <br />
-extra2:EMAIL:<tt>z@y.com</tt> <br />
+extra2:EMAIL:<code>x@y.com</code> <br />
+extra2:EMAIL:<code>z@y.com</code> <br />
 extra:SUBJECT:File for you <br />
 extra:TEXT:Here is the file %N
 
