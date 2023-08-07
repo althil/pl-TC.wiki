@@ -229,9 +229,9 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej pozycji na pasku menu głównego. Jeśli jednak pominiesz ten element menu, zostanie on wstawiony, ale na końcu menu. Jeśli chcesz wyłączyć wyświetlanie startera menu, wstaw ''klucz RestrictInterface'' w [https://www.ghisler.ch/wikide/index.php?title=Ini-Einstellungen .ini wincmd] i ustaw jego wartość na 1.
 
-'''HELP_BREAK'''
+:'''HELP_BREAK'''
 
-Za pomocą polecenia HELP_BREAK można spowodować, że wszystkie elementy menu znajdujące się za HELP_BREAK będą wyświetlane wyrównane do prawej. Uwaga: Jeśli STARTMENU zostanie umieszczone bezpośrednio po HELP_BREAK, Starter będzie wyświetlany tak, jakby był ostatnim elementem menu '''przed''' HELP_BREAK! Jeśli wstawisz element MENU bezpośrednio po HELP_BREAK zamiast POPUP/END_POPUP, kolejne wpisy '''nie''' będą wyświetlane wyrównane do prawej.
+:Za pomocą polecenia HELP_BREAK można spowodować, że wszystkie elementy menu znajdujące się za HELP_BREAK będą wyświetlane wyrównane do prawej. Uwaga: Jeśli STARTMENU zostanie umieszczone bezpośrednio po HELP_BREAK, Starter będzie wyświetlany tak, jakby był ostatnim elementem menu '''przed''' HELP_BREAK! Jeśli wstawisz element MENU bezpośrednio po HELP_BREAK zamiast POPUP/END_POPUP, kolejne wpisy '''nie''' będą wyświetlane wyrównane do prawej.
 
 
 ====Pomoc====
