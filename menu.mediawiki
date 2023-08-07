@@ -174,17 +174,17 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ...
 
-
+<a id="Zakoduj-plik(i)-(MIME,-UUE,-XXE)"></a>
 =====Zakoduj plik(i) (MIME, UUE, XXE)=====
 
 ...
 
-
+<a id="Dekoduj-plik(i)-(MIME,-UUE,-XXE,-BinHex)"></a>
 =====Dekoduj plik(i) (MIME, UUE, XXE, BinHex)=====
 
 ...
 
-
+<a id="Utwórz-plik(i)-sum-kontrolnych-(CRC32,-MD5,-SHA1)"></a>
 =====Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)=====
 
 ...
