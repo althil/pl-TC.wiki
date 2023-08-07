@@ -52,9 +52,9 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | [[menu#Rozpakuj|Rozpakuj]]...                                          ||Alt+F9
 |-
-| [[menu#Test Archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
+| [[menu#test archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
 |-
-| [[menu#Porównaj w/g zawartości|Porównaj w/g zawartości]]                                
+| [[menu#porównaj w/g zawartości|Porównaj w/g zawartości]]                                
 |-
 |[[menu#Skojarz|Skojarz]]...                                             
 |-
@@ -107,12 +107,13 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ...
 
-
+<a id="Test-Archiwum(a)"></a>
 =====Test Archiwum(a)=====
 
 ...
 
 
+<a id="Porównaj-w-g-zawartości"></a>
 =====Porównaj w/g zawartości=====
 
 ...
