@@ -68,7 +68,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |[[menu#edytuj komentarz|Edytuj komentarz]]...                           ||Ctrl+Z
 |-
-|Drukuj                                                                  || >     || [[menu#drukuj listę plików|Listę plików]]...                 
+|Drukuj                                                                  ||align="right"| >     || [[menu#drukuj listę plików|Listę plików]]...                 
 |-
 | colspan=2 border=none| &nbsp;                                          || [[menu#drukuj listę plików z podkatalogami|Listę plików z podkatalogami]]... 
 |-
@@ -207,15 +207,153 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ====Polecenia====
 
+{|
+| [[menu#cd drzewo|CD drzewo]]... || Alt+F10
+|-
+|  ||
+|-
+|  ||
+|-
+|
+|-
+|
+|-
+|
+|-
+|  ||
+|-
+|  ||
+|-
+|_______________________________
+|-
+|
+|-
+|_______________________________
+|-
+|  || 
+|-
+|
+|-
+|
+|-
+|_______________________________
+|-
+|  || 
+|-
+|
+|}
+
+=====CD drzewo=====
+
 ...
 
 
 ====Sieć====
 
+{|
+| [[menu#połącz dyski sieciowe|Połącz dyski sieciowe]]...
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|________________________________________________________
+|-
+|  || 
+|-
+|  || 
+|-
+|  || 
+|-
+|
+|-
+|
+|-
+|
+|}
+
+=====Połącz dyski sieciowe=====
+
 ...
 
 
 ====Widok====
+
+{|
+| [[menu#krótki|Krótki]] || Ctrl+F1
+|-
+|
+|-
+|
+|-
+| Tryb własnych kolumn   || align="right" | Shift+F1 > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
+|-
+| Tryb własnych widoków  || align="right" |          > ||* <nowiki><</nowiki>domyślny>
+|-
+| colspan=2 border=none | &nbsp;                       || [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|________________________
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|________________________
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|________________________
+|-
+|
+|-
+|________________________
+|-
+| 
+|}
+
+=====Krótki=====
+
+...
+
+...
+
+
+=====Konfiguruj własne kolumny=====
+
+...
+
+
+=====Konfiguruj tryby widoków=====
 
 ...
 
