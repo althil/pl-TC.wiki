@@ -222,6 +222,54 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ====Konfiguracja====
 
+{|
+| [[menu#Ustawienia|Ustawienia]]...
+|-
+| [[menu#edytuj pasek przycisków|Edytuj pasek przycisków]]...
+|-
+| [[menu#edytuj pasek przycisków 2 (pionowy)|Edytuj pasek przycisków 2 (pionowy)]]...
+|-
+| [[menu#edytuj bezpośrednio pliki konfiguracyjne|Edytuj bezpośrednio pliki konfiguracyjne]]...
+|-
+| [[menu#ciemny<->normalny|Ciemny<->Normalny]]
+|-
+|[[menu#zapisz pozycję okna|Zapisz pozycję okna]]
+|-
+|[[menu#zapisz ustawienia|Zapisz ustawienia]]
+|}
+
+=====Ustawienia=====
+
+...
+
+
+=====Edytuj pasek przycisków=====
+
+...
+
+
+=====Edytuj pasek przycisków 2 (pionowy)=====
+
+...
+
+
+=====Edytuj bezpośrednio pliki konfiguracyjne=====
+
+...
+
+
+=====Ciemny<->Normalny=====
+
+...
+
+
+=====Zapisz pozycję okna=====
+
+...
+
+
+=====Zapisz ustawienia=====
+
 ...
 
 
@@ -233,6 +281,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |[[menu#edytuj menu główne programu|Edytuj menu główne programu]]...
 |}
 
+<!-- https://www.ghisler.ch/wikide/index.php?title=Starter -->
 Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej pozycji na pasku menu głównego. Jeśli jednak pominiesz ten element menu, zostanie on wstawiony, ale na końcu menu. Jeśli chcesz wyłączyć wyświetlanie startera menu, wstaw ''klucz RestrictInterface'' w [https://www.ghisler.ch/wikide/index.php?title=Ini-Einstellungen .ini wincmd] i ustaw jego wartość na 1. <!-- https://www.ghisler.ch/wiki/index.php/Ini-settings -->
 
 :'''HELP_BREAK'''
