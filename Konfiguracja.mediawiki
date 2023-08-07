@@ -1,4 +1,579 @@
+<!--__NOEDITSECTION__
+
+<div align="center">'''Version 7.02a'''</div>-->
+
+[[https://www.ghisler.ch/wiki/images/1/12/Conf_misc.png|450px|right]]
+
+__TOC__
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+== Układ ==
+
+'''Wygląd ekranu'''
+* Pokaż pasek przycisków
+* Pokaż przyciski napędu
+
+* Pokaż dwa paski przycisków napędu (stała szerokość, nad oknami plików)
+* Płaskie ikony
+   
+* Pokaż combobox napędu
+* Pokaż karty katalogów
+* Pokaż bieżący katalog
+* Pokaż przyciski listy historii i [https://www.ghisler.ch/wiki/index.php?title=Directory_hotlist hotlista]
  
+* Pokaż nagłówek tabulatora
+* Pokaż pasek stanu
+* Pokaż linię poleceń
+* Pokaż przyciski klawiszy funkcyjnych
+
+* Płaski interfejs użytkownika (pasek przycisków konfigurowany oddzielnie)
+* Tło motywu systemu Windows XP (menu + wszystkie paski)
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+== Wyświetlacz ==
+'''Wyświetlanie plików'''
+* Pokaż pliki [https://www.ghisler.ch/wiki/index.php?title=Attributes#The_Hidden_attribute ukryty]/[https://www.ghisler.ch/wiki/index.php?title=Attributes#The_System_attribute system] (tylko dla ekspertów!)
+* Używaj długich nazw
+* Pokaż stare nazwy plików 8.3 małymi literami (jak eksplorator)
+* Pokaż katalog nadrzędny również w katalogu głównym dysku
+* Pokaż nawiasy kwadratowe [ ] wokół katalogów
+* Ogranicz szerokość kolumny krótkiego widoku do: XX pikseli
+* Metoda sortowania
+
+'''Drzewo'''
+* Zawsze ładuj pełne drzewo katalogów
+* Drzewo: Naciśnij ENTER, aby otworzyć Dir w innym oknie
+
+'''Sortowanie katalogów'''
+* Zawsze po imieniu
+* Jak pliki (również według czasu) 
+
+
+[https://www.ghisler.ch/wiki/index.php?title=Quickinfo '''Teksty pomocy''']
+* [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Show_help_texts_for_buttons Pokaż teksty pomocy dla przycisków (podpowiedzi)]
+* [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Show_volume_labels/network_paths_for_drives Pokaż etykiety woluminów/ścieżki sieciowe dla dysków]
+* [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Quickinfos_in_the_filelist Pokaż nazwę pliku na liście jako podpowiedź, jeśli jest obcięta]
+* [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Quickinfos_in_the_filelist Wskazówki w stylu Win32 z komentarzami do plików (jeśli są dostępne)]
+* Komentarze z descript.ion/files.bbs
+* Komentarze od Eksploratora (OLE2)
+* [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Quickinfos_by_filetype [+] Przycisk: Niestandardowe pola według typu pliku]
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Ikony ===
+'''Pokaż ikony po lewej stronie nazwy pliku'''
+* Wszystkie powiązane + EXE/LNK (wolne, tylko 32-bitowe)
+* Wszystko
+* Tylko standardowe ikony
+* Brak ikon
+* EXE/LNK nie na dyskietce
+* EXE/LNK nie w sieci
+* Pokaż ikony dla specjalnych folderów: Normalny system plików
+* Pokaż ikony folderów specjalnych: foldery wirtualne (np. Sieć)
+* Pokaż ikony nakładki, np. dla linków
+
+'''Rozmiar ikony'''
+* 16x16
+* 32x32
+
+'''Ikony w menu głównym'''
+* Pokaż ikony poleceń w menu głównym (16x16, 24x24, 32x32, 48x48)
+* Pokaż ramkę 3D wokół ikony
+* Pokaż zaznaczone elementy jako wciśnięte przyciski zamiast znaczników wyboru
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Font ===
+
+* Czcionka listy plików (Zmień czcionkę - przycisk)
+* Czcionka głównego okna (Zmień czcionkę - przycisk)
+* Czcionka okna dialogowego (Zmień czcionkę - przycisk)
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Kolor ===
+
+* Kolor czcionki:
+* Tło:
+* Tło 2:
+* Kolor znaku:
+* Kolor kursora:
+* Czcionka kursora:
+
+* Inni:
+* Lister
+* Kolor tekstu
+* Kolor tła
+* Wybrany tekst
+* Wybrane tło
+* Kolor łącza
+* Porównaj według zawartości:
+* Różnice -tryb tekstowy
+* Różnice - tryb tekstowy (wybrany)
+* Różnice -tryb binarny
+* Różnice -tryb binarny (wybrany)
+
+* Użyj odwróconych kursorów
+* Użyj odwróconego wyboru
+
+* Zdefiniuj kolory według typu pliku
+* [https://www.ghisler.ch/wiki/index.php?title=Define_colors_by_file_type&action=edit&redlink=1 Definiuj kolory według typu pliku] (Przycisk)
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Tabulatory ===
+
+'''Pokaż rozszerzenia plików:'''
+* bezpośrednio po nazwie pliku
+* wyrównane (z tabulatorem)
+ 
+'''Tabulatory'''
+* Rozszerzenie
+* Rozmiar
+* Data/godzina
+* Atrybuty
+* Komentarze (naprawione)
+ 
+* Dostosuj zakładki do szerokości okna
+* Pokaż wiek w dacie (20xx)
+* Użyj 12-godzinnego formatu AM/PM
+* Pokaż liczbę katalogów w stopce
+ 
+* Wyświetlacz rozmiaru:
+# bajtów,
+# kilobajtów,
+# dynamiczny (x k/M/G),
+# dynamiczny (x.x k/M/G),
+# dynamiczny (x k/M),
+# dynamiczny (x.x k/M)
+  
+* W stopce:
+# bajtów,
+# kilobajtów,
+# dynamiczny (x k/M/G),
+# dynamiczny (x.x k/M/G),
+# dynamiczny (x k/M),
+# dynamiczny (x.x k/M)
+ 
+* Przycisk domyślny
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Zakładki folderów ===
+
+'''Nagłówki kart folderów'''
+* Pokaż nagłówek karty także wtedy, gdy jest tylko jedna karta
+* Zakładki na wielu liniach
+* Wszystkie zakładki mają tę samą szerokość
+* Ogranicz długość tytułu zakładki do: XX znaków
+* Potwierdź zamknięcie wszystkich kart
+* Zamknij kartę po dwukrotnym kliknięciu
+* Ctrl+Up otwiera nową kartę na pierwszym planie
+* Otwórz nowe karty w pobliżu bieżącej karty
+* Pokaż zablokowane karty z gwiazdką*
+* Aktywuj panel docelowy po kliknięciu jednej z jego zakładek
+* Zawsze pokazuj literę dysku w tytule karty
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Kolumny niestandardowe ===
+* Skonfiguruj kolumny dla systemu plików
+# Ogólny
+# inne (zależy od systemu plików [https://www.ghisler.ch/wiki/index.php?title=Plugins wtyczki] )
+
+'''Niestandardowe konfiguracje kolumn (sortowanie metodą przeciągnij i upuść)'''
+# Standardowe
+# Możesz dodać więcej...
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Język ===
+
+* Zmień język
+* Plik menu głównego
+* Edytuj (przycisk)
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+== Operacja ==
+
+'''Główny program:'''
+[[https://www.ghisler.ch/wiki/images/e/ea/Conf_op.png|right|460px]]
+* Zezwalaj tylko na 1 kopię Total Commander na raz
+* Przenieś ikonę do zasobnika systemowego po zminimalizowaniu
+* Zawsze przechodź do katalogu głównego dysku podczas zmiany dysków
+* Otwieraj pliki i katalogi jednym kliknięciem
+* Wybierz tylko nazwę pliku podczas zmiany nazwy (nie rozszerzenie)
+* Automatyczne uzupełnianie ścieżek
+* Automatyczne dołączanie sugerowanej nazwy
+
+'''Tryb wyboru myszy'''
+* Użyj prawego przycisku myszy (jak w Norton Commander)
+* Lewy przycisk myszy (standard Windows)
+
+'''Wybór (z szarym+)'''
+* Wybierz tylko pliki
+* Wybierz także katalogi
+
+'''Korekta czasu letniego NTFS'''
+* Zignoruj 1-godzinne opóźnienie
+
+'''Zapisz przy wyjściu'''
+* Katalogi
+* Panele (krótkie/pełne itp.)
+* Stare wiersze poleceń
+* Historia katalogu
+
+'''Oblicz miejsce zajmowane przez podkatalogi'''
+* podczas wybierania spacją
+* przed kopiowaniem/kasowaniem
+
+'''Komentarze pliku:'''
+* Preferowany typ
+# pliki.bbs
+# opis
+* Zestaw znaków DOS
+
+* Kopiuj komentarze z plikami
+* Przeczytaj z obu
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Edytuj/Wyświetl ===
+
+'''Przeglądarka dla F3'''
+* Wewnętrzna przeglądarka z plikiem pod kursorem (F3)
+* Wewnętrzna przeglądarka z wybranymi plikami (Shift+F3)
+* Przeglądarka zewnętrzna (Alt+F3)
+ 
+* Przycisk: skojarzenia
+ 
+* Domyślnie: notepad.exe
+ 
+* Przycisk: Skonfiguruj wewnętrzną przeglądarkę (Konfiguruj Lister)
+
+'''Edytor dla F4:'''
+* (Edytor): ścieżka do Twojego edytora
+
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Kopiuj/Usuń ===
+
+'''Metoda kopiowania (tylko dla ekspertów)'''
+* Użyj tylko metody domyślnej (niezawodna, niezbyt szybka)
+:'''Rozmiar bufora dla małych plików:'''
+:* Źródło+cel na tym samym dysku: 1024 k
+:* Source+Target na różnych dyskach: 128 tys
+* Używaj także trybu kopiowania dużych plików (nie używając pamięci podręcznej)
+:'''Rozmiary buforów dla dużych plików:'''
+:* Źródło+cel na tym samym dysku: 10240 k
+:* Source+Target na różnych dyskach: 32 tys
+* Następujące litery dysków znajdują się na tym samym fizycznym dysku twardym (przykład: CDE,FGH ) CDEFGHI (partycje na C:\)
+* Użyj trybu zgodności dla następujących dysków:
+* XXX Wprowadź litery dysków. np. CDEF lub *
+* Pamięci USB
+* Użyj kopiuj + wklej przez eksploratora (tylko w przypadku problemów z kopiowaniem)
+
+'''Ogólne opcje Kopiuj+Usuń'''
+* Skopiuj datę/godzinę katalogów
+* Użyj metody usuwania Eksploratora (szybciej, nie obsługuje komentarzy)
+* F8/Del usuwa do kosza (Shift=bezpośrednio)
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Odśwież ===
+
+'''Automatyczne odświeżanie podczas aktywacji programu'''
+* Brak odświeżania dla tych dysków: XXX
+* Nie pamiętaj tych dysków przy wyjściu: XXX
+
+'''Automatyczne odświeżanie po zmianie systemu plików'''
+* Odśwież, gdy pliki są tworzone, usuwane i zmieniane
+* Również w przypadku zmiany rozmiaru, daty lub atrybutów
+* Umieść dodane pliki na KONIEC listy plików (domyślnie: posortowane)
+* Nie &reaguj na aktualizacje w tle
+* Zaktualizuj stopkę (całkowita liczba plików)
+* Zaktualizuj nagłówek (wolne miejsce na dysku)
+* Brak odświeżania dla tych dysków: XXX
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Szybkie wyszukiwanie ===
+
+'''Szybkie wyszukiwanie (aktualny katalog)'''
+* Ctrl+Alt+Litery
+* Alt+litery
+* Tylko list
+* Litery - z oknem wyszukiwania
+* Wyłączony
+
+'''Dokładne dopasowanie &nazwy:'''
+* Początek (nazwa musi zaczynać się od pierwszego wpisanego znaku)
+* Zakończenie (ostatni znak przed wpisaną kropką . musi się zgadzać)
+
+<div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== FTP ===
+
+* 10 Liczba ponownych prób, jeśli serwer FTP jest zajęty
+* 5 Opóźnienie między kolejnymi próbami (sekundy)
+
+* Domyślny tryb przesyłania:
+# Automatyczne
+# Binarne (archiwa, dokumenty itp.)
+# Tekst (zwykły tekst, html itp.)
+ 
+* Otwórz nowe połączenia:
+# w aktywnym panelu
+# w lewym panelu
+# w prawym panelu
+ 
+* Utwórz plik dziennika: (ścieżka do pliku dziennika)
+* Wszystkie przesyłanie/pobieranie w tle
+* Domyślnie używaj trybu pasywnego
+* Tryb PORT: używaj tylko portów z ograniczonego zakresu: 10000:11000
+* Kompresja podczas transferu (TRYB Z)
+* Nie w sieci LAN
+* Automatyczne wznowienie transferu, jeśli nie otrzymano żadnych danych przez: XX s
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Wtyczki ===
+
+'''Pobierz nową wtyczkę z ghisler.com'''<br>
+Otwiera domyślną przeglądarkę internetową ze stroną wtyczek.<br>
+Instalacja: Po pobraniu pliku ZIP wtyczki otwórz ją w Total Commander za pomocą ENTER i postępuj zgodnie z instrukcjami
+* Przycisk pobierania
+
+'''Wtyczki pakujące (.WCX)'''<br>
+Wtyczki Packer nie służą do otwierania archiwów
+wspierane wewnętrznie przez Total Commander
+* Przycisk konfiguracji
+
+'''Wtyczki systemu plików (.WFX)'''<br>
+Wtyczki systemu plików umożliwiają dostęp do niedostępnego dysku
+przez Windows, np. Systemy plików Linux lub zewnętrzne
+urządzeń takich jak Palm/PocketPC.
+* Przycisk konfiguracji
+
+'''Wtyczki Listera (.WLX)'''<br>
+Wtyczki Lister umożliwiają wyświetlanie formatów plików, takich jak obrazy,
+arkusze kalkulacyjne. bazy danych itp. w Listerze (F3,Ctrl+Q)
+* Przycisk konfiguracji
+
+'''Wtyczki zawartości (.WDX)'''<br>
+Wtyczki treści umożliwiają wyświetlanie rozszerzonych szczegółów pliku
+jak znaczniki mp3 lub atrybuty obrazu na listach plików, lub użyj ich
+w narzędziu wyszukiwania i zmiany nazwy.
+* Przycisk konfiguracji
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Miniatury ===
+
+'''Miniatury: ogólne'''<br>
+Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
+* XXX (Ścieżka do lokalizacji bazy danych miniatur)
+* Domyślny przycisk
+
+* Skopiuj / usuń miniaturę z plikami
+* Pokaż niestandardowe pola pod miniaturami (np. rozmiar obrazu):
+* XXX "...więcej nagłówek Tabstop -szczegóły"
+* Przycisk Dodaj
+* Rozmiar miniatury: XXX x XXX pikseli
+* Pola według typu -Button ..."Niestandardowe pola według typu pola"
+ 
+'''Ładowanie miniatur:'''
+* Pobierz wtyczki Lister dla: *.*
+* Użyj metody Eksploratora (OLE2) dla: *.* | *.htm *.html
+* Pobierz z Irfan-/Xnview za: *.*
+* Miniatury plików zwykłego tekstu dla: *.txt *.ini
+
+'''Kompaktowa baza danych miniatur'''
+* Usuń miniatury dla nieistniejących już plików
+* Usuń miniatury dla aktualnie wysuniętych płyt CD
+* Usuń miniatury niedostępnych dysków (np. Sieć, USB)
+* Przycisk Start)
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Plik dziennika ===
+
+'''Plik dziennika operacji na plikach'''
+* Utwórz plik dziennika: XXX
+
+'''Operacje dziennika:'''
+* Kopiuj/Przenieś/Utwórz skrót
+* Usuwać
+* Tworzenie / usuwanie folderów
+* Spakuj/rozpakuj/testuj archiwa
+* Wtyczki systemu plików
+
+'''Status operacji'''
+* Zaloguj udane operacje
+* Błędy dziennika
+* Rejestruj pominięte pliki (przy wyborze pomiń lub pomiń wszystko)
+
+'''Rotacja pliku dziennika:'''
+* Nigdy (zawsze loguj się do tego samego pliku dziennika)
+* Codziennie po północy
+* Gdy rozmiar pliku dziennika przekracza XXX kilobajtów
+# Zachowaj maksymalnie XX kopii pliku dziennika
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Lista ignorowanych ===
+
+* Ignoruj (nie pokazuj) następujące pliki i foldery:
+* lista ignorowanych katalogów / plików
+* Zapisz w: XXX
+* Dodaj wybrane nazwy z pełną ścieżką (przycisk)
+* Dodaj wybrane nazwy (przycisk)
+
+</div>
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+== Pakowacz ==
+
+* Traktuj archiwa jak katalogi
+'''ARJ'''
+* PAKATOR ARJ: (ścieżka do twojego ARJ-packera)
+* Jeśli to możliwe, użyj wewnętrznego un-ARJ
+* Przekaż długie nazwy plików do ARJ (wymagany ARJ 2.55 lub nowszy)
+  
+'''LHA'''
+* Pakowacz LHA: (ścieżka do twojego programu pakującego LHA)
+* Jeśli to możliwe, użyj wewnętrznego un-LZH
+ 
+'''RAR'''
+* Pakowacz RAR: (ścieżka do twojego programu pakującego RAR)
+* Jeśli to możliwe, użyj wewnętrznego un-RAR
+
+'''UC2'''
+* UC2 Packer: (ścieżka do twojego UC2-packer)
+
+'''AS'''
+* ACE (> v 1.2b): (ścieżka do twojego ACE-packera)
+* Jeśli to możliwe, użyj wewnętrznego un-ACE
+ 
+'''SMOŁA'''
+* Twórz archiwa TAR dla systemu Linux (niezaznaczone: dla SunOS)
+ 
+'''Dodatkowe pakery'''
+* Wtyczki pakujące „Konfiguruj rozszerzenia pakujące WCX” (przycisk)
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+=== Zip pakujący ===
+
+'''ZAMEK BŁYSKAWICZNY'''
+* Program pakujący ZIP: „pkzip.exe” XXX (ścieżka do programu pakującego ZIP)
+* Użyj wewnętrznego pakera ZIP
+* Użyj ZIP-NT 2.01
+* Program do rozpakowywania ZIP: „pkunzip exe” XXX (ścieżka do programu do rozpakowywania ZIP)
+* Zawsze używaj wewnętrznego rozpakowania (jeśli to możliwe)
+
+'''Wewnętrzna kompresja ZIP (0-9)'''
+* normalna kompresja (6)
+* maksymalna kompresja (9)
+* najszybsza kompresja (1)
+* inne: XX (0=brak)
+ 
+'''Katalog plików tymczasowych (wewnętrzny ZIP)'''
+* default("ustaw temp=" w autoexec.bat)
+* inne: XXX (ścieżka)
+ 
+'''Dodatkowe ustawienia'''
+* Używaj krótkich nazw plików 8.3
+* Otwórz częściowe pliki ZIP
+* Ustaw ZIP na najnowszą datę pliku
+* Zachowaj uszkodzone pliki (zły CRC)
+
+</div>
+
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
+== Różne ==
+
+'''Uzyskaj potwierdzenie przed:'''
+* Usuwanie niepustych katalogów
+* Nadpisywanie plików
+* Nadpisywanie/usuwanie plików tylko do odczytu
+* Nadpisywanie/usuwanie plików ukrytych/systemowych
+* Przeciągnij i upuść (kopiowanie plików za pomocą myszy)
+ 
+'''Ponowne zdefiniowanie skrótów klawiszowych (zmiana mapowania klawiatury)'''<br>
+* Klawisz skrótu:
+# Kontrola
+# Alt
+# Zmiana
+# (zdefiniowane przez użytkownika)= F1, F2, F3 itd.
+
+* [https://www.ghisler.ch/wiki/index.php?title=Alias Alias]: XXX
+
+* Komenda: XXX
+# "[https://www.ghisler.ch/wiki/index.php?title=User-defined_command#Command_browser Przeglądarka poleceń]" (Przycisk) <!--Polecenie zdefiniowane przez użytkownika#Przeglądarka poleceń-->
+# Przypisz (przycisk)
+ 
+'''Niestandardowe dźwięki'''
+* Przycisk konfiguracji
+* Graj tylko w przypadku długich operacji: >(więcej niż) 10 s
+
+</div>
+
 
 <BR>
 ----
