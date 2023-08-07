@@ -578,4 +578,4 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 <BR>
 ----
 <BR>
-Strony [https://www.ghisler.ch/wiki/index.php?title=Configuration wersji angielskiej]
+Strony [https://www.ghisler.ch/wiki/index.php?title=Options wersji] [https://www.ghisler.ch/wiki/index.php?title=Configuration angielskiej] 
