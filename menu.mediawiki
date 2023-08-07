@@ -46,94 +46,156 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|&nbsp;border=none
 |+border=none|
 |-
-| [[menu#Zmień Atrybuty|Zmień Atrybuty ...]]                                                 
+| [[menu#Zmień Atrybuty|Zmień Atrybuty]]...                                                 
 |-
-| [[menu#Spakuj|Spakuj ...]]                                             ||Alt+F5
+| [[menu#Spakuj|Spakuj]]...                                              ||Alt+F5
 |-
-| [[menu#Rozpakuj|Rozpakuj ...]]                                         ||Alt+F9
+| [[menu#Rozpakuj|Rozpakuj]]...                                          ||Alt+F9
 |-
 | [[menu#Test Archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
 |-
 | [[menu#Porównaj w/g zawartości|Porównaj w/g zawartości]]                                
 |-
-|[[menu#Skojarz|Skojarz ...]]                                             
+|[[menu#Skojarz|Skojarz]]...                                             
 |-
-|[[menu#Wewnętrzne skojarzenia Total Commandera|Wewnętrzne skojarzenia Total Commandera ...]]             
+|[[menu#Wewnętrzne skojarzenia Total Commandera|Wewnętrzne skojarzenia Total Commandera]]...             
 |-
-|[[menu#Właściwości|Właściwości ...]]                                    ||Alt+Enter
+|[[menu#Właściwości|Właściwości]]...                                     ||Alt+Enter
 |-
 |[[menu#Oblicz zajmowaną przestrzeń|Oblicz zajmowaną przestrzeń]]                             
 |-
 | [[menu#Narzędzie wielokrotnej zamiany|Narzędzie wielokrotnej zamiany]] ||Ctrl+M
 |-
-|[[menu#Edytuj komentarz|Edytuj komentarz ...]]                          ||Ctrl+Z
+|[[menu#Edytuj komentarz|Edytuj komentarz]]...                           ||Ctrl+Z
 |-
-|Drukuj                                                                  || >     || [[menu#Drukuj Listę plików|Listę plików ...]]                 
+|Drukuj                                                                  || >     || [[menu#Drukuj Listę plików|Listę plików]]...                 
 |-
-| colspan=2 border=none| &nbsp;                                          || [[menu#Listę plików z podkatalogami|Listę plików z podkatalogami]] ... 
+| colspan=2 border=none| &nbsp;                                          || [[menu#Listę plików z podkatalogami|Listę plików z podkatalogami]]... 
 |-
-| colspan=2 border=none| &nbsp;                                          || [[menu#Zawartość pliku pod kursorem|Zawartość pliku pod kursorem ...]] ||Ctrl+F9
-|-
-|________________________________________________________
-|-
-| [[menu#Podziel plik|Podziel plik ...]]                                       
-|-
-| [[menu#Scalaj pliki|Scalaj pliki ...]]                                       
-|-
-| [[menu#Zakoduj plik(i) (MIME, UUE, XXE)|Zakoduj plik(i) (MIME, UUE, XXE) ...]]                   
-|-
-| [[menu#Dekoduj plik(i) (MIME, UUE, XXE, BinHex)|Dekoduj plik(i) (MIME, UUE, XXE, BinHex) ...]]          
-|-
-|[[menu#Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)|Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1) ...]]   
-|-
-| [[menu#Weryfikuj sumy kontrolne (z plików sum kontrolnych)|Weryfikuj sumy kontrolne (z plików sum kontrolnych)...]] 
+| colspan=2 border=none| &nbsp;                                          || [[menu#Zawartość pliku pod kursorem|Zawartość pliku pod kursorem]]... ||Ctrl+F9
 |-
 |________________________________________________________
 |-
-|[[menu#Zakończ|Zakończ]]                                                 ||Alt+F4
+| [[menu#Podziel plik|Podziel plik]]...                                       
+|-
+| [[menu#Scalaj pliki|Scalaj pliki]]...                                       
+|-
+| [[menu#Zakoduj plik(i) (MIME, UUE, XXE)|Zakoduj plik(i) (MIME, UUE, XXE)]]...                   
+|-
+| [[menu#Dekoduj plik(i) (MIME, UUE, XXE, BinHex)|Dekoduj plik(i) (MIME, UUE, XXE, BinHex)]]...          
+|-
+|[[menu#Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)|Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)]]...   
+|-
+| [[menu#weryfikuj sumy kontrolne (z plików sum kontrolnych)|Weryfikuj sumy kontrolne (z plików sum kontrolnych)]]... 
+|-
+|________________________________________________________
+|-
+|[[menu#zakończ|Zakończ]]                                                 ||Alt+F4
 |}
 
 =====Zmień Atrybuty=====
 
+...
+
+
 =====Spakuj=====
+
+...
+
 
 =====Rozpakuj=====
 
+...
+
+
 =====Test Archiwum(a)=====
+
+...
+
 
 =====Porównaj w/g zawartości=====
 
+...
+
+
 =====Skojarz=====
+
+...
+
 
 =====Wewnętrzne skojarzenia Total Commandera=====
 
+...
+
+
 =====Właściwości=====
+
+...
+
 
 =====Oblicz zajmowaną przestrzeń=====
 
+...
+
+
 =====Narzędzie wielokrotnej zamiany=====
+
+...
+
 
 =====Edytuj komentarz=====
 
-=====Drukuj Listę plików=====
+...
 
-=====Drukuj Listę plików z podkatalogami=====
 
-=====Drukuj Zawartość pliku pod kursorem=====
+======Drukuj Listę plików======
+
+...
+
+
+======Drukuj Listę plików z podkatalogami======
+
+...
+
+
+======Drukuj Zawartość pliku pod kursorem======
+
+...
+
 
 =====Podziel plik=====
 
+...
+
+
 =====Scalaj pliki=====
+
+...
+
 
 =====Zakoduj plik(i) (MIME, UUE, XXE)=====
 
+...
+
+
 =====Dekoduj plik(i) (MIME, UUE, XXE, BinHex)=====
+
+...
+
 
 =====Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)=====
 
+...
+
+<a id="Weryfikuj-sumy-kontrolne-(z-plików-sum-kontrolnych)"></a>
 =====Weryfikuj sumy kontrolne (z plików sum kontrolnych)=====
 
+...
+
+
 =====Zakończ=====
+
+...
 
 
 ====Zaznacz====
@@ -146,7 +208,6 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
-<!--<a id="Sieć"></a>-->
 ====Sieć====
 
 ...
