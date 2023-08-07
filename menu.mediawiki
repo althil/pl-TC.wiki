@@ -1,10 +1,89 @@
-=== Lista funkcji wbudowanych ===
- 
- under construction
+== Lista funkcji wbudowanych ==
+
+[[https://www.ghisler.ch/wikide/images/b/be/MENU.png]]
+
+Menu główne programu Total Commander jest opisane w zwykłym pliku tekstowym. Plik ten zwykle znajduje się w podfolderze Language katalogu programu. 
+
+<!--
+Nazwy dostarczonych plików menu są uporządkowane zgodnie z następującą konwencją:
+
+ WCMD_XXX.MNU 
+
+gdzie "XXX" odpowiada skrótowi odpowiedniego języka.
+
+ WCMD_ENG.MNU   English
+ WCMD_POL.MNU   Polskie
+-->
+Polski plik menu nazywa się 
+
+ WCMD_POL.MNU
+
+Przed edycją, by zmienić swoje menu należy zrobić kopie .
+<!--
+'''W przypadku plików językowych konieczne jest, aby były one skonstruowane zgodnie ze schematem WCMD_XXX.LNG, w przeciwnym razie Total Commander nie rozpozna ich jako plików językowych.'''
+
+[[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
+-->
+
+
+=== Pozycje menu ===
+
+[[https://www.ghisler.ch/wikide/images/thumb/9/93/Menu11.png/450px-Menu11.png]]
+
+Standardowo na tzw. listwie menu od lewej strony ustawione są następujące elementy :
+
+{|
+| [[menu#Plik|Plik]]  || [[menu#Zaznacz|Zaznacz]]  || [[menu#Widok|Widok]]  || [[menu#Polecenia|Polecenia]] || [[menu#Zakładki|Zakładki]] || [[menu#Sieć|Sieć]] || [[menu#Konfiguracja|Konfiguracja]] || ...
+|}
+
+
+====Plik====
+
+====Zaznacz====
+
+====Widok====
+
+====Polecenia====
+
+====Zakładki====
+
+====Sieć====
+
+====Konfiguracja====
+
+
+====Startmenu====
+
+Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej pozycji na pasku menu głównego. Jeśli jednak pominiesz ten element menu, zostanie on wstawiony, ale na końcu menu. Jeśli chcesz wyłączyć wyświetlanie startera menu, wstaw ''klucz RestrictInterface'' w [https://www.ghisler.ch/wikide/index.php?title=Ini-Einstellungen .ini wincmd] i ustaw jego wartość na 1.
+
+'''HELP_BREAK'''
+
+Za pomocą polecenia HELP_BREAK można spowodować, że wszystkie elementy menu znajdujące się za HELP_BREAK będą wyświetlane wyrównane do prawej. Uwaga: Jeśli STARTMENU zostanie umieszczone bezpośrednio po HELP_BREAK, Starter będzie wyświetlany tak, jakby był ostatnim elementem menu '''przed''' HELP_BREAK! Jeśli wstawisz element MENU bezpośrednio po HELP_BREAK zamiast POPUP/END_POPUP, kolejne wpisy '''nie''' będą wyświetlane wyrównane do prawej.
+
+=== Podmenu ===
+
+W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrótem klawiszowym):
+
+.
+
+..
+
+...
+
+....
+
+=== Przyciski ===
+
+[[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
+
+Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne:
+
+...
+
 
 [https://www.ghisler.ch/wiki/index.php?title=Menu Menu]
 
- 
+ ...under constuction:
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=List_of_internal_functions  wersji angielskiej]
