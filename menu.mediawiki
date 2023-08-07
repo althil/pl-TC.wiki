@@ -46,7 +46,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|&nbsp;border=none
 |+border=none|
 |-
-| [[menu#Zmień Atrybuty|Zmień Atrybuty]]...                                                 
+| [[menu#zmień atrybuty|Zmień Atrybuty]]...                                                 
 |-
 | [[menu#Spakuj|Spakuj]]...                                              ||Alt+F5
 |-
@@ -93,6 +93,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |[[menu#zakończ|Zakończ]]                                                 ||Alt+F4
 |}
 
+<!--<a id="Zmień Atrybuty"></a>-->
 =====Zmień Atrybuty=====
 
 ...
@@ -107,7 +108,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ...
 
-<a id="Test-Archiwum(a)"></a>
+<!--<a id="Test-Archiwum(a)"></a>-->
 =====Test Archiwum(a)=====
 
 ...
