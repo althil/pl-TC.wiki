@@ -33,7 +33,7 @@ Przed edycją, by zmienić swoje menu należy zrobić kopie .
 Standardowo na tzw. listwie menu od lewej strony ustawione są następujące elementy :
 
 {|
-| [[menu#Pliki|Pliki]]  || [[menu#Zaznacz|Zaznacz]] || [[menu#Polecenia|Polecenia]] || [[menu#Sieć|Sieć]] ||  [[menu#Widok|Widok]] || [[menu#Konfiguracja|Konfiguracja]] || [[menu#Start|Start]] || &nbsp; || [[menu#Pomoc|Pomoc]]
+| [[menu#Pliki|Pliki]]  || [[menu#Zaznacz|Zaznacz]] || [[menu#Polecenia|Polecenia]] || [[menu#sieć|Sieć]] ||  [[menu#Widok|Widok]] || [[menu#Konfiguracja|Konfiguracja]] || [[menu#Start|Start]] || &nbsp; || [[menu#Pomoc|Pomoc]]
 |}
 
 
@@ -54,7 +54,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | [[menu#Test Archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
 |-
-| [[menu#Porównaj w/g zawartości]]                                
+| [[menu#Porównaj w/g zawartości|Porównaj w/g zawartości]]                                
 |-
 |[[menu#Skojarz|Skojarz ...]]                                             
 |-
@@ -146,6 +146,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+<!--<a id="Sieć"></a>-->
 ====Sieć====
 
 ...
