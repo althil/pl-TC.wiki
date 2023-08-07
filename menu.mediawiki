@@ -58,7 +58,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |[[menu#Skojarz|Skojarz]]...                                             
 |-
-|[[menu#Wewnętrzne skojarzenia Total Commandera|Wewnętrzne skojarzenia Total Commandera]]...             
+|[[menu#wewnętrzne skojarzenia total commandera|Wewnętrzne skojarzenia Total Commandera]]...             
 |-
 |[[menu#Właściwości|Właściwości]]...                                     ||Alt+Enter
 |-
@@ -93,7 +93,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |[[menu#zakończ|Zakończ]]                                                 ||Alt+F4
 |}
 
-<!--<a id="Zmień Atrybuty"></a>-->
+
 =====Zmień Atrybuty=====
 
 ...
@@ -108,7 +108,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ...
 
-<!--<a id="Test-Archiwum(a)"></a>-->
+<a id="Test-Archiwum(a)"></a>
 =====Test Archiwum(a)=====
 
 ...
