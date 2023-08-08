@@ -426,6 +426,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+<a id="Źródłowy=Docelowy"></a>
 =====Źródłowy=Docelowy=====
 
 ...
