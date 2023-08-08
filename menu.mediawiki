@@ -316,7 +316,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
-<!--<a id="Zaznacz-nowe,-ukryj-takie-same-pliki"></a>-->
+<a id="Zaznacz-nowe,-ukryj-takie-same-pliki"></a>
 =====Zaznacz nowe, ukryj takie same pliki=====
 
 ...
