@@ -355,9 +355,9 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |_______________________________________________________________________
 |-
-| [[menu#źródłowy<->Docelowy|Źródłowy<->Docelowy]]                      ||Ctrl+U 
+| [[menu#źródłowy<->docelowy|Źródłowy<->Docelowy]]                      ||Ctrl+U 
 |-
-| [[menu#źródłowy=Docelowy|Źródłowy=Docelowy]]
+| [[menu#źródłowy=docelowy|Źródłowy=Docelowy]]
 |}
 
 =====CD drzewo=====
