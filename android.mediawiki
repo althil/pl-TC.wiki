@@ -333,7 +333,9 @@ To okno dialogowe pozwala zmienić ustawienia przycisku.
 128 - Pokaż ukryte pliki / foldery <br />
 129 - Zmień nazwę <br />
 130 - Przeładuj (MTP + PC)<br />
-131 - Strona w górę 132 - Strona w dół 133 - Informacje o systemie <br />
+131 - Strona w górę <br />
+132 - Strona w dół <br />
+133 - Informacje o systemie <br />
 134 - Klawiatura do szybkiego wyszukiwania <br />
 135 - Rozpakuj wszystkie wybrane <br />
 136 - Nowy plik (UTF-8) <br />
