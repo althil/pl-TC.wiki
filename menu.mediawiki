@@ -203,43 +203,43 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Zaznacz====
 
 {|
-| [[menu#zaznacz grupę|Zaznacz grupę]]... || Num+
+| [[menu#zaznacz grupę|Zaznacz grupę]]...        ||Num+
 |-
-| [[menu# | ]]  ||
+| [[menu#Odznacz grupę|Odznacz grupę]]...        ||Num-
 |-
-| [[menu# | ]]  ||
+| [[menu#zaznacz wszystko|Zaznacz wszystko]]     ||Ctrl+Mun+
 |-
-| [[menu# | ]]  ||
+|[[menu#odznacz wszystko|Odznacz wszystko]]      ||Ctrl+Mum-
 |-
-| [[menu# | ]]  ||
+| [[menu#odwróć zaznaczenie|Odwróć zaznaczenie]] ||NUm*
 |-
-| [[menu# | ]]  ||
-|-
-|__________________________________________
-|-
-| [[menu# | ]] 
-|-
-| [[menu# | ]]  ||
-|-
-| [[menu# | ]] 
-|-
-| [[menu# | ]] 
+| [[menu#zaznacz wszystkie z takim samym rozsz.|Zaznacz wszystkie z takim samym rozsz.]]  ||Alt+Num+
 |-
 |__________________________________________
 |-
-| [[menu# | ]] 
+| [[menu#zapamiętaj zaznaczenie|Zapamiętaj zaznaczenie]] 
 |-
-| [[menu# | ]] 
+| [[menu#przywróć zaznaczenie|Przywróć zaznaczenie]]  ||Num/
 |-
-| [[menu# | ]] 
+|[[menu#zapisz zaznaczenie do pliku|Zapisz zaznaczenie do pliku]]... 
 |-
-| [[menu# | ]] 
+|[[menu#załaduj zaznaczenie z pliku|Załaduj zaznaczenie z pliku]]... 
+|-
+|__________________________________________
+|-
+| [[menu#kopiuj wybrane nazwy do schowka|Kopiuj wybrane nazwy do schowka]] 
+|-
+| [[menu#kopiuj wybrane nazwy ze ścieżką do schowka|Kopiuj wybrane nazwy ze ścieżką do schowka]] 
+|-
+| [[menu#kopiuj do schowka z wszystkimi detalami|Kopiuj do schowka z wszystkimi detalami]] 
+|-
+| [[menu#kopiuj do schowka ze ścieżką i detalami|Kopiuj do schowka ze ścieżką i detalami]] 
 |-
 |_________________________________________
 |-
-| [[menu# | ]]  ||
+| [[menu#porównaj katalogi|Porównaj katalogi]]  ||Shift+F2
 |-
-| [[menu# | ]] 
+| [[menu#zaznacz nowe, ukryj takie same pliki|Zaznacz nowe, ukryj takie same pliki]] 
 |}
 
 =====Zaznacz grupę=====
@@ -247,10 +247,84 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+=====Odznacz grupę=====
+
+...
+
+
+=====Zaznacz wszystko=====
+
+...
+
+
+=====Odznacz wszystko=====
+
+...
+
+
+=====Odwróć zaznaczenie=====
+
+...
+
+
+=====Zaznacz wszystkie z takim samym rozsz.=====
+
+...
+
+
+=====Zapamiętaj zaznaczenie=====
+
+...
+
+
+=====Przywróć zaznaczenie=====
+
+...
+
+
+=====Zapisz zaznaczenie do pliku=====
+
+...
+
+
+=====Załaduj zaznaczenie z pliku=====
+
+...
+
+
+=====Kopiuj wybrane nazwy do schowka=====
+
+...
+
+
+=====Kopiuj wybrane nazwy ze ścieżką do schowka=====
+
+...
+
+
+=====Kopiuj do schowka z wszystkimi detalami=====
+
+...
+
+
+=====Kopiuj do schowka ze ścieżką i detalami=====
+
+...
+
+=====Porównaj katalogi=====
+
+...
+
+
+=====Zaznacz nowe, ukryj takie same pliki=====
+
+...
+
+
 ====Polecenia====
 
 {|
-| [[menu#cd drzewo|CD drzewo]]... || Alt+F10
+| [[menu#cd drzewo|CD drzewo]]... ||Alt+F10
 |-
 | [[menu# | ]]  ||
 |-
@@ -326,13 +400,13 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Widok====
 
 {|
-| [[menu#krótki|Krótki]] || Ctrl+F1
+| [[menu#krótki|Krótki]] ||Ctrl+F1
 |-
 | [[menu# | ]]
 |-
 | [[menu# | ]]
 |-
-| Tryb własnych kolumn   || align="right" | Shift+F1 > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
+| Tryb własnych kolumn   || align="right" |Shift+F1 > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
 |-
 | Tryb własnych widoków  || align="right" |          > ||* <nowiki><</nowiki>domyślny>
 |-
@@ -483,7 +557,7 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 ====Pomoc====
 
 {|
-| [[menu#Indeks|Indeks]]                                                  || F1
+| [[menu#Indeks|Indeks]]                                                  ||F1
 |-
 | [[menu#skróty klawiaturowe|Skróty klawiaturowe]]   
 |-
