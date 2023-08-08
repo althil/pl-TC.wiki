@@ -203,7 +203,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Zaznacz====
 
 {|
-| [[menu#Zaznacz grupę|Zaznacz grupę]]... || Num+
+| [[menu#zaznacz grupę|Zaznacz grupę]]... || Num+
 |-
 |
 |-
