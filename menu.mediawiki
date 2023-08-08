@@ -343,15 +343,15 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |________________________________________________________________________
 |-
-|[[menu#Otwórz okno wiersza poleceń|Otwórz okno wiersza poleceń]]
+|[[menu#otwórz okno wiersza poleceń|Otwórz okno wiersza poleceń]]
 |-
 |________________________________________________________________________
 |-
 | [[menu#widok gałęzi (z podkatalogami)|Widok gałęzi (z podkatalogami)]] ||Ctrl+B 
 |-
-|[[menu#otwórz folder Pulpit|Otwórz folder Pulpit]]
+|[[menu#otwórz folder pulpit|Otwórz folder Pulpit]]
 |-
-| [[menu#Menedżer przesyłania w tle|Menedżer przesyłania w tle]]...
+| [[menu#menedżer przesyłania w tle|Menedżer przesyłania w tle]]...
 |-
 |_______________________________________________________________________
 |-
@@ -404,6 +404,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+<a id="widok-gałęzi-(z-podkatalogami)"></a>
 =====Widok gałęzi (z podkatalogami)=====
 
 ...
@@ -419,6 +420,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+<a id="Źródłowy---Docelowy"></a>
 =====Źródłowy<->Docelowy=====
 
 ...
