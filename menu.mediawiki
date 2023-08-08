@@ -518,66 +518,78 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Widok====
 
 {|
-| [[menu#krótki|Krótki]] ||Ctrl+F1
+| [[menu#krótki|Krótki]]         ||Ctrl+F1
 |-
-| [[menu# | ]]
+| [[menu#pełny|Pełny]]           ||Ctrl+F2
 |-
-| [[menu# | ]]
+| [[menu#Komentarze|Komentarze]] ||Ctrl+Shift+F2
 |-
-| Tryb własnych kolumn   || align="right" |Shift+F1 > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
+| Tryb własnych kolumn    || align="right" |Shift+F1  > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
 |-
-| Tryb własnych widoków  || align="right" |          > ||* <nowiki><</nowiki>domyślny>
+| Tryb własnych widoków   || align="right" |          > ||* <nowiki><</nowiki>domyślny>
 |-
-| colspan=2 border=none | &nbsp;                       || [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
+| colspan=2 border=none | &nbsp;                        || [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
 |-
-| [[menu# | ]]           ||
+| [[menu#Drzewo|Drzewo]]                     ||Ctrl+F8
 |-
-| [[menu# | ]]           ||
+|Osobne drzewo            ||Ctrl+Shift+F8  > || [[menu#0 (brak)|0 (Brak)]] 
 |-
-| [[menu# | ]]           ||
+| colspan=2 border=none | &nbsp;             || [[menu#1 (jedno dla obu paneli)|1 (Jedno dla obu paneli)]]
 |-
-| [[menu# | ]]           ||
+| colspan=2 border=none | &nbsp;             || [[menu#2 (dwa, po jednym dla każdego panelu)|2 (Dwa, po jednym dla każdego panelu)]]
 |-
-| [[menu# | ]]
+| [[menu#Widok miniatur|Widok miniatur]]     ||Ctrl+Shift+F1
 |-
-| [[menu# | ]]           ||
+| [[menu#szybki podgląd|Szybki podgląd]]     ||Ctrl+Q
 |-
-|________________________
+| [[menu#pionowe ułożenie|Pionowe ułożenie]] ||
 |-
-| [[menu# | ]]           ||
+| [[menu#nowa zakładka folderu|Nowa zakładka folderu]] ||Ctrl+T
 |-
-| [[menu# | ]]           ||
+|____________________________________________
 |-
-| [[menu# | ]]
+| [[menu#Wszystkie pliki|Wszystkie pliki]]   ||Ctrl+F10
 |-
-| [[menu# | ]]           ||
+| [[menu#Programy|Programy]]                 ||Ctrl+F11
 |-
-| [[menu# | ]]
+| [[menu#*.*|*.*]]           
 |-
-|________________________
+| [[menu#użytkownika|Użytkownika]]...        ||Ctrl+F12
 |-
-| [[menu# | ]]           ||
+| [[menu#Tylko zaznaczone pliki|Tylko zaznaczone pliki]]
 |-
-| [[menu# | ]]           ||
+|___________________________________________
 |-
-| [[menu# | ]]           ||
+| [[menu#Nazwa|Nazwa]]                     ||Ctrl+F3
 |-
-| [[menu# | ]]           ||
+| [[menu#Rozszerzenie|Rozszerzenie]]       ||Ctrl+F4
 |-
-| [[menu# | ]]           ||
+| [[menu#Czas|Czas]]                       ||Ctrl+F5
 |-
-|________________________
+| [[menu#wielkość|Wielkość]]               ||Ctrl+F6
 |-
-| [[menu# | ]]
+| [[menu#Nie posortowane|Nie posortowane]] ||Ctrl+F7
 |-
-|________________________
+|__________________________________________
 |-
-| [[menu# | ]]           ||
+| [[menu#odwrotny porządek|Odwrotny porządek]]
+|-
+|______________________________________________________________
+|-
+| [[menu#odczytaj ponowie źródłowy|Odczytaj ponowie źródłowy]] ||Ctrl+R
 |}
 
 =====Krótki=====
 
 ...
+
+
+=====Pełny=====
+
+...
+
+
+=====Komentarze=====
 
 ...
 
@@ -588,6 +600,104 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 
 =====Konfiguruj tryby widoków=====
+
+...
+
+
+=====Drzewo=====
+
+...
+
+
+<a id="0-(Brak)"></a>
+=====0 (Brak)=====
+
+...
+
+
+<a id="1-(Jedno-dla-obu-paneli)"></a>
+=====1 (Jedno dla obu paneli)=====
+
+...
+
+
+<a id="2-(Dwa,-po-jednym-dla-każdego-panelu)"></a>
+=====2 (Dwa, po jednym dla każdego panelu)=====
+
+...
+
+
+=====Widok miniatur=====
+
+...
+
+
+=====Szybki podgląd=====
+
+...
+
+
+=====Pionowe ułożenie=====
+
+...
+
+
+=====Nowa zakładka folderu=====
+
+...
+
+
+=====Wszystkie pliki=====
+
+...
+
+
+=====Programy=====
+
+...
+
+
+=====Użytkownika=====
+
+...
+
+
+=====Tylko zaznaczone pliki=====
+
+...
+
+
+=====Nazwa=====
+
+...
+
+
+=====Rozszerzenie=====
+
+...
+
+
+=====Czas=====
+
+...
+
+
+=====Wielkość=====
+
+...
+
+
+=====Nie posortowane=====
+
+...
+
+
+=====Odwrotny porządek=====
+
+...
+
+
+=====Odczytaj ponowie źródłowy=====
 
 ...
 
