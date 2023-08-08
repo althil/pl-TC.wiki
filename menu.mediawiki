@@ -205,21 +205,21 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#zaznacz grupę|Zaznacz grupę]]... || Num+
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
 |__________________________________________
 |-
 | [[menu# | ]] 
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
 | [[menu# | ]] 
 |-
@@ -237,7 +237,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |_________________________________________
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
 | [[menu# | ]] 
 |}
@@ -252,19 +252,19 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#cd drzewo|CD drzewo]]... || Alt+F10
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
 |-
-| [[menu# | ]] ||
-|-
-| [[menu# | ]]
+| [[menu# | ]]  ||
 |-
 | [[menu# | ]]
 |-
 | [[menu# | ]]
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]
 |-
-| [[menu# | ]] ||
+| [[menu# | ]]  ||
+|-
+| [[menu# | ]]  ||
 |-
 |_______________________________
 |-
@@ -272,7 +272,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |_______________________________
 |-
-| [[menu# | ]] || 
+| [[menu# | ]]  || 
 |-
 | [[menu# | ]]
 |-
@@ -280,7 +280,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |_______________________________
 |-
-| [[menu# | ]] || 
+| [[menu# | ]]  || 
 |-
 | [[menu# | ]]
 |}
@@ -293,7 +293,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Sieć====
 
 {|
-| [[menu#połącz dyski sieciowe|Połącz dyski sieciowe]]...
+| [[menu#połącz dyski sieciowe|Połącz dyski sieciowe]]... 
 |-
 | [[menu# | ]]
 |-
@@ -305,11 +305,11 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |________________________________________________________
 |-
-| [[menu# | ]] || 
+| [[menu# | ]]  || 
 |-
-| [[menu# | ]] || 
+| [[menu# | ]]  || 
 |-
-| [[menu# | ]] || 
+| [[menu# | ]]  || 
 |-
 | [[menu# | ]]
 |-
@@ -338,41 +338,41 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | colspan=2 border=none | &nbsp;                       || [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
+|-
+| [[menu# | ]]           ||
+|-
+| [[menu# | ]]           ||
+|-
+| [[menu# | ]]           ||
 |-
 | [[menu# | ]]
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
+|-
+|________________________
+|-
+| [[menu# | ]]           ||
+|-
+| [[menu# | ]]           ||
 |-
 | [[menu# | ]]
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |-
 | [[menu# | ]]
 |-
 |________________________
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |-
-| [[menu# | ]]
-|-
-|________________________
-|-
-| [[menu# | ]]
-|-
-| [[menu# | ]]
-|-
-| [[menu# | ]]
-|-
-| [[menu# | ]]
-|-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |-
 |________________________
 |-
@@ -380,7 +380,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |________________________
 |-
-| [[menu# | ]]
+| [[menu# | ]]           ||
 |}
 
 =====Krótki=====
