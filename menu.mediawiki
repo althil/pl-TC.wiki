@@ -205,7 +205,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#zaznacz grupę|Zaznacz grupę]]...        ||Num+
 |-
-| [[menu#Odznacz grupę|Odznacz grupę]]...        ||Num-
+| [[menu#odznacz grupę|Odznacz grupę]]...        ||Num-
 |-
 | [[menu#zaznacz wszystko|Zaznacz wszystko]]     ||Ctrl+Mun+
 |-
@@ -316,6 +316,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ...
 
 
+<!--<a id="Zaznacz-nowe,-ukryj-takie-same-pliki"></a>-->
 =====Zaznacz nowe, ukryj takie same pliki=====
 
 ...
