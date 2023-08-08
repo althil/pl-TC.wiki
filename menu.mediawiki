@@ -43,8 +43,8 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 ====Pliki====
 
-{|&nbsp;border=none
-|+border=none|
+{|style="border-width: 0 0 0 1px "<!-- style="border-style: solid; border-width: T R B L-->
+|+&nbsp;|
 |-
 | [[menu#zmień atrybuty|Zmień Atrybuty]]...                                                 
 |-
@@ -205,41 +205,41 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#zaznacz grupę|Zaznacz grupę]]... || Num+
 |-
-|
+| [[menu# | ]] ||
 |-
-|
+| [[menu# | ]] ||
 |-
-|
+| [[menu# | ]] ||
 |-
-|
+| [[menu# | ]] ||
 |-
-|
-|-
-|__________________________________________
-|-
-|
-|-
-|
-|-
-|
-|-
-|
+| [[menu# | ]] ||
 |-
 |__________________________________________
 |-
-|
+| [[menu# | ]] 
 |-
-|
+| [[menu# | ]] ||
 |-
-|
+| [[menu# | ]] 
 |-
-|
+| [[menu# | ]] 
+|-
+|__________________________________________
+|-
+| [[menu# | ]] 
+|-
+| [[menu# | ]] 
+|-
+| [[menu# | ]] 
+|-
+| [[menu# | ]] 
 |-
 |_________________________________________
 |-
-|
+| [[menu# | ]] ||
 |-
-|
+| [[menu# | ]] 
 |}
 
 =====Zaznacz grupę=====
@@ -252,37 +252,37 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#cd drzewo|CD drzewo]]... || Alt+F10
 |-
-|  ||
+| [[menu# | ]] ||
 |-
-|  ||
+| [[menu# | ]] ||
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|  ||
+| [[menu# | ]] ||
 |-
-|  ||
-|-
-|_______________________________
-|-
-|
+| [[menu# | ]] ||
 |-
 |_______________________________
 |-
-|  || 
-|-
-|
-|-
-|
+| [[menu# | ]]
 |-
 |_______________________________
 |-
-|  || 
+| [[menu# | ]] || 
 |-
-|
+| [[menu# | ]]
+|-
+| [[menu# | ]]
+|-
+|_______________________________
+|-
+| [[menu# | ]] || 
+|-
+| [[menu# | ]]
 |}
 
 =====CD drzewo=====
@@ -295,27 +295,27 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#połącz dyski sieciowe|Połącz dyski sieciowe]]...
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
 |________________________________________________________
 |-
-|  || 
+| [[menu# | ]] || 
 |-
-|  || 
+| [[menu# | ]] || 
 |-
-|  || 
+| [[menu# | ]] || 
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |}
 
 =====Połącz dyski sieciowe=====
@@ -328,9 +328,9 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 {|
 | [[menu#krótki|Krótki]] || Ctrl+F1
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
 | Tryb własnych kolumn   || align="right" | Shift+F1 > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
 |-
@@ -338,49 +338,49 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | colspan=2 border=none | &nbsp;                       || [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
-|-
-|________________________
-|-
-|
-|-
-|
-|-
-|
-|-
-|
-|-
-|
+| [[menu# | ]]
 |-
 |________________________
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
+| [[menu# | ]]
 |-
-|
-|-
-|________________________
-|-
-|
+| [[menu# | ]]
 |-
 |________________________
 |-
-| 
+| [[menu# | ]]
+|-
+| [[menu# | ]]
+|-
+| [[menu# | ]]
+|-
+| [[menu# | ]]
+|-
+| [[menu# | ]]
+|-
+|________________________
+|-
+| [[menu# | ]]
+|-
+|________________________
+|-
+| [[menu# | ]]
 |}
 
 =====Krótki=====
