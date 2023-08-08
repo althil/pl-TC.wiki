@@ -324,42 +324,106 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Polecenia====
 
 {|
-| [[menu#cd drzewo|CD drzewo]]... ||Alt+F10
+| [[menu#cd drzewo|CD drzewo]]...                                        ||Alt+F10
 |-
-| [[menu# | ]]  ||
+| [[menu#Szukaj|Szukaj]]...                                              ||Alt+F7
 |-
-| [[menu# | ]]  ||
+| [[menu#szukaj w oddzielnym procesie|Szukaj w oddzielnym procesie]]     ||Alt+Shift+F7
 |-
-| [[menu# | ]]
+|[[menu#etykieta dysku|Etykieta dysku]]...                               
 |-
-| [[menu# | ]]
+|[[menu#informacje o systemie|Informacje o systemie]]                    
 |-
-| [[menu# | ]]
+| [[menu#synchronizuj katalogi|Synchronizuj katalogi]]...                
 |-
-| [[menu# | ]]  ||
+|[[menu#ulubione katalogi|Ulubione katalogi]]                            ||Ctrl+D
 |-
-| [[menu# | ]]  ||
+| [[menu#wróć|Wróć]]                                                     ||Alt+Lewa Strzałka
 |-
-|_______________________________
+|________________________________________________________________________
 |-
-| [[menu# | ]]
+|[[menu#Otwórz okno wiersza poleceń|Otwórz okno wiersza poleceń]]
 |-
-|_______________________________
+|________________________________________________________________________
 |-
-| [[menu# | ]]  || 
+| [[menu#widok gałęzi (z podkatalogami)|Widok gałęzi (z podkatalogami)]] ||Ctrl+B 
 |-
-| [[menu# | ]]
+|[[menu#otwórz folder Pulpit|Otwórz folder Pulpit]]
 |-
-| [[menu# | ]]
+| [[menu#Menedżer przesyłania w tle|Menedżer przesyłania w tle]]...
 |-
-|_______________________________
+|_______________________________________________________________________
 |-
-| [[menu# | ]]  || 
+| [[menu#źródłowy<->Docelowy|Źródłowy<->Docelowy]]                      ||Ctrl+U 
 |-
-| [[menu# | ]]
+| [[menu#źródłowy=Docelowy|Źródłowy=Docelowy]]
 |}
 
 =====CD drzewo=====
+
+...
+
+=====Szukaj=====
+
+...
+
+
+=====Szukaj w oddzielnym procesie=====
+
+...
+
+
+=====Etykieta dysku=====
+
+...
+
+
+=====Informacje o systemie=====
+
+...
+
+
+=====Synchronizuj katalogi=====
+
+...
+
+
+=====Ulubione katalogi=====
+
+...
+
+
+=====Wróć=====
+
+...
+
+
+=====Otwórz okno wiersza poleceń=====
+
+...
+
+
+=====Widok gałęzi (z podkatalogami)=====
+
+...
+
+
+=====Otwórz folder Pulpit=====
+
+...
+
+
+=====Menedżer przesyłania w tle=====
+
+...
+
+
+=====Źródłowy<->Docelowy=====
+
+...
+
+
+=====Źródłowy=Docelowy=====
 
 ...
 
