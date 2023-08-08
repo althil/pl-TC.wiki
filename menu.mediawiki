@@ -538,7 +538,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | colspan=2 border=none | &nbsp;             || [[menu#2 (dwa, po jednym dla każdego panelu)|2 (Dwa, po jednym dla każdego panelu)]]
 |-
-| [[menu#Widok miniatur|Widok miniatur]]     ||Ctrl+Shift+F1
+| [[menu#widok miniatur|Widok miniatur]]     ||Ctrl+Shift+F1
 |-
 | [[menu#szybki podgląd|Szybki podgląd]]     ||Ctrl+Q
 |-
@@ -548,7 +548,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 |____________________________________________
 |-
-| [[menu#Wszystkie pliki|Wszystkie pliki]]   ||Ctrl+F10
+| [[menu#wszystkie pliki|Wszystkie pliki]]   ||Ctrl+F10
 |-
 | [[menu#Programy|Programy]]                 ||Ctrl+F11
 |-
@@ -556,7 +556,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | [[menu#użytkownika|Użytkownika]]...        ||Ctrl+F12
 |-
-| [[menu#Tylko zaznaczone pliki|Tylko zaznaczone pliki]]
+| [[menu#tylko zaznaczone pliki|Tylko zaznaczone pliki]]
 |-
 |___________________________________________
 |-
@@ -568,7 +568,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | [[menu#wielkość|Wielkość]]               ||Ctrl+F6
 |-
-| [[menu#Nie posortowane|Nie posortowane]] ||Ctrl+F7
+| [[menu#nie posortowane|Nie posortowane]] ||Ctrl+F7
 |-
 |__________________________________________
 |-
@@ -653,6 +653,11 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 
 
 =====Programy=====
+
+...
+
+
+=====*.*=====
 
 ...
 
