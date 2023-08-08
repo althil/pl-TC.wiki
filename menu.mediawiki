@@ -435,32 +435,82 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 ====Sieć====
 
 {|
-| [[menu#połącz dyski sieciowe|Połącz dyski sieciowe]]... 
+| [[menu#podłącz dyski sieciowe|Podłącz dyski sieciowe]]... 
 |-
-| [[menu# | ]]
+| [[menu#odłącz dyski sieciowe|Odłącz dyski sieciowe]]...
 |-
-| [[menu# | ]]
+|[[menu#udostępnij aktualny katalog|Udostępnij aktualny katalog]]...
 |-
-| [[menu# | ]]
+|[[menu#zakończ udostępnianie|Zakończ udostępnianie]]...
 |-
-| [[menu# | ]]
+|[[menu#pokaż udziały administracyjne|Pokaż udziały administracyjne]]
 |-
 |________________________________________________________
 |-
-| [[menu# | ]]  || 
+| [[menu#ftp połączenia|FTP Połączenia]]... ||Ctrl+F
 |-
-| [[menu# | ]]  || 
+| [[menu#ftp nowe połączenie|FTP Nowe połączenie]]... ||Ctrl+N 
 |-
-| [[menu# | ]]  || 
+|[[menu#ftp rozłącz|FTP Rozłącz]]  ||Ctrl+Shift+F 
 |-
-| [[menu# | ]]
+| [[menu#ftp pokaż ukryte pliki|FTP Pokaż ukryte pliki]]
 |-
-| [[menu# | ]]
+| [[menu#ftp ściągnij wg listy|FTP Ściągnij wg listy]]...
 |-
-| [[menu# | ]]
+| [[menu#port podłącz do drugiego pc|PORT Podłącz do drugiego PC]]...
 |}
 
-=====Połącz dyski sieciowe=====
+=====Podłącz dyski sieciowe=====
+
+...
+
+
+=====Odłącz dyski sieciowe=====
+
+...
+
+
+=====Udostępnij aktualny katalog=====
+
+...
+
+
+=====Zakończ udostępnianie=====
+
+...
+
+
+=====Pokaż udziały administracyjne=====
+
+...
+
+
+=====FTP Połączenia=====
+
+...
+
+
+=====FTP Nowe połączenie=====
+
+...
+
+
+=====FTP Rozłącz=====
+
+...
+
+
+=====FTP Pokaż ukryte pliki=====
+
+...
+
+
+=====FTP Ściągnij wg listy=====
+
+...
+
+
+=====PORT Podłącz do drugiego PC=====
 
 ...
 
