@@ -1398,6 +1398,7 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 :'''HELP_BREAK'''
 
 :Za pomocą polecenia HELP_BREAK można spowodować, że wszystkie elementy menu znajdujące się za HELP_BREAK będą wyświetlane wyrównane do prawej. Uwaga: Jeśli STARTMENU zostanie umieszczone bezpośrednio po HELP_BREAK, Starter będzie wyświetlany tak, jakby był ostatnim elementem menu '''przed''' HELP_BREAK! Jeśli wstawisz element MENU bezpośrednio po HELP_BREAK zamiast POPUP/END_POPUP, kolejne wpisy '''nie''' będą wyświetlane wyrównane do prawej.
+<br />
 
 
 =====Edytuj mniejsze menu Start=====
@@ -1405,7 +1406,7 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 Można umieścić swoje ulubione aplikacje w tym menu. Uruchom je automatycznie z pliku pod kursorem. 
 
 Zobacz również Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__change_start_menu.htm " Zmiana Menu Start"]
-<br />
+<br /><br />
 
 =====Edytuj menu główne programu=====
 
@@ -1433,29 +1434,29 @@ Można zmienić menu główne. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#
 =====Indeks===== 
 
 Wyświetlenie pliku TOTALCMD.CHM 
-<br />
+<br /><br />
 
 =====Skróty klawiaturowe=====
 
 Wyświetlenie pliku TOTALCMD.CHM na stronie `Keyboard layout`
-<br />
+<br /><br />
 
 =====Rejestracja programu=====
 
 Wyświetlenie pliku TOTALCMD.CHM na stronie `How to order Total Commander`
-<br />
+<br /><br />
 
 
 =====Odwiedź stronę Total Commandera=====
 
 Link na oficjalną witrynę programu -przejście do [http://www.ghisler.com ghisler.com]
-<br />
+<br /><br />
 
 
 =====Sprawdź aktualizacje=====
 
 Sprawdzenie w tle dostępnych nowych wersji
-<br />
+<br /><br />
 
 
 =====O Total Commanderze=====
