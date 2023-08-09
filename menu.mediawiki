@@ -437,83 +437,84 @@ Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w [https
 
 =====Zaznacz grupę=====
 
-...
-
+Element menu służący do zaznaczania plików wg grupy
+<br />
 
 =====Odznacz grupę=====
 
-...
-
+Element menu służący do odznaczania plików wg grupy
+<br />
 
 =====Zaznacz wszystko=====
 
-...
-
+Element menu służący do zaznaczenia wszystkiego w panelu
+<br />
 
 =====Odznacz wszystko=====
 
-...
-
+Element menu służący do odznaczania wszystkiego w panelu
+<br />
 
 =====Odwróć zaznaczenie=====
 
-...
-
+Element menu służący do odwrócenia zaznaczenia w panelu
+<br />
 
 =====Zaznacz wszystkie z takim samym rozsz.=====
 
-...
-
+Element menu służący do zaznaczenia nazw wg rozszerzenia
+<br />
 
 =====Zapamiętaj zaznaczenie=====
 
-...
-
+Element menu służący do zapamiętania zaznaczenia
+<br />
 
 =====Przywróć zaznaczenie=====
 
-...
-
+Element menu służący do przywrócenia zaznaczenia zapamiętanego
+<br />
 
 =====Zapisz zaznaczenie do pliku=====
 
-...
-
+Element menu służący do zapisu zaznaczenia do pliku
+<br />
 
 =====Załaduj zaznaczenie z pliku=====
 
-...
-
+Element menu służący do załadowania zaznaczenia z pliku
+<br />
 
 =====Kopiuj wybrane nazwy do schowka=====
 
-...
-
+Element menu służący do skopiowania wybranych nazw do schowka
+<br />
 
 =====Kopiuj wybrane nazwy ze ścieżką do schowka=====
 
-...
-
+Element menu służący do skopiowania wybranych nazw ze ścieżką do schowka
+<br />
 
 =====Kopiuj do schowka z wszystkimi detalami=====
 
-...
-
+Element menu służący kopiowaniu z panelu do schowka z wszystkimi detalami 
+<br />
 
 =====Kopiuj do schowka ze ścieżką i detalami=====
 
-...
+Element menu służący kopiowaniu z panelu do schowka ze ścieżką i detalami
+<br />
 
 =====Porównaj katalogi=====
 
-...
-
+Element menu służący do Porównania katalogów w panelach
+<br />
 
 <a id="Zaznacz-nowe,-ukryj-takie-same-pliki"></a>
 =====Zaznacz nowe, ukryj takie same pliki=====
 
 ...
-
+<br />
 
 ====Polecenia====
 
