@@ -1275,7 +1275,7 @@ Kliknij odpowiednim przyciskiem myszki na pierwszym pliku, który zostanie zazna
 
 Podczas korzystania z trybu wyboru lewym przyciskiem myszki, zaznacz pliki tak jak w Eksploratorze: Kliknij ZA nazwą pliku, który nie został jeszcze zaznaczony i przeciągnij prostokąt w celu zaznaczenia grupy plików (v>=9).
 
-Symbole wieloznaczne można ograniczyć do niektórych podkatalogów, np. podczas korzystania z widoku gałęzi(v>=9.1):
+Symbole wieloznaczne można ograniczyć do niektórych podkatalogów, np. podczas korzystania z widoku gałęzi (v>=9.1):
 # W stosunku do bazowego katalogu: \subdir1\subdir2\*.ext or \*.ext
 # Względem dowolnego podkaatalogu: subdir1\subdir2\*.ext (Zwróć uwagę na brakujący odwrotny ukośnik na początku)
 # Znak wieloznaczny ** może być użyty do pominięcia podkatalogów, np. subdir\**\*.txt znajduje pliki tekstowe, w których względna ścieżka zawiera "podkatalog" w dowolnym miejscu ścieżki
