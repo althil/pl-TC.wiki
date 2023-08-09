@@ -918,7 +918,7 @@ copyflags: x ustaw nadpisywanie flag (zobacz opcje nadpisywania w oknie dialogow
 
 Total Commander obsługuje bezpośrednie połączenie za pośrednictwem kabla USB lub portu równoległego:
 
-[[menu#ołączenie poprzez usb|Połączenie poprzez USB]]
+[[menu#połączenie poprzez usb|Połączenie poprzez USB]]
 
 [https://www.ghisler.ch/help/totalcmd/direct_cable_connection_through_parallel_port.htm Połączenie poprzez port równoległy]
 
