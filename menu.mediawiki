@@ -1119,7 +1119,7 @@ Zobacz również Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalc
 
 =====Edytuj menu główne programu=====
 
-Można również zmienić menu główne. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/main_menu_file_layout.htm Układ menu plik (wcmd_*.mnu)]
+Można zmienić menu główne. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/main_menu_file_layout.htm Układ menu plik (wcmd_*.mnu)]
 
 
 ====Pomoc====
