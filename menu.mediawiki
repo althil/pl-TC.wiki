@@ -276,7 +276,7 @@ Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print.htm okno dialogo
 
 ======Drukuj Listę plików z podkatalogami======
 
-Pozwala na drukowanie wybranych plików i katalogów włącznie z ich podkatalogami. Zostanie wyświetlony monit o wpisanie ilości poziomów podkatalogów (zagłębienie) do wydrukowania. -1 Oznacza nieograniczone zagłębienie. Ponadto można określić, które pliki mą być wydrukowane, np. """*.doc *.txt""" dla wszystkich tekstów, lub *.* '''| *.bak *.~*''' wykluczyć wszystkie kopie zapasowe. Nie pracuje z FTP i połączeniami przez porty równoległe.
+Pozwala na drukowanie wybranych plików i katalogów włącznie z ich podkatalogami. Zostanie wyświetlony monit o wpisanie ilości poziomów podkatalogów (zagłębienie) do wydrukowania. -1 Oznacza nieograniczone zagłębienie. Ponadto można określić, które pliki mą być wydrukowane, np. '''*.doc *.txt''' dla wszystkich tekstów, lub *.* '''| *.bak *.~*''' wykluczyć wszystkie kopie zapasowe. Nie pracuje z FTP i połączeniami przez porty równoległe.
 <br /><br />
 
 
