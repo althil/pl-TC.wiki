@@ -644,9 +644,9 @@ Zobacz także
 <a id="MLSD"></a>
 '''Synchronizacja katalogów przez FTP oraz polecenie MLSD'''
 
-======================================================
-============= WAŻNA UWAGA, PROSIMY PRZECZYTAĆ! =============
-======================================================
+;======================================================
+;============= WAŻNA UWAGA, PROSIMY PRZECZYTAĆ! =============
+;======================================================
 
 '''Total Commander używa teraz polecenia MLSD, aby uzyskać listę plików'''
 
