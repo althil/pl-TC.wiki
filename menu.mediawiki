@@ -922,7 +922,7 @@ Total Commander obsługuje bezpośrednie połączenie za pośrednictwem kabla US
 
 [https://www.ghisler.ch/help/totalcmd/direct_cable_connection_through_parallel_port.htm Połączenie poprzez port równoległy]
 
-<a id="Połączenie poprzez USB"></a>
+<a id="Połączenie-poprzez-USB"></a>
 '''Połączenie USB do innego PC'''
 
 Połączenie USB pozwala na przesyłanie plików pomiędzy dwoma komputerami poprzez specjalny kabel USB. Kabel ten można znaleźć w sklepach internetowych pod nazwą ''' "Windows Easy Transfer Cable" '''. Obsługuje szybkość transferu do 20 megabajtów/s, w zależności od szybkości komputera i skanerów antywirusowych. Funkcja ta nie może być wykorzystywana do tworzenia sieci (potrzebne są do tego karty i kable sieciowe), ale zamiast tego mamy szybki i prosty sposób kopiowania, przenoszenia, synchronizowania itp. danych pomiędzy dwoma komputerami.
