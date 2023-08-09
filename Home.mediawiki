@@ -37,7 +37,7 @@ Ta strona to [http://pl.wikipedia.org/wiki/Wiki wiki] informacje o menedżerze p
 * [[O programie]] Total Komander: Historia, zrzuty ekranu, pliki etc...
 * [[FAQ]] - Często zadawane pytania.
 * [[Tutoriale]] - Instrukcje krok po kroku dotyczące określonych zadań.
-* [[MENU]] - Opis poszczególnych przycisków i MENU .
+* [[Menu]] - Opis poszczególnych przycisków i MENU .
 * [[Konfiguracja]] : Modyfikacje Total Commander'a.
 * [[Pluginy]] rozszerzające funkcjonalność.
 * [[Ulepszenia]] przydatne do użycia z Total Commander'em .
