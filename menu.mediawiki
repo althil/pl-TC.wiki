@@ -721,11 +721,11 @@ Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chces
 '''Tutaj znajdziesz opis elementów okna dialogowego:'''
 
 ::: '''<nowiki><</nowiki>Pasek postępu>''' &nbsp; Pokazuje postęp aktualnie przesyłanego pliku (nie ogólny postęp)
-::: '''<nowiki><</nowiki>Progress bar 2>''' &nbsp; Shows the overall progress if available. Not working e.g. for folder downloads from FTP
-::: '''<nowiki><</nowiki>Listbox>''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Pokazuje elementy w kolejce do przetwarzania, w tym aktualnie przetwarzanego z góry elementu. Elementy mogą być posortowane według przeciągnij&upuść, gdy bieżąca operacja jest wstrzymana.
-::: '''+''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Przycisk, aby dodać nowe zadania do menedżera przesyłania
-::: '''-''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Przycisk do usuwania wybranego zadania z menedżera. Aktualnie aktywne zadanie nie może być usunięte
-::: '''Wstrzymaj''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Wstrzymuje bieżącą operację, np. kiedy internet jest potrzebny do innych zadań
+<!--::: '''<nowiki><</nowiki>Progress bar 2>''' &nbsp; Shows the overall progress if available. Not working e.g. for folder downloads from FTP-->
+::: '''<nowiki><</nowiki>Listbox>''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Pokazuje elementy w kolejce do przetwarzania, w tym aktualnie przetwarzanego z góry elementu. Elementy mogą być posortowane według przeciągnij&upuść, gdy bieżąca operacja jest wstrzymana.
+::: '''+''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Przycisk, aby dodać nowe zadania do menedżera przesyłania
+::: '''-''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Przycisk do usuwania wybranego zadania z menedżera. Aktualnie aktywne zadanie nie może być usunięte
+::: '''Wstrzymaj''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Wstrzymuje bieżącą operację, np. kiedy internet jest potrzebny do innych zadań
 ::: '''Ograniczenie szybkości''' &nbsp; Pozwala ograniczyć szybkość przesyłania pobieranie i wysyłania danych, a teraz także operacji kopiowania. Użyteczne jeżeli chcesz korzystać z internetu lub sieci LAN do innych zadań podczas przesyłania.
 
 '''Menu przycisku + może zawierać następujące polecenia:'''
