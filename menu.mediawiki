@@ -260,7 +260,7 @@ Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box___multi_rename_tool.htm 
 
 =====Edytuj komentarz=====
 
-Pozwala ustawić lub zmienić komentarz pliku zapisany w pliku o nazwie descript.ion lub files.bbs. Komentarze mogą być wyświetlane z Wyświetl - Komentarze (Ctrl+Shift+F2) w ramach listy plików, lub poprzez przesunięcie kursora nad nazwę pliku. Dla tych ostatnich, należy włączyć porady w stylu Win32 [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm Konfiguracja - Wyświetl].
+Pozwala ustawić lub zmienić komentarz pliku zapisany w pliku o nazwie descript.ion lub files.bbs. Komentarze mogą być wyświetlane z Wyświetl - Komentarze (Ctrl+Shift+F2) w ramach listy plików, lub poprzez przesunięcie kursora nad nazwę pliku. Dla tych ostatnich, należy włączyć porady w stylu Win32 [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__display.htm Konfiguracja - Wyświetl].
 
 Uwaga: Komentarze pracują tylko z normalnymi plikami, a nie z plikami w archiwach (ZIP itp.), na serwerach FTP, lub wtyczkach.
 
