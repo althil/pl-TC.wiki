@@ -795,6 +795,7 @@ Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otwo
 =====Podłącz dyski sieciowe=====
 
 ...
+<br />
 
 
 =====Odłącz dyski sieciowe=====
@@ -913,131 +914,254 @@ Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otwo
 
 =====Krótki=====
 
-...
+'''Plik zawierający listę nazw krótkich, długich oraz komentarzy'''
+
+Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
+<br />
 
 
 =====Pełny=====
 
-...
+Plik zawierający listę nazw krótkich, długich oraz komentarzy
+
+Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę utworzenia oraz ich atrybuty. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
+<br />
 
 
 =====Komentarze=====
 
-...
+'''Komentarze''' Wyświetla komentarze do plików z plików descript.ion lub plików.bbsdescript.ion lub plików files.bbs. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
+<br />
 
 
 =====Konfiguruj własne kolumny=====
 
-...
+Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__custom_columns.htm Kolumny niestandardowe]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
+<br />
 
 
 =====Konfiguruj tryby widoków=====
 
-...
+Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprzez Konfiguracja - Ustawienia - [menu#tryb widoku|Tryb widoku]. Pozwala na wybranie niestandardowego koloru tła i nagłówka, panela zakładki oraz ikony nagłówka a także trybu kolumn i kolejności sortowania.
+<br />
+
+
+<a id="Tryb widoku">
+;Konfiguracja - Tryb widoku                            <!--Wstecz-->
+
+Określa jeden lub więcej trybów widoku. <domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
+
+::: '''Tryby widoku:''' &nbsp; Tryby widoku określone przez użytkownika. Użyj prawego przycisku w celu dodania nowego trybu, usunięcia istniejącego trybu lub zmiany nazwy trybu.
+
+::: '''Dodaj...''' &nbsp; Dodaje nowy tryb. Wprowadź odpowiednią nazwę dla widoku, np. "Zdjęcia" lub "Czerwony".
+
+::: '''Usuń...''' &nbsp; Usuwa zaznaczony tryb z listy.
+
+::: '''Zmień nazwę...''' &nbsp; Pozwala na zmianę nazwy trybu zaznaczonego na liście.
+
+::: '''Strzałki''' &nbsp; Zmienia kolejność trybów widoku.
+
+'''Szczegóły wybranego trybu:'''
+
+::: '''Widok kolumn:''' &nbsp; Pożądane kolumny można zobaczyć, jako "Pełne" lub "Krótkie". Jeżeli zdefiniowano własne kolumny w "Kolumnach niestandardowych" będą one oferowane tutaj.
+
+::: '''Kolejność sortowania:''' &nbsp; Określa kolejności sortowania, np. według nazwy pliku.
+
+::: '''Odwrócona:''' &nbsp; Malejąca kolejność sortowania, np. najnowsze i największe pliki jako pierwsze.
+
+'''Dodatkowe kolejności sortowania'''
+::: &nbsp; Pozwala na sortowanie według dodatkowych kolumn, np. najpierw według rozszerzenia, następnie według rozmiaru
+
+::: '''Kolor zakładki i ikony:''' &nbsp; Jeżeli pracujesz z zakładkami folderu (Ctrl+T), można zdefiniować tutaj kolor i ikony.
+
+::: '''Priority:''' &nbsp; Gives the view mode icon priority over icons loaded by other methods, e.g. from desktop.ini, or drive icon for root directory.
+
+::: '''Tło:''' &nbsp; Ustaw kolor tła w panelu plików. Na przykład, jest to przydatne do określenia innego koloru tła dla połączeń FTP lub wtyczek. Pozwala to natychmiast zobaczyć, kiedy panel pliku pokazuje taką lokalizację. Zaleca się wybranie koloru, który nieznacznie różni się od domyślnego koloru tła, np. bardzo jasnoniebieski podczas korzystania z białego tła.
+
+::: '''Tło 2:''' &nbsp; Kolor tła panela plików dla wierszy nieparzystych.
+
+::: '''Automatyczne uruchamianie poleceń:''' &nbsp; Polecenia do uruchomienia, gdy zmienia się tryb widoku. Obsługuje polecenia wewnętrzne cm_x oraz polecenia zdefiniowane przez użytkownika em_x.
+::: &nbsp; Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym katalogu oraz w tym trybie widoku. Bez *, polecenia są wykonywane tylko przy przełączaniu z innego trybu wyświetlania do tego widoku.
+::: &nbsp; Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
+'''przykład:''' cm_100percent|cm_50percent
+:::Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
+<br /><br />
 
 
 =====Drzewo=====
 
-...
+Opcja '''Drzewo''' pokazuje drzewo katalogu. Domyślnie Total Commander teraz odczytuje tylko najlepsze katalogi z poziomu drzewa, podobnie jak Eksplorator Windows. Następnie można rozwinąć/zwinąć gałęzie drzewa za pomocą przycisków +/- z klawiatury numerycznej, lub klikając na znak +/- po lewej stronie ikony folderu.
+
+Jeżeli wolisz stare drzewo Total Commandera, możne je skonfigurować w [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__display.htm konfiguracja - opcje - wyświetl] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> (Zawsze ładuj kompletne drzewo katalogu). W tym przypadku drzewo pokazuje wszystkie katalogi i podkatalogi bieżącego dysku. Po odczytaniu struktury katalogów, drzewo jest zapisywane w pliku '''treeinfo.wc''' w katalogu głównym dysku. Tylko ten plik jest zmieniany podczas dodawania i usuwania katalogów. Jest to o wiele szybsze niż ponowne skanowanie całego drzewa za każdym razem.
+Jeżeli wybierzesz drzewo '''w lewym panelu''', drzewo dla '''prawego napędu''' jest wyświetlane (napęd jest pokazany w prawym katalogu).
+
+Jeśli dodano lub usunięto katalogi z zewnętrznego programu, należy przeskanować drzewo, naciskając '''F2''' lub '''CTRL+R''' w przypadku korzystania z pełnego rozwiniętego drzewa.
+
+Możesz teraz ustawić inną lokalizację pliku treeinfo.wc poprzez [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini], TreeFileLocation= w sekcji [Configuration]. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm opis w pliku wincmd.ini], aby uzyskać więcej szczegółów.
+<br />
 
 
 <a id="0-(Brak)"></a>
 =====0 (Brak)=====
 
-...
+bez drzewa
+<br />
 
 
 <a id="1-(Jedno-dla-obu-paneli)"></a>
 =====1 (Jedno dla obu paneli)=====
 
-...
+;Pokazuje oddzielne drzewo
+
+Opcja '''Oddzielne drzewa''' pozwala pokazać zarówno jeden, dwa lub ma oddzielny panel drzewa. Oddzielne panele drzewa mogą pokazać dodatkowo dwa panele plików, oraz mogą pokazać tylko rozwijalne drzewo katalogów (ale nie pełni rozwinięte) drzewo katalogów. Możesz rozwinąć/zwinąć gałęzie drzewa za pomocą przycisków + oraz - na klawiaturze numerycznej, lub klikając na znak +/- po lewej stronie ikony folderu, tak jak w widoku drzewa wewnątrz normalnego panela pliku.
+
+Jeżeli zdecydujesz się pokazać jedno oddzielne drzewo, będzie ono pokazane a następnie przewinięte do katalogu bieżącego '''aktywny''' panel. Jeżeli jednak zdecydujesz się pokazać dwa oddzielne drzewa, każdy panel będzie posiadał własne drzewo.
+
+Początkowo drzewo nie jest rozwinięte, aby Total Commander ładował się szybciej. Będzie rozwijał po raz pierwszy zmianę katalogów lub paneli wymiennych.
+
+Teraz można wykonać następujące operacje na plikach w osobnym drzewie: Kopiuj/Wytnij/Wklej, Usuń, Zmień nazwę (Shift+F6), Właściwości (Alt+Enter), kliknij prawym przyciskiem myszki menu kontekstowe, przeciągnij&Upuść
+<br />
 
 
 <a id="2-(Dwa,-po-jednym-dla-każdego-panelu)"></a>
 =====2 (Dwa, po jednym dla każdego panelu)=====
 
-...
+Widok z dwoma drzewami
+<br />
 
 
 =====Widok miniatur=====
 
-...
+Widok miniatur pokazuje podgląd zdjęć dla różnych typów plików. Wielkość zdjęć podglądu można skonfigurować za pomocą [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__thumbnails.htm Konfiguracja - Miniatury] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm </nowiki></sup> , jak również kilka innych opcji. Oprócz miniatury i nazwy pliku, można wyświetlić pola zdefiniowane przez użytkownika, takie jak rozmiar pliku, lub (za pomocą wtyczki) cyfrowe informacja kamery jak czas ekspozycji.
+
+Miniatury obecnie działają w trybie normalnego pliku, ale nie archiwa lub połączenia ftp. Niektóre wtyczki systemu plików mogą również obsługiwać teraz miniatury.
+<br />
 
 
 =====Szybki podgląd=====
 
-...
+Ta opcja otwiera małe okno przeglądarki wewnątrz jednego z paneli plików programu Total Commander. Klawisze skrótu to CTRL+Q. Okno można zamknąć, wybierając w panelu napęd lub naciskając ponownie klawisze CTRL+Q. Okno może być usunięte poprzez wybranie innego dysku w tym oknie lub naciśnięcie ponownie Ctrl+Q.
+
+Szybki podgląd jest bardzo ograniczony w tej wersji Total Commandera. W rzeczywistości jest to dokładnie ten sam kod jak w samodzielnej przeglądarce, więc wszystkie klawisze skrótów z przeglądarki mogą być używane również w szybkim podglądzie.
+
+Jeżeli dokonasz powiększenia panela szybkiego podglądu i wybierzesz 'Zapisz położenie'. Total Commander będzie używał tej szerokości panela szybkiego podglądu niezależnie od normalnego położenia linii oddzielającej.
+
+Nowości w programie Total Commander 9: CTRL+SHIFT+Q opens a separate quick view window, which is also based on Lister. Its position can be saved separarely from Lister (F3) via Options - Save Position.
+<br />
 
 
 =====Pionowe ułożenie=====
 
-...
+Pokazuje dwa okna plików nad sobą, a nie obok siebie.
+<br />
 
 
 =====Nowa zakładka folderu=====
 
-...
+Pokazuje nową [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/folder_tabs.htm zakładkę foldera] w aktywnym panelu.
+<br />
 
 
 =====Wszystkie pliki=====
 
-...
+Za pomocą tych opcji wybieramy pliki do pokazania:
+
+:: '''Niestandardowe...''' &nbsp; Wywołuje okno dialogowe, w którym możesz określić typy plików, które mają być wyświetlane, wydzielone z przestrzeni " ".
+:: &nbsp; &nbsp; Można także wykluczyć pliki i katalogi, jeżeli użyjesz pionowej kreski jako separatora.
+:: &nbsp; &nbsp; Przykłady:
+:: *.bmp *.gif *.jpg Pokazuje obrazy tych typów
+:: *.* | *.bmp *.gif *.jpg Pokazuje wszystko Z WYJĄTKIEM tych typów obrazów
+:: *.* | .cvs\ Nie pokazuje plików o nazwach ".cvs"
+:: *.txt | *\ Pokazuje tylko pliki tekstowe, wszystkie ukryte foldery
+<br />
 
 
 =====Programy=====
 
-...
+Za pomocą tych opcji wybieramy pliki do pokazania:
+
+:: '''Programy''' &nbsp; Pokazuje programy (*.com;*.exe;*.bat;*.pif).
+<br />
 
 
 <a id="*.*"></a>
 =====*.*=====
 
-...
+Za pomocą tych opcji wybieramy pliki do pokazania:
+
+''' *.* ''' Pokazuje wszystko
+<br />
 
 
 =====Użytkownika=====
 
-...
+Za pomocą tych opcji wybieramy pliki do pokazania:
+
+:: ('''wybór użytkownika''') &nbsp; Pokazuje wszystkie pliki z najnowszej specyfikacji zdefiniowanej przez użytkownika.
+<br />
 
 
 =====Tylko zaznaczone pliki=====
 
-...
+To działanie ukrywa wszystkie pliki, które nie są aktualnie zaznaczone. Korzystne np. dla katalogów z tysiącami plików, do skoncentrowania się na plikach, którymi jesteś zainteresowany.
+<br />
 
 
 =====Nazwa=====
 
-...
+Sortuje pliki w odpowiednim katalogu, przy użyciu wybranej właściwości pliku:
+
+:: Nazwa Sortuje pliki według nazwy, a następnie według rozszerzenia.
+
+'''Wskazówka:''' Dzięki kolejności sortowania według Nazwy i Rozszerzenia pliki są automatycznie sortowane w porządku alfabetycznym rosnąco, od Rozmiaru i Czasu w kolejności malejącej, ponieważ te kombinacje są najczęściej używane.
+<br />
 
 
 =====Rozszerzenie=====
 
-...
+Sortuje pliki w odpowiednim katalogu, przy użyciu wybranej właściwości pliku:
+
+:: Rozszerzenie sortuje pliki według typu (rozszerzenia), a następnie według nazwy
+<br />
 
 
 =====Czas=====
 
-...
+Sortuje pliki w odpowiednim katalogu, przy użyciu wybranej właściwości pliku:
+
+:: Czas sortuje pliki według daty i godziny utworzenia
+<br />
 
 
 =====Wielkość=====
 
-...
+Sortuje pliki w odpowiednim katalogu, przy użyciu wybranej właściwości pliku:
+
+:: Rozmiar sortuje pliki według rozmiaru na dysku
+<br />
 
 
 =====Nie posortowane=====
 
-...
+:: Bez sortowania rozdziela tylko pliki i katalogi, pliki są w tej samej kolejności, jak w poleceniu '''dir'''.
+<br />
 
 
 =====Odwrotny porządek=====
 
-...
+:: Odwrotna kolejność sortuje do tyłu, czyli od Z do A, od największych do najmniejszych, najmłodszych do najstarszych
+<br />
 
 
 =====Odczytaj ponowie źródłowy=====
 
-...
+Ponownie odczytuje zawartość pliku aktualnie aktywnego okna, a także pasek napędu. Konieczne może być to polecenie w następujących sytuacjach
+- Możesz zastąpić dyskietkę lub inny dysk wymienny
+- Inny program lub komputer zdalny pisze do aktualnego katalogu
+- Inny użytkownik zmienił pliki na zdalnym serwerze FTP, do którego jesteś podłączony
+
+Klawisz skrótu: '''F2''' lub '''CTRL+R'''
+<br />
 
 
 ====Konfiguracja====
@@ -1060,38 +1184,93 @@ Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otwo
 
 =====Ustawienia=====
 
-...
+To jest główne okno konfiguracji dla Total Commandera. Większość ustawień może być zmieniona na jednej ze stron tego dialogu.
+
+Do wyboru są podstrony z nagłówkiem:
+<!--
+Układ <nowiki><sup>www.ghisler.ch/help/totalcmd/dialog_box__configuration__layout.htm</sup></nowiki> <br />
+Wyświetl <sup><nowiki>https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> <br />
+&nbsp;  Ikony <br />
+&nbsp;  Czcionka <sup><nowiki>https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>  <br />
+&nbsp;  Kolor <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__colors.htm </nowiki></sup> <br />
+&nbsp;  Tabulator  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__tabstops.htm </nowiki></sup> <br />
+&nbsp;  Folder-Zakładki<nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__folder_tabs.htm </nowiki></sup> <br />
+&nbsp;  Kolumny niestandardowe <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__custom_columns.htm </nowiki></sup> <br />
+&nbsp;  Tryb widoku <br />
+&nbsp;  Automatyczne przełączanie trybu <br />
+&nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
+Operacja <sup><nowiki>>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
+&nbsp;  Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup> <br />
+&nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
+&nbsp;  Odśwież <br />
+&nbsp;  Szybkie wyszukiwanie <br />
+&nbsp;  FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>  <br />
+&nbsp;  Wtyczki  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__plugins.htm</nowiki></sup>  <br />
+&nbsp;  Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>  <br />
+&nbsp;  Plik dziennika <br />
+&nbsp;  Lista ignorowanych <br />
+Paker <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__packer.htm </nowiki></sup> <br />
+&nbsp; Paker ZIP <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__zip_packer.htm</nowiki></sup>  <br />
+Różne <sup><nowiki>>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>
+-->
+Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
+
+:'''Pole &nbsp; &nbsp; Opis'''
+
+:OK &nbsp; &nbsp; &nbsp; Zapisuje zmiany wprowadzone do pliku [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini].
+
+:Anuluj &nbsp; Ignoruje zmiany i powraca do Total Commandera.
+
+:Pomoc &nbsp; Uruchamia z tej strony Pomoc systemu Windows.
+
+:Zastosuj &nbsp; Stosuje aktualne ustawienia dla plików w dwóch oknach '''bez zamykania okna dialogowego'''.
+<br />
 
 
 =====Edytuj pasek przycisków=====
+<!--Konfiguracja - Zmiana paska przycisków...-->
 
-...
+Pozwala zmienić przyciski bezpośrednio pod menu głównym. 
+
+Zobacz
+[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków].
+<br />
+
 
 <a id="Edytuj-pasek-przycisków-2-(pionowy)"></a>
 =====Edytuj pasek przycisków 2 (pionowy)=====
+<!--Konfiguracja - Zmiana paska przycisków...-->
 
-...
+Pozwala zmienić przyciski dodatkowe w pionie między panelami.
+
+Zobacz
+[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków].
+<br />
 
 
 =====Edytuj bezpośrednio pliki konfiguracyjne=====
 
-...
+Otwiera pliki [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini] oraz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
+<br />
 
 
 <a id="Ciemny---Normalny"></a>
 =====Ciemny<->Normalny=====
 
-...
+Tryb normalny lub ciemny
+<br />
 
 
 =====Zapisz pozycję okna=====
 
-...
+Dzięki tej opcji menu jest zapisywana aktualna pozycja i rozmiar Total Commandera. Pozwoli to również zapisać aktualny tabulator w oknie pliku. Położenie jest zapisywane oddzielnie dla każdej rozdzielczości ekranu.
+<br />
 
 
 =====Zapisz ustawienia=====
 
-...
+Dzięki tej opcji menu aktualne ustawienia wyświetlania plików i katalogów są zapisywane nawet, jeżeli automatyczny zapis jest wyłączony. Zapisuje również aktualne położenie i rozmiar Total Commandera oraz aktualny tabulator w oknach pliku. Położenie jest zapisywane oddzielnie dla każdej rozdzielczości ekranu.
+<br />
 
 
 ====Start====
@@ -1211,7 +1390,7 @@ Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zost
 
 ====cm_Rereadsource====
 
-'''F2: Odczytaj ponownie katalog źródłowy'''
+[[menu#odczytaj ponowie źródłowy|F2: Odczytaj ponownie katalog źródłowy]]
 
 Naciśnij '''F2''' (nie równoważne z myszką). Powoduje to, że okno źródłowe (otoczone grubą ramką) będzie odświeżone. Inną kombinacją klawiszy dla tego samego działania jest '''CTRL+R'''.
 Procedura ta powinna być używana po zmianie dyskietki w celu aktualizacji zawartości okna.
