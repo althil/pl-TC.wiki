@@ -1273,7 +1273,7 @@ Można zaznaczać pliki jednym kliknięciem na ich ikonach (v>=8.5).
 
 Kliknij odpowiednim przyciskiem myszki na pierwszym pliku, który zostanie zaznaczony (w wybranej w konfiguracji), naciśnij i przytrzymaj klawisz Shift i kliknij na ostatni pliku w celu jego zaznaczenia. Przy zaznaczaniu prawym przyciskiem myszki można kliknąć i przeciągać nad plikami w celu ich zaznaczenia. Podczas korzystania z ekranu dotykowego w tym trybie można zaznaczyć w ten sposób wiele plików: Naciśnij i przytrzymaj palec na ekranie, aż pojawi się kwadrat. Teraz przeciągnij palcem przez pliki, aby je zaznaczyć. Alternatywnie, można uzyskać menu kontekstowe po zwolnieniu ekranu, nie zaznaczając żadnych plików.
 
-Podczas korzystania z trybu wyboru lewym przyciskiem myszki, zaznacz pliki tak jak w Eksploratorze: Kliknij ZA nazwą pliku, który nie został jeszcze zaznaczony i przeciągnij prostokąt w celu zaznaczenia grupy plików (v>=9.
+Podczas korzystania z trybu wyboru lewym przyciskiem myszki, zaznacz pliki tak jak w Eksploratorze: Kliknij ZA nazwą pliku, który nie został jeszcze zaznaczony i przeciągnij prostokąt w celu zaznaczenia grupy plików (v>=9).
 
 Symbole wieloznaczne można ograniczyć do niektórych podkatalogów, np. podczas korzystania z widoku gałęzi(v>=9.1):
 # W stosunku do bazowego katalogu: \subdir1\subdir2\*.ext or \*.ext
