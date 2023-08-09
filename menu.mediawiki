@@ -97,16 +97,16 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 =====Zmień Atrybuty=====
 
 Umożliwia ustawienie i resetowanie atrybutów tylko do '''odczytu(r), archiwalny (a), ukryty (h)''' oraz systemowy (s). Zaznacz pliki, których atrybuty chcesz zmienić, a następnie wybierz Zmień atrybuty w menu Pliki.
- 
+
 Można również zmienić datę i godzinę w pliku.
- 
+
 To polecenie działa również na plikach w podkatalogach, jeżeli wybrano odpowiednią opcję.
- 
+
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest dostępna.
- 
-Zobacz [C:\utils\uzytkowe\UFM\TC\LANGUAGE\WCMD_POL.CHM::/dlg_attrib.htm okno dialogowe '''Zmiana atrybutów''']
- 
-Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [https://www.ghisler.ch/help/totalcmd.htm okno dialogowe '''Zmień atrybuty UNIX'''].
+
+Zobacz [file:///utils\uzytkowe\UFM\TC\LANGUAGE\WCMD_POL.CHM::/dlg_attrib.htm okno dialogowe '''Zmiana atrybutów''']
+
+Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [https://www.ghisler.ch/help/totalcmd/dialog_box__change_attributes.htm '''Zmień atrybuty UNIX'''].
 
 
 
