@@ -635,7 +635,7 @@ Dzięki temu poleceniu, można porównać dwa katalogi ze wszystkimi podkataloga
 
 Funkcja ta jest również przydatna do porównywania CD-R (utworzonych za pomocą programu do nagrywania płyt CD) z oryginałami. Aby to zrobić, należy zaznaczyć opcję "według zawartości".
 
-'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [menu#MLSD|Synchronizacja katalogów przez FTP i MLSD].
+'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [[menu#MLSD|Synchronizacja katalogów przez FTP i MLSD]].
 
 Zobacz także
 - Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__synchronize_dirs.htm Synchronizacja katalogów]
@@ -743,7 +743,7 @@ Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chces
 Przycisk ma dwa cele:
 # Gdy wybrany jest pierwszy element z listy, Total Commander oferuje przerwanie aktualnego przesyłania i kontynuowanie następnego.
 # Jeżeli wybrano inne elementy, które będą usunięte z listy pobierania.
-<br /><br />
+<br />
 
 
 <a id="Źródłowy---Docelowy"></a>
