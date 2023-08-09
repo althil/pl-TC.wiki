@@ -1043,7 +1043,7 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 =====Indeks===== 
 
 ...
-
+<br />
 
 =====Skróty klawiaturowe=====
 
@@ -1074,7 +1074,9 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 [[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
 
 Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne.
-Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione:
+Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione ikony:
+
+[[menu#cm_Rereadsource|01]] &nbsp; | &nbsp; [[menu#SEPARATOR|SEPARATOR]] &nbsp; | &nbsp; [[menu#cm_srcshort|02]] &nbsp; [[menu#cm_srclong|03]] &nbsp; [[menu#cm_SrcThumbs|04]] &nbsp; [[menu#cm_SwitchSeparateTree|05]] &nbsp; | &nbsp; [[menu#cm_DirBranch|06]] &nbsp; | &nbsp; [[menu#cm_ExchangeSelection|07]] &nbsp; | &nbsp; [[menu#cm_GotoPreviousDir|08]] &nbsp; [[menu#cm_GotoNextDir|09]] &nbsp; | &nbsp; [[menu#cm_PackFiles|10]] &nbsp; [[menu#cm_UnpackFiles|11]] &nbsp; | &nbsp; [[menu#cm_FtpConnect|12]] &nbsp; [[menu#cm_FtpNew|13]] &nbsp; | &nbsp; [[menu#cm_SearchFor|14]] &nbsp; [[menu#cm_MultiRenameFiles|15]] &nbsp; [[menu#cm_FileSync|16]] &nbsp; [[menu#cm_CopyFullNamesToClip|17]] &nbsp; | &nbsp; [[menu#notepad|18]] 
 
 ====cm_Rereadsource====
 
