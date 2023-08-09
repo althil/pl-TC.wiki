@@ -680,14 +680,14 @@ Katalog preferowany pozwala na szybkie przełączanie się pomiędzy wieloma kat
 Wyświetlone menu preferowanego katalogu zawiera listę poprzednio dodanych katalogów, plus dwa dodatkowe polecenia:
 : - '''Dodaj/usuń aktualny katalog''': Ta opcja pozwala na dodanie aktualnie wyświetlanego katalogu do listy, lub odpowiednio go usunąć.
 : - '''Konfiguracja''': Otwiera okno konfiguracji, które pozwala na sortowanie wpisów w menu oraz które pozwala modyfikować, dodawać lub usuwać wpisy. [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/change_directory_menu.htm Okno dialogowe], zbudowane jest w stylu okna dialogowego do zmiany menu start.
-<br /><br />
+<br />
 
 
 =====Wróć=====
 
 Polecenie to pozwala na przejście do poprzednio wyświetlanego katalogu. Total Commander zapamiętuje 50 ostatnich katalogów pokazanych (osobno dla lewego i prawego panela). Za pomocą tego polecenia można więc powrócić do 50 kroków.
 
-Odpowiednio ze skrótów klawiaturowych ALT+ lewa strzałka (powrót) i ALT+prawa strzałka (do przodu), można poruszać się po wcześniej odwiedzanych katalogach tak jak w przeglądarce WWW. Za pomocą ALT+strzałka w dół (lub jednosekundowym kliknięciem prawym przyciskiem myszki na aktualnej ścieżce) można otworzyć listę historii już odwiedzanych katalogów.
+Odpowiednio ze skrótów klawiaturowych ALT+ lewa strzałka (powrót) i ALT+prawa strzałka (do przodu), można poruszać się po wcześniej odwiedzanych katalogach tak jak w przeglądarce <code>WWW</code>. Za pomocą ALT+strzałka w dół (lub jednosekundowym kliknięciem prawym przyciskiem myszki na aktualnej ścieżce) można otworzyć listę historii już odwiedzanych katalogów.
 <br /><br />
 
 
@@ -731,7 +731,7 @@ Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chces
 '''Menu przycisku + może zawierać następujące polecenia:'''
 
 '''Dodaj URL do pobierania'''
-::: &nbsp; HTutaj można wkleić adres URL w formie http://www.server.com/file.zip . Można skopiować taki adres URL, np. klikając prawym przyciskiem myszki na łącze w przeglądarce, a następnie wybrać "Kopiuj łącze".
+::: &nbsp; HTutaj można wkleić adres URL w formie <code>http://www.server.com/file.zip</code> . Można skopiować taki adres URL, np. klikając prawym przyciskiem myszki na łącze w przeglądarce, a następnie wybrać "Kopiuj łącze".
 '''Dodaj wybrane elementy do pobierania'''
 ::: &nbsp; Pojawi się ta pozycja menu, jeżeli jesteś podłączony do serwera FTP i zostało wybrane kilka plików. Umożliwia to, pobranie wybranych plików w tle. To samo można osiągnąć poprzez zaznaczenie "Pobierz w tle (oddzielny wątek)" w oknie pobierania. Jednak wtedy będzie otwarty oddzielny menedżer pobierania i zamknie się automatycznie po zakończeniu pobierania.
 '''Dodaj wybrane elementy do kopiowania'''
@@ -752,7 +752,7 @@ Przycisk ma dwa cele:
 Wymienia zawartość lewego i prawego pliku systemu Windows. Ustawienia takie jak kolejność sortowania są zachowane.
 
 Skrótem jest '''CTRL+U'''
-<br /><br />
+<br />
 
 
 <a id="Źródłowy=Docelowy"></a>
