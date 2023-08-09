@@ -30,7 +30,7 @@ Przed edycją, by zmienić swoje menu należy zrobić kopie .
 
 [[https://www.ghisler.ch/wikide/images/thumb/9/93/Menu11.png/450px-Menu11.png]]
 
-Standardowo na tzw. listwie menu od lewej strony ustawione są następujące elementy  :
+Standardowo na tzw. listwie menu  są następujące elementy  :
 
 {|
 | [[menu#Pliki|Pliki]]  || [[menu#Zaznacz|Zaznacz]] || [[menu#Polecenia|Polecenia]] || [[menu#sieć|Sieć]] ||  [[menu#Widok|Widok]] || [[menu#Konfiguracja|Konfiguracja]] || [[menu#Start|Start]] || &nbsp; || [[menu#Pomoc|Pomoc]]
@@ -438,83 +438,123 @@ Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w [https
 =====Zaznacz grupę=====
 
 Element menu służący do zaznaczania plików wg grupy
+
+Można zaznaczać/odznaczyć pliki specjalnych typów
+Naciśnij klawisz '''Num +''' (lub '''Num -''') znajdujący się w bloku liczb na klawiaturze lub wybierz jedną z opcji wyboru ( Zaznacz/Odznacz grupę ) z menu Mark . Następnie wpisz żądany typ pliku (na przykład *.txt). Można również określić wiele typów plików, a nawet typy plików, które powinny być '''nie''' wybrane! Muszą one być oddzielone symbolem potoku |. Ten symbol jest używany, ponieważ nie jest poprawnym znakiem dla nazw plików.
+'''Przykład 1:'''   w*.*|*.bak *.old wybiera wszystkie pliki, które zaczynają się od w i nie kończą się na .bak lub .old.
+'''Przykład 2:'''   |*.exe wybiera wszystkie pliki z wyjątkiem programów.
+
+Alternatywnie, można wybrać wstępnie zdefiniowany filtr, który można określić w tym oknie dialogowym, za pomocą przycisku 'zdefiniuj'. Ten filtr udostępnia takie same opcje jak funkcja wyszukiwania!
+
+Można teraz także używać wyrażeń regularnych. Muszą zaczynać się od "<" znak, aby odróżnić je od zwykłych ciągów wyszukiwania.
+
+Można skonfigurować, czy '''Num +''' powinno wybierać tylko pliki, pliki+foldery. Użyj '''Shift+Num +''' dla drugiej opcji z dwóch. '''Num -''' ZAWSZE odznacza pliki i foldery ze względów bezpieczeństwa. '''Shift+Num -''' zawsze odznacza tylko pliki.
+
+Można wybierać powiązane pliki (>=9.12). Na przykład, chcesz wybrać wszystkie pliki obrazów RAW (.cr2), ale tylko wtedy, gdy plik jpg znajduje się w tym samym katalogu. Można to zrobić za pomocą następującego łańcucha selekcji:
+*.jpg>*.cr2
+Obsługiwane są również bardziej złożone systemy nazewnictwa. Na przykład, jeżeli plik jpg jest nazwany IMG_1057.JPG a plik raw CRW_1057.CR2, wybrany ciąg znaków miałby postać:
+*.jpg>crw*.cr2
+
+Użyj '''Shift+Del''' do usunięcia nie chcianych wpisów z listy.
+
+'''Uwaga:''' Podczas pokazywania wyników znalezionych duplikatów pliku w programie głównym, pojawia się [<!--::/dlg_duplicates.htm--> inne okno dialogowe z dodatkowymi opcjami].
 <br />
+
 
 =====Odznacz grupę=====
 
 Element menu służący do odznaczania plików wg grupy
 <br />
 
+
 =====Zaznacz wszystko=====
 
-Element menu służący do zaznaczenia wszystkiego w panelu
+Element menu służący do zaznaczenia wszystkiego w panelu.
+
+'''Zaznacz wszystko / bez plików'''<br />
+Naciśnij '''Ctrl''' oraz '''Num +''' (lub '''Num -''') klawisze bloku numerycznego klawiatury lub wybierz Zaznacz wszystko/Odznacz wszystko z poziomu menu Zaznacz. Można skonfigurować, czy '''Ctrl+Num +''' powinien zaznaczać tylko pliki, czy pliki+foldery. Użyj '''Ctrl+Shift+Num +''' dla innych opcji. '''Ctrl+Num -''' ze względów bezpieczeństwa ZAWSZE odznacza wszystkie pliki i foldery. '''Ctrl+Shift+Num -''' zawsze odznacza tylko pliki.
 <br />
+
 
 =====Odznacz wszystko=====
 
 Element menu służący do odznaczania wszystkiego w panelu
 <br />
 
+
 =====Odwróć zaznaczenie=====
 
-Element menu służący do odwrócenia zaznaczenia w panelu
+Ta opcja powoduje zaznaczenie wszystkich plików w katalogu źródłowym, które nie były zaznaczone i usunie oznaczenie poprzednio zaznaczonych plików. Jest to szczególnie przydatne, gdy porównujemy katalogi. Naciśnij klawisz '''Num *''' (zwielokrotnienie) w bloku numerycznym klawiatury. Można skonfigurować, czy '''Num *''' ma odwracać zaznaczenie tylko plików czy plików+foldery. Użyj '''Shift+Num *''' dla innych opcji (np. pliki+foldery jeżeli '''Num *''' tylko odwraca zaznaczenie plików).
 <br />
+
 
 =====Zaznacz wszystkie z takim samym rozsz.=====
 
-Element menu służący do zaznaczenia nazw wg rozszerzenia
+Naciśnij '''Alt''' oraz '''Num +''' (lub '''Num -''') klawisz bloku numerycznego klawiatury lub wybierz '''Wybierz wszystko z takim samym rozszerzeniem''' z poziomu menu <span title=Znacznik>'''Zaznacz'''</span>. Pozwala zaznaczyć (lub odznaczyć) wszystkie pliki z tym samym rozszerzeniem (np. .doc) jako plik pod kursorem.
 <br />
+
 
 =====Zapamiętaj zaznaczenie=====
 
-Element menu służący do zapamiętania zaznaczenia
+Zapisuje wewnętrznie aktualny wybór. Może być przywrócony dla następnego elementu menu. Dla każdej operacji plików, aktualne ustawienie jest zapisywane automatycznie.
 <br />
+
 
 =====Przywróć zaznaczenie=====
 
-Element menu służący do przywrócenia zaznaczenia zapamiętanego
+Przywraca wybór, który był aktywny przed ostatnim działaniem pliku. Naciśnij '''Num /''' klawisz (dzielenie) w bloku numerycznym klawiatury.
 <br />
+
 
 =====Zapisz zaznaczenie do pliku=====
 
-Element menu służący do zapisu zaznaczenia do pliku
+Zapisuje aktualnie wybrane w pliku tekstowym.
 <br />
+
 
 =====Załaduj zaznaczenie z pliku=====
 
-Element menu służący do załadowania zaznaczenia z pliku
+Przywraca wybrane z pliku tekstowego.
 <br />
+
 
 =====Kopiuj wybrane nazwy do schowka=====
 
 Element menu służący do skopiowania wybranych nazw do schowka
 <br />
 
+
 =====Kopiuj wybrane nazwy ze ścieżką do schowka=====
 
 Element menu służący do skopiowania wybranych nazw ze ścieżką do schowka
 <br />
+
 
 =====Kopiuj do schowka z wszystkimi detalami=====
 
 Element menu służący kopiowaniu z panelu do schowka z wszystkimi detalami 
 <br />
 
+
 =====Kopiuj do schowka ze ścieżką i detalami=====
 
 Element menu służący kopiowaniu z panelu do schowka ze ścieżką i detalami
 <br />
 
+
 =====Porównaj katalogi=====
 
-Element menu służący do Porównania katalogów w panelach
+Element menu służący do Porównania katalogów w panelach . <br />
+Porównuje zawartość katalogu źródłowego i docelowego. Nowsze pliki są zaznaczone. Brakujące pliki są w jednym katalogu zaznaczone w drugim. Tylko nowe pliki są zaznaczone, jednak nie wszystkie różniące się pliki. To zachowanie jest podobne do popularnego Commandera dla DOS. 
 <br />
+
 
 <a id="Zaznacz-nowe,-ukryj-takie-same-pliki"></a>
 =====Zaznacz nowe, ukryj takie same pliki=====
 
-...
+Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są takie same są ukrywane (są one ukryte tylko dla użytkownika, NIE są usuwane!) różniące się pliki nowsze są tylko zaznaczane. Brakujące pliki w jednym katalogu są zaznaczane jako różne.
 <br />
+
 
 ====Polecenia====
 
@@ -1033,9 +1073,161 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 
 [[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
 
-Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne:
+Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne.
+Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione:
 
-...
+====cm_Rereadsource====
+
+'''F2: Odczytaj ponownie katalog źródłowy'''
+
+Naciśnij '''F2''' (nie równoważne z myszką). Powoduje to, że okno źródłowe (otoczone grubą ramką) będzie odświeżone. Inną kombinacją klawiszy dla tego samego działania jest '''CTRL+R'''.
+Procedura ta powinna być używana po zmianie dyskietki w celu aktualizacji zawartości okna.
+<br />
+
+====SEPARATOR====
+
+Linia oddzielająca określone kategorie 
+<br />
+
+
+====cm_srcshort====
+
+Przycisk 2 . Źródłowy: Tylko nazwy plików
+<br />
+
+
+====cm_srclong====
+
+Przycisk 3 . Źródłowy: Wszystkie szczegóły
+<br />
+
+
+====cm_SrcThumbs====
+
+Przycisk 4 . Źródłowy: Widok miniatur
+<br />
+
+
+====cm_SwitchSeparateTree====
+
+Przycisk 5 . Przełącz pomiędzy opcjami panelu drzewa poleceń
+<br />
+
+
+SEPARATOR
+
+
+====cm_DirBranch====
+
+Przycisk 6 . Pokaż wszystkie pliki w bieżącym katalogu i wszystkie podkatalogi 
+<br />
+
+
+SEPARATOR
+
+
+====cm_ExchangeSelection====
+
+Polecenie z menu , która odwraca zaznaczenie w panelu ( Odwróć zaznaczenie ).
+
+'''Zaznaczanie plików'''
+
+Aby zaznaczyć plik, należy kliknąć go myszą lub wskazać kursorem i nacisnąć klawisz ''insert''. Jeżeli w konfiguracji określono, że do zaznaczania używany jest prawy przycisk myszki, lewy przycisk tylko przesuwa kursor. Należy używać prawego przycisku myszki do zaznaczania elementów. Jeżeli zaznaczono folder, używając '''spacji''', pokazana jest całkowita ilość miejsca używana przez ten katalog.
+
+Można zaznaczać pliki jednym kliknięciem na ich ikonach (>=v8.5).
+
+'''Zaznaczanie wielu kolejnych plików'''
+
+Kliknij odpowiednim przyciskiem myszki na pierwszym pliku, który zostanie zaznaczony (w wybranej w konfiguracji), naciśnij i przytrzymaj klawisz Shift i kliknij na ostatni pliku w celu jego zaznaczenia. Przy zaznaczaniu prawym przyciskiem myszki można kliknąć i przeciągać nad plikami w celu ich zaznaczenia. Podczas korzystania z ekranu dotykowego w tym trybie można zaznaczyć w ten sposób wiele plików: Naciśnij i przytrzymaj palec na ekranie, aż pojawi się kwadrat. Teraz przeciągnij palcem przez pliki, aby je zaznaczyć. Alternatywnie, można uzyskać menu kontekstowe po zwolnieniu ekranu, nie zaznaczając żadnych plików.
+
+Podczas korzystania z trybu wyboru lewym przyciskiem myszki, zaznacz pliki tak jak w Eksploratorze: Kliknij ZA nazwą pliku, który nie został jeszcze zaznaczony i przeciągnij prostokąt w celu zaznaczenia grupy plików (>=v9.
+
+Symbole wieloznaczne można ograniczyć do niektórych podkatalogów, np. podczas korzystania z widoku gałęzi(>=v9.1):
+# W stosunku do bazowego katalogu: \subdir1\subdir2\*.ext or \*.ext
+# Względem dowolnego podkaatalogu: subdir1\subdir2\*.ext (Zwróć uwagę na brakujący odwrotny ukośnik na początku)
+# Znak wieloznaczny ** może być użyty do pominięcia podkatalogów, np. subdir\**\*.txt znajduje pliki tekstowe, w których względna ścieżka zawiera "podkatalog" w dowolnym miejscu ścieżki
+<br />
+
+
+SEPARATOR
+
+
+====cm_GotoPreviousDir====
+
+Przycisk 8 . Wstecz
+<br />
+
+
+====cm_GotoNextDir====
+
+Przycisk 9 . Do przodu
+<br />
+
+
+SEPARATOR
+
+
+====cm_PackFiles====
+
+Przycisk 10 . Spakuj pliki
+<br />
+
+
+====cm_UnpackFiles====
+
+Przycisk 11 . Rozpakuj wszystkie
+<br />
+
+
+SEPARATOR
+
+
+====cm_FtpConnect====
+
+Przycisk 12 . Połącz z serwerem FTP
+<br />
+
+
+====cm_FtpNew====
+
+Przycisk 13 . Nowe połączenie FTP
+<br />
+
+
+SEPARATOR
+
+
+====cm_SearchFor====
+
+Przycisk 14 . Wyszukaj 
+<br />
+
+
+====cm_MultiRenameFiles====
+
+Przycisk 15 . Zmień nazwę wielu plikom
+<br />
+
+
+====cm_FileSync====
+
+Przycisk 16 . Synchronizuj katalogi
+<br />
+
+
+====cm_CopyFullNamesToClip====
+
+Przycisk 17 . Kopiuj nazwy z pełną ścieżką dostępu
+<br />
+
+
+SEPARATOR
+
+
+====notepad====
+
+Przycisk 18 . Uruchamia Notatnik.
+<br />
 
 
 <tt>www.ghisler.ch/wiki/index.php?title=Menu</tt>
