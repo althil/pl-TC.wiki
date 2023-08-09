@@ -731,13 +731,13 @@ Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chces
 '''Menu przycisku + może zawierać następujące polecenia:'''
 
 '''Dodaj URL do pobierania'''
-::: &nbsp; HTutaj można wkleić adres URL w formie <code>http://www.server.com/file.zip</code> . Można skopiować taki adres URL, np. klikając prawym przyciskiem myszki na łącze w przeglądarce, a następnie wybrać "Kopiuj łącze".
+::: &nbsp; &nbsp; Tutaj można wkleić adres URL w formie <code>http://www.server.com/file.zip</code> . Można skopiować taki adres URL, np. klikając prawym przyciskiem myszki na łącze w przeglądarce, a następnie wybrać "Kopiuj łącze".
 '''Dodaj wybrane elementy do pobierania'''
-::: &nbsp; Pojawi się ta pozycja menu, jeżeli jesteś podłączony do serwera FTP i zostało wybrane kilka plików. Umożliwia to, pobranie wybranych plików w tle. To samo można osiągnąć poprzez zaznaczenie "Pobierz w tle (oddzielny wątek)" w oknie pobierania. Jednak wtedy będzie otwarty oddzielny menedżer pobierania i zamknie się automatycznie po zakończeniu pobierania.
+::: &nbsp; &nbsp; Pojawi się ta pozycja menu, jeżeli jesteś podłączony do serwera FTP i zostało wybrane kilka plików. Umożliwia to, pobranie wybranych plików w tle. To samo można osiągnąć poprzez zaznaczenie "Pobierz w tle (oddzielny wątek)" w oknie pobierania. Jednak wtedy będzie otwarty oddzielny menedżer pobierania i zamknie się automatycznie po zakończeniu pobierania.
 '''Dodaj wybrane elementy do kopiowania'''
-::: &nbsp; Pozwala na kopiowanie wybranych plików w tle (dysk->dysk)
+::: &nbsp; &nbsp; Pozwala na kopiowanie wybranych plików w tle (dysk->dysk)
 '''Dodaj wybrane elementy do przeniesienia'''
-::: &nbsp; Pozwala na przenoszenie wybranych plików w tle (dysk->dysk)
+::: &nbsp; &nbsp; Pozwala na przenoszenie wybranych plików w tle (dysk->dysk)
 '''Edytuj plik listy''' &nbsp; Jeżeli używano polecenia "[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ftp.htm pobierz z listy FTP]", menedżer przesyłania w tle odczytuje listę plików, które mają być przesłane z pliku listy. Za pomocą tego polecenia można dodać kolejne operacje do pliku listy. Jeżeli dodasz je na końcu pliku, menedżer przesyłania w tle doda je automatycznie do kolejki. Lista musi być zapisane albo jako ANSI (zwykły tekst) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM).
 
 Przycisk ma dwa cele:
