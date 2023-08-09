@@ -1112,12 +1112,14 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 
 =====Edytuj mniejsze menu Start=====
 
-...
+Można umieścić swoje ulubione aplikacje w tym menu. Uruchom je automatycznie z pliku pod kursorem. 
 
+Zobacz również Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__change_start_menu.htm " Zmiana Menu Start"]
+<br />
 
 =====Edytuj menu główne programu=====
 
-...
+Można również zmienić menu główne. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/main_menu_file_layout.htm Układ menu plik (wcmd_*.mnu)]
 
 
 ====Pomoc====
@@ -1140,31 +1142,36 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 
 =====Indeks===== 
 
-...
+Wyświetlenie pliku TOTALCMD.CHM 
 <br />
 
 =====Skróty klawiaturowe=====
 
-...
+Wyświetlenie pliku TOTALCMD.CHM na stronie `Keyboard layout`
+<br />
 
 =====Rejestracja programu=====
 
-...
+Przejście do rejestracji programu
+<br />
 
 
 =====Odwiedź stronę Total Commandera=====
 
-...
+Link na oficjalną witrynę programu https://www.ghisler.com/
+<br />
 
 
 =====Sprawdź aktualizacje=====
 
-...
+Sprawdzenie w tle dostępnych nowych wersji
+<br />
 
 
 =====O Total Commanderze=====
 
-...
+Okienko `About` z ogólnymi informacjami o programie 
+<!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 
 
 === Przyciski ===
