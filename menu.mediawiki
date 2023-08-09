@@ -303,7 +303,7 @@ Po podzieleniu Total Commander tworzy plik z rozszerzeniem '''.crc'''. Plik ten 
 
 '''Usuń pliki na dysku docelowym (tylko dyski wymienne)'''
 :::: Jeżeli ta opcja jest zaznaczona, wszystkie pliki w katalogu docelowym i poniżej będą usunięte. Przed usunięciem, Total Commander wyświetla listę plików i prosi o potwierdzenie ich usunięcia.
-<br /><br />
+<br />
 
 
 =====Scalaj pliki=====
@@ -316,7 +316,7 @@ Po połączeniu, ilość znalezionych części będzie pokazane w tytule okna di
 
 '''Połącz XXX oraz wszystkie pliki z nazwami rosnącymi do następującego katalogu:'''
 :::: Tutaj można wpisać ścieżkę docelową. Pozostaw to pole puste, aby połączyć pliki w bieżącym katalogu.
-<br /><br />
+<br />
 
 
 <a id="Zakoduj-plik(i)-(MIME,-UUE,-XXE)"></a>
@@ -334,7 +334,7 @@ Na komputerze docelowym, można odtworzyć oryginalny plik albo z Total Commande
 :::: '''Wierszy na plik''' Ustawia ilość wierszy na zakodowany plik. Jeżeli pozostawimy puste, zostanie utworzony tylko jeden plik wyjściowy. Ilość wierszy nagłówka NIE jest wliczana w tą ilość. Nagłówek zawiera dane, takie jak nazwa oryginalnego pliku.
 
 :::: '''Bajtów na plik''' Ustawia rozmiar częściowych plików w znakach (bajtach). Rozmiar nagłówków plików nie jest obliczany. W związku z tym wytworzone pliki są nieco większe niż wybrane.
-<br /><br />
+<br />
 
 
 <a id="Dekoduj-plik(i)-(MIME,-UUE,-XXE,-BinHex)"></a>
@@ -346,7 +346,7 @@ Nieprawidłowe znaki w nazwach docelowych zostaną zmienione na podkreślenia "_
 
 '''Dekoduj XXX plików do katalogu:'''
 :::: Tutaj można wpisać ścieżkę docelową. Nazwa pliku z pliku docelowego zostanie odczytana z zakodowanego pliku. Pozostaw to pole puste, aby połączyć pliki w bieżącym katalogu.
-<br /><br />
+<br />
 
 
 <a id="Utwórz-plik(i)-sum-kontrolnych-(CRC32,-MD5,-SHA1)"></a>
@@ -371,7 +371,7 @@ Na komputerze docelowym, można sprawdzić sumy kontrolne CRC z [[menu#weryfikuj
 :::: '''SHA256''' Tworzy sumy kontrolne SHA2 o długości 256 bitów.
 
 :::: '''SHA512''' Tworzy sumy kontrolne SHA2 o długości 512 bitów. Najbezpieczniejsza, ale najwolniejsza metoda.
-<br /><br />
+<br />
 
 
 <a id="Weryfikuj-sumy-kontrolne-(z-plików-sum-kontrolnych)"></a>
