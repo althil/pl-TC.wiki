@@ -1087,25 +1087,25 @@ Procedura ta powinna być używana po zmianie dyskietki w celu aktualizacji zawa
 ====SEPARATOR====
 
 Linia oddzielająca określone kategorie 
-<br />
+<br /><br />
 
 
 ====cm_srcshort====
 
 Przycisk 2 . Źródłowy: Tylko nazwy plików
-<br />
+<br /><br />
 
 
 ====cm_srclong====
 
 Przycisk 3 . Źródłowy: Wszystkie szczegóły
-<br />
+<br /><br />
 
 
 ====cm_SrcThumbs====
 
 Przycisk 4 . Źródłowy: Widok miniatur
-<br />
+<br /><br />
 
 
 ====cm_SwitchSeparateTree====
@@ -1155,7 +1155,7 @@ SEPARATOR
 ====cm_GotoPreviousDir====
 
 Przycisk 8 . Wstecz
-<br />
+<br /><br />
 
 
 ====cm_GotoNextDir====
@@ -1170,7 +1170,7 @@ SEPARATOR
 ====cm_PackFiles====
 
 Przycisk 10 . Spakuj pliki
-<br />
+<br /><br />
 
 
 ====cm_UnpackFiles====
@@ -1185,7 +1185,7 @@ SEPARATOR
 ====cm_FtpConnect====
 
 Przycisk 12 . Połącz z serwerem FTP
-<br />
+<br /><br />
 
 
 ====cm_FtpNew====
@@ -1200,19 +1200,19 @@ SEPARATOR
 ====cm_SearchFor====
 
 Przycisk 14 . Wyszukaj 
-<br />
+<br /><br />
 
 
 ====cm_MultiRenameFiles====
 
 Przycisk 15 . Zmień nazwę wielu plikom
-<br />
+<br /><br />
 
 
 ====cm_FileSync====
 
 Przycisk 16 . Synchronizuj katalogi
-<br />
+<br /><br />
 
 
 ====cm_CopyFullNamesToClip====
@@ -1227,7 +1227,7 @@ SEPARATOR
 ====notepad====
 
 Przycisk 18 . Uruchamia Notatnik.
-<br />
+<br /><br />
 
 
 <tt>www.ghisler.ch/wiki/index.php?title=Menu</tt>
