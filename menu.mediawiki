@@ -54,7 +54,7 @@ W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrót
 |-
 | [[menu#test archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
 |-
-| [[menu#porównaj w/g zawartości|Porównaj w/g zawartości]]                                
+| [[menu#porównaj wg zawartości|Porównaj wg zawartości]]                                
 |-
 |[[menu#Skojarz|Skojarz]]...                                             
 |-
@@ -107,108 +107,195 @@ Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest d
 Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box__change_attributes.htm okno dialogowe '''Zmiana atrybutów''']
 
 Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [https://www.ghisler.ch/help/totalcmd/dialog_box__change_unix_attributes.htm okno dialogowe '''Zmień atrybuty UNIX'''].
-<br />
+<br /><br />
 
 
 =====Spakuj=====
 
-...
+Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. [https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz] pliki i katalogi, które chcesz spakować i wybrać pakuj z menu Pliki.
+
+Zostanie otwarte [https://www.ghisler.ch/help/totalcmd/dialog_box__pack.htm Okno dialogowe] do wyboru parametrów pakowania.
+
+'''Ważne:''' W oknie dialogowym należy teraz określić '''nazwę pakera''' (zip, arj, lha, rar, uc2 lub ace) z dwukropkiem [ : ] pomiędzy pakerem a nazwą pliku, '''w przeciwnym razie pliki będą kopiowane!!!'''
+
+Należy pamiętać, że większość pakerów posiada '''górny limit 2 GB''' na archiwum. Wbudowany paker ZIP obsługuje większe archiwa (kompatybilne z WinZip i PKZIP), ale nie może być rozpakowany przez wszystkie pakery ZIP.
+
+'''Wskazówka:''' Aby rozpakować spakowane pliki, wystarczy dwukrotnie kliknąć na archiwum. Spowoduje to otwarcie archiwum i pokazanie jego zawartości. Następnie można skopiować pliki do wybranego katalogu.
+
+'''Nie można utworzyć plików CABINET!'''
+
+Pakiet/rozpakuj (ZIP i zewnętrzne pakery) oraz operacje kopiowania mogą być przeniesione do '''tła''' poprzez naciśnięcie przycisku 'tło' w oknie dialogowym postępu. Pozwala to robić inne rzeczy w Total Commanderze podczas operacji. Może być konieczne naciśnięcie klawiszy F2 lub Ctrl+R, aby odświeżyć katalog po zakończeniu operacji w tle. Inaczej modyfikowane pliki nie będą pokazane.
+<br /><br />
 
 
 =====Rozpakuj=====
 
-...
+Umożliwia rozpakowywanie wszystkich lub określonych plików z archiwum pod paskiem kursora lub z otwartego archiwum. Przesuń pasek kursora do właściwego archiwum i wybierz Rozpakuj z poziomu menu Pliki lub naciśnij '''ALT+F9'''.
+
+Spowoduje to otwarcie [https://www.ghisler.ch/help/totalcmd/dialog_box__unpack.htm Okna dialogowego] do wybrania katalogu docelowego. Następnie można wpisać symbole wieloznaczne (jak *.doc *.txt), aby określić, które pliki rozpakować. Jeżeli chcesz, aby rozpakować plik zawierający spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
+
+'''Wskazówka:''' W celu rozpakowania jedynie kilku plików, wystarczy dwukrotnie kliknąć na archiwum. Spowoduje to otwarcie archiwum i pokazanie jego zawartości. Następnie można skopiować pliki do wybranego katalogu za pomocą '''F5''' - kopiuj. Należy pamiętać, że w niektórych plikach RAR, także nazwy plików są szyfrowane. Total Commander to pokazuje, <Zaszyfrowany -> F5>. Takie archiwa można rozpakowywać jedynie całkowicie za pomocą '''ALT+F9''' lub '''F5'''.
+<br /><br />
+
 
 <a id="Test-Archiwum(a)"></a>
 =====Test Archiwum(a)=====
 
-...
+Za pomocą tej opcji można testować wszystkie zaznaczone archiwa, rozpakowane do pamięci i obliczenie sum kontrolnych CRC. Total Commander wyświetli komunikat, czy CRC zgadza się z sumą kontrolną przechowywaną w archiwum, lub czy wystąpił jakikolwiek inny błąd. Ponieważ pliki TAR są zabezpieczone sumą kontrolną CRC, nie mogą być testowane przez tą funkcję.
+
+skrótem dla tej funkcji jest '''ALT+SHIFT+F9'''.
+<br /><br />
 
 
-<a id="Porównaj-w-g-zawartości"></a>
-=====Porównaj w/g zawartości=====
 
-...
+=====Porównaj wg zawartości=====
+
+Porównuje zawartość dwóch plików. Różnice są podświetlone w podwójnej liście.
+
+Oba pliki są dobierane w następujący sposób:
+: - Jeżeli zaznaczono więcej niż jeden plik, to porównywane będą dwa pierwsze
+: - Jeżeli zaznaczono tylko jeden plik, to porównany będzie pierwszy zaznaczony plik w oknie docelowym
+: - Jeżeli tylko jeden plik jest zaznaczony, a nie jest zaznaczony plik w oknie docelowym, to będzie porównywany plik w innym oknie, o tej samej nazwie (jeżeli istnieje)
+: - Jeżeli nie zostanie zaznaczony żaden plik, porównywany jest plik pod kursorem z plikiem w innym oknie, o tej samej nazwie
+
+Zobacz również: Okno dialogowe - [https://www.ghisler.ch/help/totalcmd/dialog_box__compare_by_content.htm Porównaj według zawartości]
+<br /><br />
 
 
 =====Skojarz=====
 
-...
+Ta opcja menu otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm okno dialogowe] gdzie można skojarzyć pliki danych z programami.
+
+Skojarzenie umożliwia uruchomienie odpowiedniego edytora dla pliku, po prostu klikając dwukrotnie na pliku, skojarzenie nie ogranicza się do Total Commandera, ale działa również w menedżerze plików i menedżerze programu.
+
+Jeżeli wybrano odpowiednie opcje w oknie dialogowym konfiguracji, ikona skojarzonego programu pokaże się po lewej stronie nazwy pliku.
+<br /><br />
 
 
 =====Wewnętrzne skojarzenia Total Commandera=====
 
-...
+Z tego okna dialogowego można zdefiniować skojarzenia plików, które będą pracować tylko w Total Commanderze, bez wpływu na inne programy w systemie. Jest to szczególnie przydatne podczas korzystania z programu Total Commander z pamięci USB. Pozwala skojarzyć pliki z programów na pendrive, niezależnie od skojarzeń na komputerze, w którym jest używany pendrive. Można użyć zmiennych środowiskowych %commander_drive% lub %commander_path% do otwierania programów niezależnie od litery dysku w pamięci USB.
+
+{| border=none
+!Pole !! align="left"| Opis
+|-
+| 
+|-
+| border=none| &nbsp; ||border=none|'''Typy pliku''' &nbsp; Ta lista pokazuje już zdefiniowane typy skojarzeń. Kolejność sortowania określa priorytet filtrów. Przykład: Jeśli zdefiniowano jedno skojarzenie dla plików ZIP, a inne dla plików z atrybutem "tylko do odczytu", wtedy Total Commander będzie używał filtra, który znajduje się na początku listy dla plików ZIP z atrybutem "tylko do odczytu".
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Poprzez dwukrotne kliknięcie na typie pliku lub naciśnięcie  spacji, można zmodyfikować już zdefiniowany typ pliku i jego skojarzenia.
+|-
+| &nbsp; ||::::: '''Uwaga:''' 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Jeżeli wybrano wiele plików w różnych typach, skojarzenia  wewnętrzne będą pracować inaczej dla czasownika "otwórz" i dodatkowych czasowników:
+<!--
+If multiple files with different types are selected, internal associations will work differently for the "open" verb and additional verbs:
+-->
+|-
+|
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''1.''' Dla czasownika "otwórz", TC użyje pierwszego  dopasowania wewnętrznego skojarzenia dla tego pliku (może być inne dla każdego pliku!)
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Przykład dla 1:''' *.txt -> Otwórz=notepad.exe, *.txt *.rtf -> Otwórz=Winword.exe
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Wybierz: test.txt, test.rtf -> Menu kontekstowe, Otwórz -> Otwiera test.txt w notatniku i test.rtf w Winword
+|-
+|
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''2.''' Dla wszystkich innych czasowników, pierwsze wewnętrzne skojarzenie dopasowuje WSZYSTKIE wybrane pliki, będzie używane do wypełnienia menu kontekstowego
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Przykład dla 1:''' *.txt -> Edytuj tekst=notepad.exe, *.txt *.rtf -> Edytuj wszystko=Winword.exe
+|-
+| &nbsp; || &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Wybierz: test.txt, test.rtf -> Menu kontekstowe -> będzie  pokazane "Edytuj wszystko", otwiera wszystkie pliki w Winword
+|-
+|
+|-
+| &nbsp; || '''Dodaj...''' &nbsp; &nbsp; Utworzy nowy wpis w liście. Program najpierw poprosił o typ pliku. Następnie można zmienić 
+skojarzenia domyślnego czasownika (otwarte), ikony oraz zdefiniować dodatkowe czasowniki.
+|-
+| &nbsp; || '''Edycja...''' &nbsp; &nbsp; Edytuj wybrany filtr. Doprowadzi to bezpośrednio do [https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm szczegółów skojarzenia].
+|-
+| &nbsp; || '''Usuń''' &nbsp; &nbsp; &nbsp; &nbsp; Usuwa wpis z listy.
+|-
+|
+|-
+| &nbsp; || '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje zmiany i zamyka okno dialogowe.
+|-
+| &nbsp; || '''Anuluj''' &nbsp; &nbsp; &nbsp; Zamyka okno dialogowe bez zapisywania zmian.
+|}
+<br /><br />
 
 
 =====Właściwości=====
 
-...
+<br /><br />
 
 
 =====Oblicz zajmowaną przestrzeń=====
 
-...
+<br /><br />
 
 
 =====Narzędzie wielokrotnej zamiany=====
 
-...
+<br /><br />
 
 
 =====Edytuj komentarz=====
 
-...
+<br /><br />
 
 
 ======Drukuj Listę plików======
 
-...
+<br /><br />
 
 
 ======Drukuj Listę plików z podkatalogami======
 
-...
+<br /><br />
 
 
 ======Drukuj Zawartość pliku pod kursorem======
 
-...
+<br /><br />
 
 
 =====Podziel plik=====
 
-...
+<br /><br />
 
 
 =====Scalaj pliki=====
 
-...
+<br /><br />
 
 <a id="Zakoduj-plik(i)-(MIME,-UUE,-XXE)"></a>
 =====Zakoduj plik(i) (MIME, UUE, XXE)=====
 
-...
+<br /><br />
+
 
 <a id="Dekoduj-plik(i)-(MIME,-UUE,-XXE,-BinHex)"></a>
 =====Dekoduj plik(i) (MIME, UUE, XXE, BinHex)=====
 
-...
+<br /><br />
+
 
 <a id="Utwórz-plik(i)-sum-kontrolnych-(CRC32,-MD5,-SHA1)"></a>
 =====Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)=====
 
-...
+<br /><br />
+
 
 <a id="Weryfikuj-sumy-kontrolne-(z-plików-sum-kontrolnych)"></a>
 =====Weryfikuj sumy kontrolne (z plików sum kontrolnych)=====
 
-...
+<br /><br />
 
 
 =====Zakończ=====
 
-...
+<br /><br />
 
 
 ====Zaznacz====
