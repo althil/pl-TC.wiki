@@ -1076,7 +1076,33 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne.
 Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione ikony:
 
-[[menu#cm_Rereadsource|01]] &nbsp; | &nbsp; [[menu#SEPARATOR|SEPARATOR]] &nbsp; | &nbsp; [[menu#cm_srcshort|02]] &nbsp; [[menu#cm_srclong|03]] &nbsp; [[menu#cm_SrcThumbs|04]] &nbsp; [[menu#cm_SwitchSeparateTree|05]] &nbsp; | &nbsp; [[menu#cm_DirBranch|06]] &nbsp; | &nbsp; [[menu#cm_ExchangeSelection|07]] &nbsp; | &nbsp; [[menu#cm_GotoPreviousDir|08]] &nbsp; [[menu#cm_GotoNextDir|09]] &nbsp; | &nbsp; [[menu#cm_PackFiles|10]] &nbsp; [[menu#cm_UnpackFiles|11]] &nbsp; | &nbsp; [[menu#cm_FtpConnect|12]] &nbsp; [[menu#cm_FtpNew|13]] &nbsp; | &nbsp; [[menu#cm_SearchFor|14]] &nbsp; [[menu#cm_MultiRenameFiles|15]] &nbsp; [[menu#cm_FileSync|16]] &nbsp; [[menu#cm_CopyFullNamesToClip|17]] &nbsp; | &nbsp; [[menu#notepad|18]] 
+{|
+|[[menu#cm_Rereadsource|1]]||[[menu#SEPARATOR|<span title=separator>&nbsp;</span>]]
+|[[menu#cm_srcshort|2]]
+|[[menu#cm_srclong|3]]
+|[[menu#cm_SrcThumbs|4]]
+|[[menu#cm_SwitchSeparateTree|5]]
+| | 
+|[[menu#cm_DirBranch|6]]
+| | 
+|[[menu#cm_ExchangeSelection|7]]
+| | 
+|[[menu#cm_GotoPreviousDir|8]]
+|[[menu#cm_GotoNextDir|9]]
+| | 
+|[[menu#cm_PackFiles|10]]
+|[[menu#cm_UnpackFiles|11]]
+| | 
+|[[menu#cm_FtpConnect|12]]
+|[[menu#cm_FtpNew|13]]
+| | 
+|[[menu#cm_SearchFor|14]]
+|[[menu#cm_MultiRenameFiles|15]]
+|[[menu#cm_FileSync|16]]
+|[[menu#cm_CopyFullNamesToClip|17]]
+| | 
+|[[menu#notepad|18]]
+|}
 
 ====cm_Rereadsource====
 
