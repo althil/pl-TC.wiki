@@ -596,74 +596,172 @@ Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są ta
 
 =====CD drzewo=====
 
-...
+Otwiera okno dialogowe, z drzewa bieżącego napędu. Wybierz katalog (naciskając OK lub dwukrotnie kliknij na nim), aby zmienić wybrany katalog w oknie źródłowym.
+
+Zobacz również: [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__directory_tree.htm Okno dialogowe Drzewa]
+<br /><br />
+
 
 =====Szukaj=====
 
-...
+Wyszukuje pliki i katalogi określone przez użytkownika. Może być również używane do wyszukiwania zawartości pliku. <br /> 
+Zobacz również [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_search.htm Okno dialogowe '''Znajdź pliki''']
+<br /><br />
 
 
 =====Szukaj w oddzielnym procesie=====
 
-...
+'''Szukaj w osobnym procesie:''' Otwiera takie samo okno jak powyżej, ale jako oddzielny, samodzielny program. Pozwala to obsługiwać inne zadania Total Commanderze podczas wyszukiwania i rozpocząć wiele wyszukiwań równolegle. Należy pamiętać, że wyszukiwanie na serwerach FTP nie może być używane w samodzielnym narzędziu wyszukiwania.
+<br /><br />
 
 
 =====Etykieta dysku=====
 
-...
+Umożliwia ustawienie i zmianę etykiety woluminu napędu pokazanego w oknie źródłowym. Aktualna Etykieta woluminu jest pokazywana po prawej stronie pola wyboru napędu. Etykieta woluminu może zawierać maksymalnie 11 znaków (NTFS: 32). Poniższe znaki '''NIE są dozwolone''':
+
+?  /  |  ¦  .  ,  ;  :  +  =  <  >  [  ]  (  )  &  ^  *  "  \
+<br /><br />
 
 
 =====Informacje o systemie=====
 
-...
+Otwiera [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_sysinfo.htm Okno dialogowe] z różnorodnymi informacjami o systemie na dysku twardym i oprogramowaniu.
+<br /><br />
 
 
 =====Synchronizuj katalogi=====
 
-...
+Dzięki temu poleceniu, można porównać dwa katalogi ze wszystkimi podkatalogami i skopiować nowsze pliki do innego katalogu (lub dowolnego innego katalogu). Ponadto, można porównać zawartość katalogu z archiwum lub z jednym z katalogów na serwerze FTP. Aktualnie nie ma innych pakerów niż obsługiwany ZIP.
+
+Funkcja ta jest również przydatna do porównywania CD-R (utworzonych za pomocą programu do nagrywania płyt CD) z oryginałami. Aby to zrobić, należy zaznaczyć opcję "według zawartości".
+
+'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [menu#MLSD|Synchronizacja katalogów przez FTP i MLSD].
+
+Zobacz także
+- Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__synchronize_dirs.htm Synchronizacja katalogów]
+<br /><br />
+
+<a id="MLSD"></a>
+'''Synchronizacja katalogów przez FTP oraz polecenie MLSD'''
+
+======================================================
+============= WAŻNA UWAGA, PROSIMY PRZECZYTAĆ! =============
+======================================================
+
+'''Total Commander używa teraz polecenia MLSD, aby uzyskać listę plików'''
+
+Total Commander używa teraz polecenia '''MLSD''' (lista katalogów urządzenia) zamiast LISTY do uzyskania lista katalogów. Ma to kilka zalet:
+
+# Wymieniony czas ma rozdzielczość 1 sekundy, podczas gdy polecenie LISTA często zwraca tylko godziny i minuty
+# Czas jest zwracany w UTC (Czas Uniwersalny, dawniej znany jako Uniwersalny Czas Greenwich), który ułatwia synchronizację z serwerami w różnych strefach czasowych
+# Format MLSD jest znormalizowany, więc jest mniejsze ryzyko błędnej interpretacji zwróconej listy
+
+'''Problem z MLSD oraz starszych synchronizacji:'''
+
+Powinieneś być świadomy, że mogą występować pewne problemy z MLSD:
+
+'''1.''' Jeżeli używasz starszych wersji Total Commandera do synchronizacji katalogów, synchronizacja ta może być oparta na bardzo niedokładnych znacznikach czasu: LISTA na serwerach uniksowych zwraca znacznik czasu bez sekund, a dla starszych plików nawet zwraca tylko datę, a nie godzinę!
+
+Dlatego wiele plików, które zostały wymienione w równoznacznym TC 7.50a lub starszych mogą teraz być wymienione jako nowsze lub starsze. Jeżeli jesteś pewien, że pliki źródłowe oraz docelowe są takie same, można skopiować zdalnie tylko znaczniki czasu do lokalnych plików.
+
+'''2.''' Niektóre starsze serwery zgłaszają symboliczne łącza jako pliki lub katalogi, zamiast zgłaszać je jako łącza jako zwykła LISTA. Synchronizacja katalogów ignoruje łącza, aby uniknąć pętli w nieokreślonym czasie, co jest niemożliwe, jeżeli nie można wykryć łączy. Jeżeli masz dostęp do takiego serwera i używasz symbolicznych łączy w katalogu, który chcesz synchronizować, należy '''wyłączyć polecenie MLSD''' za pomocą Ctrl+F - [https://www.ghisler.ch/help/totalcmd/dialog_box__connection_details.htm Edycja Połączenie]: Trzeba wyłączyć opcję '''Używając MLSD dla listy katalogów'''.
+
+Prosimy również przeczytać stronę [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów ftp]!
+<br /><br />
 
 
 =====Ulubione katalogi=====
 
-...
+Katalog preferowany pozwala na szybkie przełączanie się pomiędzy wieloma katalogami. Katalog preferowany można otworzyć na trzy sposoby:
+# Poprzez '''Polecenia''' menu.
+# Poprzez dwukrotne kliknięcie na pasku tytułu w oknie pliku (wyświetla aktualną ścieżkę).
+# Przez naciśnięcie '''CTRL+D'''.
+
+Wyświetlone menu preferowanego katalogu zawiera listę poprzednio dodanych katalogów, plus dwa dodatkowe polecenia:
+: - '''Dodaj/usuń aktualny katalog''': Ta opcja pozwala na dodanie aktualnie wyświetlanego katalogu do listy, lub odpowiednio go usunąć.
+: - '''Konfiguracja''': Otwiera okno konfiguracji, które pozwala na sortowanie wpisów w menu oraz które pozwala modyfikować, dodawać lub usuwać wpisy. [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/change_directory_menu.htm Okno dialogowe], zbudowane jest w stylu okna dialogowego do zmiany menu start.
+<br /><br />
 
 
 =====Wróć=====
 
-...
+Polecenie to pozwala na przejście do poprzednio wyświetlanego katalogu. Total Commander zapamiętuje 50 ostatnich katalogów pokazanych (osobno dla lewego i prawego panela). Za pomocą tego polecenia można więc powrócić do 50 kroków.
+
+Odpowiednio ze skrótów klawiaturowych ALT+ lewa strzałka (powrót) i ALT+prawa strzałka (do przodu), można poruszać się po wcześniej odwiedzanych katalogach tak jak w przeglądarce WWW. Za pomocą ALT+strzałka w dół (lub jednosekundowym kliknięciem prawym przyciskiem myszki na aktualnej ścieżce) można otworzyć listę historii już odwiedzanych katalogów.
+<br /><br />
 
 
 =====Otwórz okno wiersza poleceń=====
 
-...
+Uruchamia proces poleceń programu, w którym zmienną środowiskową wskazuje COMSPEC. Normalnie, jest to cmd.exe w systemach opartych na NT i command.com w systemach opartych na Win95, ale może być także proces zdefiniowany przez użytkownika, podobnie jak 4DOS/4NT. Wiersz poleceń otworzy się w bieżącym katalogu źródłowym.
+<br /><br />
 
 
 <a id="widok-gałęzi-(z-podkatalogami)"></a>
 =====Widok gałęzi (z podkatalogami)=====
 
-...
+Pokazuje wszystkie pliki w bieżącym katalogu i wszystkie podkatalogi w oknie pojedynczego pliku. Jest to przydatne w celu znalezienia pliku o nazwie, dla której katalog nie jest znany, lub do używania narzędzi takich jak [menu#narzędzie wielokrotnej zamiany|Narzędzie wielokrotnej zmiany nazwy pliku] wszystkie pliki również w podkatalogach. Nie należy używać tego polecenia w katalogu głównym bardzo dużych dysków, ponieważ może to zająć dużo czasu do zakończenia. Polecenie może być przerwane przez '''ESC'''. Skrót: '''Ctrl+B'''.
+
+Po opuszczeniu gałęzi trybu widoku za pomocą Ctrl+B i usytuowaniu kursora na pliku w podkatalogu, Total Commander (v>=9.12) przejdzie do tego podkatalogu zamiast do widoku katalogu głównego (użyj F2 lub Ctrl+R, aby przejść do widoku gałęzi katalogu głównego).
+<br /><br />
 
 
 =====Otwórz folder Pulpit=====
 
-...
+Otwiera na pulpicie wirtualny folder. Pozwala na przeglądanie takich miejsc jak, "Mój komputer" lub uruchamiać łącza na pulpicie. Niektóre funkcje, takie jak przeglądanie lub edycja nie działają na pulpicie.
+<br /><br />
 
 
 =====Menedżer przesyłania w tle=====
 
-...
+Otwiera osobne okno, które pozwala skopiować, przenieść lub pobrać pliki w tle.
+
+Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chcesz skopiować, przenieść lub pobrać a następnie kliknij przycisk "+", lub klawisz "+" w klawiaturze numerycznej. Otworzy się menu kontekstowe, aby dodać nową akcję. Można także nacisnąć Ctrl+V lub Shift+Insert, aby wkleić adres URL HTTP do natychmiastowego pobrania aktualnego katalogu aktywnego panela.
+
+'''Tutaj znajdziesz opis elementów okna dialogowego:'''
+
+::: '''<nowiki><</nowiki>Pasek postępu>''' &nbsp; Pokazuje postęp aktualnie przesyłanego pliku (nie ogólny postęp)
+::: '''<nowiki><</nowiki>Progress bar 2>''' &nbsp; Shows the overall progress if available. Not working e.g. for folder downloads from FTP
+::: '''<nowiki><</nowiki>Listbox>''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Pokazuje elementy w kolejce do przetwarzania, w tym aktualnie przetwarzanego z góry elementu. Elementy mogą być posortowane według przeciągnij&upuść, gdy bieżąca operacja jest wstrzymana.
+::: '''+''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Przycisk, aby dodać nowe zadania do menedżera przesyłania
+::: '''-''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Przycisk do usuwania wybranego zadania z menedżera. Aktualnie aktywne zadanie nie może być usunięte
+::: '''Wstrzymaj''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Wstrzymuje bieżącą operację, np. kiedy internet jest potrzebny do innych zadań
+::: '''Ograniczenie szybkości''' &nbsp; Pozwala ograniczyć szybkość przesyłania pobieranie i wysyłania danych, a teraz także operacji kopiowania. Użyteczne jeżeli chcesz korzystać z internetu lub sieci LAN do innych zadań podczas przesyłania.
+
+'''Menu przycisku + może zawierać następujące polecenia:'''
+
+'''Dodaj URL do pobierania'''
+::: &nbsp; HTutaj można wkleić adres URL w formie http://www.server.com/file.zip . Można skopiować taki adres URL, np. klikając prawym przyciskiem myszki na łącze w przeglądarce, a następnie wybrać "Kopiuj łącze".
+'''Dodaj wybrane elementy do pobierania'''
+::: &nbsp; Pojawi się ta pozycja menu, jeżeli jesteś podłączony do serwera FTP i zostało wybrane kilka plików. Umożliwia to, pobranie wybranych plików w tle. To samo można osiągnąć poprzez zaznaczenie "Pobierz w tle (oddzielny wątek)" w oknie pobierania. Jednak wtedy będzie otwarty oddzielny menedżer pobierania i zamknie się automatycznie po zakończeniu pobierania.
+'''Dodaj wybrane elementy do kopiowania'''
+::: &nbsp; Pozwala na kopiowanie wybranych plików w tle (dysk->dysk)
+'''Dodaj wybrane elementy do przeniesienia'''
+::: &nbsp; Pozwala na przenoszenie wybranych plików w tle (dysk->dysk)
+'''Edytuj plik listy''' &nbsp; Jeżeli używano polecenia "[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ftp.htm pobierz z listy FTP]", menedżer przesyłania w tle odczytuje listę plików, które mają być przesłane z pliku listy. Za pomocą tego polecenia można dodać kolejne operacje do pliku listy. Jeżeli dodasz je na końcu pliku, menedżer przesyłania w tle doda je automatycznie do kolejki. Lista musi być zapisane albo jako ANSI (zwykły tekst) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM).
+
+Przycisk ma dwa cele:
+# Gdy wybrany jest pierwszy element z listy, Total Commander oferuje przerwanie aktualnego przesyłania i kontynuowanie następnego.
+# Jeżeli wybrano inne elementy, które będą usunięte z listy pobierania.
+<br /><br />
 
 
 <a id="Źródłowy---Docelowy"></a>
 =====Źródłowy<->Docelowy=====
 
-...
+Wymienia zawartość lewego i prawego pliku systemu Windows. Ustawienia takie jak kolejność sortowania są zachowane.
+
+Skrótem jest '''CTRL+U'''
+<br /><br />
 
 
 <a id="Źródłowy=Docelowy"></a>
 =====Źródłowy=Docelowy=====
 
-...
+Zmienia ścieżkę docelową do aktualnej ścieżki źródłowej.
+
+Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otworzyć katalog lub archiwum oknie pliku. Jeżeli katalog/archiwum jest pod kursorem ten skrót pracuje jak '''Cel=Źródło'''.
+<br />
 
 
 ====Sieć====
