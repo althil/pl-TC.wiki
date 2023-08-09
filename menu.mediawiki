@@ -1152,13 +1152,13 @@ Wyświetlenie pliku TOTALCMD.CHM na stronie `Keyboard layout`
 
 =====Rejestracja programu=====
 
-Przejście do rejestracji programu
+Wyświetlenie pliku TOTALCMD.CHM na stronie `How to order Total Commander`
 <br />
 
 
 =====Odwiedź stronę Total Commandera=====
 
-Link na oficjalną witrynę programu https://www.ghisler.com/
+Link na oficjalną witrynę programu -przejście do [http://www.ghisler.com ghisler.com]
 <br />
 
 
