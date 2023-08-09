@@ -1335,7 +1335,7 @@ Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 :Pomoc &nbsp; Uruchamia z tej strony Pomoc systemu Windows.
 
 :Zastosuj &nbsp; Stosuje aktualne ustawienia dla plików w dwóch oknach '''bez zamykania okna dialogowego'''.
-<!--<br />-->
+<br />
 
 
 =====Edytuj pasek przycisków=====
@@ -1345,7 +1345,7 @@ Pozwala zmienić przyciski bezpośrednio pod menu głównym.
 
 Zobacz
 [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków].
-<br />
+<br /><br />
 
 
 <a id="Edytuj-pasek-przycisków-2-(pionowy)"></a>
@@ -1356,26 +1356,26 @@ Pozwala zmienić przyciski dodatkowe w pionie między panelami.
 
 Zobacz
 [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków].
-<br />
+<br /><br />
 
 
 =====Edytuj bezpośrednio pliki konfiguracyjne=====
 
 Otwiera pliki [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini] oraz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
-<br />
+<br /><br />
 
 
 <a id="Ciemny---Normalny"></a>
 =====Ciemny<->Normalny=====
 
 Tryb normalny lub ciemny
-<br />
+<br /><br />
 
 
 =====Zapisz pozycję okna=====
 
 Dzięki tej opcji menu jest zapisywana aktualna pozycja i rozmiar Total Commandera. Pozwoli to również zapisać aktualny tabulator w oknie pliku. Położenie jest zapisywane oddzielnie dla każdej rozdzielczości ekranu.
-<br />
+<br /><br />
 
 
 =====Zapisz ustawienia=====
