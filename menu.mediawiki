@@ -450,7 +450,7 @@ Można teraz także używać wyrażeń regularnych. Muszą zaczynać się od "<"
 
 Można skonfigurować, czy '''Num +''' powinno wybierać tylko pliki, pliki+foldery. Użyj '''Shift+Num +''' dla drugiej opcji z dwóch. '''Num -''' ZAWSZE odznacza pliki i foldery ze względów bezpieczeństwa. '''Shift+Num -''' zawsze odznacza tylko pliki.
 
-Można wybierać powiązane pliki (>=9.12). Na przykład, chcesz wybrać wszystkie pliki obrazów RAW (.cr2), ale tylko wtedy, gdy plik jpg znajduje się w tym samym katalogu. Można to zrobić za pomocą następującego łańcucha selekcji:
+Można wybierać powiązane pliki (v>=9.12). Na przykład, chcesz wybrać wszystkie pliki obrazów RAW (.cr2), ale tylko wtedy, gdy plik jpg znajduje się w tym samym katalogu. Można to zrobić za pomocą następującego łańcucha selekcji:
 *.jpg>*.cr2
 Obsługiwane są również bardziej złożone systemy nazewnictwa. Na przykład, jeżeli plik jpg jest nazwany IMG_1057.JPG a plik raw CRW_1057.CR2, wybrany ciąg znaków miałby postać:
 *.jpg>crw*.cr2
@@ -635,7 +635,7 @@ Dzięki temu poleceniu, można porównać dwa katalogi ze wszystkimi podkataloga
 
 Funkcja ta jest również przydatna do porównywania CD-R (utworzonych za pomocą programu do nagrywania płyt CD) z oryginałami. Aby to zrobić, należy zaznaczyć opcję "według zawartości".
 
-'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [[menu#MLSD|Synchronizacja katalogów przez FTP i MLSD]].
+'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [[menu#mlsd|Synchronizacja katalogów przez FTP i MLSD]].
 
 Zobacz także
 - Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__synchronize_dirs.htm Synchronizacja katalogów]
@@ -1260,15 +1260,15 @@ Polecenie z menu , która odwraca zaznaczenie w panelu ( Odwróć zaznaczenie ).
 
 Aby zaznaczyć plik, należy kliknąć go myszą lub wskazać kursorem i nacisnąć klawisz ''insert''. Jeżeli w konfiguracji określono, że do zaznaczania używany jest prawy przycisk myszki, lewy przycisk tylko przesuwa kursor. Należy używać prawego przycisku myszki do zaznaczania elementów. Jeżeli zaznaczono folder, używając '''spacji''', pokazana jest całkowita ilość miejsca używana przez ten katalog.
 
-Można zaznaczać pliki jednym kliknięciem na ich ikonach (>=v8.5).
+Można zaznaczać pliki jednym kliknięciem na ich ikonach (v>=8.5).
 
 '''Zaznaczanie wielu kolejnych plików'''
 
 Kliknij odpowiednim przyciskiem myszki na pierwszym pliku, który zostanie zaznaczony (w wybranej w konfiguracji), naciśnij i przytrzymaj klawisz Shift i kliknij na ostatni pliku w celu jego zaznaczenia. Przy zaznaczaniu prawym przyciskiem myszki można kliknąć i przeciągać nad plikami w celu ich zaznaczenia. Podczas korzystania z ekranu dotykowego w tym trybie można zaznaczyć w ten sposób wiele plików: Naciśnij i przytrzymaj palec na ekranie, aż pojawi się kwadrat. Teraz przeciągnij palcem przez pliki, aby je zaznaczyć. Alternatywnie, można uzyskać menu kontekstowe po zwolnieniu ekranu, nie zaznaczając żadnych plików.
 
-Podczas korzystania z trybu wyboru lewym przyciskiem myszki, zaznacz pliki tak jak w Eksploratorze: Kliknij ZA nazwą pliku, który nie został jeszcze zaznaczony i przeciągnij prostokąt w celu zaznaczenia grupy plików (>=v9.
+Podczas korzystania z trybu wyboru lewym przyciskiem myszki, zaznacz pliki tak jak w Eksploratorze: Kliknij ZA nazwą pliku, który nie został jeszcze zaznaczony i przeciągnij prostokąt w celu zaznaczenia grupy plików (v>=9.
 
-Symbole wieloznaczne można ograniczyć do niektórych podkatalogów, np. podczas korzystania z widoku gałęzi(>=v9.1):
+Symbole wieloznaczne można ograniczyć do niektórych podkatalogów, np. podczas korzystania z widoku gałęzi(v>=9.1):
 # W stosunku do bazowego katalogu: \subdir1\subdir2\*.ext or \*.ext
 # Względem dowolnego podkaatalogu: subdir1\subdir2\*.ext (Zwróć uwagę na brakujący odwrotny ukośnik na początku)
 # Znak wieloznaczny ** może być użyty do pominięcia podkatalogów, np. subdir\**\*.txt znajduje pliki tekstowe, w których względna ścieżka zawiera "podkatalog" w dowolnym miejscu ścieżki
