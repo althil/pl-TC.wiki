@@ -30,7 +30,7 @@ Przed edycją, by zmienić swoje menu należy zrobić kopie .
 
 [[https://www.ghisler.ch/wikide/images/thumb/9/93/Menu11.png/450px-Menu11.png]]
 
-Standardowo na tzw. listwie menu od lewej strony ustawione są następujące elementy :
+Standardowo na tzw. listwie menu od lewej strony ustawione są następujące elementy  :
 
 {|
 | [[menu#Pliki|Pliki]]  || [[menu#Zaznacz|Zaznacz]] || [[menu#Polecenia|Polecenia]] || [[menu#sieć|Sieć]] ||  [[menu#Widok|Widok]] || [[menu#Konfiguracja|Konfiguracja]] || [[menu#Start|Start]] || &nbsp; || [[menu#Pomoc|Pomoc]]
@@ -39,7 +39,7 @@ Standardowo na tzw. listwie menu od lewej strony ustawione są następujące ele
 
 ===== Podmenu =====
 
-W każdej kolumnie menu głównego są następujące elementy podmenu (ze skrótem klawiszowym):
+W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako kolejna lista rozwijalna (patrz obraz powyżej) :
 
 ====Pliki====
 
@@ -222,79 +222,174 @@ skojarzenia domyślnego czasownika (otwarte), ikony oraz zdefiniować dodatkowe 
 |-
 | &nbsp; || '''Anuluj''' &nbsp; &nbsp; &nbsp; Zamyka okno dialogowe bez zapisywania zmian.
 |}
-<br /><br />
+<br />
 
 
 =====Właściwości=====
 
+'''Jeżeli masz uruchomioną aktualną wersję systemu Windows, domyślne "Właściwości" są pokazane w oknie dialogowym. Okno to pokazuje również informacje o wersji, jeżeli plik je zawiera.'''
+
+W Windows 3.1 i Windows NT 3.51 to okno dialogowe pokazuje kilka danych na temat plików wykonywalnych i bibliotek DLL, jeżeli zawierają strukturę '''VERSIONINFO''' (większość nowych programów Windows zawiera te dane). W tej strukturze można znaleźć interesujące dane na temat programu lub pliku, w tym krótki opis, nazwa produktu do którego należy plik, firma, numer wersji pliku i produktu oraz Prawa autorskie.
+
+To okno dialogowe można również otworzyć, naciskając ALT+ENTER.
 <br /><br />
 
 
 =====Oblicz zajmowaną przestrzeń=====
 
+Oblicza zajmowaną przestrzeń poprzez zaznaczenie plików i całych podkatalogów. Jeżeli nie zostanie wybrany żaden plik, obliczana jest zajmowana przestrzeń przez plik lub katalog pod paskiem kursora. Dodatkowo, rozmiar pliku jest zaokrąglany do rozmiaru klastra z katalogu źródłowego i docelowego, aby uzyskać rzeczywistą wymaganą przestrzeń. Przestrzeń dla informacji o katalogu nie jest rozważana.
+
+Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest dostępna.
 <br /><br />
 
 
 =====Narzędzie wielokrotnej zamiany=====
 
+Pozwala zmienić nazwę wszystkich [https://www.ghisler.ch/help/totalcmd/select_files.htm zaznaczonych] plików, używając zaawansowanych opcji zmiany nazwy:
+- Tworzenie numerowanej listy plików
+- Konwersja na małe/duże litery
+- Zastępowanie ciągu znaków w nazwie innym ciągiem
+- Dodawanie aktualnej daty/godziny do nazwy pliku
+- Zachowanie tylko niektórych znaków nazwy pliku
+
+Wyniki przedstawione są bezpośrednio w polu wyników, poniżej opcji zmiany nazwy, przed wykonaniem zmiany nazw plików.
+
+Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box___multi_rename_tool.htm Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy] szczegóły!
 <br /><br />
 
 
 =====Edytuj komentarz=====
 
+Pozwala ustawić lub zmienić komentarz pliku zapisany w pliku o nazwie descript.ion lub files.bbs. Komentarze mogą być wyświetlane z Wyświetl - Komentarze (Ctrl+Shift+F2) w ramach listy plików, lub poprzez przesunięcie kursora nad nazwę pliku. Dla tych ostatnich, należy włączyć porady w stylu Win32 [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm Konfiguracja - Wyświetl].
+
+Uwaga: Komentarze pracują tylko z normalnymi plikami, a nie z plikami w archiwach (ZIP itp.), na serwerach FTP, lub wtyczkach.
+
+Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box___edit_comment.htm Okno dialogowe - Edycja komentarza], Aby zobaczyć więcej szczegółów!
 <br /><br />
 
 
 ======Drukuj Listę plików======
 
+Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print.htm okno dialogowe] podglądu wydruku, aby wydrukować listę wszystkich wybranych plików. W zależności od aktualnego trybu wyświetlania, tylko nazwy plików, pełne dane pliku lub drzewo katalogów jest drukowane. Podczas drukowania listy plików, tylko wybrane pliki są drukowane, podczas drukowania drzewa, drukowane jest całe wyświetlane drzewo.
 <br /><br />
 
 
 ======Drukuj Listę plików z podkatalogami======
 
+Pozwala na drukowanie wybranych plików i katalogów włącznie z ich podkatalogami. Zostanie wyświetlony monit o wpisanie ilości poziomów podkatalogów (zagłębienie) do wydrukowania. -1 Oznacza nieograniczone zagłębienie. Ponadto można określić, które pliki mą być wydrukowane, np. """*.doc *.txt""" dla wszystkich tekstów, lub *.* '''| *.bak *.~*''' wykluczyć wszystkie kopie zapasowe. Nie pracuje z FTP i połączeniami przez porty równoległe.
 <br /><br />
 
 
 ======Drukuj Zawartość pliku pod kursorem======
 
+Pozwala na drukowanie jednego wybranego pliku. Pracuje to tylko wtedy, gdy plik jest skojarzony z programem '''do drukowania'''. Dla plików, które nie są skojarzone z programem '''w celu wydrukowania''', należy załadować je do edytora i stamtąd wydrukować.
+Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest dostępna.
 <br /><br />
 
 
 =====Podziel plik=====
 
+Funkcja ta pozwala podzielić jeden (duży) plik na kilka mniejszych plików (zwykle o tym samym rozmiarze), np. do przesłania za pośrednictwem Internetu lub z dyskietki. Częściowe pliki mogą być zapisywane bezpośrednio na dyskietkach, lub do katalogu na dysku twardym.
+
+Na komputerze docelowym, pliki mogą być łączone albo z Total Commandera (Polecenie [[menu#scalaj pliki|Połącz pliki]] ), lub, np. z polecenia DOS '''copy'''. wierszem poleceń będzie:
+ copy /b część.001 + część.002 + część.003 + part.004 original.dat
+Łączy części od 1 do 4 do pliku original.dat.
+Po podzieleniu Total Commander tworzy plik z rozszerzeniem '''.crc'''. Plik ten zawiera nazwę i rozmiar oryginalnego pliku, jak również sumę kontrolną CRC. Nie musisz tego pliku CRC łączyć z plikiem innego programu. Jednak Total Commander może przetestować ten plik, jeżeli oryginalny plik został odtworzony prawidłowo.
+
+'''Podziel 'xxx' plików do katalogu'''
+:::: Tutaj można wpisać ścieżkę docelową. Nazwy plików będą wybrane przez Total Commandera w ten sposób: przechowywana nazwa i rozszerzenie jest zmieniane na 0,001, 0,002 itp. Możliwe są maksymalnie 999 części. Pozostaw puste pole, aby podzielić do bieżącego katalogu.
+
+:::: '''Bajtów na plik''' Tutaj można wpisać żądany rozmiar każdego pliku w znakach ręcznie (bajty), lub wybrać jeden z predefiniowanych rozmiarów z listy. Jeżeli wybierzesz 'automatycznie', Total Commander będzie używał całej wolnej przestrzeni (na dyskach wymiennych). Kiedy wybrano podział na dysku twardym, 'automatycznie' użyty będzie rozmiar 1,44 MB (3 1/2 " dyskietka). Można również użyć jednostek dla większych plików: K, M oraz G. Są one standardem dla KBajtów, Megabajtów i Gigabajtów, mierzone w jednostkach komputerowych (1k=1024 Bajty, 1M=1024 k, 1G=1024 M).
+
+'''Usuń pliki na dysku docelowym (tylko dyski wymienne)'''
+:::: Jeżeli ta opcja jest zaznaczona, wszystkie pliki w katalogu docelowym i poniżej będą usunięte. Przed usunięciem, Total Commander wyświetla listę plików i prosi o potwierdzenie ich usunięcia.
 <br /><br />
 
 
 =====Scalaj pliki=====
 
+Funkcja ta pozwala na łączenie wielu plików do jednego dużego pliku. Total Commander może łączyć nie tylko pliki utworzone za pomocą własnej funkcji [[menu#podziel plik|podziel plik]], ale również pliki utworzone za pomocą polecenia Unix '''split -b'''. Umieść kursor na ''pierwszym pliku częściowym'' i wybierz 'łączenie plików'. Nazwy plików muszą być ponumerowane w kolejności rosnącej lub posiadać listy w kolejności rosnącej. Total Commander wykrywa '''plik.001, plik.002, plik.003''', lecz również '''plikaa, plikab, plikac''' itp. oraz nazwa pliku.00000.zip.part.
+
+Jeżeli plik o tej samej nazwie i rozszerzeniu '''.crc''' znajduje się w tym samym katalogu, jako jeden z częściowych plików Total Commander będzie używać tego pliku, aby sprawdzić połączony plik na błędy. Ponadto oryginalna nazwa pliku przechowywane w pliku CRC będzie używana jako nazwa docelowa połączonego pliku.
+
+Po połączeniu, ilość znalezionych części będzie pokazane w tytule okna dialogowego.
+
+'''Połącz XXX oraz wszystkie pliki z nazwami rosnącymi do następującego katalogu:'''
+:::: Tutaj można wpisać ścieżkę docelową. Pozostaw to pole puste, aby połączyć pliki w bieżącym katalogu.
 <br /><br />
+
 
 <a id="Zakoduj-plik(i)-(MIME,-UUE,-XXE)"></a>
 =====Zakoduj plik(i) (MIME, UUE, XXE)=====
 
+Dzięki tej funkcji można konwertować pliki binarne, takie jak programy lub archiwa do zwykłego tekstu, np. wysyłanie pliku przez Internet e-mailem. Tekst wyjściowy będzie zapisany jako jeden duży plik, lub podzielony na kilka plików częściowych.
+
+Na komputerze docelowym, można odtworzyć oryginalny plik albo z Total Commandera (poleceniem dekodowania plików), lub z innych programów, takich jak '''Wincode''', co jest szeroko rozpowszechniane bezpłatnie koder/dekoder.
+
+'''Koduj plik XXX do katalogu:'''
+:::: Tutaj można wpisać ścieżkę docelową. Nazwy plików będą wybrane przez Total Commandera w ten sposób: nazwa jest przechowywana, a rozszerzenie zostanie zmienione na '''.B64''' (MIME), '''.UUE''' (UUEncode) oraz odpowiednio '''.XXE''' (XXEncode). Pozostaw puste pole kodowania do bieżącego katalogu.
+
+:::: '''Koduj jako''' Tutaj można określić pożądaną metodę kodowania. '''MIME''' jest w formacie poczty internetowej. '''UUE''' jest stosunkowo stary, lecz rozpowszechniony w formacie specjalnie dla skrzynek pocztowych, które jednak nie są odtwarzane wszędzie (np. przez kilka serwerów internetowych). '''XXE''' pozwala uniknąć wad UUE, ale jest znacznie mniej rozpowszechniony.
+
+:::: '''Wierszy na plik''' Ustawia ilość wierszy na zakodowany plik. Jeżeli pozostawimy puste, zostanie utworzony tylko jeden plik wyjściowy. Ilość wierszy nagłówka NIE jest wliczana w tą ilość. Nagłówek zawiera dane, takie jak nazwa oryginalnego pliku.
+
+:::: '''Bajtów na plik''' Ustawia rozmiar częściowych plików w znakach (bajtach). Rozmiar nagłówków plików nie jest obliczany. W związku z tym wytworzone pliki są nieco większe niż wybrane.
 <br /><br />
 
 
 <a id="Dekoduj-plik(i)-(MIME,-UUE,-XXE,-BinHex)"></a>
 =====Dekoduj plik(i) (MIME, UUE, XXE, BinHex)=====
 
+Funkcja ta pozwala na kodowanie jednego pliku lub wielu plików częściowych do jednego pliku. Total Commander obsługuje formaty MIME, UUEncode, BinHex, XXEncode, (wersja 4.0), a teraz również Yenc. Wystarczy umieścić kursor na pliku do dekodowania, albo na pierwszym pliku częściowym i wybrać odpowiednio 'dekoduj pliki'. Nazwy plików muszą być numerowane w kolejności rosnącej, lub litery w kolejności rosnącej. Total Commander wykrywa '''file001.uue, file002.uue, file003.uue''', ale również '''fileaa, fileab, fileac'''. 
+
+Nieprawidłowe znaki w nazwach docelowych zostaną zmienione na podkreślenia "_". W przypadku duplikatu nazwy, wybierz "automatyczna zmiana nazwy kopiowania" do automatycznego tworzenia nowych nazw w postaci nazwa(2), nazwa(3) itd.
+
+'''Dekoduj XXX plików do katalogu:'''
+:::: Tutaj można wpisać ścieżkę docelową. Nazwa pliku z pliku docelowego zostanie odczytana z zakodowanego pliku. Pozostaw to pole puste, aby połączyć pliki w bieżącym katalogu.
 <br /><br />
 
 
 <a id="Utwórz-plik(i)-sum-kontrolnych-(CRC32,-MD5,-SHA1)"></a>
 =====Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)=====
 
+Dzięki tej funkcji można tworzyć sumy kontrolne plików, aby upewnić się, czy plik jest kopiowany w stanie nienaruszonym, np. w sieci lub na wymiennym nośniku. Można utworzyć albo pojedynczy plik SFV dla wszystkich wybranych plików lub oddzielny plik SFV dla każdego pliku. Można nawet tworzyć sumy kontrolne rekursywnie dla wszystkich plików w wybranych katalogach.
+
+Na komputerze docelowym, można sprawdzić sumy kontrolne CRC z [[menu#weryfikuj sumy kontrolne (z plików sum kontrolnych)|Weryfikacją sum kontrolnych (z sum kontrolnych plików)]], lub innych narzędzi SFV.
+
+:::: '''Zapisz CRC pliku''' do: Tutaj można wpisać ścieżkę docelową i nazwę pliku. Nazwa musi zawierać symbole wieloznaczne (*) przy tworzeniu jednego SFV na wybrany plik. Po wpisaniu dwóch znaków "*", np. *.*, sfv, nowe rozszerzenie będzie dołączone do pełnej nazwy/rozszerzenia.
+
+'''Utwórz oddzielne pliki SFV dla każdego pliku:'''
+:::: Pozwala utworzyć jeden plik SFV na wybrany plik. Jest to przydatne, gdy chcesz wysłać pliki do różnych odbiorców.
+
+'''Metoda sumy kontrolnej:'''
+:::: '''CRC32 (SFV)''' Tworzy sumy kontrolne CRC32, używając formatu pliku SFV. Najszybsza, ale najmniej bezpieczna metoda.
+
+:::: '''MD5''' Tworzy sumy kontrolne MD5. Są bardziej bezpieczne niż sumy kontrolne CRC, ponieważ są one dłuższe i używają bardziej zaawansowanego algorytmu. Nowość: Sumy kontrolne MD5 są teraz przechowywane z małymi literami.
+
+:::: '''SHA1''' Tworzy sumy kontrolne SHA1. Są one nawet bardziej bezpieczne, ale wciąż nie tak często używane jako MD5.
+
+:::: '''SHA256''' Tworzy sumy kontrolne SHA2 o długości 256 bitów.
+
+:::: '''SHA512''' Tworzy sumy kontrolne SHA2 o długości 512 bitów. Najbezpieczniejsza, ale najwolniejsza metoda.
 <br /><br />
 
 
 <a id="Weryfikuj-sumy-kontrolne-(z-plików-sum-kontrolnych)"></a>
 =====Weryfikuj sumy kontrolne (z plików sum kontrolnych)=====
 
+Dzięki tej funkcji można sprawdzić sumy kontrolne zapisane w plikach sum kontrolnych, aby upewnić się, czy plik nie jest uszkodzony, np. po skopiowaniu go z sieci lub z wymiennego nośnika. Można tworzyć takie pliki SFV z funkcją [[menu#utwórz plik(i) sum kontrolnych (crc32, md5, sha1)|Utwórz sumy kontrolnej pliku(ów) (CRC32, MD5, SHA1)...]]. Funkcja działa w tle, można przełączyć się z powrotem do Total Commandera i kontynuować pracę. Obecnie Total Commander może sprawdzać sumy kontrolne w formacie CRC32, MD5, SHA1, SHA256 oraz SHA512.
+
+Pliki z nieprawidłową sumą kontrolną są wybierane w bieżącej liście plików. Przyciski strzałek w prawym dolnym rogu i klawisze skrótu Ctrl+strzałka w górę/dół, mogą być używane, aby przejść do wszystkich nazw z nieprawidłowymi sumami kontrolnymi.
+
+Funkcja obsługuje pliki CRC w ANSI, UTF-8 (ze znacznikiem kolejności bajtów, BOM) lub w formacie UTF-16 (z lub bez BOM).
+
+Nowość: Możesz teraz sprawdzić sumę kontrolną pliku pod kursorem, kopiując sumę kontrolną do schowka (np. na stronie internetowej, gdzie można pobrać plik), a następnie wybrać tą funkcję.
 <br /><br />
 
 
 =====Zakończ=====
 
+Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w [https://www.ghisler.ch/help/totalcmd/ini_file_settings.htm wincmd.ini].
 <br /><br />
 
 
