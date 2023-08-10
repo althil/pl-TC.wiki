@@ -1581,13 +1581,13 @@ SEPARATOR
 
 ====cm_GotoPreviousDir====
 
-Przycisk 8 . Wstecz
+Przycisk 8 . Wstecz - panel wraca do wcześniejszego widoku katalogu (poprzedniego)
 <br /><br />
 
 
 ====cm_GotoNextDir====
 
-Przycisk 9 . Do przodu
+Przycisk 9 . Do przodu - anulowanie przycisku Wstecz i cofnięcie tamtego polecenia
 <br />
 
 
@@ -1596,13 +1596,13 @@ SEPARATOR
 
 ====cm_PackFiles====
 
-Przycisk 10 . Spakuj pliki
+Przycisk 10 . Spakuje pliki
 <br /><br />
 
 
 ====cm_UnpackFiles====
 
-Przycisk 11 . Rozpakuj wszystkie
+Przycisk 11 . Rozpakowanie (wszystko)
 <br />
 
 
@@ -1611,7 +1611,7 @@ SEPARATOR
 
 ====cm_FtpConnect====
 
-Przycisk 12 . Połącz z serwerem FTP
+Przycisk 12 . Połączenie z serwerem FTP
 <br /><br />
 
 
@@ -1626,25 +1626,25 @@ SEPARATOR
 
 ====cm_SearchFor====
 
-Przycisk 14 . Wyszukaj 
+Przycisk 14 . Wyszukanie 
 <br /><br />
 
 
 ====cm_MultiRenameFiles====
 
-Przycisk 15 . Zmień nazwę wielu plikom
+Przycisk 15 . Zmienia nazwę wielu plikom
 <br /><br />
 
 
 ====cm_FileSync====
 
-Przycisk 16 . Synchronizuj katalogi
+Przycisk 16 . Synchronizuje katalogi
 <br /><br />
 
 
 ====cm_CopyFullNamesToClip====
 
-Przycisk 17 . Kopiuj nazwy z pełną ścieżką dostępu
+Przycisk 17 . Kopiuje nazwy z pełną ścieżką dostępu
 <br />
 
 
