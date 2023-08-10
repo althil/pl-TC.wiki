@@ -1,5 +1,59 @@
+==Wtyczki== <!--...-->
 
- ...under constuction:
+Wtyczki są rozszerzeniami Total Commander napisane przez nas samych lub osoby trzecie. Wtyczki zwiększają funkcjonalność Total Commandera. Istnieją 4 podstawowe rodzaje wtyczek:
+__TOC__
+1.
+===Wtyczki pakera===
+
+Używane są one do rozpakowywania określonych typów plików, zazwyczaj w formacie archiwów. Niektóre wtyczki pakera obsługują także tworzenie nowych archiwów obsługiwanego typu i modyfikowanie istniejących archiwów. Przykładami są: <br />
+Wtyczki do <br />
+- pakowanie/rozpakowywanie archiwów bzip2, format podobny do wbudowanego gzip. <br />
+- tworzenie listy plików w wybranych katalogach. Przydatne do tworzenia katalogów całych dysków <br />
+- tworzenie pliku wsadowego dla wszystkich wybranych plików, np. do wielokrotnego kopiowania wsadowego <br /><br />
+
+2.
+===Wtyczki systemu plików===
+
+Wtyczki systemu plików są używane przez Otoczenie sieciowe. Zazwyczaj mają dostęp do pewnej części komputera, które nie mogą być dostępne za pośrednictwem liter dysków, lub jakiegoś systemu zdalnego. Przykładami są: <br />
+Wtyczki do dostępu <br />
+- Windows CE lub urządzenie PocketPC dołączone do komputera <br />
+- zdalne serwery sieciowe poprzez HTTP do pobierania całej listy plików <br />
+- serwer poczty e-mail <br /><br />
+
+3.
+===Wtyczki przeglądarki===
+
+Przeglądarka wyświetla specjalne wtyczki typów plików wbudowanych w przeglądarkę, jak również w panelu szybkiego podglądu (Ctrl+Q). Przykładami są: <br />
+Wtyczki do wyświetlania <br />
+- Bazy danych DBF <br />
+- Pliki PDF (format Adobe's portable document) <br />
+- kod źródłowy dla C, Pascal, Java, itp. z podświetlaniem składni <br /><br />
+
+4.
+===Zawartość wtyczek===
+
+Zawarte wtyczki mają kilka przeznaczeń: Wyszukiwanie szczególnych właściwości pliku i zawartości, wyświetlanie tych właściwości na liście plików i korzystanie z nich w narzędziu wielokrotnej zmiany nazwy, aby dodać je do nazwy pliku. Przykładami są: <br />
+- Znaczniki id mp3 (wykonawca, tytuł, album itp.) <br />
+- informacje o zdjęciach cyfrowych z plików JPEG w formacie EXIF (przysłona, czasu ekspozycji, użycie lampy błyskowej itp.) <br />
+- atrybuty pliku, jak czas utworzenia pliku, numer wersji programu itp. <br /><br />
+
+<!-- ... -->
+
+Gdzie znaleźć wtyczki?
+
+Wtyczki zatwierdzone przez nas można znaleźć na naszej stronie sieciowej www.ghisler.com pod '''Addons - Plugins'''. Nowe wtyczki są zwykle testowane na naszym forum wtyczek, osiągalnego na naszej stronie internetowej.
+
+Jak zainstalować wtyczkę?
+
+Nowe wtyczki mogą być instalowane automatycznie po prostu klikając dwukrotnie plik wtyczki ZIP. Pojawi się pytanie, gdzie umieścić wtyczkę, a Total Commander zrobi resztę.
+
+Ponadto, każda wtyczka zawiera plik Readme z instrukcjami. Wtyczki są instalowane zwykle w ten sposób: Najpierw rozpakuj wtyczkę do katalogu, np. do c:\Totalcmd\Plugins . A następnie dodaj wtyczkę do Total Commandera: <br />
+- Przejdź do Konfiguracja - Opcje - Wtyczki i kliknij na przycisk typy wtyczek, które chcesz zainstalować.
+
+Jak napisać własną wtyczkę?
+
+Wtyczki w sekcji www.ghisler.com zawierają również przewodnik pisania wtyczki dla każdego rodzaju wtyczki. Istnieją również przykładowe wtyczki z pełnym kodem źródłowym, najczęściej napisanym w C, niektóre w Delphi.
+<br />&nbsp;
 
 
 ----
