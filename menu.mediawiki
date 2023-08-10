@@ -695,7 +695,7 @@ Odpowiednio ze skrótów klawiaturowych ALT+ lewa strzałka (powrót) i ALT+praw
 =====Otwórz okno wiersza poleceń=====
 
 Uruchamia proces poleceń programu, w którym zmienną środowiskową wskazuje COMSPEC. Normalnie, jest to cmd.exe w systemach opartych na NT i command.com w systemach opartych na Win95, ale może być także proces zdefiniowany przez użytkownika, podobnie jak 4DOS/4NT. Wiersz poleceń otworzy się w bieżącym katalogu źródłowym.
-<br /><br />
+<br />[[https://www.ghisler.ch/wiki/images/4/43/Filelist_icon_library_example_03.png]]<br />
 
 
 <a id="widok-gałęzi-(z-podkatalogami)"></a>
