@@ -2,7 +2,7 @@
 
 Na [http://ghisler.com oficjalnej stronie] można znaleźć instrukcje dotyczące niektórych konkretnych zadań:
 
-* Początkujący: w [http://www.ghisler.com/beginners.htm "'''English'''"],
+* Początkujący: w [http://www.ghisler.com/beginners.htm "'''English'''"],<br />&nbsp;[[https://www.ghisler.ch/help/image/tota0030.gif|]]
 
 * Zaawansowani użytkownicy: w [http://www.ghisler.com/advanced.htm "'''English'''"]
 
