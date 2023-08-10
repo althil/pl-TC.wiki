@@ -590,7 +590,7 @@ Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są ta
 |-
 |_______________________________________________________________________
 |-
-| [[menu#źródłowy<->docelowy|Źródłowy<->Docelowy]]                      ||Ctrl+U 
+| [[menu#źródłowy---docelowy|Źródłowy<nowiki><</nowiki>->Docelowy]]                      ||Ctrl+U 
 |-
 | [[menu#źródłowy=docelowy|Źródłowy=Docelowy]]
 |}
@@ -748,7 +748,7 @@ Przycisk ma dwa cele:
 
 
 <a id="Źródłowy---Docelowy"></a>
-=====Źródłowy<->Docelowy=====
+=====Źródłowy<nowiki><</nowiki>->Docelowy=====
 
 Wymienia zawartość lewego i prawego pliku systemu Windows. Ustawienia takie jak kolejność sortowania są zachowane.
 
@@ -1288,7 +1288,7 @@ Klawisz skrótu: '''F2''' lub '''CTRL+R'''
 |-
 | [[menu#edytuj bezpośrednio pliki konfiguracyjne|Edytuj bezpośrednio pliki konfiguracyjne]]...
 |-
-| [[menu#ciemny<->normalny|Ciemny<->Normalny]]
+| [[menu#ciemny---normalny|Ciemny<nowiki><</nowiki>->Normalny]]
 |-
 |[[menu#zapisz pozycję okna|Zapisz pozycję okna]]
 |-
@@ -1368,7 +1368,7 @@ Otwiera pliki [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settin
 
 
 <a id="Ciemny---Normalny"></a>
-=====Ciemny<->Normalny=====
+=====Ciemny<nowiki><</nowiki>->Normalny=====
 
 Tryb normalny lub ciemny
 <br /><br />
@@ -1469,13 +1469,13 @@ Okienko `About` z ogólnymi informacjami o programie
 
 === Przyciski ===
 
-[[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]
+<!--[[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]-->[[https://github.com/althil/pl-TC/blob/main/doc/tc-toolbar.png|toolbar]]
 
 Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne.
 Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione ikony:
 
 {|
-|[[menu#cm_Rereadsource|1]]||[[menu#SEPARATOR|<span title=separator>&nbsp;</span>]]
+|<!--[[menu#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]--><!--<a href="#cm_Rereadsource"><img src="./../blob/main/doc/wcmicons0.png"></a>--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png|48px|link="https://github.com/althil/pl-TC/wiki/menu#cm_Rereadsource"]]-->[[menu#cm_Rereadsource|1]]<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png"> ||[[menu#SEPARATOR|<span title=separator>&nbsp;</span>]]
 |[[menu#cm_srcshort|2]]
 |[[menu#cm_srclong|3]]
 |[[menu#cm_SrcThumbs|4]]
