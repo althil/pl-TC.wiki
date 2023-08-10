@@ -113,11 +113,11 @@ Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,'
 
 =====Spakuj=====
 
-Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[menu#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i wybrać pakuj z menu Pliki.
+Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[menu#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i kliknięciem wskazać Spakuj... z menu Pliki.
 
 Zostanie otwarte [https://www.ghisler.ch/help/totalcmd/dialog_box__pack.htm Okno dialogowe] do wyboru parametrów pakowania.
 
-'''Ważne:''' W oknie dialogowym należy teraz określić '''nazwę pakera''' (zip, arj, lha, rar, uc2 lub ace) z dwukropkiem [ : ] pomiędzy pakerem a nazwą pliku, '''w przeciwnym razie pliki będą kopiowane!!!'''
+'''Ważne:''' W oknie dialogowym należy teraz określić '''nazwę pakera''' (zip, arj, lha, rar, uc2 lub ace) z dwukropkiem [ : ] pomiędzy pakerem a nazwą pliku, '''w przeciwnym razie pliki będą kopiowane!!'''
 
 Należy pamiętać, że większość pakerów posiada '''górny limit 2 GB''' na archiwum. Wbudowany paker ZIP obsługuje większe archiwa (kompatybilne z WinZip i PKZIP), ale nie może być rozpakowany przez wszystkie pakery ZIP.
 
@@ -125,17 +125,17 @@ Należy pamiętać, że większość pakerów posiada '''górny limit 2 GB''' na
 
 '''Nie można utworzyć plików CABINET!'''
 
-Pakiet/rozpakuj (ZIP i zewnętrzne pakery) oraz operacje kopiowania mogą być przeniesione do '''tła''' poprzez naciśnięcie przycisku 'tło' w oknie dialogowym postępu. Pozwala to robić inne rzeczy w Total Commanderze podczas operacji. Może być konieczne naciśnięcie klawiszy F2 lub Ctrl+R, aby odświeżyć katalog po zakończeniu operacji w tle. Inaczej modyfikowane pliki nie będą pokazane.
+Pakowanie/rozpakowanie (ZIP i zewnętrzne pakery) oraz operacje kopiowania mogą być przeniesione do '''tła''' poprzez naciśnięcie przycisku 'tło' w oknie dialogowym postępu. Pozwala to robić inne rzeczy w Total Commanderze podczas operacji. Może być konieczne naciśnięcie klawiszy F2 lub Ctrl+R, aby odświeżyć katalog po zakończeniu operacji w tle. Inaczej modyfikowane pliki nie będą pokazane.
 <br /><br />
 
 
 =====Rozpakuj=====
 
-Umożliwia rozpakowywanie wszystkich lub określonych plików z archiwum pod paskiem kursora lub z otwartego archiwum. Przesuń pasek kursora do właściwego archiwum i wybierz Rozpakuj z poziomu menu Pliki lub naciśnij '''ALT+F9'''.
+Umożliwia rozpakowywanie wszystkich lub określonych plików z archiwum pod paskiem kursora lub z otwartego archiwum. Przesuń pasek kursora do właściwego archiwum i wybierz Rozpakuj... z poziomu menu Pliki lub naciśnij '''ALT+F9'''.
 
 Spowoduje to otwarcie [https://www.ghisler.ch/help/totalcmd/dialog_box__unpack.htm Okna dialogowego] do wybrania katalogu docelowego. Następnie można wpisać symbole wieloznaczne (jak *.doc *.txt), aby określić, które pliki rozpakować. Jeżeli chcesz, aby rozpakować plik zawierający spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
 
-'''Wskazówka:''' W celu rozpakowania jedynie kilku plików, wystarczy dwukrotnie kliknąć na archiwum. Spowoduje to otwarcie archiwum i pokazanie jego zawartości. Następnie można skopiować pliki do wybranego katalogu za pomocą '''F5''' - kopiuj. Należy pamiętać, że w niektórych plikach RAR, także nazwy plików są szyfrowane. Total Commander to pokazuje, <Zaszyfrowany -> F5>. Takie archiwa można rozpakowywać jedynie całkowicie za pomocą '''ALT+F9''' lub '''F5'''.
+'''Wskazówka:''' W celu rozpakowania jedynie kilku plików, wystarczy dwukrotnie kliknąć na archiwum. Spowoduje to otwarcie archiwum i pokazanie jego zawartości. Następnie można skopiować pliki do wybranego katalogu za pomocą '''F5''' - kopiuj. Należy pamiętać, że w niektórych plikach RAR, także nazwy plików są szyfrowane. Total Commander to pokazuje, <nowiki><</nowiki>Zaszyfrowany -> F5>. Takie archiwa można rozpakowywać jedynie całkowicie za pomocą '''ALT+F9''' lub '''F5'''.
 <br /><br />
 
 
