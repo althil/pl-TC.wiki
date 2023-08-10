@@ -1,6 +1,6 @@
 == Lista funkcji wbudowanych ==
 
-<!--[[https://www.ghisler.ch/wikide/images/b/be/MENU.png]]-->[[https://www.ghisler.ch/help/image/tota0015_shg.gif]]
+<!--[[https://www.ghisler.ch/wikide/images/b/be/MENU.png]]-->
 
 Menu główne programu Total Commander jest opisane w zwykłym pliku tekstowym. Plik ten zwykle znajduje się w podfolderze Language katalogu programu. 
 
@@ -28,7 +28,7 @@ Przed edycją, by zmienić swoje menu należy zrobić kopie .
 
 === Pozycje menu ===
 
-[[https://www.ghisler.ch/wikide/images/thumb/9/93/Menu11.png/450px-Menu11.png]]
+[[https://www.ghisler.ch/help/image/tota0015_shg.gif]]
 
 Standardowo na tzw. listwie menu  są następujące elementy  :
 
@@ -39,7 +39,8 @@ Standardowo na tzw. listwie menu  są następujące elementy  :
 
 ===== Podmenu =====
 
-W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako kolejna lista rozwijalna (patrz obraz powyżej) :
+[[https://www.ghisler.ch/wikide/images/thumb/9/93/Menu11.png/450px-Menu11.png]]
+W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako kolejna lista rozwijalna :
 
 ====Pliki====
 
@@ -1169,7 +1170,8 @@ Pokazuje dwa okna plików nad sobą, a nie obok siebie.
 
 =====Nowa zakładka folderu=====
 
-Pokazuje nową [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/folder_tabs.htm zakładkę foldera] w aktywnym panelu.
+Pokazuje nową [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/folder_tabs.htm zakładkę katalogu] w aktywnym panelu.
+[[https://www.ghisler.ch/help/image/tota0023.gif]]
 <br />
 
 
