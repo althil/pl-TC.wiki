@@ -112,7 +112,7 @@ Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,'
 
 =====Spakuj=====
 
-Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. [https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz] pliki i katalogi, które chcesz spakować i wybrać pakuj z menu Pliki.
+Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[menu#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i wybrać pakuj z menu Pliki.
 
 Zostanie otwarte [https://www.ghisler.ch/help/totalcmd/dialog_box__pack.htm Okno dialogowe] do wyboru parametrów pakowania.
 
@@ -245,7 +245,7 @@ Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest d
 
 =====Narzędzie wielokrotnej zamiany=====
 
-Pozwala zmienić nazwę wszystkich [https://www.ghisler.ch/help/totalcmd/select_files.htm zaznaczonych] plików, używając zaawansowanych opcji zmiany nazwy:
+Pozwala zmienić nazwę wszystkich <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm zaznaczonych]-->[[menu#zaznaczanie|zaznaczonych]] plików, używając zaawansowanych opcji zmiany nazwy:
 - Tworzenie numerowanej listy plików
 - Konwersja na małe/duże litery
 - Zastępowanie ciągu znaków w nazwie innym ciągiem
