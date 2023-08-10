@@ -1499,7 +1499,7 @@ Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zost
 |[[menu#cm_FileSync|16]]
 |[[menu#cm_CopyFullNamesToClip|17]]
 | | 
-|<!--[[menu#notepad|18]]-->[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/notepad.png|18]] ]
+|<!--[[menu#notepad|18]]--><!--[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/notepad.png|18]] ]-->[[menu#cm_srcshort|<img src="https://github.com/althil/pl-TC/blob/main/doc/notepad.png"> ]]
 |}
 
 ====cm_Rereadsource====
