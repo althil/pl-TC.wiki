@@ -748,7 +748,7 @@ Przycisk ma dwa cele:
 
 
 <a id="Źródłowy---Docelowy"></a>
-=====Źródłowy<nowiki><</nowiki>->Docelowy=====
+=====Źródłowy<->Docelowy=====
 
 Wymienia zawartość lewego i prawego pliku systemu Windows. Ustawienia takie jak kolejność sortowania są zachowane.
 
@@ -1368,7 +1368,7 @@ Otwiera pliki [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settin
 
 
 <a id="Ciemny---Normalny"></a>
-=====Ciemny<nowiki><</nowiki>->Normalny=====
+=====Ciemny<->Normalny=====
 
 Tryb normalny lub ciemny
 <br /><br />
