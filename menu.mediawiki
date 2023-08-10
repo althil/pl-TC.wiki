@@ -1469,7 +1469,7 @@ Okienko `About` z ogólnymi informacjami o programie
 
 === Przyciski ===
 
-<!--[[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]--->[[https://www.ghisler.ch/help/image/tota0018.gif]]
+[[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]
 
 Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne.
 Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione ikony:
