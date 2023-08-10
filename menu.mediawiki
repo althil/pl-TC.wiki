@@ -1328,15 +1328,15 @@ Różne <sup><nowiki>>www.ghisler.ch/help/totalcmd/dialog_box__configuration__mi
 -->
 Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 
-:'''Pole &nbsp; &nbsp; Opis'''
+: '''Pole &nbsp; &nbsp; &nbsp; &nbsp; Opis'''
 
-:OK &nbsp; &nbsp; &nbsp; Zapisuje zmiany wprowadzone do pliku [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini].
+: OK &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje zmiany wprowadzone do pliku [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini].
 
-:Anuluj &nbsp; Ignoruje zmiany i powraca do Total Commandera.
+: Anuluj &nbsp; &nbsp; Ignoruje zmiany i powraca do Total Commandera.
 
-:Pomoc &nbsp; Uruchamia z tej strony Pomoc systemu Windows.
+: Pomoc &nbsp; &nbsp; Uruchamia z tej strony Pomoc systemu Windows.
 
-:Zastosuj &nbsp; Stosuje aktualne ustawienia dla plików w dwóch oknach '''bez zamykania okna dialogowego'''.
+: Zastosuj &nbsp; Stosuje aktualne ustawienia dla plików w dwóch oknach '''bez zamykania okna dialogowego'''.
 <br />
 
 
