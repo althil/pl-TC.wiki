@@ -1476,7 +1476,7 @@ Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zost
 
 {|
 |<!--[[menu#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]--><!--<a href="#cm_Rereadsource"><img src="./../blob/main/doc/wcmicons0.png"></a>--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png|48px|link="https://github.com/althil/pl-TC/wiki/menu#cm_Rereadsource"]]-->[[menu#cm_Rereadsource|1]]<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png"> ||[[menu#SEPARATOR|<span title=separator>&nbsp;</span>]]
-|[[menu#cm_srcshort|2]]
+|[[menu#cm_srcshort|2]]<!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|64x48px|2]]--><!--<a href="#cm_srcshort"><img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png"></a>--><!--[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|2]] ]-->
 |[[menu#cm_srclong|3]]
 |[[menu#cm_SrcThumbs|4]]
 |[[menu#cm_SwitchSeparateTree|5]]
@@ -1499,7 +1499,7 @@ Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zost
 |[[menu#cm_FileSync|16]]
 |[[menu#cm_CopyFullNamesToClip|17]]
 | | 
-|[[menu#notepad|18]]
+|<!--[[menu#notepad|18]]-->[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/notepad.png|18]] ]
 |}
 
 ====cm_Rereadsource====
