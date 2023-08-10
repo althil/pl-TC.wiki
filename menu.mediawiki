@@ -96,7 +96,7 @@ W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako k
 
 =====Zmień Atrybuty=====
 
-Umożliwia ustawienie i resetowanie atrybutów tylko do '''odczytu(r), archiwalny (a), ukryty (h)''' oraz '''systemowy (s)'''. [https://www.ghisler.ch/help/totalcmd/select_files.htm Zaznacz] pliki, których atrybuty chcesz zmienić, a następnie wybierz ''Zmień atrybuty'' w menu ''Pliki''.
+Umożliwia ustawienie i resetowanie atrybutów tylko do '''odczytu(r), archiwalny (a), ukryty (h)''' oraz '''systemowy (s)'''. <!--https://www.ghisler.ch/help/totalcmd/select_files.htm--> [[menu#Zaznaczanie|Zaznacz]] pliki, których atrybuty chcesz zmienić, a następnie wybierz ''Zmień atrybuty'' w menu ''Pliki''.
 
 Można również zmienić datę i godzinę w pliku.
 
@@ -1554,6 +1554,7 @@ SEPARATOR
 
 Polecenie z menu , która odwraca zaznaczenie w panelu ( Odwróć zaznaczenie ).
 
+<a id="Zaznaczanie"></a>
 '''Zaznaczanie plików'''
 
 Aby zaznaczyć plik, należy kliknąć go myszą lub wskazać kursorem i nacisnąć klawisz ''insert''. Jeżeli w konfiguracji określono, że do zaznaczania używany jest prawy przycisk myszki, lewy przycisk tylko przesuwa kursor. Należy używać prawego przycisku myszki do zaznaczania elementów. Jeżeli zaznaczono folder, używając '''spacji''', pokazana jest całkowita ilość miejsca używana przez ten katalog.
