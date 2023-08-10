@@ -1177,7 +1177,7 @@ Pokazuje nową [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/folder_tabs.ht
 
 =====Wszystkie pliki=====
 
-Za pomocą tych opcji wybieramy pliki do pokazania:
+Za pomocą tych opcji wybierane są pliki do pokazania:
 
 :: '''Niestandardowe...''' &nbsp; Wywołuje okno dialogowe, w którym możesz określić typy plików, które mają być wyświetlane, wydzielone z przestrzeni " ".
 :: &nbsp; &nbsp; Można także wykluczyć pliki i katalogi, jeżeli użyjesz pionowej kreski jako separatora.
@@ -1191,7 +1191,7 @@ Za pomocą tych opcji wybieramy pliki do pokazania:
 
 =====Programy=====
 
-Za pomocą tych opcji wybieramy pliki do pokazania:
+Za pomocą tych opcji wybierane są pliki do pokazania:
 
 :: '''Programy''' &nbsp; Pokazuje programy (*.com;*.exe;*.bat;*.pif).
 <br />
@@ -1200,7 +1200,7 @@ Za pomocą tych opcji wybieramy pliki do pokazania:
 <a id="*.*"></a>
 =====*.*=====
 
-Za pomocą tych opcji wybieramy pliki do pokazania:
+Za pomocą tych opcji wybierane są pliki do pokazania:
 
 ''' *.* ''' Pokazuje wszystko
 <br />
@@ -1208,7 +1208,7 @@ Za pomocą tych opcji wybieramy pliki do pokazania:
 
 =====Użytkownika=====
 
-Za pomocą tych opcji wybieramy pliki do pokazania:
+Za pomocą tych opcji wybierane są pliki do pokazania:
 
 :: ('''wybór użytkownika''') &nbsp; Pokazuje wszystkie pliki z najnowszej specyfikacji zdefiniowanej przez użytkownika.
 <br />
