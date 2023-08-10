@@ -1662,7 +1662,7 @@ Przycisk 18 . Uruchamia Notatnik.
 <br /><br />
 
 
-<tt>www.ghisler.ch/wiki/index.php?title=Menu</tt>
+<!--<code>-->www.ghisler.ch/wiki/index.php?title=Menu<!--</tt>-->
 
 
 ----
