@@ -1,5 +1,5 @@
 ===Publikacje ogólne===
-
+[[https://www.ghisler.ch/wiki/images/9/93/Filelist_icon_library_example_01.png]]
 * [https://www.ghisler.ch/wiki/index.php?title=Plugins_interfaces Interfejsy wtyczek]: Linki do interfejsów wtyczek, oficjalnych i nieoficjalnych.
 * [https://www.ghisler.ch/wiki/index.php?title=Plugins_source_examples Przykłady źródeł wtyczek]: Linki do dobrych przykładów źródeł wtyczek.
 * [https://www.ghisler.ch/wiki/index.php?title=Plugins_usage_in_3rd-party_applications Wykorzystanie wtyczek w aplikacjach innych firm]: Dla programistów, którzy chcą używać wtyczek TC w swoich aplikacjach.
