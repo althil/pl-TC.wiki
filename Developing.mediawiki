@@ -1,7 +1,21 @@
+===Publikacje ogólne===
 
- 
-<div align=center>... ciąg dalszy nastąpi ...</div>
- 
+* [https://www.ghisler.ch/wiki/index.php?title=Plugins_interfaces Interfejsy wtyczek]: Linki do interfejsów wtyczek, oficjalnych i nieoficjalnych.
+* [https://www.ghisler.ch/wiki/index.php?title=Plugins_source_examples Przykłady źródeł wtyczek]: Linki do dobrych przykładów źródeł wtyczek.
+* [https://www.ghisler.ch/wiki/index.php?title=Plugins_usage_in_3rd-party_applications Wykorzystanie wtyczek w aplikacjach innych firm]: Dla programistów, którzy chcą używać wtyczek TC w swoich aplikacjach.
+* [https://www.ghisler.ch/wiki/index.php?title=Tools_source_examples Przykłady źródeł narzędzi]: linki do przydatnych narzędzi związanych z najlepszymi współtwórcami wraz ze źródłami.
+* [https://www.ghisler.ch/wiki/index.php?title=Plugins_Automated_Installation Automatyczna instalacja wtyczek] Składnia pliku pluginst.inf.
+
+===Artykuły===
+
+* [https://www.ghisler.ch/wiki/index.php?title=Finding_the_paths_of_Total_Commander_files Znajdowanie ścieżek plików Total Commander]
+
+===Różne===
+
+* [https://www.ghisler.ch/wiki/index.php?title=Addon_library Biblioteka dodatków]: Źródło, którego można ponownie użyć w dodatkach TC.
+<br />&nbsp;
+
+<!--<div align=center> ciąg dalszy nastąpi ...</div>-->
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Developer%27s_corner wersji angielskiej]
