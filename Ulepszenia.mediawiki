@@ -11,7 +11,7 @@ Kategorie:
 * [https://www.ghisler.ch/wiki/index.php?title=Development Development] narzędzia przydatne do tworzenia wtyczek i dodatków.
 * [https://www.ghisler.ch/wiki/index.php?title=Useful_3rd_party_tools_to_complement_TC Przydatne narzędzia innych firm jako uzupełnienie TC] Strona z linkami z wątku na forum publicznym
 * [https://www.ghisler.ch/wiki/index.php?title=External_Utilities_Integration_How-Tos Instrukcje dotyczące integracji narzędzi zewnętrznych]
-<br />&nbsp;
+<br />&nbsp;[[https://www.ghisler.ch/wiki/images/7/76/Filelist_icon_library_example_20.png]]
 <!--
  ...under constuction:
 -->
