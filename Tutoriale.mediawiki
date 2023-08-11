@@ -14,5 +14,9 @@ Angielskie wersje powyższych tutorial'i dla początkujących i zaawansowanych o
 Więcej na :
 [https://www.ghisler.ch/wiki/index.php?title=Tutorials#Unofficial_tutorials]
 
+* <span title=POL>[[manual]]</span>
+<!--<br />-->&nbsp;
+
+
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Tutorials wersji angielskiej]
