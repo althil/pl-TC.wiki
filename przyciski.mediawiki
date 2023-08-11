@@ -5,14 +5,17 @@
 Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , które mogą być szybko dostępne.
 Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione ikony:
 
-<!--[[menu#cm_Rereadsource|1]]--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png]]--><!--[[menu#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]--><!--<a href="#cm_Rereadsource"><img src="./../blob/main/doc/wcmicons0.png"></a>--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png|48px|link="https://github.com/althil/pl-TC/wiki/menu#cm_Rereadsource"]]-->
+<!--testowanie
+[[menu#cm_Rereadsource|1]]--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png]]--><!--[[menu#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]--><!--<a href="#cm_Rereadsource"><img src="./../blob/main/doc/wcmicons0.png"></a>--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png|48px|link="https://github.com/althil/pl-TC/wiki/menu#cm_Rereadsource"]]-->
 <!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|64x48px|2]]--><!--<a href="#cm_srcshort"><img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png"></a>--><!--[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|2]] ]
 [https://github.com/althil/pl-TC/wiki/przyciski#cm_SrcThumbs [[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]] ]
 [[przyciski#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]
+[[przyciski#cm_Rereadsource|&nbsp;<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">&nbsp;]]
+[[przyciski#cm_Rereadsource|&nbsp;1&nbsp;]][[przyciski#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]
 -->
 
 {|
-|[[przyciski#cm_Rereadsource|01]][[przyciski#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]  ||[[przyciski#SEPARATOR|<span title=separator>&nbsp;</span>]]
+| [[przyciski#cm_Rereadsource| 01 ]] [[przyciski#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]] ||[[przyciski#SEPARATOR|<span title=separator>&nbsp;</span>]]
 |<!--[[przyciski#cm_srcshort|02]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png]]-->[[przyciski#cm_srcshort|02]][[przyciski#cm_srcshort|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png>]]
 |<!--[[przyciski#cm_srclong|03]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png]]-->[[przyciski#cm_srclong|03]][[przyciski#cm_srclong|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png>]]
 |<!--[[przyciski#cm_SrcThumbs|04]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]]-->[[przyciski#cm_SrcThumbs|04]][[przyciski#cm_SrcThumbs|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png>]]
