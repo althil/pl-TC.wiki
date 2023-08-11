@@ -47,7 +47,7 @@ W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako k
 {|style="border-width: 0 0 0 1px "<!-- style="border-style: solid; border-width: T R B L-->
 |+&nbsp;|
 |-
-| [[menu#zmień atrybuty|Zmień Atrybuty]]...                                                 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons33.png]] [[menu#zmień atrybuty|Zmień Atrybuty]]...                                                 
 |-
 | [[menu#Spakuj|Spakuj]]...                                              ||Alt+F5
 |-
@@ -87,7 +87,7 @@ W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako k
 |-
 |[[menu#utwórz plik(i) sum kontrolnych (crc32, md5, sha1)|Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)]]...   
 |-
-|[[https://www.ghisler.ch/wiki/images/6/6e/Filelist_icon_library_example_32.png]] [[menu#weryfikuj sumy kontrolne (z plików sum kontrolnych)|Weryfikuj sumy kontrolne (z plików sum kontrolnych)]]... 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons61.png]] [[menu#weryfikuj sumy kontrolne (z plików sum kontrolnych)|Weryfikuj sumy kontrolne (z plików sum kontrolnych)]]... 
 |-
 |________________________________________________________
 |-
