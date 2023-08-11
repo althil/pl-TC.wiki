@@ -1,0 +1,196 @@
+== Total Commander standard installation files (TC 11) ==
+
+__TOC__
+
+{|border="1"
+! Nazwa !! Opis
+|-
+|BLAKEX64.DLL|| Plik wersji 64bit - biblioteka
+|-
+<!--
+|Cabrk.dll||DLL rozpakowywania CAB
+|-
+-->
+|CGLPT64.SYS|| plik wersji 64bit - sterownik portu równoległego dla Windows
+|-
+<!--
+|Cglpt9x.vxd||Sterownik portu równoległego dla Windows 9x/ME
+|- 
+|Cglptnt.sys||Sterownik portu równoległego dla Windows NT/2000/XP
+|- 
+-->
+|DEFAULT.BAR||Domyślny plik paska przycisków
+|-
+|DESCRIPT.ION||Plik komentarzy
+|-
+<!--
+|Freres32.dll||Biblioteka, aby uzyskać bezpłatne zasoby systemowe w systemie Windows 9x/ME
+|-
+-->
+|HISTORY.TXT||Historia wszystkich zmian
+|-
+|KEYBOARD.TXT||Układ klawiatury Total Commander (nazwa pliku zależy od języka)
+|-
+|LIBDEFLATE64.DLL|| Plik wersji 64bit - biblioteka
+|-
+|NO.BAR||Pusty plik paska przycisków
+|-
+|NOCLOSE64.EXE|| Plik wersji 64bit - do utrzymywania otwartego okna wiersza polecenia
+|-
+<!--
+|Register.rtf||Dokument rejestracyjny w formacie Rich Text
+|-
+-->
+|SFXHEAD.SFX||Samorozpakowujący się nagłówek dla ZIP
+|-
+<!--
+|Share_nt.exe||Narzędzie pomocnicze do wyświetlania okna dialogowego udostępniania/cofania udostępniania w systemie Windows NT
+-->
+|-
+|SIZE!.TXT||Informacja o zmienionym rozmiarze programu
+|-
+|TC7Z64.DLL|| plik wersji 64bit - biblioteka 7z
+|-
+|TCLZMA64.DLL|| plik wersji 64bit - biblioteka do rozpakowania metody kompresji WinZIP12 LZMA (14)
+|-
+|TCMADM64.EXE|| plik wersji 64bit - narzędzie do kopiowania/usuwania/tworzenia folderów/usuwania folderów z uprawnieniami administratora
+|-
+<!--
+|Tcmadmin.exe||Narzędzie do kopiowania/usuwania/tworzenia folderów/usuwania folderów z uprawnieniami administratora
+|-
+|Tcmdlzma.dll||Biblioteka do rozpakowania metody kompresji WinZIP12 LZMA (14)
+|-
+-->
+|TCMDX32.EXE|| Obsługa 32-bitowych rozszerzeń powłoki dla menu kontekstowego klikniętego prawym przyciskiem myszy
+|-
+<!--
+|Tcmdx64.exe||Obsługa 64-bitowych rozszerzeń powłoki dla menu kontekstowego klikniętego prawym przyciskiem myszy
+|-
+-->
+|TCshareWin10x64.dll|| Plik wersji 64bit - win.10
+|-
+<!--
+|Tcuninst.exe||Narzędzie do odinstalowywania i naprawy
+|-
+-->
+|TCUNIN64.EXE|| Plik wersji 64bit - narzędzie do odinstalowywania i naprawy
+|-
+|TCUNIN64.WUL|| Plik wersji 64bit - lista dezinstalacji (pliki do usunięcia)
+|-
+|TCUNINST.WUL||Lista dezinstalacji (pliki do usunięcia)
+|-
+|TCUNZL64.DLL|| Plik wersji 64bit - biblioteka używana do rozpakowywania miniaturek i do FTP MODE Z
+|-
+<!--
+|Tcunzlib.dll||Biblioteka używana do rozpakowywania miniaturek i do FTP MODE Z
+|-
+-->
+|TcUsbRun.exe|| Plik uruchomieniowy (USB)
+|-
+|TCZSTD64.DLL|| Plik wersji 64bit - Biblioteka
+|-
+<!--
+|Totalcmd.exe||Główny program Total Commander
+|-
+|Totalcmd.exe.manifest||Włącza styl XP na komputerach, na których wewnętrzny manifest jest ignorowany
+|-
+-->
+|TOTALCMD.CHM|||Plik pomocy (`English`)
+|-
+|TOTALCMD.INC||Ciągi poleceń dla menu i paska przycisków
+|-
+|TOTALCMD64.EXE|| Plik wersji 64bit - główny program Total Commander
+|-
+|TOTALCMD64.EXE.MANIFEST|| Plik wersji 64bit - Włączenie stylu  , gdy wewnętrzny manifest jest ignorowany
+|-
+<!--
+|Unacev2.dll||DLL programu rozpakowującego ACE
+|-
+-->
+|UNRAR64.DLL|| Plik wersji 64bit - DLL do rozpakowywania RAR
+|-
+|VERTICAL.BAR|| Plik pionowego paska przycisków
+|-
+<!--
+|Unrar.dll||DLL do rozpakowywania RAR
+|-
+|Wc32to16.exe||Narzędzie pomocnicze do ustawiania daty/czasu katalogów w Win9x i ME oraz do ładowania standardowych ikon z Windows (zgodnie z [http://www.ghisler.ch/board/viewtopic.php?p=113830 #113830 forum])
+|-
+-->
+|WCMICON2.DLL|| Ikony paska przycisków
+|-
+|WCMICONS.DLL||Ikony paska przycisków
+|-
+|WCMICONS.INC||Tabela mapowania: polecenie wewnętrzne -> indeks ikon
+|-
+|WCMZIP64.DLL|| Plik wersji 64bit - DLL pakietu ZIP
+|-
+<!--
+|Wcmzip32.dll||DLL pakietu ZIP
+|-
+-->
+|WCUNINST.WUL||Stara lista dezinstalacji Wincmd
+|}
+<br />
+
+
+== Folder ==
+{|border="1"
+! Nazwa !! Opis
+|-
+|Language||Podfolder zawierający <i>Wcmd_xxx.inc</i>, <i>Wcmd_xxx.lng</i>, <i>Wcmd_xxx.mnu (xxx: zależne od języka)</i>
+|}
+<br />
+
+
+== Dodatkowe pliki standardowe ==
+{|border="1"
+! Nazwa !! Opis
+|-
+|Default.br2||Pamięć podręczna Ikony domyślnego paska przycisków. Generowane przy pierwszym uruchomieniu (<i>Default.br1</i> w wersjach starszych niż 7)
+|-
+|Tcthumbs.db||Główny plik miniatur. Zawiera buforowane miniatury
+|-
+|Tcthumbs.idb||Plik obsługi miniatur
+|-
+|Treeinfo.wc||Drzewo katalogów. Zawiera strukturę drzewa katalogów
+|-
+|Wcmd_xxx.inc||Plik tłumaczenia poleceń (w folderze <i>Język</i>, części nazwy pliku zależne od języka: Wcmd_xxx.inc)
+|-
+|Wcmd_xxx.lng||Plik tłumaczenia programu (w folderze <i>Język</i>, część nazwy pliku zależna od języka: Wcmd_xxx.lng)
+|-
+|Wcmd_xxx.mnu||Menu główne (w folderze <i>Język</i>, części nazwy pliku zależne od języka: Wcmd_xxx.mnu)
+|-
+|vertical.br2|| Pamięć podręczna pionowego paska przycisków , jeśli jest ustawiony
+|-
+|[https://www.ghisler.ch/wiki/index.php?title=Wcx_ftp.ini Wcx_ftp.ini]||Konfiguracja [https://www.ghisler.ch/wiki/index.php?title=Ini-settings#wcx_ftp.ini plik używany do ustawień klienta FTP]. Generowane przy pierwszym użyciu klienta FTP
+|-
+|[https://www.ghisler.ch/wiki/index.php?title=Wincmd.ini Wincmd.ini]||[https://www.ghisler.ch/wiki/index.php?title=Ini-settings#wincmd.ini Główny plik konfiguracyjny]. Generowane przy pierwszym uruchomieniu
+|}
+<br />
+
+
+== Pliki PIF (folder Windows) ==
+{|border="1"
+! Nazwa !! Opis
+|-
+|Arj.pif||Plik informacji o programie dla programu Packer ARJ.EXE
+|-
+|Lha.pif||Plik informacji o programie dla Packer LHA.EXE
+|-
+|Noclose.pif||Plik informacji o programie do utrzymywania otwartego okna wiersza polecenia
+|-
+|Pkunzip.pif||Plik informacji o programie dla programu Packer PKUNZIP.EXE
+|-
+|Pkzip.pif||Plik informacji o programie dla Packera PKZIP.EXE
+|-
+|Rar.pif||Plik informacyjny programu dla Packera RAR.EXE
+|-
+|Uc.pif||Plik informacji o programie dla Packer UC.EXE
+|}
+<br />&nbsp;
+[[https://www.ghisler.ch/wiki/images/6/6e/Filelist_icon_library_example_32.png]]
+
+----
+
+Strony [https://www.ghisler.ch/wiki/index.php?title=Files wersji angielskiej]
