@@ -6,34 +6,37 @@ Na tzw. pasku narzędzi ("Toolbar") wstępnie przygotowane zostały przyciski , 
 Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zostały ustawione ikony:
 
 <!--[[menu#cm_Rereadsource|1]]--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png]]--><!--[[menu#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]--><!--<a href="#cm_Rereadsource"><img src="./../blob/main/doc/wcmicons0.png"></a>--><!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png|48px|link="https://github.com/althil/pl-TC/wiki/menu#cm_Rereadsource"]]-->
-<!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|64x48px|2]]--><!--<a href="#cm_srcshort"><img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png"></a>--><!--[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|2]] ]-->
+<!--[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|64x48px|2]]--><!--<a href="#cm_srcshort"><img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png"></a>--><!--[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png|2]] ]
+[https://github.com/althil/pl-TC/wiki/przyciski#cm_SrcThumbs [[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]] ]
+[[przyciski#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]
+-->
 
 {|
-|[[przyciski#cm_Rereadsource|01]]<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png"> ||[[przyciski#SEPARATOR|<span title=separator>&nbsp;</span>]]
-|[[przyciski#cm_srcshort|02]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png]]
-|[[przyciski#cm_srclong|03]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png]]
-|[[przyciski#cm_SrcThumbs|04]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]]
-|[[przyciski#cm_SwitchSeparateTree|05]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons51.png]]
+|[[przyciski#cm_Rereadsource|01]][[przyciski#cm_Rereadsource|<img src="https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png">]]  ||[[przyciski#SEPARATOR|<span title=separator>&nbsp;</span>]]
+|<!--[[przyciski#cm_srcshort|02]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png]]-->[[przyciski#cm_srcshort|02]][[przyciski#cm_srcshort|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png>]]
+|<!--[[przyciski#cm_srclong|03]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png]]-->[[przyciski#cm_srclong|03]][[przyciski#cm_srclong|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png>]]
+|<!--[[przyciski#cm_SrcThumbs|04]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]]-->[[przyciski#cm_SrcThumbs|04]][[przyciski#cm_SrcThumbs|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png>]]
+|<!--[[przyciski#cm_SwitchSeparateTree|05]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons51.png]]-->[[przyciski#cm_SwitchSeparateTree|05]][[przyciski#cm_SwitchSeparateTree|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons51.png>]]
 | | 
-|[[przyciski#cm_DirBranch|06]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons50.png]]
+|<!--[[przyciski#cm_DirBranch|06]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons50.png]]-->[[przyciski#cm_DirBranch|06]][[przyciski#cm_DirBranch|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons50.png>]]
 | | 
-|[[przyciski#cm_ExchangeSelection|07]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons11.png]]
+|<!--[[przyciski#cm_ExchangeSelection|07]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons11.png]]-->[[przyciski#cm_ExchangeSelection|07]][[przyciski#cm_ExchangeSelection|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons11.png>]]
 | | 
-|[[przyciski#cm_GotoPreviousDir|08]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons18.png]]
-|[[przyciski#cm_GotoNextDir|09]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons19.png]]
+|<!--[[przyciski#cm_GotoPreviousDir|08]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons18.png]]-->[[przyciski#cm_GotoPreviousDir|08]][[przyciski#cm_GotoPreviousDir|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons18.png>]]
+|<!--[[przyciski#cm_GotoNextDir|09]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons19.png]]-->[[przyciski#cm_GotoNextDir|09]][[przyciski#cm_GotoNextDir|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons19.png>]]
 | | 
-|[[przyciski#cm_PackFiles|10]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons30.png]]
-|[[przyciski#cm_UnpackFiles|11]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons31.png]]
+|<!--[[przyciski#cm_PackFiles|10]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons30.png]]-->[[przyciski#cm_PackFiles|10]][[przyciski#cm_PackFiles|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons30.png>]]
+|<!--[[przyciski#cm_UnpackFiles|11]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons31.png]]-->[[przyciski#cm_UnpackFiles|11]][[przyciski#cm_UnpackFiles|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons31.png>]]
 | | 
-|[[przyciski#cm_FtpConnect|12]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons16.png]]
-|[[przyciski#cm_FtpNew|13]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons17.png]]
+|<!--[[przyciski#cm_FtpConnect|12]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons16.png]]-->[[przyciski#cm_FtpConnect|12]][[przyciski#cm_FtpConnect|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons16.png>]]
+|<!--[[przyciski#cm_FtpNew|13]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons17.png]]-->[[przyciski#cm_FtpNew|13]][[przyciski#cm_FtpNew|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons17.png>]]
 | | 
-|[[przyciski#cm_SearchFor|14]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons47.png]]
-|[[przyciski#cm_MultiRenameFiles|15]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons46.png]]
-|[[przyciski#cm_FileSync|16]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons48.png]]
-|[[przyciski#cm_CopyFullNamesToClip|17]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons45.png]]
+|<!--[[przyciski#cm_SearchFor|14]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons47.png]]-->[[przyciski#cm_SearchFor|14]][[przyciski#cm_SearchFor|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons47.png>]]
+|<!--[[przyciski#cm_MultiRenameFiles|15]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons46.png]]-->[[przyciski#cm_MultiRenameFiles|15]][[przyciski#cm_MultiRenameFiles|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons46.png>]]
+|<!--[[przyciski#cm_FileSync|16]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons48.png]]-->[[przyciski#cm_FileSync|16]][[przyciski#cm_FileSync|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons48.png>]]
+|<!--[[przyciski#cm_CopyFullNamesToClip|17]][[https://github.com/althil/pl-TC/blob/main/doc/wcmicons45.png]]-->[[przyciski#cm_CopyFullNamesToClip|17]][[przyciski#cm_CopyFullNamesToClip|<img src=https://github.com/althil/pl-TC/blob/main/doc/wcmicons45.png>]]
 | | 
-|[[przyciski#notepad|18]][[https://github.com/althil/pl-TC/blob/main/doc/notepad.png]]
+|<!--[[przyciski#notepad|18]][[https://github.com/althil/pl-TC/blob/main/doc/notepad.png]]-->[[przyciski#notepad|18]][[przyciski#notepad|<img src=https://github.com/althil/pl-TC/blob/main/doc/notepad.png>]]
 |}
 
 <!--[https://github.com/althil/pl-TC/wiki/menu#cm_srcshort [[https://github.com/althil/pl-TC/blob/main/doc/notepad.png|18]] ]--><!--[[menu#cm_srcshort|<img src="https://github.com/althil/pl-TC/blob/main/doc/notepad.png"> ]]-->
