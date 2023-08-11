@@ -560,21 +560,21 @@ Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są ta
 ====Polecenia====
 
 {|
-| [[menu#cd drzewo|CD drzewo]]...                                        ||Alt+F10
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons1.png]] [[menu#cd drzewo|CD drzewo]]...                                        ||Alt+F10
 |-
-| [[menu#Szukaj|Szukaj]]...                                              ||Alt+F7
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons47.png]] [[menu#Szukaj|Szukaj]]...                                              ||Alt+F7
 |-
-| [[menu#szukaj w oddzielnym procesie|Szukaj w oddzielnym procesie]]     ||Alt+Shift+F7
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons47.png]] [[menu#szukaj w oddzielnym procesie|Szukaj w oddzielnym procesie]]     ||Alt+Shift+F7
 |-
 |[[menu#etykieta dysku|Etykieta dysku]]...                               
 |-
 |[[menu#informacje o systemie|Informacje o systemie]]                    
 |-
-| [[menu#synchronizuj katalogi|Synchronizuj katalogi]]...                
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons48.png]] [[menu#synchronizuj katalogi|Synchronizuj katalogi]]...                
 |-
 |[[menu#ulubione katalogi|Ulubione katalogi]]                            ||Ctrl+D
 |-
-| [[menu#wróć|Wróć]]                                                     ||Alt+Lewa Strzałka
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons18.png]] [[menu#wróć|Wróć]]                                                     ||Alt+Lewa Strzałka
 |-
 |________________________________________________________________________
 |-
@@ -582,17 +582,17 @@ Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są ta
 |-
 |________________________________________________________________________
 |-
-| [[menu#widok gałęzi (z podkatalogami)|Widok gałęzi (z podkatalogami)]] ||Ctrl+B 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons50.png]] [[menu#widok gałęzi (z podkatalogami)|Widok gałęzi (z podkatalogami)]] ||Ctrl+B 
 |-
 |[[menu#otwórz folder pulpit|Otwórz folder Pulpit]]
 |-
-| [[menu#menedżer przesyłania w tle|Menedżer przesyłania w tle]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons74.png]] [[menu#menedżer przesyłania w tle|Menedżer przesyłania w tle]]...
 |-
 |_______________________________________________________________________
 |-
-| [[menu#źródłowy---docelowy|Źródłowy<nowiki><</nowiki>->Docelowy]]                      ||Ctrl+U 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons37.png]] [[menu#źródłowy---docelowy|Źródłowy<nowiki><</nowiki>->Docelowy]]                      ||Ctrl+U 
 |-
-| [[menu#źródłowy=docelowy|Źródłowy=Docelowy]]
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons86.png]] [[menu#źródłowy=docelowy|Źródłowy=Docelowy]]
 |}
 
 =====CD drzewo=====
