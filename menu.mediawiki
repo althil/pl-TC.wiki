@@ -967,29 +967,29 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 |-
 |[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png]] [[menu#pełny|Pełny]]           ||Ctrl+F2
 |-
-| [[menu#Komentarze|Komentarze]] ||Ctrl+Shift+F2
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons21.png]] [[menu#Komentarze|Komentarze]] ||Ctrl+Shift+F2
 |-
-| Tryb własnych kolumn    || align="right" |Shift+F1  > || [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons52.png]] Tryb własnych kolumn    || align="right" |Shift+F1  > ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons56.png]] [[menu#konfiguruj własne kolumny|Konfiguruj własne kolumny]]... 
 |-
-| Tryb własnych widoków   || align="right" |          > ||* <nowiki><</nowiki>domyślny>
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons52.png]] Tryb własnych widoków   || align="right" |          > ||* <nowiki><</nowiki>domyślny>
 |-
-| colspan=2 border=none | &nbsp;                        || [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
+| colspan=2 border=none | &nbsp;                        ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons34.png]] [[menu#konfiguruj tryby widoków|Konfiguruj tryby widoków]]
 |-
-| [[menu#Drzewo|Drzewo]]                     ||Ctrl+F8
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons2.png]] [[menu#Drzewo|Drzewo]]                     ||Ctrl+F8
 |-
-|Osobne drzewo            ||Ctrl+Shift+F8  > || [[menu#0 (brak)|0 (Brak)]] 
+|Osobne drzewo            ||Ctrl+Shift+F8  > ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons76.png]] [[menu#0 (brak)|0 (Brak)]] 
 |-
-| colspan=2 border=none | &nbsp;             || [[menu#1 (jedno dla obu paneli)|1 (Jedno dla obu paneli)]]
+| colspan=2 border=none | &nbsp;             ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons77.png]] [[menu#1 (jedno dla obu paneli)|1 (Jedno dla obu paneli)]]
 |-
-| colspan=2 border=none | &nbsp;             || [[menu#2 (dwa, po jednym dla każdego panelu)|2 (Dwa, po jednym dla każdego panelu)]]
+| colspan=2 border=none | &nbsp;             ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons78.png]] [[menu#2 (dwa, po jednym dla każdego panelu)|2 (Dwa, po jednym dla każdego panelu)]]
 |-
 |[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]] [[menu#widok miniatur|Widok miniatur]]     ||Ctrl+Shift+F1
 |-
-| [[menu#szybki podgląd|Szybki podgląd]]     ||Ctrl+Q
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons22.png]] [[menu#szybki podgląd|Szybki podgląd]]     ||Ctrl+Q
 |-
-| [[menu#pionowe ułożenie|Pionowe ułożenie]] ||
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons23.png]] [[menu#pionowe ułożenie|Pionowe ułożenie]] ||
 |-
-| [[menu#nowa zakładka folderu|Nowa zakładka folderu]] ||Ctrl+T
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons83.png]] [[menu#nowa zakładka folderu|Nowa zakładka folderu]] ||Ctrl+T
 |-
 |____________________________________________
 |-
