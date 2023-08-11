@@ -1280,7 +1280,7 @@ Klawisz skrótu: '''F2''' lub '''CTRL+R'''
 ====Konfiguracja====
 
 {|
-| [[menu#Ustawienia|Ustawienia]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons34.png]] [[menu#Ustawienia|Ustawienia]]...
 |-
 | [[menu#edytuj pasek przycisków|Edytuj pasek przycisków]]...
 |-
@@ -1389,7 +1389,7 @@ Dzięki tej opcji menu aktualne ustawienia wyświetlania plików i katalogów s�
 ====Start====
 
 {|
-| [[menu#edytuj mniejsze menu start|Edytuj mniejsze menu Start]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons34.png]] [[menu#edytuj mniejsze menu start|Edytuj mniejsze menu Start]]...
 |-
 |[[menu#edytuj menu główne programu|Edytuj menu główne programu]]...
 |}
@@ -1418,11 +1418,11 @@ Można zmienić menu główne. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#
 ====Pomoc====
 
 {|
-| [[menu#Indeks|Indeks]]                                                  ||F1
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons55.png]] [[menu#Indeks|Indeks]]                                                  ||F1
 |-
-| [[menu#skróty klawiaturowe|Skróty klawiaturowe]]   
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons55.png]] [[menu#skróty klawiaturowe|Skróty klawiaturowe]]   
 |-
-| [[menu#rejestracja programu|Rejestracja programu]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons55.png]] [[menu#rejestracja programu|Rejestracja programu]] 
 |-
 |[[menu#odwiedź stronę total commandera|Odwiedź stronę Total Commandera]] 
 |-
