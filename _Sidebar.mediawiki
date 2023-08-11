@@ -1,12 +1,16 @@
-[[home | strona 1️⃣]] <br /> 
-:[[O programie | strona 2️⃣]] <br />
-:[[FAQ | strona 3️⃣]] <br />
-:[[Tutoriale | strona 4️⃣]] <br />
-:[[menu | strona 5️⃣]] <br />
-:[[Konfiguracja | strona 6️⃣]] <br />
-:[[Pluginy | strona 7️⃣]] <br />
-:[[Ulepszenia | strona 8️⃣]] <br />
-:[[Portale | strona 9️⃣]] <br />
-:[[Developing | strona 🔟]] <br />
-:[[android | strona 1️⃣1️⃣]] <br /> &nbsp;
-::[[pliki | strona 1️⃣2️⃣]] <br />
+<!--<span title="home">-->[[home | strona 1️⃣]]<!--</span>--> 
+: <span title="about">[[O programie | strona 2️⃣]]</span> 
+: [[FAQ | strona 3️⃣]] 
+: [[Tutoriale | strona 4️⃣]] 
+: <span title=Menu>[[menu | strona 5️⃣]]</span> 
+: <span title="Configuration">[[Konfiguracja | strona 6️⃣]]</span> 
+: [[Pluginy | strona 7️⃣]] 
+: <span title="Addons">[[Ulepszenia | strona 8️⃣]]</span> 
+: [[Portale | strona 9️⃣]] 
+: [[Developing | strona 🔟]] 
+: [[android | strona 1️⃣1️⃣]] <br /> &nbsp;
+:: <span title=files>[[pliki | strona 1️⃣2️⃣]]</span> 
+:: <span title=interface>[[interfejs| strona 1️⃣3️⃣]]</span> 
+:: [[tutorialPol | strona 1️⃣4️⃣]] 
+:: <span title=toolbar>[[przyciski | strona 1️⃣5️⃣]]</span> <!--
+:: [[boxy | strona 1️⃣6️⃣]] -->
