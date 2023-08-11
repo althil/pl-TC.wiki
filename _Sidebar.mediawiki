@@ -1,11 +1,13 @@
-[[home | strona 1️⃣]] <br>
-[[O programie | strona 2️⃣]] <br>
-[[FAQ | strona 3️⃣]] <br>
-[[Tutoriale | strona 4️⃣]] <br>
-[[menu | strona 5️⃣]] <br>
-[[Konfiguracja | strona 6️⃣]] <br>
-[[Pluginy | strona 7️⃣]] <br>
-[[Ulepszenia | strona 8️⃣]] <br>
-[[Portale | strona 9️⃣]] <br>
-[[Developing | strona 🔟]] <br>
-[[android | strona 1️⃣1️⃣]]
+[[home | strona 1️⃣]] <br /> 
+:[[O programie | strona 2️⃣]] <br />
+:[[FAQ | strona 3️⃣]] <br />
+:[[Tutoriale | strona 4️⃣]] <br />
+:[[menu | strona 5️⃣]] <br />
+:[[Konfiguracja | strona 6️⃣]] <br />
+:[[Pluginy | strona 7️⃣]] <br />
+:[[Ulepszenia | strona 8️⃣]] <br />
+:[[Portale | strona 9️⃣]] <br />
+:[[Developing | strona 🔟]] <br />
+:[[android | strona 1️⃣1️⃣]] <br />
+::[[pliki | strona 1️⃣2️⃣]] <br />
+&nbsp;
