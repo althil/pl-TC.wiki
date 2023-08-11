@@ -190,8 +190,7 @@ __TOC__
 |-
 |Uc.pif||Plik informacji o programie dla Packer UC.EXE
 |}
--->
-<br />&nbsp;
+<br />&nbsp;-->
 [[https://www.ghisler.ch/wiki/images/6/6e/Filelist_icon_library_example_32.png]]
 
 ----
