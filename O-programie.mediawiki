@@ -31,7 +31,7 @@ Ponadto program można wypróbować około miesiąca za darmo, przed uzyskaniem 
 [https://s.softdeluxe.com/screenshots/31/31625_1.jpg obraz Windows Commander'a]
 </DIV>
 
-* [https://www.ghisler.ch/wiki/index.php?title=Files Pliki] 
+* <!--[https://www.ghisler.ch/wiki/index.php?title=Files Pliki] -->[[pliki|Pliki]]
 
 
 ----
