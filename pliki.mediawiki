@@ -134,11 +134,13 @@ __TOC__
 <br />
 
 
-== Folder ==
+== Foldery ==
 {|border="1"
 ! Nazwa !! Opis
 |-
-|Language||Podfolder zawierający <i>Wcmd_xxx.inc</i>, <i>Wcmd_xxx.lng</i>, <i>Wcmd_xxx.mnu (xxx: zależne od języka)</i>
+|FILTER64||Podfolder wersji 64bit (zawiera: <i>AutoPitch.dll</i>, <i>SoundTouchDLL_License.txt</i>, <i>SoundTouchDLL_x64.dll</i>, <i>vmr9rotator.dll</i>)
+|-
+|LANGUAGE||Podfolder zawierający <i>Wcmd_xxx.inc</i>, <i>Wcmd_xxx.lng</i>, <i>Wcmd_xxx.mnu (xxx: zależne od języka)</i>
 |}
 <br />
 
@@ -155,11 +157,11 @@ __TOC__
 |-
 |Treeinfo.wc||Drzewo katalogów. Zawiera strukturę drzewa katalogów
 |-
-|Wcmd_xxx.inc||Plik tłumaczenia poleceń (w folderze <i>Język</i>, części nazwy pliku zależne od języka: Wcmd_xxx.inc)
+|Wcmd_xxx.inc||Plik tłumaczenia poleceń (w folderze <i>Language</i>, części nazwy pliku zależne od języka: Wcmd_xxx.inc)
 |-
-|Wcmd_xxx.lng||Plik tłumaczenia programu (w folderze <i>Język</i>, część nazwy pliku zależna od języka: Wcmd_xxx.lng)
+|Wcmd_xxx.lng||Plik tłumaczenia programu (w folderze <i>Language</i>, część nazwy pliku zależna od języka: Wcmd_xxx.lng)
 |-
-|Wcmd_xxx.mnu||Menu główne (w folderze <i>Język</i>, części nazwy pliku zależne od języka: Wcmd_xxx.mnu)
+|Wcmd_xxx.mnu||Menu główne (w folderze <i>Language</i>, części nazwy pliku zależne od języka: Wcmd_xxx.mnu)
 |-
 |vertical.br2|| Pamięć podręczna pionowego paska przycisków , jeśli jest ustawiony
 |-
@@ -169,7 +171,7 @@ __TOC__
 |}
 <br />
 
-
+<!--
 == Pliki PIF (folder Windows) ==
 {|border="1"
 ! Nazwa !! Opis
@@ -188,6 +190,7 @@ __TOC__
 |-
 |Uc.pif||Plik informacji o programie dla Packer UC.EXE
 |}
+-->
 <br />&nbsp;
 [[https://www.ghisler.ch/wiki/images/6/6e/Filelist_icon_library_example_32.png]]
 
