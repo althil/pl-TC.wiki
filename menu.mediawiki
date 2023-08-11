@@ -1005,19 +1005,19 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 |-
 |___________________________________________
 |-
-| [[menu#Nazwa|Nazwa]]                     ||Ctrl+F3
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons5.png]] [[menu#Nazwa|Nazwa]]                     ||Ctrl+F3
 |-
-| [[menu#Rozszerzenie|Rozszerzenie]]       ||Ctrl+F4
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons6.png]] [[menu#Rozszerzenie|Rozszerzenie]]       ||Ctrl+F4
 |-
-| [[menu#Czas|Czas]]                       ||Ctrl+F5
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons7.png]] [[menu#Czas|Czas]]                       ||Ctrl+F5
 |-
-| [[menu#wielkość|Wielkość]]               ||Ctrl+F6
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons8.png]] [[menu#wielkość|Wielkość]]               ||Ctrl+F6
 |-
-| [[menu#nie posortowane|Nie posortowane]] ||Ctrl+F7
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons9.png]] [[menu#nie posortowane|Nie posortowane]] ||Ctrl+F7
 |-
 |__________________________________________
 |-
-| [[menu#odwrotny porządek|Odwrotny porządek]]
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons10.png]] [[menu#odwrotny porządek|Odwrotny porządek]]
 |-
 |______________________________________________________________
 |-
