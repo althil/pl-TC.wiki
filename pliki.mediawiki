@@ -171,8 +171,8 @@ __TOC__
 |}
 <br />
 
-<!--
-== Pliki PIF (folder Windows) ==
+
+<!--== Pliki PIF (folder Windows) ==
 {|border="1"
 ! Nazwa !! Opis
 |-
