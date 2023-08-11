@@ -397,23 +397,23 @@ Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w [https
 ====Zaznacz====
 
 {|
-| [[menu#zaznacz grupę|Zaznacz grupę]]...        ||Num+
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons39.png]] [[menu#zaznacz grupę|Zaznacz grupę]]...        ||Num+
 |-
-| [[menu#odznacz grupę|Odznacz grupę]]...        ||Num-
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons40.png]] [[menu#odznacz grupę|Odznacz grupę]]...        ||Num-
 |-
-| [[menu#zaznacz wszystko|Zaznacz wszystko]]     ||Ctrl+Mun+
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons44.png]] [[menu#zaznacz wszystko|Zaznacz wszystko]]     ||Ctrl+Mun+
 |-
 |[[menu#odznacz wszystko|Odznacz wszystko]]      ||Ctrl+Mum-
 |-
-| [[menu#odwróć zaznaczenie|Odwróć zaznaczenie]] ||NUm*
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons11.png]] [[menu#odwróć zaznaczenie|Odwróć zaznaczenie]] ||NUm*
 |-
-| [[menu#zaznacz wszystkie z takim samym rozsz.|Zaznacz wszystkie z takim samym rozsz.]]  ||Alt+Num+
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons41.png]] [[menu#zaznacz wszystkie z takim samym rozsz.|Zaznacz wszystkie z takim samym rozsz.]]  ||Alt+Num+
 |-
 |__________________________________________
 |-
-| [[menu#zapamiętaj zaznaczenie|Zapamiętaj zaznaczenie]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons43.png]] [[menu#zapamiętaj zaznaczenie|Zapamiętaj zaznaczenie]] 
 |-
-| [[menu#przywróć zaznaczenie|Przywróć zaznaczenie]]  ||Num/
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons42.png]] [[menu#przywróć zaznaczenie|Przywróć zaznaczenie]]  ||Num/
 |-
 |[[menu#zapisz zaznaczenie do pliku|Zapisz zaznaczenie do pliku]]... 
 |-
@@ -421,19 +421,19 @@ Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w [https
 |-
 |__________________________________________
 |-
-| [[menu#kopiuj wybrane nazwy do schowka|Kopiuj wybrane nazwy do schowka]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons45.png]] [[menu#kopiuj wybrane nazwy do schowka|Kopiuj wybrane nazwy do schowka]] 
 |-
-| [[menu#kopiuj wybrane nazwy ze ścieżką do schowka|Kopiuj wybrane nazwy ze ścieżką do schowka]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons45.png]] [[menu#kopiuj wybrane nazwy ze ścieżką do schowka|Kopiuj wybrane nazwy ze ścieżką do schowka]] 
 |-
-| [[menu#kopiuj do schowka z wszystkimi detalami|Kopiuj do schowka z wszystkimi detalami]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons59.png]] [[menu#kopiuj do schowka z wszystkimi detalami|Kopiuj do schowka z wszystkimi detalami]] 
 |-
-| [[menu#kopiuj do schowka ze ścieżką i detalami|Kopiuj do schowka ze ścieżką i detalami]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons59.png]] [[menu#kopiuj do schowka ze ścieżką i detalami|Kopiuj do schowka ze ścieżką i detalami]] 
 |-
 |_________________________________________
 |-
-| [[menu#porównaj katalogi|Porównaj katalogi]]  ||Shift+F2
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons35.png]] [[menu#porównaj katalogi|Porównaj katalogi]]  ||Shift+F2
 |-
-| [[menu#zaznacz nowe, ukryj takie same pliki|Zaznacz nowe, ukryj takie same pliki]] 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons35.png]] [[menu#zaznacz nowe, ukryj takie same pliki|Zaznacz nowe, ukryj takie same pliki]] 
 |}
 
 =====Zaznacz grupę=====
