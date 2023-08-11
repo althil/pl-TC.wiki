@@ -963,9 +963,9 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 ====Widok====
 
 {|
-| [[menu#krótki|Krótki]]         ||Ctrl+F1
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons3.png]] [[menu#krótki|Krótki]]         ||Ctrl+F1
 |-
-| [[menu#pełny|Pełny]]           ||Ctrl+F2
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons4.png]] [[menu#pełny|Pełny]]           ||Ctrl+F2
 |-
 | [[menu#Komentarze|Komentarze]] ||Ctrl+Shift+F2
 |-
@@ -983,7 +983,7 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 |-
 | colspan=2 border=none | &nbsp;             || [[menu#2 (dwa, po jednym dla każdego panelu)|2 (Dwa, po jednym dla każdego panelu)]]
 |-
-| [[menu#widok miniatur|Widok miniatur]]     ||Ctrl+Shift+F1
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons26.png]] [[menu#widok miniatur|Widok miniatur]]     ||Ctrl+Shift+F1
 |-
 | [[menu#szybki podgląd|Szybki podgląd]]     ||Ctrl+Q
 |-
@@ -1021,7 +1021,7 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 |-
 |______________________________________________________________
 |-
-| [[menu#odczytaj ponowie źródłowy|Odczytaj ponowie źródłowy]] ||Ctrl+R
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons0.png]] [[menu#odczytaj ponowie źródłowy|Odczytaj ponowie źródłowy]] ||Ctrl+R
 |}
 
 =====Krótki=====
@@ -1282,11 +1282,11 @@ Klawisz skrótu: '''F2''' lub '''CTRL+R'''
 {|
 |[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons34.png]] [[menu#Ustawienia|Ustawienia]]...
 |-
-| [[menu#edytuj pasek przycisków|Edytuj pasek przycisków]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons14.png]] [[menu#edytuj pasek przycisków|Edytuj pasek przycisków]]...
 |-
-| [[menu#edytuj pasek przycisków 2 (pionowy)|Edytuj pasek przycisków 2 (pionowy)]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons14.png]] [[menu#edytuj pasek przycisków 2 (pionowy)|Edytuj pasek przycisków 2 (pionowy)]]...
 |-
-| [[menu#edytuj bezpośrednio pliki konfiguracyjne|Edytuj bezpośrednio pliki konfiguracyjne]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons28.png]] [[menu#edytuj bezpośrednio pliki konfiguracyjne|Edytuj bezpośrednio pliki konfiguracyjne]]...
 |-
 | [[menu#ciemny---normalny|Ciemny<nowiki><</nowiki>->Normalny]]
 |-
