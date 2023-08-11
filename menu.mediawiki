@@ -768,9 +768,9 @@ Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otwo
 ====Sieć====
 
 {|
-| [[menu#podłącz dyski sieciowe|Podłącz dyski sieciowe]]... 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons53.png]] [[menu#podłącz dyski sieciowe|Podłącz dyski sieciowe]]... 
 |-
-| [[menu#odłącz dyski sieciowe|Odłącz dyski sieciowe]]...
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons54.png]] [[menu#odłącz dyski sieciowe|Odłącz dyski sieciowe]]...
 |-
 |[[menu#udostępnij aktualny katalog|Udostępnij aktualny katalog]]...
 |-
@@ -780,17 +780,17 @@ Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otwo
 |-
 |________________________________________________________
 |-
-| [[menu#ftp połączenia|FTP Połączenia]]... ||Ctrl+F
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons16.png]] [[menu#ftp połączenia|FTP Połączenia]]... ||Ctrl+F
 |-
-| [[menu#ftp nowe połączenie|FTP Nowe połączenie]]... ||Ctrl+N 
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons17.png]] [[menu#ftp nowe połączenie|FTP Nowe połączenie]]... ||Ctrl+N 
 |-
 |[[menu#ftp rozłącz|FTP Rozłącz]]  ||Ctrl+Shift+F 
 |-
-| [[menu#ftp pokaż ukryte pliki|FTP Pokaż ukryte pliki]]
+|[[menu#ftp pokaż ukryte pliki|FTP Pokaż ukryte pliki]]
 |-
-| [[menu#ftp ściągnij wg listy|FTP Ściągnij wg listy]]...
+|[[menu#ftp ściągnij wg listy|FTP Ściągnij wg listy]]...
 |-
-| [[menu#port podłącz do drugiego pc|PORT Podłącz do drugiego PC]]...
+|[[menu#port podłącz do drugiego pc|PORT Podłącz do drugiego PC]]...
 |}
 
 =====Podłącz dyski sieciowe=====
