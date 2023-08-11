@@ -993,15 +993,15 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 |-
 |____________________________________________
 |-
-| [[menu#wszystkie pliki|Wszystkie pliki]]   ||Ctrl+F10
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons13.png]] [[menu#wszystkie pliki|Wszystkie pliki]]   ||Ctrl+F10
 |-
-| [[menu#Programy|Programy]]                 ||Ctrl+F11
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons12.png]] [[menu#Programy|Programy]]                 ||Ctrl+F11
 |-
-| [[menu#*.*|*.*]]           
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons24.png]] [[menu#*.*|*.*]]           
 |-
-| [[menu#użytkownika|Użytkownika]]...        ||Ctrl+F12
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons25.png]] [[menu#użytkownika|Użytkownika]]...        ||Ctrl+F12
 |-
-| [[menu#tylko zaznaczone pliki|Tylko zaznaczone pliki]]
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons73.png]] [[menu#tylko zaznaczone pliki|Tylko zaznaczone pliki]]
 |-
 |___________________________________________
 |-
