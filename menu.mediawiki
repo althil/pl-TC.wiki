@@ -49,13 +49,13 @@ W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako k
 |-
 |[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons33.png]] [[menu#zmień atrybuty|Zmień Atrybuty]]...                                                 
 |-
-| [[menu#Spakuj|Spakuj]]...                                              ||Alt+F5
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons30.png]] [[menu#Spakuj|Spakuj]]...                                              ||Alt+F5
 |-
-| [[menu#Rozpakuj|Rozpakuj]]...                                          ||Alt+F9
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons31.png]] [[menu#Rozpakuj|Rozpakuj]]...                                          ||Alt+F9
 |-
-| [[menu#test archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons60.png]] [[menu#test archiwum(a)|Test Archiwum(a)]]                             ||Alt+Shift+F9
 |-
-| [[menu#porównaj wg zawartości|Porównaj wg zawartości]]                                
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons49.png]] [[menu#porównaj wg zawartości|Porównaj wg zawartości]]                                
 |-
 |[[menu#Skojarz|Skojarz]]...                                             
 |-
@@ -65,25 +65,25 @@ W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako k
 |-
 |[[menu#oblicz zajmowaną przestrzeń|Oblicz zajmowaną przestrzeń]]                             
 |-
-| [[menu#narzędzie wielokrotnej zamiany|Narzędzie wielokrotnej zamiany]] ||Ctrl+M
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons46.png]] [[menu#narzędzie wielokrotnej zamiany|Narzędzie wielokrotnej zamiany]] ||Ctrl+M
 |-
 |[[menu#edytuj komentarz|Edytuj komentarz]]...                           ||Ctrl+Z
 |-
-|Drukuj                                                                  ||align="right"| >     || [[menu#drukuj listę plików|Listę plików]]...                 
+|Drukuj                                                                  ||align="right"| >     ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons38.png]] [[menu#drukuj listę plików|Listę plików]]...                 
 |-
-| colspan=2 border=none| &nbsp;                                          || [[menu#drukuj listę plików z podkatalogami|Listę plików z podkatalogami]]... 
+| colspan=2 border=none| &nbsp;                                          ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons38.png]] [[menu#drukuj listę plików z podkatalogami|Listę plików z podkatalogami]]... 
 |-
-| colspan=2 border=none| &nbsp;                                          || [[menu#drukuj zawartość pliku pod kursorem|Zawartość pliku pod kursorem]]... ||Ctrl+F9
+| colspan=2 border=none| &nbsp;                                          ||[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons38.png]] [[menu#drukuj zawartość pliku pod kursorem|Zawartość pliku pod kursorem]]... ||Ctrl+F9
 |-
 |________________________________________________________
 |-
-| [[menu#podziel plik|Podziel plik]]...                                       
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons68.png]] [[menu#podziel plik|Podziel plik]]...                                       
 |-
-| [[menu#scalaj pliki|Scalaj pliki]]...                                       
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons69.png]] [[menu#scalaj pliki|Scalaj pliki]]...                                       
 |-
-| [[menu#zakoduj plik(i) (mime, uue, xxe)|Zakoduj plik(i) (MIME, UUE, XXE)]]...                   
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons66.png]] [[menu#zakoduj plik(i) (mime, uue, xxe)|Zakoduj plik(i) (MIME, UUE, XXE)]]...                   
 |-
-| [[menu#dekoduj plik(i) (mime, uue, xxe, binhex)|Dekoduj plik(i) (MIME, UUE, XXE, BinHex)]]...          
+|[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons67.png]] [[menu#dekoduj plik(i) (mime, uue, xxe, binhex)|Dekoduj plik(i) (MIME, UUE, XXE, BinHex)]]...          
 |-
 |[[menu#utwórz plik(i) sum kontrolnych (crc32, md5, sha1)|Utwórz plik(i) sum kontrolnych (CRC32, MD5, SHA1)]]...   
 |-
