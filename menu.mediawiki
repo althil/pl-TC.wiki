@@ -97,7 +97,7 @@ W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako k
 
 =====Zmień Atrybuty=====
 
-Umożliwia ustawienie i resetowanie atrybutów tylko do '''odczytu(r), archiwalny (a), ukryty (h)''' oraz '''systemowy (s)'''. <!--https://www.ghisler.ch/help/totalcmd/select_files.htm--> [[menu#zaznaczanie|Zaznacz]] pliki, których atrybuty chcesz zmienić, a następnie wybierz ''Zmień atrybuty'' w menu ''Pliki''.
+Umożliwia ustawienie i resetowanie atrybutów tylko do '''odczytu(r), archiwalny (a), ukryty (h)''' oraz '''systemowy (s)'''. <!--https://www.ghisler.ch/help/totalcmd/select_files.htm--> [[przyciski#zaznaczanie|Zaznacz]] pliki, których atrybuty chcesz zmienić, a następnie wybierz ''Zmień atrybuty'' w menu ''Pliki''.
 
 Można również zmienić datę i godzinę w pliku.
 
