@@ -594,9 +594,12 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 * Graj tylko w przypadku długich operacji: >(więcej niż) 10 s
 
 </div>
+&nbsp;
 
 
-<BR>
+====[[TC-box|modyfikacje]]====
+
+<br />
 ----
 <BR>
 Strony [https://www.ghisler.ch/wiki/index.php?title=Options wersji] [https://www.ghisler.ch/wiki/index.php?title=Configuration angielskiej] 
