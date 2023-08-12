@@ -12,5 +12,6 @@
 :: <span title=files>[[pliki | strona 1️⃣2️⃣]]</span> 
 :: <span title=interface>[[interfejs| strona 1️⃣3️⃣]]</span> 
 :: [[manual | strona 1️⃣4️⃣]] 
-:: <span title=toolbar>[[przyciski | strona 1️⃣5️⃣]]</span> <!--
-:: [[boxy | strona 1️⃣6️⃣]] -->
+:: <span title=toolbar>[[przyciski | strona 1️⃣5️⃣]]</span> 
+:: [[TC-box | strona 1️⃣6️⃣]] 
+:: [[programming | strona 1️⃣7️⃣]] 
