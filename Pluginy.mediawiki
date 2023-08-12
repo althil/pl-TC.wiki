@@ -30,7 +30,7 @@ Wtyczki do wyświetlania <br />
 - kod źródłowy dla C, Pascal, Java, itp. z podświetlaniem składni <br /><br />
 
 4.
-===Zawartość wtyczek===
+===Wtyczki zawartości===
 
 Zawarte wtyczki mają kilka przeznaczeń: Wyszukiwanie szczególnych właściwości pliku i zawartości, wyświetlanie tych właściwości na liście plików i korzystanie z nich w narzędziu wielokrotnej zmiany nazwy, aby dodać je do nazwy pliku. Przykładami są: <br />
 - Znaczniki id mp3 (wykonawca, tytuł, album itp.) <br />
