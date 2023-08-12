@@ -1288,7 +1288,7 @@ Klawisz skrótu: '''F2''' lub '''CTRL+R'''
 |-
 |[[https://github.com/althil/pl-TC/blob/main/doc/wcmicons28.png]] [[menu#edytuj bezpośrednio pliki konfiguracyjne|Edytuj bezpośrednio pliki konfiguracyjne]]...
 |-
-| [[menu#ciemny---normalny|Ciemny<nowiki><</nowiki>->Normalny]]
+|√ [[menu#ciemny---normalny|Ciemny<nowiki><</nowiki>->Normalny]]
 |-
 |[[menu#zapisz pozycję okna|Zapisz pozycję okna]]
 |-
