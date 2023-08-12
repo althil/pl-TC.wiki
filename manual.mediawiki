@@ -6,7 +6,7 @@
 <!--Pisanie wtyczek systemu plików dla Total Commander -->
 <!-- Pisanie wtyczek 'listera' dla Total Commander -->
 <!-- Pisanie wtyczek treści dla Total Commander -->
-
+*** [[https://www.ghisler.com/cables/delock.jpg]]
 
 <br /> &nbsp;
 
