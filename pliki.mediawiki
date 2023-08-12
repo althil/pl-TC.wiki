@@ -149,7 +149,7 @@ __TOC__
 {|border="1"
 ! Nazwa !! Opis
 |-
-|Default.br2||Pamięć podręczna Ikony domyślnego paska przycisków. Generowane przy pierwszym uruchomieniu (<i>Default.br1</i> w wersjach starszych niż 7)
+|default.br2||Pamięć podręczna Ikony domyślnego paska przycisków. Generowane przy pierwszym uruchomieniu (<i>Default.br1</i> w wersjach starszych niż 7)
 |-
 |Tcthumbs.db||Główny plik miniatur. Zawiera buforowane miniatury
 |-
@@ -165,9 +165,9 @@ __TOC__
 |-
 |vertical.br2|| Pamięć podręczna pionowego paska przycisków , jeśli jest ustawiony
 |-
-|[https://www.ghisler.ch/wiki/index.php?title=Wcx_ftp.ini Wcx_ftp.ini]||Konfiguracja [https://www.ghisler.ch/wiki/index.php?title=Ini-settings#wcx_ftp.ini plik używany do ustawień klienta FTP]. Generowane przy pierwszym użyciu klienta FTP
+|[https://www.ghisler.ch/wiki/index.php?title=Wcx_ftp.ini wcx_ftp.ini]||Konfiguracja [https://www.ghisler.ch/wiki/index.php?title=Ini-settings#wcx_ftp.ini plik używany do ustawień klienta FTP]. Generowane przy pierwszym użyciu klienta FTP
 |-
-|[https://www.ghisler.ch/wiki/index.php?title=Wincmd.ini Wincmd.ini]||[https://www.ghisler.ch/wiki/index.php?title=Ini-settings#wincmd.ini Główny plik konfiguracyjny]. Generowane przy pierwszym uruchomieniu
+|[https://www.ghisler.ch/wiki/index.php?title=Wincmd.ini wincmd.ini]||[https://www.ghisler.ch/wiki/index.php?title=Ini-settings#wincmd.ini Główny plik konfiguracyjny]. Generowane przy pierwszym uruchomieniu
 |}
 <br />
 
