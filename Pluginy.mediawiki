@@ -41,7 +41,7 @@ Zawarte wtyczki mają kilka przeznaczeń: Wyszukiwanie szczególnych właściwo�
 
 Gdzie znaleźć wtyczki?
 
-Wtyczki zatwierdzone przez nas można znaleźć na naszej stronie sieciowej www.ghisler.com pod '''Addons - Plugins'''. Nowe wtyczki są zwykle testowane na naszym forum wtyczek, osiągalnego na naszej stronie internetowej.
+Wtyczki zatwierdzone przez nas można znaleźć na naszej stronie sieciowej www.ghisler.com/plugins.htm pod '''Addons - Plugins'''. Nowe wtyczki są zwykle testowane na naszym forum wtyczek, osiągalnego na naszej stronie internetowej.
 
 Jak zainstalować wtyczkę?
 
