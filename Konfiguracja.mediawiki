@@ -2,7 +2,7 @@
 
 <div align="center">'''Version 7.02a'''</div>-->
 
-[[https://www.ghisler.ch/wiki/images/1/12/Conf_misc.png|450px|right]]
+[[https://github.com/althil/pl-TC/blob/main/doc/ustawienia.png|450px|right]]
 
 __TOC__
 
@@ -547,6 +547,8 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 == Różne ==
+
+[[https://www.ghisler.ch/wiki/images/1/12/Conf_misc.png|450px|right]]
 
 '''Uzyskaj potwierdzenie przed:'''
 * Usuwanie niepustych katalogów
