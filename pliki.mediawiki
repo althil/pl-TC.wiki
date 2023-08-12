@@ -1,4 +1,4 @@
-== Total Commander standard installation files (TC 11) ==
+== Standardowe pliki instalacyjne Total Commander (v. 11) ==
 
 __TOC__
 
