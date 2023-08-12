@@ -1,0 +1,7 @@
+== ==
+
+<br />&nbsp;
+
+
+----
+Strony [https://www.ghisler.ch/wiki/index.php?title=Ini-settings wersji] <span title="Parametry wiersza polecenia">[https://www.ghisler.ch/wiki/index.php?title=Command_line_parameters angielskiej]</span>
