@@ -1,0 +1,12 @@
+== ==
+
+<!--Pisanie wtyczek pakujących WCX dla Total Commander -->
+<!--Pisanie wtyczek systemu plików dla Total Commander -->
+<!--Pisanie wtyczek 'listera' dla Total Commander -->
+<!--Pisanie wtyczek treści dla Total Commander -->
+
+<br />&nbsp;
+
+
+----
+Strony [https://www.ghisler.ch/wiki/index.php?title=List_of_64-bit_plugins_and_addons wersji angielskiej]
