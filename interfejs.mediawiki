@@ -1,8 +1,28 @@
 <!--== ==-->
 
-* 
+; <span title=pytanie>P</span>: Jak utworzyć nowy katalog ?
+: <span title=oznajmmienie>O</span>: Operacje na plikach i katalogach nie różnią się zbytnio od czynności w Eksploratorze Windows. Tak samo działa metoda "przeciągania i upuszczania" (z potwierdzeniem klik '''OK''' albo '''Enter'''). Obiekty można zaznaczać przytrzymując klawisz ['''Insert'''] lub prawym przyciskiem myszy. Do utworzenia katalogu wystarczy znaleźć konkretne miejsce w jednym panelu, gdzie umieścić nowy katalog , wcisnąć '''F7''' i podać nazwę dla katalogu . Innym sposobem jest posługiwanie się tzw. klawiszami funkcyjnymi na dole okna programu T.C. , klikając jeden z wybranych . 
+<br />
 
-<br /> &nbsp;
+
+; <span title=pytanie>P</span>: Czy można cofnąć usunięcie plików po usunięciu ?
+: <span title=oznajmmienie>O</span>: Wykonaj poniższe czynności lub wypróbuj [https://www.ghisler.com/images/tutorial_delete.gif animowany tutorial]
+
+: Aby cofnąć usunięcie, kliknij prawym przyciskiem myszy przycisk '''Usuń''' (na dole TC)
+: Wybierz '''Otwórz''' (dla otwarcia kosza)
+: Wybierz pliki, które chcesz przywrócić 
+: Kliknij je prawym przyciskiem myszy
+: Wybierz '''Przywróć'''
+<br />
+
+
+; <span title=pytanie>P</span>: Co zorbić by wyświetlić szybki podgląd zawartości pliku ?
+: <span title=oznajmmienie>O</span>: Należy w jednym panelu zaznaczyć plik do przeglądu , w drugim panelu ukaże się podgląd po wciśnięciu '''Ctrl+Q''' (albo kombinacje klawiszy można zmienić w konfiguracji - ustawienia - różne : na np.F10 - dla polecenia 'cm_SrcQuickView')
+<br /><br />
+
+* [[https://www.ghisler.com/cables/delock.jpg]]
+
+&nbsp;
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=FAQ_General wersji angielskiej]
