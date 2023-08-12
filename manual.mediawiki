@@ -12,4 +12,4 @@
 
 
 ----
-Strony [https://www.ghisler.ch/wiki/index.php?title=Ini-settings wersji] <span title="Parametry wiersza polecenia">[https://www.ghisler.ch/wiki/index.php?title=Command_line_parameters angielskiej]</span>
+Strony <span title="automatycznie uruchamianie Total Commander po podłączeniu USB">[https://www.ghisler.ch/wiki/index.php?title=Autorun_TotalCmd wersji]</span> [https://www.ghisler.ch/wiki/index.php?title=Internal_File_Associations_Tutorial angielskiej]
