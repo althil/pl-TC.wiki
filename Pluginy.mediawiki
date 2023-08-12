@@ -54,7 +54,9 @@ Jak napisać własną wtyczkę?
 
 Wtyczki w sekcji www.ghisler.com zawierają również przewodnik pisania wtyczki dla każdego rodzaju wtyczki. Istnieją również przykładowe wtyczki z pełnym kodem źródłowym, najczęściej napisanym w C, niektóre w Delphi.
 <br />&nbsp;<br />
+==[[programming|przykłady]]==
 [[https://www.ghisler.ch/help/image/tota0018.gif]]
+
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Plugin wersji ]
