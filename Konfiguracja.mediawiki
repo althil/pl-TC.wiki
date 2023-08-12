@@ -214,12 +214,12 @@ __TOC__
 
 === Tryb widoku ===
 
-...
+[[https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png|link=https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png]]
 
 
 ==== Automatyczne przełączanie ====
 
-...
+[[https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png|link=https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png]]
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -496,7 +496,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 === Historia ===
 
-...
+[[https://github.com/althil/pl-TC/blob/main/doc/Historia.png|link=https://github.com/althil/pl-TC/blob/main/doc/Historia.png]]
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
