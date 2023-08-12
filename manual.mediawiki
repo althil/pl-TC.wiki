@@ -8,7 +8,7 @@
 <!-- Pisanie wtyczek treści dla Total Commander -->
 *** [[https://www.ghisler.com/cables/delock.jpg]]
 
-<br /> &nbsp;
+<!--<br />-->&nbsp;
 
 
 ----
