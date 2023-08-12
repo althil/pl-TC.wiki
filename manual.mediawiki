@@ -1,12 +1,12 @@
 <!--== Pisanie wtyczek dla Total Commander ==-->
 
-== ==
+==Przesyłanie na TC w połączeniu notebook'a do tabletu z systemem Android==
 
 <!--Pisanie wtyczek pakujących WCX dla Total Commander -->
 <!--Pisanie wtyczek systemu plików dla Total Commander -->
 <!-- Pisanie wtyczek 'listera' dla Total Commander -->
 <!-- Pisanie wtyczek treści dla Total Commander -->
-*** [[https://www.ghisler.com/cables/delock.jpg]]
+** bezprzewodowo / kabel [[https://www.ghisler.com/cables/delock.jpg]] & adapter microUSB <!--[[https://fostertechnologies.pl/pl/blog/Co-to-jest-kabel-otg/7]]--><!--[[https://fostertechnologies.pl/public/assets/blog/kabel%20otg.jpg]]-->
 
 <!--<br />-->&nbsp;
 
