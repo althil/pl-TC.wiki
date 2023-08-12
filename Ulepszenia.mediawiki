@@ -15,8 +15,7 @@ Kategorie:
 <!--
  ...under constuction:
 -->
-<div align=center> <sub> ciąg dalszy nastąpi ... </sub> </div>
- 
+<!--<br />-->&nbsp;
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Tools wersji angielskiej]
