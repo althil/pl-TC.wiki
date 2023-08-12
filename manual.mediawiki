@@ -1,8 +1,15 @@
-<!--== ==-->
+<!--== Pisanie wtyczek dla Total Commander ==-->
 
+== ==
+
+<!--Pisanie wtyczek pakujących WCX dla Total Commander -->
+<!--Pisanie wtyczek systemu plików dla Total Commander -->
+<!-- Pisanie wtyczek 'listera' dla Total Commander -->
+<!-- Pisanie wtyczek treści dla Total Commander -->
 
 
 <br /> &nbsp;
+
 
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Ini-settings wersji] <span title="Parametry wiersza polecenia">[https://www.ghisler.ch/wiki/index.php?title=Command_line_parameters angielskiej]</span>
