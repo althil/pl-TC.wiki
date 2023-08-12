@@ -8,34 +8,36 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-== Układ ==
-
+== Ustawienia ==
+<!--Układ-->
 '''Wygląd ekranu'''
 * Pokaż pasek przycisków
+* Pokaż pasek przycisków 2 (pionowy)
 * Pokaż przyciski napędu
-
-* Pokaż dwa paski przycisków napędu (stała szerokość, nad oknami plików)
-* Płaskie ikony
-   
-* Pokaż combobox napędu
-* Pokaż karty katalogów
-* Pokaż bieżący katalog
-* Pokaż przyciski listy historii i [https://www.ghisler.ch/wiki/index.php?title=Directory_hotlist hotlista]
- 
-* Pokaż nagłówek tabulatora
+** Dwa paski napędu (stałej szerokości, powyżej okien z plikami)
+** Płaskie ikony
+* Pokaż listę wyboru napędów <!--combobox -->
+* Pokaż zakładki folderów
+* Pokaż nazwę bieżącego katalogu
+** Pokaż klikalne części ścieżki dostępu ('podzielony pasek')
+*** Auto-rozwijanie przy przesunięciu myszy nad nimi
+** Pokaż przyciski historii i [https://www.ghisler.ch/wiki/index.php?title=Directory_hotlist ulubionych katalogów]
+* Pokaż nagłówki kolumn
 * Pokaż pasek stanu
-* Pokaż linię poleceń
+* Pokaż wiersz poleceń
+** Uruchom wiersz poleceń tylko wtedy, gdy jest aktywny
 * Pokaż przyciski klawiszy funkcyjnych
 
-* Płaski interfejs użytkownika (pasek przycisków konfigurowany oddzielnie)
-* Tło motywu systemu Windows XP (menu + wszystkie paski)
+* Płaski interfejs użytkownika (pasek przycisków ustawiany osobno)
+* Styl Windows XP (menu + wszystkie paski)
 
 </div>
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-== Wyświetlacz ==
+== Wyświetlanie ==
+
 '''Wyświetlanie plików'''
 * Pokaż pliki [https://www.ghisler.ch/wiki/index.php?title=Attributes#The_Hidden_attribute ukryty]/[https://www.ghisler.ch/wiki/index.php?title=Attributes#The_System_attribute system] (tylko dla ekspertów!)
 * Używaj długich nazw
@@ -68,6 +70,7 @@ __TOC__
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Ikony ===
+
 '''Pokaż ikony po lewej stronie nazwy pliku'''
 * Wszystkie powiązane + EXE/LNK (wolne, tylko 32-bitowe)
 * Wszystko
@@ -92,8 +95,8 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Font ===
-
+=== Czcionka ===
+<!--Font-->
 * Czcionka listy plików (Zmień czcionkę - przycisk)
 * Czcionka głównego okna (Zmień czcionkę - przycisk)
 * Czcionka okna dialogowego (Zmień czcionkę - przycisk)
@@ -103,7 +106,7 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Kolor ===
+=== Kolory ===
 
 * Kolor czcionki:
 * Tło:
@@ -135,7 +138,7 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Tabulatory ===
+=== Kolumny / Formaty danych ===
 
 '''Pokaż rozszerzenia plików:'''
 * bezpośrednio po nazwie pliku
@@ -196,7 +199,8 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Kolumny niestandardowe ===
+=== Własne kolumny  ===
+<!-- Kolumny niestandardowe -->
 * Skonfiguruj kolumny dla systemu plików
 # Ogólny
 # inne (zależy od systemu plików [https://www.ghisler.ch/wiki/index.php?title=Plugins wtyczki] )
@@ -206,6 +210,16 @@ __TOC__
 # Możesz dodać więcej...
 
 </div>
+
+
+=== Tryb widoku ===
+
+...
+
+
+==== Automatyczne przełączanie ====
+
+...
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -221,7 +235,7 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-== Operacja ==
+== Operacje ==
 
 '''Główny program:'''
 [[https://www.ghisler.ch/wiki/images/e/ea/Conf_op.png|right|460px]]
@@ -268,7 +282,7 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Edytuj/Wyświetl ===
+=== Edycja/Widok ===
 
 '''Przeglądarka dla F3'''
 * Wewnętrzna przeglądarka z plikiem pod kursorem (F3)
@@ -316,7 +330,7 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Odśwież ===
+=== Odświeżanie ===
 
 '''Automatyczne odświeżanie podczas aktywacji programu'''
 * Brak odświeżania dla tych dysków: XXX
@@ -335,7 +349,7 @@ __TOC__
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Szybkie wyszukiwanie ===
+=== Szybkie szukanie ===
 
 '''Szybkie wyszukiwanie (aktualny katalog)'''
 * Ctrl+Alt+Litery
@@ -443,8 +457,8 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Plik dziennika ===
-
+=== Log ===
+<!--Plik dziennika-->
 '''Plik dziennika operacji na plikach'''
 * Utwórz plik dziennika: XXX
 
@@ -470,8 +484,8 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Lista ignorowanych ===
-
+=== Ignoruj ===
+<!--Lista ignorowanych-->
 * Ignoruj (nie pokazuj) następujące pliki i foldery:
 * lista ignorowanych katalogów / plików
 * Zapisz w: XXX
@@ -480,10 +494,15 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 </div>
 
+=== Historia ===
+
+...
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-== Pakowacz ==
-
+== Paker ==
+<!--Pakowacz-->
 * Traktuj archiwa jak katalogi
 '''ARJ'''
 * PAKATOR ARJ: (ścieżka do twojego ARJ-packera)
@@ -516,7 +535,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-=== Zip pakujący ===
+=== Paker-Zip ===
 
 '''ZAMEK BŁYSKAWICZNY'''
 * Program pakujący ZIP: „pkzip.exe” XXX (ścieżka do programu pakującego ZIP)
