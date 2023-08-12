@@ -113,7 +113,7 @@ Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,'
 
 =====Spakuj=====
 
-Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[menu#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i kliknięciem wskazać Spakuj... z menu Pliki.
+Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[przyciski#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i kliknięciem wskazać Spakuj... z menu Pliki.
 
 Zostanie otwarte [https://www.ghisler.ch/help/totalcmd/dialog_box__pack.htm Okno dialogowe] do wyboru parametrów pakowania.
 
