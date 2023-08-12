@@ -1046,13 +1046,13 @@ Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę 
 <br />
 
 
-=====Konfiguruj własne kolumny=====
+======Konfiguruj własne kolumny======
 
 Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__custom_columns.htm Kolumny niestandardowe]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
 <br />
 
 
-=====Konfiguruj tryby widoków=====
+======Konfiguruj tryby widoków======
 
 Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprzez Konfiguracja - Ustawienia - [menu#tryb widoku|Tryb widoku]. Pozwala na wybranie niestandardowego koloru tła i nagłówka, panela zakładki oraz ikony nagłówka a także trybu kolumn i kolejności sortowania.
 <br />
@@ -1114,14 +1114,14 @@ Możesz teraz ustawić inną lokalizację pliku treeinfo.wc poprzez [https://www
 
 
 <a id="0-(Brak)"></a>
-=====0 (Brak)=====
+======0 (Brak)======
 
 bez drzewa
 <br />
 
 
 <a id="1-(Jedno-dla-obu-paneli)"></a>
-=====1 (Jedno dla obu paneli)=====
+======1 (Jedno dla obu paneli)======
 
 ;Pokazuje oddzielne drzewo
 
@@ -1136,7 +1136,7 @@ Teraz można wykonać następujące operacje na plikach w osobnym drzewie: Kopiu
 
 
 <a id="2-(Dwa,-po-jednym-dla-każdego-panelu)"></a>
-=====2 (Dwa, po jednym dla każdego panelu)=====
+======2 (Dwa, po jednym dla każdego panelu)======
 
 Widok z dwoma drzewami
 <br />
