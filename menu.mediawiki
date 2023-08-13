@@ -40,7 +40,7 @@ Standardowo na tzw. listwie menu  są następujące elementy  :
 ===== Podmenu =====
 
 [[https://www.ghisler.ch/wikide/images/thumb/9/93/Menu11.png/450px-Menu11.png]]
-W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako kolejna lista rozwijalna :
+W każdej kolumnie menu głównego mogą znajdować się elementy podmenu jako kolejna lista rozwijalna 
 
 ====Pliki====
 
@@ -459,13 +459,13 @@ Obsługiwane są również bardziej złożone systemy nazewnictwa. Na przykład,
 Użyj '''Shift+Del''' do usunięcia nie chcianych wpisów z listy.
 
 '''Uwaga:''' Podczas pokazywania wyników znalezionych duplikatów pliku w programie głównym, pojawia się [<!--::/dlg_duplicates.htm--> inne okno dialogowe z dodatkowymi opcjami].
-<br />
+<br /><br />
 
 
 =====Odznacz grupę=====
 
 Element menu służący do odznaczania plików wg grupy
-<br />
+<br /><br />
 
 
 =====Zaznacz wszystko=====
@@ -474,80 +474,80 @@ Element menu służący do zaznaczenia wszystkiego w panelu.
 
 '''Zaznacz wszystko / bez plików'''<br />
 Naciśnij '''Ctrl''' oraz '''Num +''' (lub '''Num -''') klawisze bloku numerycznego klawiatury lub wybierz Zaznacz wszystko/Odznacz wszystko z poziomu menu Zaznacz. Można skonfigurować, czy '''Ctrl+Num +''' powinien zaznaczać tylko pliki, czy pliki+foldery. Użyj '''Ctrl+Shift+Num +''' dla innych opcji. '''Ctrl+Num -''' ze względów bezpieczeństwa ZAWSZE odznacza wszystkie pliki i foldery. '''Ctrl+Shift+Num -''' zawsze odznacza tylko pliki.
-<br />
+<br /><br />
 
 
 =====Odznacz wszystko=====
 
 Element menu służący do odznaczania wszystkiego w panelu
-<br />
+<br /><br />
 
 
 =====Odwróć zaznaczenie=====
 
 Ta opcja powoduje zaznaczenie wszystkich plików w katalogu źródłowym, które nie były zaznaczone i usunie oznaczenie poprzednio zaznaczonych plików. Jest to szczególnie przydatne, gdy porównujemy katalogi. Naciśnij klawisz '''Num *''' (zwielokrotnienie) w bloku numerycznym klawiatury. Można skonfigurować, czy '''Num *''' ma odwracać zaznaczenie tylko plików czy plików+foldery. Użyj '''Shift+Num *''' dla innych opcji (np. pliki+foldery jeżeli '''Num *''' tylko odwraca zaznaczenie plików).
-<br />
+<br /><br />
 
 
 =====Zaznacz wszystkie z takim samym rozsz.=====
 
 Naciśnij '''Alt''' oraz '''Num +''' (lub '''Num -''') klawisz bloku numerycznego klawiatury lub wybierz '''Wybierz wszystko z takim samym rozszerzeniem''' z poziomu menu <span title=Znacznik>'''Zaznacz'''</span>. Pozwala zaznaczyć (lub odznaczyć) wszystkie pliki z tym samym rozszerzeniem (np. .doc) jako plik pod kursorem.
-<br />
+<br /><br />
 
 
 =====Zapamiętaj zaznaczenie=====
 
 Zapisuje wewnętrznie aktualny wybór. Może być przywrócony dla następnego elementu menu. Dla każdej operacji plików, aktualne ustawienie jest zapisywane automatycznie.
-<br />
+<br /><br />
 
 
 =====Przywróć zaznaczenie=====
 
 Przywraca wybór, który był aktywny przed ostatnim działaniem pliku. Naciśnij '''Num /''' klawisz (dzielenie) w bloku numerycznym klawiatury.
-<br />
+<br /><br />
 
 
 =====Zapisz zaznaczenie do pliku=====
 
 Zapisuje aktualnie wybrane w pliku tekstowym.
-<br />
+<br /><br />
 
 
 =====Załaduj zaznaczenie z pliku=====
 
 Przywraca wybrane z pliku tekstowego.
-<br />
+<br /><br />
 
 
 =====Kopiuj wybrane nazwy do schowka=====
 
 Element menu służący do skopiowania wybranych nazw do schowka
-<br />
+<br /><br />
 
 
 =====Kopiuj wybrane nazwy ze ścieżką do schowka=====
 
 Element menu służący do skopiowania wybranych nazw ze ścieżką do schowka
-<br />
+<br /><br />
 
 
 =====Kopiuj do schowka z wszystkimi detalami=====
 
 Element menu służący kopiowaniu z panelu do schowka z wszystkimi detalami 
-<br />
+<br /><br />
 
 
 =====Kopiuj do schowka ze ścieżką i detalami=====
 
 Element menu służący kopiowaniu z panelu do schowka ze ścieżką i detalami
-<br />
+<br /><br />
 
 
 =====Porównaj katalogi=====
 
 Element menu służący do Porównania katalogów w panelach . <br />
 Porównuje zawartość katalogu źródłowego i docelowego. Nowsze pliki są zaznaczone. Brakujące pliki są w jednym katalogu zaznaczone w drugim. Tylko nowe pliki są zaznaczone, jednak nie wszystkie różniące się pliki. To zachowanie jest podobne do popularnego Commandera dla DOS. 
-<br />
+<br /><br />
 
 
 <a id="Zaznacz-nowe,-ukryj-takie-same-pliki"></a>
@@ -799,7 +799,7 @@ Za pomocą tego skrótu '''CTRL+lewa/prawa strzałka''' można pod kursorem otwo
 Jeżeli jest zainstalowana sieć obsługiwana przez system Windows, ta opcja menu otwiera okno dialogowe w celu podłączenia dysków sieciowych. To okno dialogowe nie należy do Total Commandera, ale jest zależne od sieci. Odpowiadająca opcja menu jest widoczna tylko wtedy, gdy sieć jest obecna.
 
 '''Zobacz także''' [[menu#odłącz dyski sieciowe|Odłącz dyski sieciowe]]
-<br />
+<br /><br />
 
 
 =====Odłącz dyski sieciowe=====
@@ -807,7 +807,7 @@ Jeżeli jest zainstalowana sieć obsługiwana przez system Windows, ta opcja men
 Jeżeli sieć obsługiwana przez system Windows jest zainstalowana, ta opcja menu otwiera okno dialogowe, aby odłączyć dyski sieciowe To okno dialogowe nie należy do Total Commandera, ale jest specyficzne dla sieci. Odpowiadająca opcja menu jest widoczna tylko wtedy, gdy sieć jest obecna i jeżeli sieć obsługuje okno dialogowe rozłączania. Niektóre sieci pozwalają na odłączenie dysków sieciowych za pomocą okna dialogowego.
 
 '''Zobacz również''' [[menu#podłącz dyski sieciowe|Połączenia sieciowe]]
-<br />
+<br /><br />
 
 
 =====Udostępnij aktualny katalog=====
@@ -815,7 +815,7 @@ Jeżeli sieć obsługiwana przez system Windows jest zainstalowana, ta opcja men
 Jeżeli jest zainstalowany system Windows for Workgroups lub Windows NT 3.51, ta opcja menu pozwala udostępnić katalog pod kursorem z innych komputerów. Funkcja działa tak samo jak w menedżerze plików systemu Windows. Aby udostępnić katalog główny (c:\), przejdź do widoku drzewa. Udostępnione katalogi są pokazane z prawej strony poniżej ich ikony. W obecnych wersjach systemu Windows można znaleźć funkcję Udostępnianie/Anulowanie udostępniania w oknie dialogowym "Właściwości", które można uzyskać, naciskając '''ALT+ENTER'''.
 
 '''Zobacz również''' [[menu#zakończ udostępnianie|Udostępnianie katalogu]]
-<br />
+<br /><br />
 
 
 =====Zakończ udostępnianie=====
@@ -823,13 +823,13 @@ Jeżeli jest zainstalowany system Windows for Workgroups lub Windows NT 3.51, ta
 Jeżeli jest zainstalowany system Windows dla grupy roboczej lub Windows NT 3.51, ta opcja menu pozwala na współużytkowanie katalogu pod kursorem, czyli bloku zewnętrznego dostępu do tego katalogu. Funkcja działa tak samo jak w menedżerze plików systemu Windows. W obecnych wersjach systemu Windows można znaleźć funkcję Udostępnianie/Cofanie udostępniania we "Właściwościach", które można uzyskać, naciskając klawisze '''ALT+ENTER'''.
 
 '''Zobacz także''' [[menu#udostępnij aktualny katalog|Udostępnianie katalogu]]
-<br />
+<br /><br />
 
 
 =====Pokaż udziały administracyjne=====
 
 Pokazuje udziały administracyjne jak C$ na komputerze zdalnym. Normalnie trzeba będzie wprowadzić hasło administratora w komputerze docelowym. Jeżeli jest to urządzenie z Win9x lub ME, zdalne administrowanie musi być włączone w panelu sterowania urządzenia docelowego.
-<br />
+<br /><br />
 
 
 =====FTP Połączenia=====
@@ -877,7 +877,7 @@ Total Commander zawiera wbudowanego klienta FTP. Klient ten umożliwia jednoczes
 Klawisz skrótu: '''CTRL + N'''
 Po rozłączeniu będziesz mieć możliwość zapisania bieżącego połączenia, abyś mógł uzyskać do niego dostęp za pośrednictwem "FTP Connect" przy następnym logowaniu do tej witryny.
 Nowość: Jeśli wprowadzisz adres internetowy, na przykład <code>http://www.someserver.com/somefile.htm</code>, program Total Commander spróbuje pobrać plik z protokołem http używanym w WEB.
-<br />
+<br /><br />
 
 
 =====FTP Rozłącz=====
@@ -910,7 +910,7 @@ utworzonego przez użytkownika do danego katalogu. Plik listy musi zawierać lis
 : uśpij: 1000 uśpij przez określoną liczbę milisekund
 : &nbsp; &nbsp; wyślij dodatkowe nagłówki takie jak odnośnik
 copyflags: x ustaw nadpisywanie flag (zobacz opcje nadpisywania w oknie dialogowym F5)
-<br />
+<br /><br />
 
 
 =====PORT Podłącz do drugiego PC=====
@@ -1029,7 +1029,7 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 '''Plik zawierający listę nazw krótkich, długich oraz komentarzy'''
 
 Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
-<br />
+<br /><br />
 
 
 =====Pełny=====
@@ -1037,7 +1037,7 @@ Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją
 Plik zawierający listę nazw krótkich, długich oraz komentarzy
 
 Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę utworzenia oraz ich atrybuty. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
-<br />
+<br /><br />
 
 
 =====Komentarze=====
@@ -1139,7 +1139,7 @@ Teraz można wykonać następujące operacje na plikach w osobnym drzewie: Kopiu
 ======2 (Dwa, po jednym dla każdego panelu)======
 
 Widok z dwoma drzewami
-<br />
+<br /><br />
 
 
 =====Widok miniatur=====
@@ -1147,7 +1147,7 @@ Widok z dwoma drzewami
 Widok miniatur pokazuje podgląd zdjęć dla różnych typów plików. Wielkość zdjęć podglądu można skonfigurować za pomocą [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__thumbnails.htm Konfiguracja - Miniatury] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm </nowiki></sup> , jak również kilka innych opcji. Oprócz miniatury i nazwy pliku, można wyświetlić pola zdefiniowane przez użytkownika, takie jak rozmiar pliku, lub (za pomocą wtyczki) cyfrowe informacja kamery jak czas ekspozycji.
 
 Miniatury obecnie działają w trybie normalnego pliku, ale nie archiwa lub połączenia ftp. Niektóre wtyczki systemu plików mogą również obsługiwać teraz miniatury.
-<br />
+<br /><br />
 
 
 =====Szybki podgląd=====
@@ -1159,13 +1159,13 @@ Szybki podgląd jest bardzo ograniczony w tej wersji Total Commandera. W rzeczyw
 Jeżeli dokonasz powiększenia panela szybkiego podglądu i wybierzesz 'Zapisz położenie'. Total Commander będzie używał tej szerokości panela szybkiego podglądu niezależnie od normalnego położenia linii oddzielającej.
 
 Nowości w programie Total Commander 9: CTRL+SHIFT+Q opens a separate quick view window, which is also based on Lister. Its position can be saved separarely from Lister (F3) via Options - Save Position.
-<br />
+<br /><br />
 
 
 =====Pionowe ułożenie=====
 
 Pokazuje dwa okna plików nad sobą, a nie obok siebie.
-<br />
+<br /><br />
 
 
 =====Nowa zakładka folderu=====
@@ -1203,7 +1203,7 @@ Za pomocą tych opcji wybierane są pliki do pokazania:
 Za pomocą tych opcji wybierane są pliki do pokazania:
 
 ''' *.* ''' Pokazuje wszystko
-<br />
+<br /><br />
 
 
 =====Użytkownika=====
@@ -1217,7 +1217,7 @@ Za pomocą tych opcji wybierane są pliki do pokazania:
 =====Tylko zaznaczone pliki=====
 
 To działanie ukrywa wszystkie pliki, które nie są aktualnie zaznaczone. Korzystne np. dla katalogów z tysiącami plików, do skoncentrowania się na plikach, którymi jesteś zainteresowany.
-<br />
+<br /><br />
 
 
 =====Nazwa=====
@@ -1227,7 +1227,7 @@ Sortuje pliki w odpowiednim katalogu, przy użyciu wybranej właściwości pliku
 :: Nazwa Sortuje pliki według nazwy, a następnie według rozszerzenia.
 
 '''Wskazówka:''' Dzięki kolejności sortowania według Nazwy i Rozszerzenia pliki są automatycznie sortowane w porządku alfabetycznym rosnąco, od Rozmiaru i Czasu w kolejności malejącej, ponieważ te kombinacje są najczęściej używane.
-<br />
+<br /><br />
 
 
 =====Rozszerzenie=====
