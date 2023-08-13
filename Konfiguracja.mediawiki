@@ -65,7 +65,7 @@ __TOC__
 * Komentarze od Eksploratora (OLE2)
 * [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Quickinfos_by_filetype [+] Przycisk: Niestandardowe pola według typu pliku]
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -91,7 +91,7 @@ __TOC__
 * Pokaż ramkę 3D wokół ikony
 * Pokaż zaznaczone elementy jako wciśnięte przyciski zamiast znaczników wyboru
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -101,7 +101,7 @@ __TOC__
 * Czcionka głównego okna (Zmień czcionkę - przycisk)
 * Czcionka okna dialogowego (Zmień czcionkę - przycisk)
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -134,7 +134,7 @@ __TOC__
 * Zdefiniuj kolory według typu pliku
 * [https://www.ghisler.ch/wiki/index.php?title=Define_colors_by_file_type&action=edit&redlink=1 Definiuj kolory według typu pliku] (Przycisk)
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -174,7 +174,7 @@ __TOC__
  
 * Przycisk domyślny
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -194,7 +194,7 @@ __TOC__
 * Aktywuj panel docelowy po kliknięciu jednej z jego zakładek
 * Zawsze pokazuj literę dysku w tytule karty
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -209,17 +209,19 @@ __TOC__
 # Standardowe
 # Możesz dodać więcej...
 
-</div>
+</div><br />
 
 
 === Tryb widoku ===
 
 [[https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png|link=https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png]]
+<br />
 
 
 ==== Automatyczne przełączanie ====
 
 [[https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png|link=https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png]]
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -277,7 +279,7 @@ __TOC__
 * Kopiuj komentarze z plikami
 * Przeczytaj z obu
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -299,7 +301,7 @@ __TOC__
 * (Edytor): ścieżka do Twojego edytora
 
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -326,7 +328,7 @@ __TOC__
 * Użyj metody usuwania Eksploratora (szybciej, nie obsługuje komentarzy)
 * F8/Del usuwa do kosza (Shift=bezpośrednio)
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -345,7 +347,7 @@ __TOC__
 * Zaktualizuj nagłówek (wolne miejsce na dysku)
 * Brak odświeżania dla tych dysków: XXX
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -362,7 +364,7 @@ __TOC__
 * Początek (nazwa musi zaczynać się od pierwszego wpisanego znaku)
 * Zakończenie (ostatni znak przed wpisaną kropką . musi się zgadzać)
 
-<div>
+<div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -389,7 +391,7 @@ __TOC__
 * Nie w sieci LAN
 * Automatyczne wznowienie transferu, jeśli nie otrzymano żadnych danych przez: XX s
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -423,7 +425,7 @@ jak znaczniki mp3 lub atrybuty obrazu na listach plików, lub użyj ich
 w narzędziu wyszukiwania i zmiany nazwy.
 * Przycisk konfiguracji
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -453,7 +455,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 * Usuń miniatury niedostępnych dysków (np. Sieć, USB)
 * Przycisk Start)
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -480,7 +482,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 * Gdy rozmiar pliku dziennika przekracza XXX kilobajtów
 # Zachowaj maksymalnie XX kopii pliku dziennika
 
-</div>
+</div><br />
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -492,7 +494,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 * Dodaj wybrane nazwy z pełną ścieżką (przycisk)
 * Dodaj wybrane nazwy (przycisk)
 
-</div>
+</div><br />
 
 === Historia ===
 
@@ -530,7 +532,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 '''Dodatkowe pakery'''
 * Wtyczki pakujące „Konfiguruj rozszerzenia pakujące WCX” (przycisk)
 
-</div>
+</div><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
