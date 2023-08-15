@@ -873,7 +873,7 @@ Total Commander zawiera wbudowanego klienta FTP. Klient ten umożliwia jednoczes
 
 =====FTP Nowe połączenie=====
 
-: &nbsp; W tym [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/new_connection.htm oknie dialogowym] możesz wprowadzić nazwę serwera, na przykład ftp.microsoft.com, lub adres URL, np. ftp://ftp.microsoft.com/windows/
+: &nbsp; W tym <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/new_connection.htm oknie dialogowym]-->[[przyciski#okno dialogowe: nowe połączenie (ftp)|oknie dialogowym]] możesz wprowadzić nazwę serwera, na przykład ftp.microsoft.com, lub adres URL, np. ftp://ftp.microsoft.com/windows/
 Klawisz skrótu: '''CTRL + N'''
 Po rozłączeniu będziesz mieć możliwość zapisania bieżącego połączenia, abyś mógł uzyskać do niego dostęp za pośrednictwem "FTP Connect" przy następnym logowaniu do tej witryny.
 Nowość: Jeśli wprowadzisz adres internetowy, na przykład <code>http://www.someserver.com/somefile.htm</code>, program Total Commander spróbuje pobrać plik z protokołem http używanym w WEB.
