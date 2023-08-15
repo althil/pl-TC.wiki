@@ -537,7 +537,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
-<a id="Konfiguracja - Paker">'''Konfiguracja''' - '''''Paker'''''</a>
+<a id="Konfiguracja---Paker">'''Konfiguracja''' - '''''Paker'''''</a>
 <br /><br />
 <!--                     Wstecz-->
 
