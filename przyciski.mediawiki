@@ -453,7 +453,7 @@ Przycisk 14 . <span title=Wyszukaj>Wyszukanie</span>
 
 <a id="Znajdź-pliki:-Ogólne">'''Znajdź pliki: Ogólne'''</a>
 
-Ogólne | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronie)
+Ogólne | [[przyciski#znajdź pliki: zaawansowane|Zaawansowane]] | [[przyciski#znajdź pliki: wtyczki|Wtyczki]] | [[przyciski#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronie)
 
 ;Ogólne
 
@@ -549,7 +549,7 @@ Anuluj Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w okn
 
 <a id="Znajdź-pliki:-Zaawansowane">'''Znajdź pliki: Zaawansowane'''</a>
 
-[[TC-box#znajdź pliki: ogólne|Ogólne]] | Zaawansowane | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronę)
+[[przyciskix#znajdź pliki: ogólne|Ogólne]] | Zaawansowane | [[przyciski#znajdź pliki: wtyczki|Wtyczki]] | [[przyciski#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronę)
 
 ;Zaawansowane
 
@@ -577,7 +577,7 @@ Te opcje zaawansowanego wyszukiwania są używane tylko w niektórych szczególn
 
 <a id="Znajdź-pliki:-Wtyczki">'''Znajdź pliki: Wtyczki'''</a>
 
-[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | Wtyczki | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (Kliknij na przycisk)
+[[przyciski#znajdź pliki: ogólne|Ogólne]] | [[przyciski#znajdź pliki: zaawansowane|Zaawansowane]] | Wtyczki | [[przyciski#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (Kliknij na przycisk)
 
 ;Wtyczki
 
@@ -621,7 +621,7 @@ regex [[TC-box#Wyraenia_regularne|wyrażenia regularne]]
 
 <a id="Znajdź-pliki:-Ładuj-Zapisz">'''Znajdź pliki: Ładuj/Zapisz'''</a>
 
-[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | Ładuj/Zapisz &nbsp; (Kliknij na przycisk)
+[[przyciski#znajdź pliki: ogólne|Ogólne]] | [[przyciski#znajdź pliki: zaawansowane|Zaawansowane]] | [[przyciski#znajdź pliki: wtyczki|Wtyczki]] | Ładuj/Zapisz &nbsp; (Kliknij na przycisk)
 
 ;Ładuj/Zapisz
 
