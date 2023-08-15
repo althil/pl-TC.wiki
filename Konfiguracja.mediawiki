@@ -578,7 +578,7 @@ Zobacz także: [[TC-box#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Ob
 
 === Paker-Zip ===
 
-'''ZAMEK BŁYSKAWICZNY'''
+'''ZIP'''
 * Program pakujący ZIP: „pkzip.exe” XXX (ścieżka do programu pakującego ZIP)
 * Użyj wewnętrznego pakera ZIP
 * Użyj ZIP-NT 2.01
