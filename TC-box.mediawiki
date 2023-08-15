@@ -1612,10 +1612,10 @@ Nowość: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
 : '''Znajdź następne:''' &nbsp; Kontynuuje wyszukiwanie. Znalezione aktualnie ciągi są przechowywane zarówno w Total Commander jak i Przeglądarce dla przyszłych wyszukiwań. Klawisz: '''F5, F3''' lub '''SHIFT+F7'''. '''Ctrl+F3''' oraz '''Ctrl+F5''' odwraca kierunek szukania. '''Shift+F3''' oraz '''Shift+F5''' zawsze szukają do tyłu.
 
 
-<a id="Znajdź pliki: Ogólne"></a>
+<a id="Znajdź-pliki:-Ogólne"></a>
 ==Znajdź pliki: Ogólne==
 
- Ogólne | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronie)
+Ogólne | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronie)
 
 ;Ogólne
 
@@ -1708,10 +1708,10 @@ Rozpocznij szukanie: Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwa
 
 Anuluj Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
 
-<a id="Znajdź pliki: Zaawansowane"></a>
+<a id="Znajdź-pliki:-Zaawansowane"></a>
 ===Znajdź pliki: Zaawansowane===
 
-[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronę)
+[[TC-box#znajdź pliki: ogólne|Ogólne]] | Zaawansowane | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronę)
 
 ;Zaawansowane
 
@@ -1737,10 +1737,10 @@ Te opcje zaawansowanego wyszukiwania są używane tylko w niektórych szczególn
 : &nbsp; Uwaga: Opcja "Wszystkie identyczne" (ORing) nie będzie możliwa, ponieważ z trzech plików, pliki 1 i 2 mogą mieć taką samą właściwość A, pliki 2 i 3 mogą mieć taką samą właściwość B, a pliki 1 i 3 mogą być różne.
 
 
-<a id="Znajdź pliki: Wtyczki"></a>
+<a id="Znajdź-pliki:-Wtyczki"></a>
 ===Znajdź pliki: Wtyczki===
 
-[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (Kliknij na przycisk)
+[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | Wtyczki | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (Kliknij na przycisk)
 
 ;Wtyczki
 
@@ -1782,10 +1782,10 @@ regex [[TC-box#Wyraenia_regularne|wyrażenia regularne]]
 : '''Mniej reguł''' &nbsp; Usuwa ostatnią regułę.
 
 
-<a id="Znajdź pliki: Ładuj/Zapisz"></a>
+<a id="Znajdź-pliki:-Ładuj/Zapisz"></a>
 ===Znajdź pliki: Ładuj/Zapisz===
 
-[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | [[TC-box#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]] (Kliknij na przycisk)
+[[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | Ładuj/Zapisz &nbsp; (Kliknij na przycisk)
 
 ;Ładuj/Zapisz
 
