@@ -50,7 +50,7 @@ Przyciski można zmienić np. edytując plik textowy .BAR . Od lewej strony zost
 
 Naciśnij '''F2''' (nie równoważne z myszką). Powoduje to, że okno źródłowe (otoczone grubą ramką) będzie odświeżone. Inną kombinacją klawiszy dla tego samego działania jest '''CTRL+R'''.
 Procedura ta powinna być używana po zmianie dyskietki w celu aktualizacji zawartości okna.
-<br />
+<br /><br />
 
 ====SEPARATOR====
 
@@ -79,7 +79,7 @@ Przycisk 4 . Źródłowy: Widok miniatur
 ====cm_SwitchSeparateTree====
 
 Przycisk 5 . Przełącz pomiędzy opcjami panelu drzewa poleceń
-<br />
+<br /><br />
 
 
 SEPARATOR
@@ -88,7 +88,7 @@ SEPARATOR
 ====cm_DirBranch====
 
 Przycisk 6 . Pokaż wszystkie pliki w bieżącym katalogu i wszystkie podkatalogi 
-<br />
+<br /><br />
 
 
 SEPARATOR
@@ -130,7 +130,7 @@ Przycisk 8 . Wstecz - panel wraca do wcześniejszego widoku katalogu (poprzednie
 ====cm_GotoNextDir====
 
 Przycisk 9 . Do przodu - anulowanie przycisku Wstecz i cofnięcie tamtego polecenia
-<br />
+<br /><br />
 
 
 SEPARATOR
@@ -260,7 +260,7 @@ Można nawet zapakować do podkatalogu w archiwum, ale tylko przy pomocy wewnęt
 Zobacz również:
 - [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Praca z archiwami]]
 - [[przyciski#okno dialogowe: wypakuj|Okno dialogowe: Rozpakuj]]
-<br />
+<br /><br />
 
 
 ====cm_UnpackFiles====
@@ -293,7 +293,7 @@ Z tego okna można wybrać ustawienia dla rozpakowywania plików. Te pliki są r
 Zobacz również:
 - [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Praca z archiwami]]
 - [[przyciski#okno dialogowe: pakowanie|Okno dialogowe: Spakuj]]
-<br />
+<br /><br />
 
 
 SEPARATOR
@@ -433,7 +433,7 @@ Ciągi definicji:
 nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn               SSSSSSSSS MM DD YYYY hh mm
 n*\x                                               SSSSSSSSS MM DD YYYY hh mm
 Uwagi: Jest przykładem serwera zawijającego dane do drugiego wiersza, jeżeli nazwa pliku jest zbyt długa, wymaga to użycia 2 ciągów definicji.
-<br />
+<br /><br />
 
 
 ====cm_FtpNew====
@@ -582,7 +582,7 @@ Wstaw pole o nazwie "nazwa pola" z wtyczki zawartości o nazwie "Nazwa wtyczki".
 [=pluginname.fieldname.unit:4-7]
 Tak samo jak powyżej, ale dla ciągów częściowych (tutaj: 4-7 liter).
 Obsługuje te same zakresy jak pola [N] (patrz powyżej), w tym spacje i zera.
-<br />
+<br /><br />
 
 
 ====cm_FileSync====
