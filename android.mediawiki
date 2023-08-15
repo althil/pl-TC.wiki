@@ -79,7 +79,7 @@ Menu główne zawiera następujące polecenia:
 * [[android#wyjście|<span title="Wyjdź">Wyjście</span>]] 
 * [[android#nowy-folder|Nowy folder]] 
 * [[android#Konfiguracja|Konfiguracja]] 
-<!--<br />-->
+<br />
 
 <a id='historia-katalogu'> </a>
 === Historia katalogu ===
@@ -131,7 +131,7 @@ Zamyka program Total Commander dla systemu Android
 === Nowy folder ===
 
 Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
-<br />
+<br /><br />
 
 
 === Konfiguracja ===
