@@ -1605,74 +1605,6 @@ n*\x                                               SSSSSSSSS MM DD YYYY hh mm
 Uwagi: Jest przykładem serwera zawijającego dane do drugiego wiersza, jeżeli nazwa pliku jest zbyt długa, wymaga to użycia 2 ciągów definicji.
 
 
-==Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)==
-
-'''Ważna uwaga:'''
-
-Większość kompresorów '''NIE''' obsługuje długich nazw plików w systemach Win95/98 i WinNT! Wyjątek to wewnętrzny kompresor ZIP wbudowany w Total Commander, Zip-NT (ftp://ftp.uu.net/pub/archiving/zip/) i najnowsze wersje kompresorów UC2, RAR, LHA i ACE. Zawsze jeżeli to możliwe należy używać wewnętrznego kompresora ZIP! Total Commander sprawdza utworzone archiwum bezpośrednio po spakowaniu w celu sprawdzenia czy nie jest uszkodzone. Można to wyłączyć przez dodanie wiersza VerifyZip=0 do sekcji [Packer] w []TC-box#ustawienia pliku wincmd.ini (Część 1)|wincmd.ini]].
-
-'''Co to są archiwa?'''
-
-Archiwa (spakowane pliki) są normalnymi plikami z rozszerzeniami .ZIP, .ARJ, .LZH, .RAR, .UC2, .CAB, .ACE. Takie pliki zawierają inne pliki w formie skompresowanej, co zajmuje mniej miejsca na dysku niż pliki nieskompresowane. Aby uzyskać dostęp do tych plików, muszą najpierw zostać rozkompresowane. Pliki z rozszerzeniem .TAR pochodzą ze środowiska UNIX - zwykle są one pakowane do pliku GZIP (zakończenie .GZ). Mogą być teraz modyfikowane Total Commander. Format archiwum CAB (cabinet), jest używany przez Microsoft dla programów instalacyjnych. Archiwa CAB można tylko rozpakowywać (nie spakować) Total Commanderem.
-
-Archiwa samorozpakowujące
-
-Total Commander obsługuje również archiwa samorozpakowujące z rozszerzeniem EXE lub COM. W celu otwarcia takiego archiwum, umieść kursor na pliku i naciśnij CTRL+PgDn. Aby utworzyć archiwum samorozpakowujące ZIP, zmień nazwę pliku ZIP na plik EXE. Total Commander zapyta, czy chcesz utworzyć samorozpakowujące archiwum ZIP.
-Nowości w TC 6.55 i późniejszych: Moduł samorozpakowujący jest 32-bitowy. Nadal jednak działa pod Windows 3.1. Jednakże Win32s musi być zainstalowany. Stary moduł samorozpakowujący (16 bit sfxhead.sfx) można pobrać z naszej strony internetowej.
-
-Jak tworzyć archiwa?
-
-Do pakowania i rozpakowywania plików, potrzebne są specjalne pakiety programu takie jak pkzip.exe, pkunzip.exe, arj.exe, lha.exe, rar.exe, uc.exe oraz ace.exe. Total Commander może działać jako powłoka dla tych programów. Dodatkowo Total Commander zawiera PKzip-kompatybilny paker wewnętrzny, który obsługuje prawie wszystkie funkcje PKZip, nawet tworzenie wielowoluminowych plików ZIP! Paker oparty jest na Zlib przez Jean-loup Gailly. Źródło C jest swobodnie dostępne pod następującym adresem FTP w Internecie: ftp://ftp.uu.net/pub/archiving/zip
-Archiwum .CAB można rozpakować, tylko NIE utworzyć Total Commanderem.
-Dodatkowe wtyczki pakera dostępne są na naszej stronie dodatków na www.ghisler.com.
-Nowości w wersji 5.0: Wewnętrzny .TAR, .GZ oraz paker .TGZ! .TGZ tworzy bezpośrednio plik .TAR wewnątrz pliku .GZ w jednej operacji.
-
-Użycie Total Commander jako powłoki archiwizatora
-
-Total Commander może pracować ze spakowanymi plikami tak, jakby to były katalogi. Oznacza to, że można dwukrotnie kliknąć (lub nacisnąć ENTER) na takim archiwum, a Total Commander wyświetli zawartość tego pliku. Wszystkie pliki spakowane w archiwum są pokazane w normalnym oknie pliku.
-
-Jeżeli plik był pakowany do archiwum wraz z jego ścieżką, odpowiednie katalogi są w normalnych katalogach. Można poruszać się w tych katalogach, jak w normalnych i rozpakowywać dowolne pliki , a nawet katalogi. Jeżeli chcesz wiedzieć więcej o spakowanym pliku, po prostu naciśnij klawisz ENTER, aby wyświetlić szczegóły, takie jak pełna ścieżka, metoda oraz współczynnik kompresji.
-
-Total Commander może teraz otworzyć archiwa w archiwach! Rozpakować archiwum do katalogu tymczasowego, po prostu naciśnij klawisz ENTER na tym archiwum. Jeżeli archiwum posiada nietypowe rozszerzenie, czy archiwum samorozpakowujące, należy nacisnąć CTRL+PgDn. Po opuszczeniu archiwum, przełączeniu do jego katalogu nadrzędnego, lub przejściu na inny dysk, archiwum zostanie automatycznie usunięte z katalogu tymczasowego.
-
-Pakowanie / rozpakowywanie z Total Commander
-
-Rozpakowywanie
-
-Otwarty plik należy rozpakować w jednym z plików systemu Windows (klikając dwukrotnie na nazwie tego pliku).Zmień ścieżkę na inne okno pliku w miejscu docelowym, gdzie chcesz umieścić pliki. W katalogu źródłowym, wybierz pliki, które chcesz rozpakować. Naciśnij F5 (kopiowanie). Otworzy się okno dialogowe rozpakowania plików. W celu rozpakowania wszystkich plików, wystarczy nacisnąć ALT+F9. Total Commander ma wbudowane depakery dla plików ZIP, ARJ, LZH, .RAR, .TAR, .GZ, .CAB oraz .ACE.
-
-Pakowanie
-
-Należy wybrać pliki do spakowania. Wybrać opcję pakuj z menu Pliki lub nacisnąć ALT+F5. Pojawi się okno dialogowe , w którym można wybrać opcje pakowania plików. Wpisz żądaną nazwę pliku archiwum, które chcesz utworzyć. Po naciśnięciu klawisza ENTER, pliki są pakowane do archiwum.
-
-Ważne: W oknie dialogowym, przed nazwą pliku, należy podać nazwę kompresora (zip, arj, lha, rar, uc2 lub ace) i dwukropek przed nazwą pliku, np. zip:c:\test.zip, w przeciwnym razie pliki zostaną skopiowane/przeniesione normalnie (bez kompresji)!!!
-
-Jeżeli skonfigurowano programu Total Commander do korzystania z wewnętrznego kompresora ZIP, można nadal używać zewnętrznego pakera (PKZip ZIP-NT): Zamiast ZIP: umieść ciąg EXT: (dla zewnętrznego pakera) przed nazwą pliku ZIP! Możesz również wymusić wewnętrzny paker ZIP, określając INT:.
-
-Dodawanie plików do istniejącego archiwum
-
-Jeżeli chcesz dodać pliki do istniejącego archiwum, wykonaj następujące czynności: otwórz plik archiwum w jednym oknie pliku. Wybierz w drugim oknie pliki i katalogi, które chcesz dodać. Naciśnij F5, aby spakować wybrane pliki. Ponownie pokaże się okno dialogowe pakowania, Naciśnięcie przycisku ENTER uruchamia odpowiedni packer. Archiwa TGZ, GZ oraz CAB nie mogą być modyfikowane.
-
-Naciśnięcie klawisza F6 przenosi (pakuje & usuwa) wybrane pliki.
-
-Ograniczenie: Nie można dodawać plików do dowolnego podkatalogu w archiwum, z wyjątkiem kompresora wewnętrznego ZIP oraz UC2. Jednakże można dodawać całe katalogi ze wszystkimi ich plikami. Można wybrać, czy chcesz zapisać spakowane pliki z ich ścieżkami, czy po prostu same pliki. Aby dodać pliki do podkatalogu z wewnętrznego kompresora lub z Uc2 należy oddzielić podkatalogi ukośnikiem / , a nie odwrotnym ukośnikiem!
-Przykład: zip:c:\test.zip/this\is\a\subdir
-
-Usuwanie plików z archiwum
-
-Otwórz archiwum, z którego chcesz usunąć pliki dwukrotnie klikając na nim. Zaznacz pliki i/lub katalogi, które chcesz usunąć i naciśnij klawisz F8, aby je usunąć.
-
-Lista plików z archiwum
-
-Aby wyświetlić pliki w wbudowanej lub zewnętrznej przeglądarce, po prostu naciśnij klawisz F3. Po wyświetleniu okna dialogowego ostrzeżenia, plik jest rozpakowywany, a następnie pokazywany. Po zamknięciu przeglądarki, plik tymczasowy zostanie usunięty, chociaż oryginalne archiwum nie jest naruszone.
-
-Edycja plików w archiwum
-
-Aby edytować plik w wybranym edytorze, po prostu naciśnij klawisz F4. Plik jest automatycznie rozpakowywany i będzie przepakowany w archiwum, jeżeli był zmieniony w edytorze. Przepakowywanie NIE pracuje w TGZ, GZ oraz archiwach CAB! Zamiast tego zmodyfikowany plik nie zostanie usunięty, a pozostanie w katalogu tymczasowym.
-
-Aby edytować plik ze skojarzonym z nim programem, naciśnij klawisz ENTER, a następnie wybierz Rozpakuj i Uruchom. Plik zostanie automatycznie rozpakowany. Może być również przepakowany jeżeli był zmieniony.
-
-
 ==Wyrażenia regularne==
 
 Wyrażenia regularne to potężne narzędzie wyszukiwania. Umożliwiają one wyszukiwanie złożonych klas słów. Wyrażenia regularne są przeznaczone dla profesjonalistów, lecz także przydatne w zastosowaniach biurowych, przy wyszukiwaniu dokumentów (patrz przykłady poniżej).
@@ -1771,7 +1703,7 @@ Total Commander korzysta z bezpłatnej biblioteki Delphi TRegExpr napisanej prze
 Niektóre z powyższych wyjaśnień są z pliku pomocy dla tej biblioteki.
 
 
-==Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy
+==Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy==
 
 Z tego okna można zmienić nazwę wybranej listy plików w Total Commanderze. Zamiast * i symboli wieloznacznych ?, funkcja ta wykorzystuje symbole zastępcze w nawiasach []. Nowe nazwy są widoczne natychmiast na liście wyników, ale pliki są zmieniane dopiero po naciśnięciu przycisku Rozpocznij!
 
