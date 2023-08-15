@@ -543,7 +543,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 '''Dzięki tej stronie można przygotować Total Commandera do korzystania z kompresji (ZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''). Kompresory umożliwiają pakowanie plików do znacznie mniejszych rozmiarów. Programy nie mogą być uruchamiane w postaci spakowanej i najpierw muszą być rozpakowane. Total Commander może to zrobić automatycznie. Paker ZIP jest konfigurowany na [[Konfiguracja#konfiguracja - paker-zip|oddzielnej stronie]].
 
-Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Obsługa archiwów (ZIP, ARJ, LZH, RAR, UC2, ACE)]]
+Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Obsługa archiwów (ZIP, ARJ, LZH, RAR, UC2, ACE)]]<br />
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
@@ -574,6 +574,7 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 : &nbsp; Różnica pomiędzy tymi dwoma formatami występuje tylko w przypadku bardzo długich nazw (>99 znaków). Są one zapisywane inaczej w systemie Linux (GNU-TAR) oraz SunOS.
 
 : '''Wtyczki pakera''' &nbsp; Tutaj można dodać kolejne Pakery/Unpakery. Dodatkowe pakery można znaleźć na www.ghisler.com , np. paker formatu bzip2. Ten paker może obsługiwać tylko pojedyncze pliki, ale jest bardzo wydajny.
+<br />
 
 
 === Paker-Zip ===
