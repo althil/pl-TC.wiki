@@ -1782,7 +1782,7 @@ regex [[TC-box#Wyraenia_regularne|wyrażenia regularne]]
 : '''Mniej reguł''' &nbsp; Usuwa ostatnią regułę.
 
 
-<a id="Znajdź-pliki:-Ładuj/Zapisz"></a>
+<a id="Znajdź-pliki:-Ładuj-Zapisz"></a>
 ===Znajdź pliki: Ładuj/Zapisz===
 
 [[TC-box#znajdź pliki: ogólne|Ogólne]] | [[TC-box#znajdź pliki: zaawansowane|Zaawansowane]] | [[TC-box#znajdź pliki: wtyczki|Wtyczki]] | Ładuj/Zapisz &nbsp; (Kliknij na przycisk)
