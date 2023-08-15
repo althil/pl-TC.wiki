@@ -79,7 +79,7 @@ Menu główne zawiera następujące polecenia:
 * [[android#wyjście|<span title="Wyjdź">Wyjście</span>]] 
 * [[android#nowy-folder|Nowy folder]] 
 * [[android#Konfiguracja|Konfiguracja]] 
-<br />
+<!--<br />-->
 
 <a id='historia-katalogu'> </a>
 === Historia katalogu ===
@@ -98,7 +98,7 @@ Pozwala na zapisywanie często używanych katalogów.
 Wystarczy dotknąć zapisanego katalogu, aby się tam dostać.
 
 Aby dodać katalog, nie przychodź tutaj przez ekran główny! Zamiast tego najpierw przejdź do katalogu, a następnie dodaj go za pomocą menu głównego.
-<br />
+<br /><br />
 
 
 <a id='szukaj-(znajdź-pliki)'> </a>
@@ -117,22 +117,23 @@ Umożliwia wyszukiwanie określonych plików:
 <!--;-->'''Nie starsze niż'''<!--:--><br>&nbsp;Wyszukuj tylko pliki młodsze niż określony czas
 
 <!--;-->'''Rozmiar'''<!--:--><br>&nbsp;Ogranicz wyniki według rozmiaru
-<br />
+<br /><br />
 
 
 <a id='wyjście'></a>
 === Wyjście ===
 
 Zamyka program Total Commander dla systemu Android
-<br />
+<br /><br />
 
 
 <a id="nowy-folder"></a>
 === Nowy folder ===
 
 Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
-
 <br />
+
+
 === Konfiguracja ===
 
 Umożliwia zmianę ustawień programu Total Commander.
@@ -156,7 +157,7 @@ Umożliwia zmianę ustawień programu Total Commander.
 &nbsp;&nbsp;W trybie z tylko jednym widocznym panelem plików możesz użyć gestu wycierania, aby zamienić dwa panele, gdy ta opcja jest zaznaczona. W przeciwnym razie można użyć tylko przycisku ze strzałką <br>
 '''Wyjdź przyciskiem BACK''' <br>
 &nbsp;&nbsp;Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
-<br />
+<br /><br />
 
 
 <a id="kopiowanie-przenoszenie"></a>
@@ -181,7 +182,7 @@ Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostan�
 === Przemianować === 
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
-<br />
+<br /><br />
 
 
 <a id="edytuj-jako-tekst"></a>
@@ -190,7 +191,7 @@ Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec/pióro n
 Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Edytuj plik". Spowoduje to załadowanie pliku pod kursorem do domyślnego edytora plików lub wyświetlenie listy dostępnych edytorów.
 
 Zobacz [[android#edytor wewnętrzny|Edytor wewnętrzny]]
-<br />
+<br /><br />
 
 
 <!--<a id="Usuwanie"></a>-->
@@ -199,7 +200,7 @@ Zobacz [[android#edytor wewnętrzny|Edytor wewnętrzny]]
 Za pomocą przycisku X możesz usunąć wybrane pliki.
 
 '''Ważna nota:''' Pliki NIE zostaną przeniesione do jakiegoś kosza, zostaną natychmiast usunięte!
-<br />
+<br /><br />
 
 
 <a id="Pakowanie-kodem-ZIP"></a>
@@ -208,7 +209,7 @@ Za pomocą przycisku X możesz usunąć wybrane pliki.
 Umożliwia spakowanie wybranych plików i/lub podkatalogów za pomocą wbudowanego pakera ZIP.
 
 Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je rozpakować na komputerze lub na urządzeniu. Aby rozpakować, otwórz plik za pomocą ENTER (lub naciśnij), a następnie [[android#kopiowanie/przenoszenie|skopiuj]] pliki do dowolnego katalogu.
-<br />
+<br /><br />
 
 
 <a id="rozpakowanie-plików-zip-rar"></a>
@@ -217,19 +218,19 @@ Utworzone w ten sposób pliki ZIP są w pełni kompatybilne z ZIP i można je ro
 Aby rozpakować pliki z pliku ZIP, otwórz plik ZIP dotknięciem lub ENTER, a następnie wybierz pliki, które chcesz rozpakować i naciśnij przycisk [[android#kopiowanie/przenoszenie|Kopiuj]].
 
 Total Commander może rozpakować wszystkie pliki kompatybilne z ZIP i RAR.
-<br />
+<br /><br />
 
 
 === Właściwości ===
 
 Pokazuje właściwości wybranych plików i pozwala na zmianę daty/godziny. W przypadku folderów wyświetlane jest zajęte miejsce na dysku.
-<br />
+<br /><br />
 
 
 === Reload dir ===
 
 Ponownie ładuje bieżący katalog, aby odzwierciedlić wszelkie zmiany wprowadzone w innych programach.
-<br />
+<br /><br />
 
 
 <a id="Wyślij-przez-Bluetooth"></a>
@@ -238,7 +239,7 @@ Ponownie ładuje bieżący katalog, aby odzwierciedlić wszelkie zmiany wprowadz
 Umożliwia przesyłanie wybranych plików przez Bluetooth (standardowy protokół OBEX).
 
 Standard OBEX jest używany przez urządzenia takie jak PocketPC, Palm (TM) i wiele telefonów komórkowych.
-<br />
+<br /><br />
 
 
 === Zaznaczanie/odznaczanie plików ===
@@ -278,7 +279,7 @@ Na urządzeniach z klawiaturą lub podczas korzystania z klawiatury Bluetooth pr
 == Pasek przycisków ==
 
 Pasek przycisków zawiera kilka predefiniowanych przycisków, takich jak Kopiuj i Usuń, a także pozwala dodawać własne przyciski, dotykając przycisku "Dodaj" (ostatni za wszystkimi przyciskami użytkownika). Przycisk będzie zawsze dodawany na końcu paska przycisków, ale tuż przed przyciskiem "dodaj".
-<br />
+<br /><br />
 
 
 === Opis przycisków: ===
@@ -299,13 +300,13 @@ Pasek przycisków zawiera kilka predefiniowanych przycisków, takich jak Kopiuj 
 
 
 Aby zmodyfikować przycisk zdefiniowany przez użytkownika, dotknij go przez ponad 1 sekundę. Spowoduje to otwarcie menu kontekstowego, które pozwala zmienić lub usunąć przycisk.
-<br />
+<br /><br />
 
 
 === Okno dialogowe zmiany przycisku ===
 
 To okno dialogowe pozwala zmienić ustawienia przycisku.
-<br />
+<br /><br />
 
 
 ==== Pola: ==== 
@@ -379,7 +380,7 @@ To okno dialogowe pozwala zmienić ustawienia przycisku.
 151 - Według daty / godziny, malejąco <br />
 152 - Również Sortuj foldery <br />
 500 - Menu główne
-<br />
+<br /><br />
 
 
 ==== Dostępne parametry: ====
@@ -457,6 +458,7 @@ Obecnie dostępne są następujące wtyczki:
 [[android#zainstalowana wtyczka apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br />
 [[android#wtyczka ftp| Wtyczka FTP]] <br />
 [[android#wtyczka lan| Wtyczka LAN]] <br />
+<br />
 
 
 <a id="Zainstalowana-wtyczka-Apps"></a>
