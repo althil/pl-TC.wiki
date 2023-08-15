@@ -6,9 +6,9 @@ Total Commandera można wywołać z jednego lub dwóch katalogów, jak Parametry
 
 '''Składnia:'''
 
-totalcmd.exe [/o] [/n] [Napęd1:\Katalog1 [Napęd2:\Katalog2]] [/i=nazwa.ini] [/f=nazwa ftp.ini]
+ totalcmd.exe [/o] [/n] [Napęd1:\Katalog1 [Napęd2:\Katalog2]] [/i=nazwa.ini] [/f=nazwa ftp.ini]
 lub:
-totalcmd.exe [/o] [/n] [/L=Napęd1:\Katalog1] [/R=Napęd2:\Katalog2] [/i=nazwa.ini] [/f=nazwa ftp.ini]
+ totalcmd.exe [/o] [/n] [/L=Napęd1:\Katalog1] [/R=Napęd2:\Katalog2] [/i=nazwa.ini] [/f=nazwa ftp.ini]
 
 '''Parametry:'''
 
@@ -52,47 +52,57 @@ Przełączniki NIE uwzględniają wielkości liter.
 
 '''Przykłady:'''
 
-totalcmd.exe c:\windows katalog c:\windows
-totalcmd.exe d:\dane c:\programy lewe okno: d:\dane, prawe: c:\programy
-totalcmd.exe "d:\Listy do Mr. Smith" Lewy panel: długa nazwa -> w cudzysłowie!
-totalcmd.exe /R="d:\Listy od Millera" Ładuje katalog z długą nazwą w prawym oknie
-totalcmd.exe c:\dane\kopia zapasowa.zip otwiera plik kopii zapasowej .zip w lewym oknie
-totalcmd.exe /I=Miller.ini /F=MFtp.ini  użyj Miller.ini zamiast wincmd.ini dla wszystkich ustawień, a MFtp.ini dla FTP
-totalcmd.exe /O /L=c:\ /R="d:\doc" Aktywuje uruchomiony Total Commander i ustawia ścieżkę lewego panela do c:\, a ścieżkę prawego panela do d:\doc
-totalcmd.exe /O /S /R=c:\dowolna_ścieżka  Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu. Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego
+totalcmd.exe c:\windows katalog c:\windows <br />
+totalcmd.exe d:\dane c:\programy lewe okno: d:\dane, prawe: c:\programy <br />
+totalcmd.exe "d:\Listy do Mr. Smith" Lewy panel: długa nazwa -> w cudzysłowie! <br />
+totalcmd.exe /R="d:\Listy od Millera" Ładuje katalog z długą nazwą w prawym oknie <br />
+totalcmd.exe c:\dane\kopia zapasowa.zip otwiera plik kopii zapasowej .zip w lewym oknie <br />
+totalcmd.exe /I=Miller.ini /F=MFtp.ini  użyj Miller.ini zamiast wincmd.ini dla wszystkich ustawień, a MFtp.ini dla FTP <br />
+totalcmd.exe /O /L=c:\ /R="d:\doc" Aktywuje uruchomiony Total Commander i ustawia ścieżkę lewego panela do c:\, a ścieżkę prawego panela do d:\doc <br />
+totalcmd.exe /O /S /R=c:\dowolna_ścieżka  Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu.  Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego <br />
 totalcmd.exe /O /T /L=c:\dowolna_ścieżka  Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\jakakolwiek ścieżka w nim.
 
 
 <a id="Ustawienia-pliku-wincmd.ini-(Część-1)"></a>
 ==Ustawienia pliku wincmd.ini (Część 1)==
 
-Proszę zauważyć: większość ustawień w wincmd.ini można również zmienić w oknach dialogowych. Niektóre ustawienia można zmienić tylko bezpośrednio, ponieważ nie są przeznaczone do modyfikacji przez użytkownika końcowego, lub dotyczą rozwiązań specyficznych problemów. Ustawienia klienta FTP są przechowywane w pliku wcx_ftp.ini.
-'''Uwaga':'' Położenie ini można zobaczyć w menu Pomoc - O Total Commanderze. Można go zmienić podczas instalacji (przechowywany w rejestrze), lub używając parametrów wiersza poleceń. Samodzielny program do zmiany lokalizacji (inireloc.exe) jest dostępny na stronie www.ghisler.com, Sekcja dodatki. Wreszcie, jeżeli plik wincmd.ini znajduje się w katalogu programu Total Commander, możesz użyć klawisza UseIniInProgramDir (patrz poniżej).
+Proszę zauważyć: większość ustawień w wincmd.ini można również zmienić w oknach dialogowych. Niektóre ustawienia można zmienić tylko bezpośrednio, ponieważ nie są przeznaczone do modyfikacji przez użytkownika końcowego, lub dotyczą rozwiązań specyficznych problemów. Ustawienia klienta FTP są przechowywane w pliku [[TC-box#ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]].
+'''Uwaga:'' Położenie ini można zobaczyć w menu Pomoc - O Total Commanderze. Można go zmienić podczas instalacji (przechowywany w rejestrze), lub używając [[TC-box#parametry wiersza poleceń|parametrów wiersza poleceń]]. Samodzielny program do zmiany lokalizacji (inireloc.exe) jest dostępny na stronie www.ghisler.com, Sekcja dodatki. Wreszcie, jeżeli plik wincmd.ini znajduje się w katalogu programu Total Commander, możesz użyć klawisza UseIniInProgramDir (patrz poniżej).
 
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|Idź do części 2]]
 
-[Configuration] Ustawienia ogólne
-1hourdif=0 1: Pomija przy porównywaniu plików różnicę czasu dokładnie jedną godzinę. Jest to przydatne przy porównywaniu pomiędzy woluminem NTFS i FAT (obowiązuje czas letni!).
-AccessTime=0 1: Total Commander pozwala na pracę z 'ostatni dostęp do' znacznika czasu, zamiast 'ostatnio zmodyfikowany', np. do kopiowania plików ostatnio dostępnych w ciągu ostatnich n dni. 
-ActiveRight=0 1: Prawe pole listy będzie aktywne podczas uruchamiania Total Commandera
-AdminShares=0 1: Zawsze pokazuj udziały administracyjne (np. C$), systemy oparte tylko na WinNT
-AdminTimeout=180 Określa, po ilu sekundach bezczynności tcmadmin.exe (używany do kopiowania/usuwania itp. jako administrator) jest zakańczany. Wartości specjalne:
-0: bez czasu oczekiwania
--1: wyłącz całkowicie kopię jako administrator
-Aligned extension=1 Rozszerzenie pliku jest wyświetlane wyrównane do lewej
-AlignNumberFix=1 Naprawia rozbieżności liczb w kolumnach rozmiar/data/godzina, podczas używania niektórych czcionek OpenType, takich jak Segoe UI w Windows 8 (0 wyłącza naprawę)
-AllHiddenNetNames=1 0: Pokazuje tylko dyski ukryte jak C$ przy wyborze "pokaż udziały administratora"
-1: Pokaż wszystkie ukryte udziały
-Allowed= Dozwolone napędy -> ogranicza dostęp do napędów! Przykład: Allowed=cde
-\ oznacza 'Otoczenie sieciowe'
-AllowSetCursorPos=1 Ustawia zachowanie podczas rozwijania dużego katalogu w widoku drzewa za pomocą myszki, np. klikając na symbol [+]:
-1: Kursor myszki jest przesuwany, dlatego pozostaje na rozszerzonym katalogu
-0: Kursor myszki nie jest przesuwany, 
-AternateUserIni=<nowiki><</nowiki>somename.ini>  Jeżeli jest obecny, przekieruje przechowywanie wszystkich sekcji, które można zmienić przez użytkownika na alternatywny plik ini (w tym przykładzie dowolnny.ini), z wyjątkiem następujących sekcji: [Configuration], [Layout], [Packer], [Confirmation], [Extensions], [Associations], [Shortcuts], [ShortcutsWin], [PackerPlugins], [FileSystemPlugins], [ListerPlugins], [ContentPlugins]. Te sekcje mogą być przekierowywane indywidualnie:
-W każdej sekcji wpis RedirectSection= może być dodany, aby zmienić zachowanie domyślne. Pozwoli to na przekierowanie (lub nie) tej sekcji do innego pliku ini: Możliwe wartości:
-0: nie przekierowuje
-1: przekierowuje do pliku ini określonym przez AlternateUserIni=<nowiki><</nowiki>alternatywny_plik.ini>
-<nowiki><</nowiki>ininame.ini>: przekieruj do tego konkretnego ini
+'''[Configuration]''' Ustawienia ogólne
+: 1hourdif=0 1: Pomija przy porównywaniu plików różnicę czasu dokładnie jedną godzinę. Jest to przydatne przy  porównywaniu pomiędzy woluminem NTFS i FAT (obowiązuje czas letni!).
+: AccessTime=0 1: Total Commander pozwala na pracę z 'ostatni dostęp do' znacznika czasu, zamiast 'ostatnio zmodyfikowany', np. do kopiowania plików ostatnio dostępnych w ciągu ostatnich n dni. 
+: ActiveRight=0 1: Prawe pole listy będzie aktywne podczas uruchamiania Total Commandera
+: AdminShares=0 1: Zawsze pokazuj udziały administracyjne (np. C$), systemy oparte tylko na WinNT
+: AdminTimeout=180 Określa, po ilu sekundach bezczynności tcmadmin.exe (używany do kopiowania/usuwania itp. jako administrator) jest zakańczany. Wartości specjalne:
+
+: 0: bez czasu oczekiwania
+
+: -1: wyłącz całkowicie kopię jako administrator
+: Aligned extension=1 Rozszerzenie pliku jest wyświetlane wyrównane do lewej
+: AlignNumberFix=1 Naprawia rozbieżności liczb w kolumnach rozmiar/data/godzina, podczas używania niektórych czcionek : OpenType, takich jak Segoe UI w Windows 8 (0 wyłącza naprawę)
+: AllHiddenNetNames=1 0: Pokazuje tylko dyski ukryte jak C$ przy wyborze "pokaż udziały administratora"
+
+: 1: Pokaż wszystkie ukryte udziały
+: Allowed= Dozwolone napędy -> ogranicza dostęp do napędów! Przykład: Allowed=cde
+
+: \ oznacza 'Otoczenie sieciowe'
+: AllowSetCursorPos=1 Ustawia zachowanie podczas rozwijania dużego katalogu w widoku drzewa za pomocą myszki, np.  klikając na symbol [+]:
+
+: 1: Kursor myszki jest przesuwany, dlatego pozostaje na rozszerzonym katalogu
+
+: 0: Kursor myszki nie jest przesuwany, 
+: AternateUserIni=<nowiki><</nowiki>somename.ini>  Jeżeli jest obecny, przekieruje przechowywanie wszystkich sekcji, które można zmienić przez użytkownika na alternatywny plik ini (w tym przykładzie dowolnny.ini), z wyjątkiem następujących sekcji: [Configuration], [Layout], [Packer], [Confirmation], [Extensions], [Associations], [Shortcuts], [ShortcutsWin], [PackerPlugins], [FileSystemPlugins], [ListerPlugins], [ContentPlugins]. Te sekcje mogą być przekierowywane indywidualnie:
+
+: W każdej sekcji wpis RedirectSection= może być dodany, aby zmienić zachowanie domyślne. Pozwoli to na przekierowanie (lub nie) tej sekcji do innego pliku ini: Możliwe wartości:
+
+: 0: nie przekierowuje
+
+: 1: przekierowuje do pliku ini określonym przez AlternateUserIni=<nowiki><</nowiki>alternatywny_plik.ini>
+
+: <nowiki><</nowiki>ininame.ini>: przekieruj do tego konkretnego ini
 AltSearch=0 Szykaj za pomocą 0=CTRL+ALT, 1=ALT, 2=tylko litery, 3=litera z oknem dialogowm wyszukiwania, 4=wyłączone
 AlwaysAsAdmin=0 1: Zajmij się wszystkimi dalszymi operacjami jako administrator po potwierdzeniu pierwszego jako "Wszystko jako administrator"
 AlwaysCopyInBackground=0 1: Total Commander zawsze kopiuje w tle
@@ -102,47 +112,67 @@ AlwaysPackInBackground=0 1: zip w tle
 3: jak 2, ale zminimalizowane są zewnętrzne pakery
 AlwaysToRoot=0 Jeżeli ustawiono na 1, Total Commander zawsze będzie przełączał się do katalogu głównego podczas zmiany dysków (np. Win95/98 Explorer)).
 AlwaysUnPackInBackground=0 1: unzip w tle
-2: zip+zewnętrzne pakery w tle
-3: Tak jak 2, lecz uruchomia pakery zewnętrzne zminimalizowane
+
+: 2: zip+zewnętrzne pakery w tle
+
+: 3: Tak jak 2, lecz uruchomia pakery zewnętrzne zminimalizowane
 AppendLnk=2 Pliki łączy (*.lnk) będzie utworzony w następujący sposób:
 0: plik.ext -> plik.lnk
-1: plik.ext -> plik.ext.lnk
-2: jak 0 dla plików, 1 dla katalogów
+: 1: plik.ext -> plik.ext.lnk
+
+: 2: jak 0 dla plików, 1 dla katalogów
 AppendWarning=1 Jeżeli ustawiono na 0, Total Commander nie wyświetli ostrzeżenia przed dołączeniem do pliku
 AutoComplete=3 Kombinacja (suma) następującej opcji:
-1: Pokaż automatycznie listę rozwijalną
-2: Automatycznie dodaj aktualnie sugerowaną nazwę
+
+: 1: Pokaż automatycznie listę rozwijalną
+
+: 2: Automatycznie dodaj aktualnie sugerowaną nazwę
 AutoCompleteTab=0 0: Zakładka przełącza się na aktywną listę plików
-1: Pokaż autouzupełnianie listy rozwijanej
-2: Automatyczne dołączanie aktualnie sugerowanej nazwy
+
+: 1: Pokaż autouzupełnianie listy rozwijanej
+
+: 2: Automatyczne dołączanie aktualnie sugerowanej nazwy
 AutoInstallPlugins=1 Jeżeli ustawiono na 0, autouzupełnianie wtyczek w archiwum wtyczki jest wyłączone
 AutoReUpload=1 Metoda obsługi plików tymczasowych z wtyczek systemu plików i ftp:
-0: Poprzednia metoda: Plik zostanie przesłany ponownie tylko podczas zamykania edytora i użytkownik potwierdzi ponowne przesłanie
-1: Poproś użytkownika o ponowne przesłanie, czy chce użyć nowej metody
-2: Nowa metoda: automatyczne ponowne przesłanie pliku po jego zapisaniu, nie musisz zamykać edytora
+
+: 0: Poprzednia metoda: Plik zostanie przesłany ponownie tylko podczas zamykania edytora i użytkownik potwierdzi ponowne przesłanie
+
+: 1: Poproś użytkownika o ponowne przesłanie, czy chce użyć nowej metody
+
+: 2: Nowa metoda: automatyczne ponowne przesłanie pliku po jego zapisaniu, nie musisz zamykać edytora
 Autotreechange=0 Jeśli ustawiono na 1, w jednym z katalogów w w widoku drzewa przełącza się do tego katalogu w innym oknie.
 AutoUpdateCheck=0 1: Sprawdź, czy są dostępne opublikowane aktualizacje i wersje beta
-2: Sprawdź, czy są dostępne aktualizacje, tylko wersje wydań
+
+: 2: Sprawdź, czy są dostępne aktualizacje, tylko wersje wydań
 AutoUpdateCheckDate= Następna data sprawdzania aktualizacji. Format: YYYYMMDDHH (rok, miesiąc, dzień, godzina)
 AutoUpdateInformedVersion=  Najnowsza wersja aktualizacji została zgłoszona użytkownikowi. Niemożliwe wielokrotne zgłaszanie tej samej wersji
 BackgroundCopyFlags=1 Kontroluje nadpisywanie, zachowanie się menedżera przesyłania w tle:
-0: Kiedy użytkownik wybierze jedną z opcji, np. nadpisywanie "Zastąp wszystko", opcja pozostaje aktywna również później podczas dodawania kolejnych plików do menedżera przesyłania (zachowanie się TC 8.01 lub starszego)
-1: Resetuje opcje zastępowania, kiedy lista menedżera przesyłania osiągnie koniec
-2: Resetuje opcje zastępowania za każdym razem, gdy użytkownik dodaje więcej plików do menedżera przesyłania (zawsze należy ponownie potwierdzić)
-Zobacz również: CopyOverwriteDefault. Jeżeli nie jest ustawione (lub ustawione na 1), flagi bierze się z okna dialogowego rozszerzonego kopiowania za każdym razem, kiedy są dodawane pliki. Jeżeli ustawione na 0, flagi nie są resetowane.
+
+: 0: Kiedy użytkownik wybierze jedną z opcji, np. nadpisywanie "Zastąp wszystko", opcja pozostaje aktywna również później podczas dodawania kolejnych plików do menedżera przesyłania (zachowanie się TC 8.01 lub starszego)
+
+: 1: Resetuje opcje zastępowania, kiedy lista menedżera przesyłania osiągnie koniec
+
+: 2: Resetuje opcje zastępowania za każdym razem, gdy użytkownik dodaje więcej plików do menedżera przesyłania (zawsze należy ponownie potwierdzić)
+
+: Zobacz również: CopyOverwriteDefault. Jeżeli nie jest ustawione (lub ustawione na 1), flagi bierze się z okna dialogowego rozszerzonego kopiowania za każdym razem, kiedy są dodawane pliki. Jeżeli ustawione na 0, flagi nie są resetowane.
 BitlockerAlwaysDecrypt=0  1:zawsze stara się odszyfrować zaszyfrowany dysk Bitlocker bez pytania użytkownika, gdy użytkownik przełączy się na niego.
--1: zawsze zgłaszaj błąd (tak jak Total Commander 8.x)
+
+: -1: zawsze zgłaszaj błąd (tak jak Total Commander 8.x)
 BreadcrumbDelayButton=250 Czas w milisekundach, kursor musi być na panelu ścieżki, aż przycisku pojawi się poniżej bieżącego katalogu (aby otworzyć listę podkatalogów). Podczas używania wartości ujemnych, lista rozwijana będzie udostępniana bezpośrednio (bez przycisku)
 BreadcrumbDelayDir=250 Czas w milisekundach kursor musi znajdować się w otwartym podkatalogu, dopóki nie zostanie otwarty katalog normalny
 BreadcrumbDelayFtp=500Jak powyżej, ale dla połączeń FTP
 BreadcrumbDelayPlugin=500 Jak powyżej, ale dla wtyczek systemu plików
 BreadcrumbDelayVirtual=500 Jak powyżej, ale dla wirtualnych folderów, takich jak pulpit
 BreadCrumbMaxWidth=-1 Limit szerokość nawigacyjnej paska do danej ilości pikseli 
--1 oznacza pół szerokości ekranu
-Szerokość jest ograniczona do 100 pikseli (minimalna) i aktualnej szerokości ekranu (maksymalna)
+
+: -1 oznacza pół szerokości ekranu
+
+: Szerokość jest ograniczona do 100 pikseli (minimalna) i aktualnej szerokości ekranu (maksymalna)
 BreadcrumbSeparator=-3 Ustawia początek strefy, z której kursor myszki musi być przeniesiony do otwartych podfolderów w podmenu ścieżki nawigacyjnej:
-0..100: Wartość w procentach, gdzie zaczyna się strefa. 0=używane jest całe menu
--1,-2 itp: bezwzględna lokalizacja separatora mierzona od prawej strony, w wielokrotności wysokości wiersza
+
+: 0..100: Wartość w procentach, gdzie zaczyna się strefa. 0=używane jest całe menu
+
+: -1,-2 itp: bezwzględna lokalizacja separatora mierzona od prawej strony, w wielokrotności wysokości wiersza
 BriefViewWidthLimit= Ustawia maksymalny limit szerokość (w pikselach) dla kolumny w krótkim widoku
 BrushForCursor=0 Ustaw tą opcję na 1, czy Total Commander pozostawia za sobą ślad z ramek wokół nie wybranych plików podczas przesuwania kursora (błąd w karcie graficznej).
 CdCloseDoor=1 Jeżeli zmiana napędu na CD-ROM nie powiedzie się, spróbuj zamknąć tackę CD. Może być wyłączone za pomocą CdCloseDoor=0
@@ -150,29 +180,41 @@ CDlabel=1 Pokaż etykiety CD (i inne dyski wymienne) za pomocą Alt+F1/F2
 ChecksumExtraTypes= Dodaj kolejne wzorce do rozpoznawania plików sumy kontrolnej dla plików - sprawdź sumy kontrolne, np. *.suma *.crc32
 CheckUsbHdd=1 Sprawdź, czy dysk twardy jest podłączony poprzez USB (używa ikony dysku wymiennego)
 ClearListBackground=1 0: Zmniejsza migotanie podczas zmiany katalogów (po raz pierwszy tło nie jest usuwane)
-1: Tło jest wymazywane (domyślnie)
+
+: 1: Tło jest wymazywane (domyślnie)
 CmdUpDown=0 Przenosi kursor w górę/w dół w liście plików, nawet jeżeli jest aktywne okno wiersza poleceń
 CmtOemFont=0 Używa znaków OEM (DOS) ustawionych w plikach descript.ion (zalecane tylko w przypadku używania narzędzia 4dos lub 4nt).
 ColorFilters=1 Włącz/wyłącz kolory według typu pliku
 Preferowany format komentarza=4 Preferowany format plików descript.ion:
-0: Zwykły tekst (ANSI or OEM)
-1: UTF-16 Unicode Little Endian (Windows)
-2: UTF-16 Unicode Big Endian (MacOS)
-3: UTF-8 Unicode
-4: Zwykły tekst, jeżeli to możliwe, UTF-16 LE tylko w razie potrzeby (znaki w nazwie/komentarz z innej strony kodowej)
-5: Zwykły tekst, jeżeli to możliwe, UTF-16 BE w inny sposób
-6: Zwykły tekst, jeżeli to możliwe, UTF-8 w inny sposób
+
+: 0: Zwykły tekst (ANSI or OEM)
+
+: 1: UTF-16 Unicode Little Endian (Windows)
+
+: 2: UTF-16 Unicode Big Endian (MacOS)
+
+: 3: UTF-8 Unicode
+
+: 4: Zwykły tekst, jeżeli to możliwe, UTF-16 LE tylko w razie potrzeby (znaki w nazwie/komentarz z innej strony kodowej)
+
+: 5: Zwykły tekst, jeżeli to możliwe, UTF-16 BE w inny sposób
+
+: 6: Zwykły tekst, jeżeli to możliwe, UTF-8 w inny sposób
 CompareAlwaysSaveWithBom=0 1: Porównywanie według zawartości edytora, zawsze dodaje znacznik kolejności bajtów (BOM) podczas zapisywania plików UTF-8/16
-0: BOM jest zapisywany tylko wtedy, gdy plik zawiera jeden od początku
+
+: 0: BOM jest zapisywany tylko wtedy, gdy plik zawiera jeden od początku
 CompareCaseSensitive=0 1: Porównywanie według rozróżniania zawartości dużych/małych liter
 0: Ignoruj (a i A uważa się za równy)
 CompareDeleteBak=0 1: Usuń pliki .bak podczas zamykania narzędzia porównywania
 CompareIgnoreRepeatedLines=1 1: Porównaj przez zawartość ignoruj wiersze wielokrotnie powtarzane (np. Początek/koniec). Przydatne głównie do porównywania kodu źródłowego i innych plików z powtórzonym tekstem, co jest nieistotne dla porównania.
-0: Funkcja wyłączona . Użyteczne dla list, w których również istotne wiersze są często powtarzane, np. listy części.
+
+: 0: Funkcja wyłączona . Użyteczne dla list, w których również istotne wiersze są często powtarzane, np. listy części.
 CompareIgnoreRepSpace=1 1: Ignoruje różną ilość spacji, np. "a b" jest takie same, jak "a       b"
-0: Wykryj inną ilość spacji jako różnicę
+
+: 0: Wykryj inną ilość spacji jako różnicę
 CompareSaveOriginal=1 1: Podczas zapisywania plik, jest kopiowany do nazwa_pliku.bak, a dane są zapisywane do nazwa_pliku. Zalety: zachowywane są dodatkowe strumienie, atrybuty specjalne.
-0: Podczas zapisu dane są zapisywane do nazwy pliku .tmp, a następnie plik jest zmieniany na nazwę pliku .bak i wreszcie nazwa pliku .tmp jest zmieniana na nazwę pliku. Zaleta: plik powinien być zapisany tylko raz i pozostaje nienaruszony w przypadku błędu zapisu.
+
+: 0: Podczas zapisu dane są zapisywane do nazwy pliku .tmp, a następnie plik jest zmieniany na nazwę pliku .bak i wreszcie nazwa pliku .tmp jest zmieniana na nazwę pliku. Zaleta: plik powinien być zapisany tylko raz i pozostaje nienaruszony w przypadku błędu zapisu.
 Comparetool= Ustawia zewnętrzne narzędzie porównywania "Porównaj według zawartości", np. WinMerge
 CompareUtf8Detect=1 Określa sposób porównywania według zawartości, wykrywając pliki UTF-8:
 0=tylko przez znacznik zamówienia bajtów (BOM)
@@ -189,7 +231,8 @@ CopyComments=6 Jest to kombinacja (suma) następujących flag:
 4: Przeczytaj komentarze z obu typów
 8: Kopiuj komentarze należące do plików. Same pliki będą pomijały komentarz.
 16: Użyj szablonu DOS do descript.ion (pliki files.bbs zawsze korzystają z szablonu DOS)
-Uwaga: Jeżeli zarówno 1, jak i 2 są ustawione, 2 ma pierwszeństwo
+
+: '''Uwaga:''' Jeżeli zarówno 1, jak i 2 są ustawione, 2 ma pierwszeństwo
 CopyCompatDrives= Napędy, z/do którego należy skopiować TC w trybie zgodności. Zalecane dla pamięci USB i dla egzotycznych napędów, w których normalne kopiowanie powoduje problemy. \ = Otoczenie sieciowe, *=Wszystkie napędy. Ten tryb nie pracuje w Windows 9x/ME.
 CopyCompatUsbSticks=1 Użyj trybu zgodności dla kart USB
 CopyDefaultMethod=1 Zawsze należy używać domyślnej metody kopiowania (obecnie jest to tryb zgodności) w systemach opartych na NT
@@ -202,8 +245,10 @@ CopyLinks=0 Kopiuj plik łącza systemowego (połączenia), jako łącza, a nie 
 0: Kopiowanie łączy jako katalogi lub ich ignorowanie (jeżeli ustawiono IgnoreLinks)
 1: Kopiuj łącze bez zmiany ścieżki docelowej łączy
 2: Kopiuj łącza i zmień ścieżkę docelową do dysku docelowego, jeżeli łącze wskazuje ten sam dysk, na którym znajduje się takie same łącze.
-Przykład:
-c:\path1\Łącze wskazuje teraz:\path1\path2\linktarget
+
+: Przykład:
+
+: c:\path1\Łącze wskazuje teraz:\path1\path2\linktarget
 Kopiuj do d:\trgpath1\trgpath2\link
 -> Łącze wskazuje teraz d:\trgpath1\trgpath2\path2\linktarget
 Uwaga: Funkcja NIE sprawdza, czy istnieje miejsce docelowe łącza, czy nie.
@@ -226,7 +271,8 @@ CountMarked=1 1: Ilość plików w podkatalogach przed kopiowaniem/usuwaniem, ab
 0: Nie zliczaj plików (szybciej)
 CountMarkedBackground=1 1: Zlicza pliki w podkatalogach przed kopiowaniem/usuwaniem w tle w Zarządzaniu przesyłaniem
 0: Nie zliczaj plików (szybciej)
-Uwaga: Jeżeli CountMarked jest ustawiony, ale CountMarkedBackground nie jest, to wartość z CountMarked jest używana.
+
+: '''Uwaga:''' Jeżeli CountMarked jest ustawiony, ale CountMarkedBackground nie jest, to wartość z CountMarked jest używana.
 CountSpace=1 1: Ilość plików po wybraniu za pomocą spacji
 0: Nie zliczaj plików (szybciej)
 CrcAppendExt=1 Okno dialogowe "Utwórz sumy kontrolne": Jedynie, gdy ma wpływ CrcSeparateFiles=1 lub CrcSeparateFolders=1
@@ -294,7 +340,8 @@ DriveisCD=FGH Definiowanie dysków F, G i H, jako napędy CD-ROM. Podczas kopiow
 DriveLib= Ładuje ikony dla przycisków napędu z określonego pliku DLL.
 DriveLib.bak= Kopia zapasowa zdefiniowana przez użytkownika biblioteki napędu z DriveLib= opcje. Przeniesiona tutaj, gdy użytkownik sprawdza opcję "Pokaż ikony napędu z Eksploratora".
 DrivesExportUpcase=-1 1: Eksportuje litery dysków dużymi literami podczas użycia np. cm_CopyFullNamesToClip, lub podczas uruchamiania programów (w nazwie programu i bieżącego katalogu)
-Uwaga: Kiedy DrivesShowUpcase jest ustawione a DrivesExportUpcase nie jest, to pobiera dawną wartość
+
+: Uwaga: Kiedy DrivesShowUpcase jest ustawione a DrivesExportUpcase nie jest, to pobiera dawną wartość
 DrivesShowUpcase=-1 1: Pokaż napędy dużymi literami w wielu miejscach, takich jak pasek napędów, lista napędu, bieżąca ścieżka itp..
 DriveTipDelay=0 Opóźnienie w milisekundach, aż zostaną wyświetlone opisy dysków w polu rozwijalnym (domyślnie = 0)
 DropExtensions=1 Pozwala przeciągnąć&upuścić rozszerzenie powłoki dla prawego przycisku myszki przeciągnij&upuść
@@ -339,33 +386,38 @@ HistoryAppend=1 1= Dołącza wybrany katalog z listy historii (ALT+Kursor w dó�
 0= Przenosi aktualną pozycję na liście historii do wybranego elementu
 HistoryLen=26 Maksymalna ilość wpisów w katalogu listy historii (ALT+Kursor w dół). Maksymalnie możliwe: 100
 IconClickSelection=1 1: Wybierz pliki/foldery z lewej strony i kliknij na ich ikony
-2: tak samo jak 1, ale tylko wtedy, gdy plik jest wybrany na ekranie dotykowym, a nie za pomocą myszki
+
+: 2: tak samo jak 1, ale tylko wtedy, gdy plik jest wybrany na ekranie dotykowym, a nie za pomocą myszki
 IconLib=c:\totalcmd\wcicolib.icl  Ładuje wszystkie domyślne ikony dla list plików z danego DLL. Zobacz www.ghisler.com dla próbki ICL.
 IconLib.bak= Kopia zapasowa zdefiniowana przez użytkownika, ikona biblioteki z Iconlib= opcje. Przeniesione tu, kiedy użytkownik sprawdza opcję "Pokaż ikony domyślnego folderu/plik ikon z Eksploratora".
 IconsInDriveList=1 Wyświetla ikony napędu w polu kombi napędów (Alt+F1/F2) oraz okno dialogowe "napędu nie znaleziono
 IconsInMenus=17 Pozwala wyświetlać ikony z wcmicons.dll lub wciconex.dll w menu głównym. Suma z:
-1: Włącza ikony w menu
-2: Ikony otoczone ramką
-4: Wyświetla ikony o rozmiarze 24x24 piksele, zamiast 16x16
-8: Wyświetla ikony o rozmiarze 32x32 piksele
-obie 4+8: wyświetla ikony 48x48 (dla ekranów o bardzo wysokiej rozdzielczości)
-16: Wyświetl wybrane elementy menu z wciśniętym przyciskiem zamiast zaznaczenia
+
+: 1: Włącza ikony w menu
+
+: 2: Ikony otoczone ramką
+
+: 4: Wyświetla ikony o rozmiarze 24x24 piksele, zamiast 16x16
+
+: 8: Wyświetla ikony o rozmiarze 32x32 piksele
+: obie 4+8: wyświetla ikony 48x48 (dla ekranów o bardzo wysokiej rozdzielczości)
+: 16: Wyświetl wybrane elementy menu z wciśniętym przyciskiem zamiast zaznaczenia
 IconsInThread=1 Załaduj Ikony z plików EXE oraz LNK w osobnym wątku
 IconsOnNet=1 Załaduj Ikony z plików EXE oraz LNK także na dyskach sieciowych
 IconOverlays=0 Włącz/wyłącz nakładki ikon, takie jak małe strzałki
 IconsSpecialFolders=3 Włącz/wyłącz wyświetlanie folderów specjalnych ikon (0=brak, 1=lokalny system plików, 2=wirtualne foldery w otoczeniu sieciowym, 3=oba)
 IgnoreLinks=0 Pozwala ignorować dowiązania (węzły, punkty ponownej analizy) do katalogów w różnych funkcjach. Uwaga: Funkcja "Synchronizacja katalogów" wykorzystuje osobną opcję "SyncIgnoreJunctions".
-Suma z:
-1: kopiuj/przenieś/oblicz zajmowaną przestrzeń
-2: pakery wewnętrzne (zip, tar)
-4: zobacz gałąź
-8: znajdź pliki, ponownie skanuj drzewo
-16: ignoruje łącza, nawet gdy są one wybrane w bieżącym katalogu. W przeciwnym razie tylko łącza w wybranych podkatalogach są ignorowane.
+: Suma z:
+: 1: kopiuj/przenieś/oblicz zajmowaną przestrzeń
+: 2: pakery wewnętrzne (zip, tar)
+: 4: zobacz gałąź
+: 8: znajdź pliki, ponownie skanuj drzewo
+: 16: ignoruje łącza, nawet gdy są one wybrane w bieżącym katalogu. W przeciwnym razie tylko łącza w wybranych podkatalogach są ignorowane.
 IgnoreListFile= Punkty do zwykłego pliku tekstowego (ścieżka+nazwa) zawierające listę nazw, które powinny być ignorowane przez Total Commandera (nie pokazywane, kopiowane, usuwane itp.). Obsługuje symbole wieloznaczne i nazwy z lub bez ścieżek (z lub bez napędu). Wiersze mogą mieć jedną z następujących form:
-nazwa_pliku.ext Ukryj nazwa_pliku.ext we wszystkich podkatalogach
-c:\test\nazwa_pliku.ext Ukryj nazwa_pliku.ext tylko w c:\test
-\Wolumin informacji systemowych Ukryj ten katalog na wszystkich dyskach
-*.bak *.~* Ukryj te typy plików we wszystkich katalogach
+: nazwa_pliku.ext Ukryj nazwa_pliku.ext we wszystkich podkatalogach
+: c:\test\nazwa_pliku.ext Ukryj nazwa_pliku.ext tylko w c:\test
+: \Wolumin informacji systemowych Ukryj ten katalog na wszystkich dyskach
+: *.bak *.~* Ukryj te typy plików we wszystkich katalogach
 c:\test\*.bak *.~* Ukryj te typy plików we wszystkich podkatalogach c:\tylko test
 \test\*.bak *.~* ukryj te typy plików w teście podkatalogu na wszystkich dyskach
 c:\test\"abc def.*" *.~* Nazwy zawierające spacje muszą być w ""
@@ -401,76 +453,76 @@ KeyPath= Ścieżka do klucza rejestracyjnego (BEZ nazwy pliku!). Jako domyślnie
 Poprzez KeyPath=$, TC szuka klucza w rejestrze (wartość binarna "klucz" w "Programy/Ghisler/Total Commander" podklucz).
 LanguageINI= Używany plik językowy (WCMD_DEU.LNG itp.)
 Lastmd5=0 Ostatnio używana opcja w plikach - Tworzenie sum kontrolnych CRC:
-0: CRC32
-1: MD5
-2: SHA1
-3: SHA256
-4: SHA512
+: 0: CRC32
+: 1: MD5
+: 2: SHA1
+: 3: SHA256
+: 4: SHA512
 Lastrunas= Ostatnia nazwa użytkownika, której użyto w funkcji cm_OpenAsUser
 LastSearchOptions=0 Ostatnio używane opcje wyszukiwania (okno wyszukiwania), suma z:
-1: tylko całe wyrażenia
-2: Wielkość liter
-4: RegEx (2)
-8: Hex
-16: Znajdź pliki NIE zawierające tekstu
-32: ANSI zestaw znaków (Windows)
-64: ASCII zestaw znaków (DOS)
-128: Unicode UTF-16
-256: UTF-8
-512: Office xml
-1024: Szukaj archiwów
-2048: Wyszukiwanie tekstu we wtyczkach
-ListName= Ostatnia nazwa listy pobierania użyta w funkcji "pobierz później" oraz "pobieranie listy przez ftp"
+: 1: tylko całe wyrażenia
+: 2: Wielkość liter
+: 4: RegEx (2)
+: 8: Hex
+: 16: Znajdź pliki NIE zawierające tekstu
+: 32: ANSI zestaw znaków (Windows)
+: 64: ASCII zestaw znaków (DOS)
+: 128: Unicode UTF-16
+: 256: UTF-8
+: 512: Office xml
+: 1024: Szukaj archiwów
+: 2048: Wyszukiwanie tekstu we wtyczkach
+: ListName= Ostatnia nazwa listy pobierania użyta w funkcji "pobierz później" oraz "pobieranie listy przez ftp"
 LoadDriveIconsInBackground=1  Wstępne załadowanie ikon dysku z Eksploratora w tle wątku. Ustaw na value>500 do ustawienia opóźnienie wstępnego w milisekundach (domyślnie 500).
 LockedGoToDriveRoot=0 0: Kliknięcie na [ \ ] przełącza do katalogu głównego z zablokowanej zakładki
-1: Kliknięcie na [ \ ] przełącza do katalogu głównego z dysku
+: 1: Kliknięcie na [ \ ] przełącza do katalogu głównego z dysku
 LockedTabChange=1 Co zrobić, kiedy zmiana katalogu w zakładce jest zablokowana :
-0: zawsze tworzy nową zakładkę
-1: ponowne użycie zakładki z tym samym katalogiem
-2: ponowne użycie pierwszej odblokowanej zakładki
-3: ponowne użycie ostatniej odblokowanej zakładki
+: 0: zawsze tworzy nową zakładkę
+: 1: ponowne użycie zakładki z tym samym katalogiem
+: 2: ponowne użycie pierwszej odblokowanej zakładki
+: 3: ponowne użycie ostatniej odblokowanej zakładki
 LogFile= Nazwa pliku dziennika do rejestrowania operacji na plikach (nie ftp)
 LogKeepCount=30 Maksymalna ilość kopii plików dziennika przechowywanych przy użyciu rotacji pliku dziennika
 LogOptions=7198 Określa, które operacje powinny być rejestrowane. Suma z:
-1 funkcja jest włączona
-2 kopiuj, przenieś, utwórz skrót
-4 usuwanie plików
-8 utwórz/usuń foldery
-16 funkcje archiwum
-32 obecnie nieużywane
-64 Operacje wtyczki systemu plików
-1024 Operacja zakończyła się pomyślnie
-2048 operacja nie powiodła się
-4096 Operacja rozpoczęła się, ale plik został pominięty
+: 1 funkcja jest włączona
+: 2 kopiuj, przenieś, utwórz skrót
+: 4 usuwanie plików
+: 8 utwórz/usuń foldery
+: 16 funkcje archiwum
+: 32 obecnie nieużywane
+: 64 Operacje wtyczki systemu plików
+: 1024 Operacja zakończyła się pomyślnie
+: 2048 operacja nie powiodła się
+: 4096 Operacja rozpoczęła się, ale plik został pominięty
 LogRotateLimit=0 Jeżeli jest ustawione na -1, rozpoczyna nowy plik dziennika codziennie po północy
-Jeżeli ustawiono na wartość v>0, rozpoczyna nowy plik dziennika, gdy plik osiągnie v kBajtów
+: Jeżeli ustawiono na wartość v>0, rozpoczyna nowy plik dziennika, gdy plik osiągnie v kBajtów
 LongInStatus=0 Wyświetla długą nazwę na pasku stanu w trybie pełnego widoku.
 LongNameCopy=0 Podczas operacji na plikach, ostrzega jeżeli nazwa docelowa jest dłuższa niż 259 znaków:
-0=zawsze
-1=nigdy
-2=jeżeli nazwa źródła nie jest dłuższa niż 259 znaków
-3=zabrania długich nazw
+: 0=zawsze
+: 1=nigdy
+: 2=jeżeli nazwa źródła nie jest dłuższa niż 259 znaków
+: 3=zabrania długich nazw
 LongNamesToDos=0 Przekazuje krótkie/długie nazwy do okna DOS przy uruchamianiu pliku używając klawiszy Shift+Enter w Win9x (0/1).
 Mainmenu= Zawiera niestandardową lokalizację menu głównego i nazwę pliku
 MarkDirectories=1 Również wybiera katalogi (za pomocą +)
 MaxItemsInComboBox=20  Ustawia maksymalną ilość wpisów w wielu polach kombi: F7 Nowy folder (historia), stare parametry wyszukiwania, narzędzie wielokrotnej zmiany nazwy, nowe połączenie itp. (maksymalnie 500)
 MediaRemote=0 1: Używa zdalnej kontroli Windows Media Center dla TC:
-<nowiki><</nowiki>- Backspace, katalog preferowanej listy, >| Zakładka, |<nowiki><</nowiki> Ctrl+Tab, Odtwórz/Wstrzymaj Wiersz poleceń,
-0: Obsługuje tylko przyciski, przeglądarki, do tyłu, do przodu, odświeżanie, zatrzymaj, ulubione
--1: Ignoruje wszystkie klawisze multimedialne, w tym przyciski przeglądarki
+: <nowiki><</nowiki>- Backspace, katalog preferowanej listy, >| Zakładka, |<nowiki><</nowiki> Ctrl+Tab, Odtwórz/Wstrzymaj Wiersz poleceń,
+: 0: Obsługuje tylko przyciski, przeglądarki, do tyłu, do przodu, odświeżanie, zatrzymaj, ulubione
+: -1: Ignoruje wszystkie klawisze multimedialne, w tym przyciski przeglądarki
 MftAllowed=0 Domyślny dostęp do dysku:\$MFT i poniżej zostanie zablokowany, aby zapobiec awarii systemu Windows. Nie włączaj, chyba że zmieniłeś uprawnienia $MFT, aby uzyskać dostęp do niego.
 MinimizeOnClose=0 Mnimalizuj okno główne zamiast je zamykać. Suma:
-1: po kliknięciu na przycisk [X]
-2: Za pomocą Alt+F4 skrót klawiaturowy
-4: Kliknięcie na klawisz funkcyjny klawiatury "Alt+F4 Zamyka"
-Uwaga: Klawisz Shift szybkie zamykanie
+: 1: po kliknięciu na przycisk [X]
+: 2: Za pomocą Alt+F4 skrót klawiaturowy
+: 4: Kliknięcie na klawisz funkcyjny klawiatury "Alt+F4 Zamyka"
+: Uwaga: Klawisz Shift szybkie zamykanie
 MinIconWidth=-2 Ustawia minimalną szerokość (w pikselach) dla ikon na liście plików, czy dana wartość jest >0. Jeżeli jest ujemna, wartość bezwzględna jest dodawana do normalnej szerokości ikony, np. MinIconWidth=-2, szerokość ikony=16 -> 18. Należy pamiętać, że tylko wartości ujemne można ustawić za pomocą Konfiguracja - Opcje - Ikony.
 MinLineHeight=-1 Ustawia minimalną wysokość wiersza (w pikselach) w liście plików, jeżeli dana wartość wynosi >0. Jeżeli jest ona ujemna, wartość bezwzględna jest dodana do normalnej wysokości wiersza, np. MinLineHeight=-2, wysokość=16 -> 18
 MoveToDirWarn=1 1: F6 Przenieś, Shift+F6 ustalone zmiany nazwy: ostrzega użytkownika, gdy on wchodzi w miejsce docelowe dla pliku a nazwa katalogu już istnieje
 MrtReplacePluginChars=1 0: Wyłącza automatyczne zastępowanie nieprawidłowych znaków z wtyczek w narzędziu wielokrotnej zmiany nazwy (np. ':' -> '.') -> użytkownik musi samodzielnie poprawić
 MultiRenameEdit= Edytor używany w narzędziu wielokrotnej zmiany nazw dla edycji nowych nazw ręcznie
 MultiRenameLoadSettings=  Definiuje z jakimi ustawieniami, narzędzie wielokrotnej zmiany nazwy będzie uruchomione:
-(pusty): Uruchamia z ostatnio używanymi ustawieniami (nie zapamiętuje po zamknięciu)
+: (pusty): Uruchamia z ostatnio używanymi ustawieniami (nie zapamiętuje po zamknięciu)
 Nazwa: Ładuj ustawienia, które zostały zapisane pod określoną nazwą
 Nieznana nazwa: Rozpoczyna z ustawieniem domyślnym
 MultiRenameUndoHistoryLen=20  Ilość operacji wielokrotnej zmiany nazwy, które mogą być odwrócone przez przycisk "Cofnij" 0=Cofanie wyłączone
@@ -478,34 +530,34 @@ NetHoodInThread=1 Ładuje ikony Otoczenie sieciowe w wątku tła
 NetHoodReadInfo= Określa funkcje sieciowe wywołania.
 Suma z: 1:GetAttributesOf, 2: SHGetDataFromIDList
 NetHoodStyle=1 Styl Otoczenia Sieciowego:
-0: jak przewidziano w Windows, 1: również pokazuje styl podfolderów "Grupy roboczej" XP, 2: tylko styl XP
+: 0: jak przewidziano w Windows, 1: również pokazuje styl podfolderów "Grupy roboczej" XP, 2: tylko styl XP
 Netwarebugfix=0 1: NIE zmieniaj nazw plików na dysku zdalnym
 NewStyleProgress= 1: Użyj paska postępu systemu operacyjnego (domyślne dla Windows >=XP)
-0: Użyj własnego pasek postępu TC (domyślnie dla wszystkich starszych wersji Windows)
-2: Podobnie jak 1, ale z nie posegmentowanym paskiem (obsługiwane tylko w klasycznym motywie)
+: 0: Użyj własnego pasek postępu TC (domyślnie dla wszystkich starszych wersji Windows)
+: 2: Podobnie jak 1, ale z nie posegmentowanym paskiem (obsługiwane tylko w klasycznym motywie)
 NewTimeZoneMethod= 1 Styl Windows 7 metoda czasowa (domyślnie w Windows 7)
-0: Stara metoda (domyślnie w starszych Windows)
+: 0: Stara metoda (domyślnie w starszych Windows)
 Noreread=AB\ odczytywać tych dysków; \ oznacza 'Otoczenie sieciowe', / dla wtyczek systemu plików i dwukropka : dla wirtualnych folderów, takich jak pulpit.
 Noreread2=AB\ Nie należy ponownie odczytywać tych dysków po zamknięciu i ponownym uruchomieniu Total Commandera. Jeżeli brakuje noreread2, zawartość noreread= będzie użyta, co prowadzi do tego samego zachowania jak w starczych niż 6,52 wersjach TC. Przykład:
 Noreread=ABC\ and Noreread2=AB\  : Nie należy ponownie odczytywać tych dyskietek, dysku C i sieci, ale należy pamiętać katalogi na C podczas zamykania i ponownego otwierania Total Commandera.
 OldCmdLineCount=20 Ilość starych wierszy poleceń przechowywanych w [Command Line History]
 OldDriveIcons=0 1: Użyj starych ikon dysków z TC 6.5x na pasku przycisków napędu
-2: Uźyj ikon napędu z TC 7.x / 8.x
-0:: Użyj nowych ikon dysków
-Uwaga: Ignorowane, gdy jest ustawiona opcja DriveLib.
+: 2: Uźyj ikon napędu z TC 7.x / 8.x
+: 0:: Użyj nowych ikon dysków
+: Uwaga: Ignorowane, gdy jest ustawiona opcja DriveLib.
 OldListIcons=0 1: Użyj pliku/folderu ikony z TC 7.x / 8.x dla list plików
-0: Użyj pliku/folderu ikony z Explorera
+: 0: Użyj pliku/folderu ikony z Explorera
 Uwaga: Ignorowane gdy jest ustawiona opcja IconLib.
 OldStyleDir=0 Użyj SetCurDir aby zweryfikować istnienie katalogu/Użyj bezpośrednio FindFirstFile
 OldStyleTree=0 Opcja ta działa tylko dla drzewa w jednym z dwóch paneli plików:
-0: Pokaż drzewo w stylu Eksploratora dla wszystkich napędów
-1: Zawsze pełne ładowanie drzewa napędu
-2: Pokaż rozwijane drzewo tylko dla bieżącego dysku
+: 0: Pokaż drzewo w stylu Eksploratora dla wszystkich napędów
+: 1: Zawsze pełne ładowanie drzewa napędu
+: 2: Pokaż rozwijane drzewo tylko dla bieżącego dysku
 OleComments=1 Ładuj komentarze z
-0: Tylko pliki descript.ion oraz pliki komentarza files.bbs
-1: Z Eksploratora (strumienie NTFS i dokumenty Word) oraz pliki komentarza
-2: Tylko komentarze Eksploratora
-3: Żadne z powyższych (tylko z wtyczek, jeżeli zdefiniowano)
+: 0: Tylko pliki descript.ion oraz pliki komentarza files.bbs
+: 1: Z Eksploratora (strumienie NTFS i dokumenty Word) oraz pliki komentarza
+: 2: Tylko komentarze Eksploratora
+: 3: Żadne z powyższych (tylko z wtyczek, jeżeli zdefiniowano)
 Onlyonce=0 1: Uruchom tylko jedno wystąpienie Total Commandera na użytkownika (np. uruchomiony poprzez RunAs)
 -1: Uruchom tylko jedno wystąpienie Total Commandera na tym komputerze (dla wszystkich użytkowników)
 x>0: Tak samo jak 1, ale wiele pozwoleń na użytkownika
@@ -520,61 +572,61 @@ Oferowana ścieżka dla wtyczki pakera sample_packer:
 %COMMANDER_PATH%\wtyczki\wcx\sample_packer\
 PopupDelay=500 Tryb wyboru prawego przycisku myszki: Opóźnienie w milisekundach, aż pojawi się menu kontekstowe prawego przycisku myszki. Krótsze kliknięcia lub kliknięcie+przeciągnięcie po prostu wybiera plik(s).
 PortInDriver=1 1: przesyłanie całych bloków wewnątrz napędów (domyślne) -> szybsze, ale komputer zablokowany podczas przesyłania
-0: tworzy przesyłanie w trybie użytkownika -> wolniej, ale lepsza wielozadaniowość
+: 0: tworzy przesyłanie w trybie użytkownika -> wolniej, ale lepsza wielozadaniowość
 To ustawienie dotyczy tylko Win95/98/ME. W WinNT/2000, wszystkie przesyłania muszą być w napędach.
 PreloadThumbnails=0 1: Ładuje miniatury przy otwieraniu katalogu, nie tylko podczas przewijania do tego wiersza.
-2: Tak samo jak 1, ale również z uwzględnieniem widoku gałęzi
-3: Wstępne ładowanie tylko kolejnych dwóch wierszy poniżej widocznych miniaturek
-0: Wyłączone, ładowanie miniaturki tylko wtedy, gdy przewija do widoku
+: 2: Tak samo jak 1, ale również z uwzględnieniem widoku gałęzi
+: 3: Wstępne ładowanie tylko kolejnych dwóch wierszy poniżej widocznych miniaturek
+: 0: Wyłączone, ładowanie miniaturki tylko wtedy, gdy przewija do widoku
 PromptForUser=0 0: Przy podłączeniu do dysku sieciowego, ustawia tylko parametr CONNECT_INTERACTIVE
-1: Ustawia również parametr CONNECT_PROMPT, więc użytkownik jest zawsze pytany
+: 1: Ustawia również parametr CONNECT_PROMPT, więc użytkownik jest zawsze pytany
 QuickSearchAutoFilter=0 0: Filtr automatycznego wyszukiwania (Ctrl+S) wyłączony
 QuickSearchExactMatch=0 0: Wpisanie kropki działa jak *. , win.i znajduje również wincmd.ini
-1: Filtr automatycznego wyszukiwania (Ctrl+S) włączony
+: 1: Filtr automatycznego wyszukiwania (Ctrl+S) włączony
 -1:Podobnie jak 0, ale nie zapisuje stanu po zamknięciu TC (filtr zawsze wyłączony podczas uruchamiania)
-2: Podobnie jak 1, ale nie zapisuje stanu albo (filtruj zawsze podczas uruchamiania TC)
+: 2: Podobnie jak 1, ale nie zapisuje stanu albo (filtruj zawsze podczas uruchamiania TC)
 QuickSearchExactMatch=0 0: Wpisanie kropki działa jak *. , win.i znajduje również wincmd.ini
-1: Dokładne dopasowanie: wpisanie win.i znajduje tylko win.ini, ale nie znajduje wincmd.ini
+: 1: Dokładne dopasowanie: wpisanie win.i znajduje tylko win.ini, ale nie znajduje wincmd.ini
 QuickSearchMatchBeginning=1 0: Ciąg jak win będzie odczytywana jako *win
-1: Dokładne dopasowanie: wpisanie win znajduje tylko win.ini, ale nie inne win.ini
+: 1: Dokładne dopasowanie: wpisanie win znajduje tylko win.ini, ale nie inne win.ini
 QuickViewUnzipReadMe=1 Pokaż pliki readme w archiwach za pomocą Ctrl+Q w archiwum
-1: Zawsze
+: 1: Zawsze
 -1: Tylko w zwykłych archiwa z rozszerzeniem archiwum, np .zip (nie .epub)
 0: Nigdy
 RedirectSection= Zobacz opis w AlternateUserIni. Uwaga: Po umieszczeniu w sekcji [Configuration], wszystkie zmienne z tej sekcji będą przekierowywane, za wyjątkiem AlternateUserIni oraz UseIniInProgramDir, które zawsze będą odczytywać z głównego pliku ini.
 RelativePathCopy=2 Opcja Kontrola "Zachowaj ścieżki względne" w oknie dialogowym F5/F6. Suma z:
-1: włącz przy uruchomieniu
-2: Pamiętaj ostatnią opcję podczas uruchamiania TC 
-4: Pamiętaj ostatnią opcję również po zamknięciu TC
+: 1: włącz przy uruchomieniu
+: 2: Pamiętaj ostatnią opcję podczas uruchamiania TC 
+: 4: Pamiętaj ostatnią opcję również po zamknięciu TC
 -1: ukryj opcję (nie jako suma)
 RememberTransferManagerPos=0 0: Menedżer transferu plików (F5-F2) jest wyświetlany w górnej części ekranu, zmiany lewego położenia przy każdym otwarciu
-1: Położenie zarządzaniem przesyłania plików i rozmiar są zapamiętywane (można ustawić za pośrednictwem menu systemowego)
+: 1: Położenie zarządzaniem przesyłania plików i rozmiar są zapamiętywane (można ustawić za pośrednictwem menu systemowego)
 RenameEditUnicode=0 Ustawienia narzędzia wielokrotnej zmiany nazw: Edycja nazw
-0: Zapisz plik tekstowy jako ANSI (zwykły) tekst, z wyjątkiem gdy wybrane nazwy zawierają znaki Unicode z różnych stron kodowych (np. cyrylica, gdy angielski jest domyślnym).
-1: Zawsze zapisuj plik tekstowy w formacie Unicode. Użyteczne np. do zmiany nazw pliku z angielskiego na rosyjski.
+: 0: Zapisz plik tekstowy jako ANSI (zwykły) tekst, z wyjątkiem gdy wybrane nazwy zawierają znaki Unicode z różnych stron kodowych (np. cyrylica, gdy angielski jest domyślnym).
+: 1: Zawsze zapisuj plik tekstowy w formacie Unicode. Użyteczne np. do zmiany nazw pliku z angielskiego na rosyjski.
 RenameSelOnlyName=0 W ustalonej zmianie nazwy (Shift+F6), wybierz tylko nazwę, a nie rozszerzenie (1) lub nazwę+rozszerzenie (0)
 Teraz również wpływa na kopiowanie w katalogu (Shift+F5)
 RenameUpDown=1 Mimo zmiany nazwy: Użyj strzałek góra/dół, aby przejść do poprzedniego/następnego pliku (zmiana aktualnej nazwy, jeżeli nazwa jest inna)
 ReplacePhotoApp=1 Zastępuje aplikację Windows Photo (kafelek aplikacji) przez Windows Photo Viewer (program pulpitu) przy podwójnym kliknięciu pliku obrazu.
 ResolutionSpecific=1 0: Specyficzne dane dla rozdzielczości, takie jak styl czcionki+rozmiar są przechowywane w jednej sekcji o nazwie [AllResolutions]
-1: Dane specyficznych rozdzielczości są przechowywane w sekcjach takich jak [1024x768 (10x20)]
+: 1: Dane specyficznych rozdzielczości są przechowywane w sekcjach takich jak [1024x768 (10x20)]
 RestrictInterface= Wyłączenie części interfejsu użytkownika. Wystarczy zbudować sumę następujących opcji:
-1=Menu Start
-2=Wiersz poleceń
-4=Zmień pasek przycisków
-8=Menu prawego kliknięcia napędu
-16=Menu prawego kliknięcia pliku
-32=Zmiana gorącej listy katalogu
-64=FTP (CTRL+N, CTRL+F)
-128=Klawisz ENTER (uruchamianie programów, otwieranie plików)
-256=Wtyczki systemu plików
-512=Port połączenia (przez USB lub LPT)
-1024=Wyłącz sprawdzanie aktualizacji (ręczne i automatyczne)
+: 1=Menu Start
+: 2=Wiersz poleceń
+: 4=Zmień pasek przycisków
+: 8=Menu prawego kliknięcia napędu
+: 16=Menu prawego kliknięcia pliku
+: 32=Zmiana gorącej listy katalogu
+: 64=FTP (CTRL+N, CTRL+F)
+: 128=Klawisz ENTER (uruchamianie programów, otwieranie plików)
+: 256=Wtyczki systemu plików
+: 512=Port połączenia (przez USB lub LPT)
+: 1024=Wyłącz sprawdzanie aktualizacji (ręczne i automatyczne)
 ReverseHistory=0 1: Pokazuje historię (poprzednio odwiedzanych katalogów) w odwrotnej kolejności (ostatnio odwiedzane na górze)
 SameScreenAsTC=1 W którym pokazać okna dialogowe na wielu monitorach. Suma:
-1: Modalne okno dialogowe zawsze na tym samym ekranie, jak w oknie głównym
-2: Przeglądaj na tym samym ekranie
-4: Porównaj na tym samym ekranie
+: 1: Modalne okno dialogowe zawsze na tym samym ekranie, jak w oknie głównym
+: 2: Przeglądaj na tym samym ekranie
+: 4: Porównaj na tym samym ekranie
 SaveCommands=1 Zapisz wiersz poleceń podczas zamykania Total Commandera
 SaveHistory=1 Zapisz historię poprzednio odwiedzanych katalogów (Alt+kursor w dół) w sekcjach [LeftHistory] oraz [RightHistory]
 Savepath=1 Zapisz bieżące ścieżki podczas zamykania Total Commandera
@@ -593,27 +645,27 @@ ShowAMPM=0 Pokaż czas w formacie 12 godzinnym AM/PM (styl amerykański)
 ShowCentury=1 Pokaż stulecie daty w liście plików
 ShowCopyOptions=0 1: Dodatkowe opcje w oknie dialogowym kopiowania F5 są zawsze wyświetlane (przypięte)
 ShowEXEandLNKicons=2 Pokaż Ikony dla EXE oraz plików LNK:
-0: tylko standardowe ikony
-1: pokaż ikony EXE/LNK (wolno)
-2: tak samo jak 1, ale nie na dyskietkach
+: 0: tylko standardowe ikony
+: 1: pokaż ikony EXE/LNK (wolno)
+: 2: tak samo jak 1, ale nie na dyskietkach
 ShowExtraDrives=7 Pokazuje dodatkowe elementy w oknie rozwijalnym listy rozwijanej napędu. Ilość z:
-1: Mój Komputer
-2: Moje dokumenty
-4: Urządzenia zewnętrzne bez litery dysku, na przykład Smartfony
+: 1: Mój Komputer
+: 2: Moje dokumenty
+: 4: Urządzenia zewnętrzne bez litery dysku, na przykład Smartfony
 ShowHiddenDimmed=1 Pokaż ukryte pliki i foldery przyciemnione (bardzo jasne) kolory
 ShowHiddenSystemOverlay=1  Pokaż pliki ukryte i systemowe z wykrzyknikiem nakładki
 ShowHiddenSystem=0 0: nie pokazu
-1: pokaż oba pliki ukryte+systemowe
-2: pokaż tylko ukryte
-3: pokaż tylko systemowe
+: 1: pokaż oba pliki ukryte+systemowe
+: 2: pokaż tylko ukryte
+: 3: pokaż tylko systemowe
 Showicons=2 Icons: 0=nie, 1=domyślne, 2=wszystkie
 ShowInstanceNr=1 Pokaż liczbę w tytule, gdy więcej niż jeden Commander jest uruchomiony
 ShowParentDirInRoot=0 Pokazuje katalog nadrzędny [..] również w katalogu głównym (c:\ itp.)
 ShowWarningIcons=1 Pozwala wyłączyć wykrzyknik ostrzeżenia ikony na lewo od zapamiętanych opcji włączonych przez użytkownika, np. w oknie kopiowania (widok gałęzi), pakowanie, rozpakowywanie i okno dialogowe wyszukiwania
 SimulateUpdate=0 Ustaw wartość 1 na symulację dostępności aktualizacji programu
 SingleClickStart=0 0: Dwukrotne kliknięcie uruchamia programy (domyślnie)
-1: Pojedyncze kliknięcie uruchamia programy i otwiera pliki (styl Win98 WEB)
-2: Pojedyncze kliknięcie otwiera tylko foldery. Dla plików niezbędne jest podwójne kliknięcie
+: 1: Pojedyncze kliknięcie uruchamia programy i otwiera pliki (styl Win98 WEB)
+: 2: Pojedyncze kliknięcie otwiera tylko foldery. Dla plików niezbędne jest podwójne kliknięcie
 4 Dodano: kursor tekstowy nie podąża za kursorem myszy
 SizeCheck=1 Sprawdź, czy jest wystarczająco dużo miejsca na dysku docelowym przed kopiowaniem
 SizeFooter=1 Styl wyświetlania rozmiaru w nagłówku i stopce:
@@ -621,89 +673,89 @@ SizeFooter=1 Styl wyświetlania rozmiaru w nagłówku i stopce:
 SizeStyle=0 Styl wyświetlania rozmiaru w liście plików:
 0=bajty, 1=kilobajty, 2=dynamiczne, 3=dynamicznie z 1 cyfrą części ułamkowej, 4/5= jak 2/3, ale bez GBajtów (rozmiary plików > 1GB nadal będzie pokazany w MB), 6/7=jak 2/3, ale w TBajtach, 8/9=jak 3/7, ale z 2 cyframi części ułamkowej.
 SizeStyle1000=0 0: Użyj jednostek binarnych: 1k=1024bajty, 1M=1024k, 1G=1024M, 1T=1024G
-1: Użyj jednostek dziesiętnych: 1k=1000bajtów, 1M=1000k, 1G=1000M, 1T=1000G
+: 1: Użyj jednostek dziesiętnych: 1k=1000bajtów, 1M=1000k, 1G=1000M, 1T=1000G
 Uwaga: Nie ma wpływu na "Właściwości", które są częścią Windows i zawsze używają jednostek binarnych.
 SkipCharOnCursor=1 Określa ruch kursora w polach edycji na kursor w lewo/w prawo, gdy istnieje wybór.
-0: Umieść kursor bezpośrednio przed/za wybraną częścią.
+: 0: Umieść kursor bezpośrednio przed/za wybraną częścią.
 3:przenosi kursor, jak gdyby nie było żadnego wyboru (standard Windows).
 1/2: tak samo jak 3, ale tylko kolejno dla kursora lewego lub prawego
 SkippedFileCopy=1 1: Najpierw kopiuje wszystkie pliki, w których użytkownik nie musi być pytany oraz pomija wszystkie z błędami, po zakończeniu zapyta
-0: Kopiuj wszystkie pliki w kolejności, zapytaj o potwierdzenie, gdy jest wymagane
+: 0: Kopiuj wszystkie pliki w kolejności, zapytaj o potwierdzenie, gdy jest wymagane
 >=100: Jak 1, ale ustawia liczbę milisekund na początku, podczas którego użytkownik będzie również zapytany (domyślnie 5000)
 Small83names=0 Pokaż stare nazwy stylów (8 znaków nazwy i 3 znaki rozszerzenia) małymi literami jak w Eksploratorze w Win9x
 SortDirExt=0 Zezwalaj sortować katalogi według rozszerzenia (tylko wtedy, gdy SortDirsByName=0)
 SortDirsByName=1 Zawsze sortuj katalogi według nazwy
 SortUpper=0 0: Domyślna metoda sortowania
-1: Podczas sortowania plików, umieść pliki zaczynające się od underscore _ last
-2: Używa sortowania mieszanego, literowego i numerycznego np. plik10.txt przechodzi PÓŹNIEJ do plik1.txt
-3: Takie jak 2, ale używa StrCmpLogicalW dla porównania. 3 wymaga zainstalowanego IE 6.x!
+: 1: Podczas sortowania plików, umieść pliki zaczynające się od underscore _ last
+: 2: Używa sortowania mieszanego, literowego i numerycznego np. plik10.txt przechodzi PÓŹNIEJ do plik1.txt
+: 3: Takie jak 2, ale używa StrCmpLogicalW dla porównania. 3 wymaga zainstalowanego IE 6.x!
 SoundDelay=-10 Czas (w sekundach) operacji na pliku wymaga zaznaczenia tak "operacja zakończona", aby dźwięk był odtwarzany. Ujemna=wyłączone.
 SpaceMovesDown=0 1= Po wybraniu pliki za pomocą <nowiki><</nowiki>SPACEBAR>, przenosi w dół do następnego pliku (jak w przypadku <nowiki><</nowiki>INSERT>)
 SpecialCursorMovement=0  Nowy tryb ruchów kursora. Suma następujących:
-1: Lewym klawiszem przechodzi do pierwszego pliku, prawym klawiszem do ostatniego
-2: Lewy klawisz przechodzi jeden katalog wyżej, prawy przycisk otwiera katalog/archiwum pod kursorem.
-4: Zastępuje poziomy pasek przewijania w widoku niestandardowym kolumn. Jeżeli ta opcja nie jest ustawiona, kursor przeskakuje tylko do pierwszego pliku, jeżeli poziomy pasek przewijania jest już w lewym położeniu.
-8: Przełącza jedną stronę w górę/w dół, zamiast przechodzenia do pierwszego/ostatniego pliku
+: 1: Lewym klawiszem przechodzi do pierwszego pliku, prawym klawiszem do ostatniego
+: 2: Lewy klawisz przechodzi jeden katalog wyżej, prawy przycisk otwiera katalog/archiwum pod kursorem.
+: 4: Zastępuje poziomy pasek przewijania w widoku niestandardowym kolumn. Jeżeli ta opcja nie jest ustawiona, kursor przeskakuje tylko do pierwszego pliku, jeżeli poziomy pasek przewijania jest już w lewym położeniu.
+: 8: Przełącza jedną stronę w górę/w dół, zamiast przechodzenia do pierwszego/ostatniego pliku
 SpeedLimit=5.0 Ostatnio używane ograniczenie szybkości w kilobajtach/sek w menedżerze przesyłania w tle
 SpeedLimitEnabled=0 1: Włącz natychmiast ograniczenie szybkości przesyłania podczas otwierania menedżera w tle
 StartupScreen=1 Włącza ekran powitalny przy uruchamianiu wł/wył
 SubdirCopyOrder=4 Kolejność w jakiej pliki są kopiowane w podkatalogach:
-4: Nieposortowane
+: 4: Nieposortowane
 0..3: Rosnąco Malejąco według nazwy, rozszerzenia, rozmiaru, daty/godziny
 -1..-4: Malejąco Malejąco według nazwy, rozszerzenia, rozmiaru, daty/godziny
-5: tak samo jak w aktywnym panelu (nie niestandardowe kolumny lub dodaj kolejność sortowania)
+: 5: tak samo jak w aktywnym panelu (nie niestandardowe kolumny lub dodaj kolejność sortowania)
 SyncButtons=63 Spowoduje to zapisanie stanu przycisków w "synchronizacji katalogów". Jest to suma z:
-1: Z lewej do prawej
-2: równe pliki
-4: nierówne pliki
-8: Z prawej do lewej
-16: Duplikaty (znajdujące się po obu stronach)
-32: Pojedyncze pliki (znajdujące się tylko po jednej stronie)
+: 1: Z lewej do prawej
+: 2: równe pliki
+: 4: nierówne pliki
+: 8: Z prawej do lewej
+: 16: Duplikaty (znajdujące się po obu stronach)
+: 32: Pojedyncze pliki (znajdujące się tylko po jednej stronie)
 SyncFlags=1 Zapamiętuje ostatnie ustawienia dla "Synchronizacji katalogów'. Poniższe stałe są dodawane:
-1: uwzględnij podkatalogi
-2: porównaj według zawartości
-4: ignoruj datę plików
-8: tryb asymetryczny
+: 1: uwzględnij podkatalogi
+: 2: porównaj według zawartości
+: 4: ignoruj datę plików
+: 8: tryb asymetryczny
 SyncHideHiddenSystem=0  Pozwala wykluczyć pliki z atrybutem ukryty/systemowy z synchronizacji:
-0: Nie ukrywaj plików z atrybutem ukryty/systemowy
-1: Ukryj, jeśli pliki z obu stron mają atrybut ukryty lub systemowy
-2: Ukryj, jeśli któryś z tych dwóch plików ma atrybut ukryty lub systemowy
+: 0: Nie ukrywaj plików z atrybutem ukryty/systemowy
+: 1: Ukryj, jeśli pliki z obu stron mają atrybut ukryty lub systemowy
+: 2: Ukryj, jeśli któryś z tych dwóch plików ma atrybut ukryty lub systemowy
 Dodaj 4: Rozważ flagę ukryte/systemowe w programie głównym
 SyncIgnoreJunctions=0 0: Śledzi również węzły (punkty ponownej analizy) podczas synchronizacji katalogów
-1: Wyklucz z synchronizacji krzyżowania katalogów
+: 1: Wyklucz z synchronizacji krzyżowania katalogów
 Ostrzeżenie: Jeżeli katalog o tej samej nazwie istnieje po drugiej stronie, pliki w nim zawarte istnieją tylko na tej stronie, ponieważ skrzyżowanie z pierwszą stroną jest wykluczone!
 SyncRecompareAfterCopy=1 1: Automatyczne ponowne porównywanie dwóch stron po synchronizacji pomiędzy nimi
-0: Wystarczy wyczyścić listę wyników. Użytkownik musi kliknąć "Porównaj" poprzez samego siebie
+: 0: Wystarczy wyczyścić listę wyników. Użytkownik musi kliknąć "Porównaj" poprzez samego siebie
 SyncWarnErrors=1 Synchronizacja katalogów: Kontrola, gdy użytkownik jest ostrzegany o błędach odczytu katalogu:
-0: nigdy
-1: kiedy odczyt nie powiedzie się (np. utrata połączenia sieciowego)
-2: kiedy dostęp jest zabroniony (błąd 5, brakuje uprawnień użytkownika)
-3: oba
+: 0: nigdy
+: 1: kiedy odczyt nie powiedzie się (np. utrata połączenia sieciowego)
+: 2: kiedy dostęp jest zabroniony (błąd 5, brakuje uprawnień użytkownika)
+: 3: oba
 TabDir= Zapamiętaj miejsce, w którym zakładki foldera, są przechowywane/ładowane
 TabEnterDirChange=1 Co powinno nastąpić, gdy użytkownicy nacisną ENTER w katalogu zablokowanej zakładki?
-0: nic
-1: otwiera nową zakładkę
-2: zapytaj użytkownika
+: 0: nic
+: 1: otwiera nową zakładkę
+: 2: zapytaj użytkownika
 TabSeparator=: Ustawia separator pomiędzy wyświetlaną literą dysku a aktualnym folderem w zakładkach
 TabSwitchMode=0 0: Ctrl+Tab przełącza zakładki tylko po zwolnieniu klawisza CTRL
-1: Ctrl+Tab przełącza zakładki natychmiast po naciśnięciu klawisza TAB.
+: 1: Ctrl+Tab przełącza zakładki natychmiast po naciśnięciu klawisza TAB.
 tcmatch= Ustaw ręcznie lokalizację tcmatch.dll. Musi zawierać pełną ścieżkę+nazwa pliku, obsługuje env. vars. tcmatch.dll jest używany do szybkiego wyszukiwania niestandardowego, np. chińskich znaków.
 tcmatch64= Jak powyżej ale dla wersji 64-bitowej.
 Test= Ten klucz jest używany wewnętrznie do sprawdzenia, czy plik ini jest zapisywalny. Jeżeli nie, komunikat o błędzie będzie wyświetlony.
 TestIfSharedDir=1 Sprawdza, czy katalog jest udostępniony w sieci -> pokazuje rękę pod ikoną
-0: wyłączone
-1: nowa metoda poprzez NetShareEnum w tle wątku
-2: stara, wolniejsza metoda poprzez OLE2 (TC 8.5 lub starszy)
+: 0: wyłączone
+: 1: nowa metoda poprzez NetShareEnum w tle wątku
+: 2: stara, wolniejsza metoda poprzez OLE2 (TC 8.5 lub starszy)
 ThreadFindFirst=1 Kiedy ustawione na 1, przenosi FindFirstFile do osobnego wątku, tak więc użytkownik może przerwać odczyt z zawieszonego połączenia sieciowego
 ThumbExplTypes=*.* | *.htm *.html Symbole wieloznaczne dla miniaturek, które są wyodrębniane metodą Eksploratora Pliki HTML są wyłączone ze względów bezpieczeństwa (one są wyodrębniane z przeglądarką Internet Explorer)
 ThumbHeightNoCache= Wysokość miniatury, jeżeli nie używa się pamięci podręcznej miniatury
 ThumbIconSize=32 Rozmiar ikon w trybie "Miniatur"
 ThumbIrfXnTypes=*.* Wyrażenia wieloznaczne dla miniaturek, które są wyodrębnione przez Irfanview lub Xnview
 ThumbOptions=15 Suma następujących opcji:
-1: Wyodrębnij miniatury, używając metody Eksploratora
-2: Wyodrębnij miniatury, z wtyczek przeglądarki
-4: Wyodrębnij miniatury, z IrfanView/Xnview (ścieżka skonfigurowana w przeglądarce)
-8: Wyodrębnij miniatury, jako zwykły tekst
+: 1: Wyodrębnij miniatury, używając metody Eksploratora
+: 2: Wyodrębnij miniatury, z wtyczek przeglądarki
+: 4: Wyodrębnij miniatury, z IrfanView/Xnview (ścieżka skonfigurowana w przeglądarce)
+: 8: Wyodrębnij miniatury, jako zwykły tekst
 ThumbPlgTypes=*.* Wyrażenia wieloznaczne dla miniaturek, które są wyodrębniane z przeglądarki wtyczek
 ThumbsCopyDel=1 Kopiuj/Usuń miniatury z plików podczas kopiowania/usuwania plików
 ThumbsCustomField= Niestandardowe pola pokazane poniżej miniatur, 
@@ -734,28 +786,28 @@ TreeUpdateLimit=2048 Rozmiar (w kBajtach), aż drzewo pliku treeinfo.wc zostanie
 tsclient=\\tsclient Określa nazwę zdalnego hosta, z którego będą widoczne litery dysków w rozwijanym napędzie combobox i pasku przycisków napędu. Będzie wyświetlony tylko 1 znak. Ustaw na pusty łańcuch (tsclient=) do wyłączenia. Zwykle używany tylko w trybie XP w Windows 7 i na serwerze terminali.
 UnicodeListWarn= Ta opcja nie jest już używana w TC 7.5 lub nowszej
 UpdateEnv=3 Kontroluje, czy zmienne środowiskowe systemu powinny być uwzględnione w TC zaraz po ich zmianie w systemie. Suma z:
-1: Przełączanie/wyłączanie funkcjif
-2: Dodaj również nowe zmienne środowiskowe (nie tylko zmodyfikowaną aktualizację)
+: 1: Przełączanie/wyłączanie funkcjif
+: 2: Dodaj również nowe zmienne środowiskowe (nie tylko zmodyfikowaną aktualizację)
 UpdateTreeAtStartup=1 Określa, czy oddzielne drzewo rozszerza się do bieżącego katalogu przy uruchomieniu (1), czy tylko przy pierwszej zmianie przez użytkownika katalogu (0).
 UsbBufSize=-1 Rozmiar bufora dla połączenia USB w kilobajtach (-1=maksymalny możliwy rozmiar, aktualnie 64 kBajty)
 UseChecksumCryptoApi=1  Włącz/wyłączaj crypto API dla sum kontrolnych ręcznie:
 0:wyłączone (użyj wolniejszych funkcji wewnętrznych),
-1:włączone (z wyjątkiem sytuacji, gdy jest uszkodzony XP/2003),
-2:skuteczny także wtedy, gdy jest wadliwy
+: 1:włączone (z wyjątkiem sytuacji, gdy jest uszkodzony XP/2003),
+: 2:skuteczny także wtedy, gdy jest wadliwy
 UseEverything=1 Użyj narzędzia "Wszystko" do wyszukania (-1=opcja ukryty, 1=włączone, jeżeli jest obecne, 0=wyłączone)
 UseEverythingInstance= Wsparcie nazwane "Wszystko": wystartowało poprze Everything.exe -instancja "somename"
 UseFastCtrlC=1 Kiedy użytkownik naciska Ctrl+C lub Ctrl+X, menu kontekstowe jest ładowane 'kopiuj' lub 'wytnij' jest wybieranen (bez faktycznego wyświetlania menu kontekstowego).
-1: Menu kontekstowe jest ładowane bez żadnych rozszerzeń powłoki (bardzo szybko, ale nie można używać żadnych rozszerzeń Eksploratora Kopii))
-0: Pełne menu kontekstowe jest ładowane, podobnie jak podczas kliknięcia prawym przyciskiem myszki (wolniej, ale pozwala korzystać z rozszerzeń kopii)
+: 1: Menu kontekstowe jest ładowane bez żadnych rozszerzeń powłoki (bardzo szybko, ale nie można używać żadnych rozszerzeń Eksploratora Kopii))
+: 0: Pełne menu kontekstowe jest ładowane, podobnie jak podczas kliknięcia prawym przyciskiem myszki (wolniej, ale pozwala korzystać z rozszerzeń kopii)
 UseFindForTime=1 Podczas kopiowania, pobiera godzinę z pliku za pomocą FindFirstFile zamiast GetFileTime
 UseIniInProgramDir=0 Ta zmienna będzie tylko odczytywać wincmd.ini znajdujący się w tym samym katalogu co programu. Musi to być umieszczone bezpośrednio w wincmd.ini, RedirectSection nie ma żadnego wpływu na tą zmienną.
 Jest to suma kolejnych wartości:
-1: Używa wincmd.ini w katalogu programu, jeżeli nie określono innej wartości poprzez rejestr lub parametry
-2: Używa wcx_ftp.ini w katalogu programu, jeżeli nie określono innej wartości poprzez rejestr lub parametry
-4: Zastąp ustawienia rejestru (lecz nie parametry wiersza poleceń)
+: 1: Używa wincmd.ini w katalogu programu, jeżeli nie określono innej wartości poprzez rejestr lub parametry
+: 2: Używa wcx_ftp.ini w katalogu programu, jeżeli nie określono innej wartości poprzez rejestr lub parametry
+: 4: Zastąp ustawienia rejestru (lecz nie parametry wiersza poleceń)
 UseLongNames=1 Użyj długich nazw pliku
 UseNewDefFont=-1 1: Użyj czcionki "Segoe UI Semibold" jeżeli jest dostępna
-0: Używa czcionki "Microsoft Sans Serif", lub "MS Sans Serif" jeżeli pierwsza jest niedostępna
+: 0: Używa czcionki "Microsoft Sans Serif", lub "MS Sans Serif" jeżeli pierwsza jest niedostępna
 -1: Jeżeli sekcja [Configuration] nie istnieje, tak jak 1 (nowe instalacje), w przeciwnym razie 0 (istniejące instalacje)
 UseRightButton=1 Użyj 1=prawego/0=lewego przycisku myszki, aby wybrać
 UseRubberBandSelection=1  Użyj wyboru recepturki lewym przyciskiem myszki w trybie wyboru (przeciągnij prostokąt, aby zaznaczyć)
@@ -769,81 +821,82 @@ Viewer=none Domyślna przeglądarka dla ALT+F3 lub brak
 Viewertype=1 0=Plik wewnętrzny/aktualny 1=oznaczony 2=zewnętrzny
 VirtualFolderDetails=1 Pokaż/ukryj rozmiary pliku oraz znaczniki czasu w wirtualnych folderach, takich jak urządzenia MTP lub biblioteki (ładowanie może być powolne)
 VistaDelete=-1 1: Używa nowej metody usuwania w Windows Vista lub nowszym, aby usuwać pliki do kosza. Przenosi całe katalogi do kosza, zamiast pojedynczych plików. Ostrzeżenie: Ta metoda nie ostrzega o plikach tylko do odczytu, ukrytych lub systemowych oraz niepustych katalogach, tak jak w Eksploratorze!
-0: Użyj starej metody usuwania (powolna)
+: 0: Użyj starej metody usuwania (powolna)
 -1: Używa nowej metody, jeżeli jest dostępna, jednak pokazuje własne potwierdzenia usuwania, jeżeli jest wyłączona w Eksploratorze.
 WantXPLook=1 Tylko w Windows >=XP: Pokaż przyciski w oknie głównym (za wyjątkiem paska przycisków):
-0 = w stylu klasycznym;
-1 = w stylu XP.
+: 0 = w stylu klasycznym;
+: 1 = w stylu XP.
 WarnMissingExtensions=1 Ostrzegaj użytkownika w wirtualnych folderach, takich jak telefony podłączone przez MTP, gdy rozszerzenia plików są wyłączone
 WatchDirs=0 Kontroluje funkcję automatycznych aktualizacji listy katalogu. Wykrywa programy inne niż Total Commander, dodaj, modyfikuj lub usuń pliki widoczne w aktywnych panelach pliku.
 Wystarczy dodać następujące liczby:
-1: włącz opcję (domyślnie: wył)
-2: wykrywa także zmiany rozmiaru, daty, atrybutów
-4: umieść nowo dodane pliki na końcu listy plików (domyślnie: posortowane)
-8: nie reaguj na aktualizacje, podczas gdy TC nie jest na pierwszym planie
-16: Stopka aktualizacji (całkowita ilość plików). Ostrzeżenie: Może być powolne w dużych katalogach!
-32: Zaktualnij nagłówek (wolnego miejsca na dysku). Ostrzeżenie: Może działać powoli na dużych twardych dyskach!
-256: Sygnał dźwiękowy przy każdej automatycznej aktualizacji (użyteczne dla debugowania)
+: 1: włącz opcję (domyślnie: wył)
+: 2: wykrywa także zmiany rozmiaru, daty, atrybutów
+: 4: umieść nowo dodane pliki na końcu listy plików (domyślnie: posortowane)
+: 8: nie reaguj na aktualizacje, podczas gdy TC nie jest na pierwszym planie
+: 16: Stopka aktualizacji (całkowita ilość plików). Ostrzeżenie: Może być powolne w dużych katalogach!
+: 32: Zaktualnij nagłówek (wolnego miejsca na dysku). Ostrzeżenie: Może działać powoli na dużych twardych dyskach!
+: 256: Sygnał dźwiękowy przy każdej automatycznej aktualizacji (użyteczne dla debugowania)
 WatchDirsExclude=AB\ Nie oglądaj tych napędów w przypadku zmian z opcją WatchDirs= włączona.
 Użyteczne np. przy automatycznym wyłączaniu odświeżania na wolnych dyskach.
 Win32TipWindows=0 Pokaż okno porady w stylu Win32 (przesunięte do dolnego prawego rogu)
 Win95Delete= Określa metodę usuwania używaną przez Total Commandera:
-0: użyj własnej funkcji Total Commandera do usuwania plików (większość opcji konfiguracyjnych)
-1: użyj metody Eksploratora do usuwania plików
+: 0: użyj własnej funkcji Total Commandera do usuwania plików (większość opcji konfiguracyjnych)
+: 1: użyj metody Eksploratora do usuwania plików
 -1 (domyślnie): Jeżeli Cleansweep jest uruchomiony, należy użyć metody Eksploratora, aby uniknąć awarii (spowodowanej niezgodnością pomiędzy Cleansweep i metodą usuwania Total Commandera). Jeżeli Cleansweep nie jest uruchomiony, Total Commander używa własnej metody.
 Winsock=c:\windows\winsock.dll  Określ lokalizację biblioteki Socket dla ftp (16 bitów)
 Wsock32=c:\windows\wsock32.dll  Określ lokalizację biblioteki Socket dla ftp (32 bity)
 WipeDir= Ścieżka do katalogu temp używanego przez TC (i wyciera podczas ponownego otwarcia TC)
 Ignoruj, jeżeli nie zawiera $wc lub (w TC7) \_tc
 WmfAllowed=-1 0: Wyświetlania plików WMF wyłączone. Wyłącza również wyświetlanie miniaturek wszystkich folderów.
-1: Pozwól, aby wyświetlić obrazy WMF (Windows Metafile) w Przeglądarce wbudowanej i miniaturki.
-2: Pozwól, aby wyświetlić miniatury folderów (które mogą zawierać pliki wmf)
-3: Pokaż pliki WMF i miniatury folderów
+: 1: Pozwól, aby wyświetlić obrazy WMF (Windows Metafile) w Przeglądarce wbudowanej i miniaturki.
+: 2: Pozwól, aby wyświetlić miniatury folderów (które mogą zawierać pliki wmf)
+: 3: Pokaż pliki WMF i miniatury folderów
 -1: Zezwalaj na miniatury folderów, jeżeli jest zainstalowana ścieżka Windows. Pliki WMF nie będą wyświetlane, muszą być włączone ręcznie.
 WMF zostało domyślnie wyłączone ze względu na ciężką lukę w zabezpieczeniach w systemie Windows.
 x64DisableRedirection=0 1: Wyłącz przekierowanie katalogu windows\system32 do windows\syswow64 w 64-bitowych wersjach Windows. Może mieć pewne negatywne skutki uboczne, takie jak niepracujące wtyczki.
 X64menu= Pokaż podmenu 'x64' w menu kontekstowym ('x32' w wersji 64-bitowej), domyślnie =1 tylko w 32-bitowych
 X64WaitTime=15 Maksymalny czas oczekiwania dopóki tcmdx64 powinnno odesłać podmenu X64 w 64-bitowym systemie Windows, dopóki TC pokazuje błąd. Należy pamiętać, że wartość ta nie obejmuje czasu potrzebnego do rozpoczęcia tcmdx64.exe.
 XPMoveMethod= 1: Podczas przenoszenia plików w napędzie, używane są uprawnienia foldera docelowego
-2: Jak 1, ale przy przenoszeniu folderów, wszystkie pliki i podfoldery w nich są zmieniane również na uprawnienia docelowe
-0: Uprawnienia przechowywanych plików
+: 2: Jak 1, ale przy przenoszeniu folderów, wszystkie pliki i podfoldery w nich są zmieniane również na uprawnienia docelowe
+: 0: Uprawnienia przechowywanych plików
 Domyślnie: XP: 1, inne systemy: 0
 XPMoveMethodAdmin=1 Tak samo jak XPMoveMethod, ale do przeniesienia "Jako administrator" poprzez tcmadmin.exe
 Zawsze domyślnie 1
 ZipMagic=0 Pomiń wykrywanie ZipMagic podczas otwierania plików ZIP
 
-idź do części 2 (Wszystkie sekcje z wyjątkiem [Configuration])
+[[TC-box#ustawienia w pliku wincmd.ini - część 2|idź do części 2]] (Wszystkie sekcje z wyjątkiem [Configuration])
 
 
+<a id="Ustawienia w pliku wincmd.ini - Część 2"></a>
 ==Ustawienia w pliku wincmd.ini - Część 2==
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Powrót do części 1: [Configuration] ]]
 
-[shortcuts] Definiuje skróty klawiaturowe zastępujące skróty domyślne
+: '''[shortcuts]''' <br />: Definiuje skróty klawiaturowe zastępujące skróty domyślne
 CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję wewnętrzną cm_renameonly.
 (C=Ctrl, A=Alt, S=Shift)
-[shortcutswin] Tak samo jak [shortcuts], ale razem z kluczem Windows.
+: '''[shortcutswin]''' <br />: Tak samo jak [shortcuts], ale razem z kluczem Windows.
 
-[packerplugins] Listy wszystkich skonfigurowanych wtyczek pakujących (zobacz konfiguracja - paker)
+: '''[packerplugins]''' <br />: Listy wszystkich skonfigurowanych wtyczek pakujących (zobacz konfiguracja - paker)
 bz2=27,c:\totalcmd\bzip2dll.dll Wtyczka dla pakera bzip2. 27 jest sumą wszystkich możliwości DLL:
-1: Może tworzyć nowe archiwa
-2: Może modyfikować istniejące archiwa
-4: Może obsługiwać wiele plików w jednym archiwum
-8: Może usuwać pliki z archiwum
-16: Obsługuje okno opcji
-32: Obsługuje pamięć pakowania
-64: Wykrywa typ zawartości archiwum
-128: Umożliwia wyszukiwanie tekstu w archiwum
-256: Nie otwiera klawiszem Enter, tylko za pomocą Ctrl+PgDn
-512: Obsługuje szyfrowanie
+: 1: Może tworzyć nowe archiwa
+: 2: Może modyfikować istniejące archiwa
+: 4: Może obsługiwać wiele plików w jednym archiwum
+: 8: Może usuwać pliki z archiwum
+: 16: Obsługuje okno opcji
+: 32: Obsługuje pamięć pakowania
+: 64: Wykrywa typ zawartości archiwum
+: 128: Umożliwia wyszukiwanie tekstu w archiwum
+: 256: Nie otwiera klawiszem Enter, tylko za pomocą Ctrl+PgDn
+: 512: Obsługuje szyfrowanie
 NIE dodaje się tej liczby, Total Commander będzie ją dodawać podczas pierwszego ładowania DLL.
 
-[Alias] Definicje poleceń aliasu w konfiguracji - Różne
+: '''[Alias]''' <br />: Definicje poleceń aliasu w konfiguracji - Różne
 
-[AllResolutions] Używane kiedy ResolutionSpecific=0. Zobacz sekcję [1024x768 (10x20)]
+: '''[AllResolutions]''' <br />: Używane kiedy ResolutionSpecific=0. Zobacz sekcję [1024x768 (10x20)]
 Będzie również używany do bieżących czcionek, gdy nie ma sekcji specyficznej dla rozdzielczości
 
-[Associations] Pozwala zastąpić skojarzenia plików systemu operacyjnego w Total Commanderze, głównie za pomocą programu z pamięci USB.
+: '''[Associations]''' <br />: Pozwala zastąpić skojarzenia plików systemu operacyjnego w Total Commanderze, głównie za pomocą programu z pamięci USB.
 Filtr1=*.txt Skojarzenie pierwszego filtru zdefiniowane przez użytkownika. Filtry są stosowane w ponumerowanej kolejności, aż zostaną znalezione
 Filter1_open=""%windir%\notepad.exe" "%1""
 Domyślny czasownik (otwórz) dla tego filtra, będzie używany, gdy użytkownik naciśnie klawisz Enter. Czasowniki rozdzielono w filtrze poprzez podkreślenie "_".
@@ -853,7 +906,7 @@ Filter1.icon=notepad.exe,-1 Określa ikonę pierwszego filtra. Liczby ujemne ozn
 Filter2=*.ini Drugi filtr zdefiniowany przez użytkownika
 etc.
 
-[1024x768 (10x20)] Dane zależne od rozdzielczości
+: '''[1024x768 (10x20)]''' <br />: Dane zależne od rozdzielczości
 x= położenie-x Total Commandera
 y= y-position
 dx= Szerokość
@@ -905,7 +958,7 @@ SelectDuplicates*= Okno dialogowe do wyboru duplikatu plików
 Sync*= Synchronizacja katalogów
 TreeDlg*= Widok drzewa
 
-[left] Lewe okno (Tak samo dla prawego okna)
+: '''[left]''' <br />: Lewe okno (Tak samo dla prawego okna)
 path=D:\TPW\ Ostatnio aktywny katalog
 ShowAllDetails=1 0=tylko nazwy pliku, 1=wszystkie dane, 2=drzewo
 show=1 1=wszystko, 2=tylko programy, 3=zdefiniowane przez użytkownika
@@ -1034,7 +1087,7 @@ ZipUnicode=0 Określa, jak zapakować nazwy Unicode do archiwów ZIP:
 5: Przechowuje znaki Unicode, takie jak '?'
 6: Zachowaj znaki Unicode jako '?'
 
-[Buttonbar]
+: '''[Buttonbar]'''
 BarLimitLines=0 Ogranicza ilość linii (wierszy) w pasku przycisków. 0 oznacza brak ograniczenia
 Buttonbar=d:\tpw\exetpu\chris.bar Domyślny pasek przycisku
 Buttonheight=29 Wysokość paska
@@ -1046,7 +1099,7 @@ SmallIcons=1 1: Używa małych ikon 16x16 0: ikony mają określony przez użytk
 SmallIconSize=16 Rozmiar ikony w programie Small Icons=1
 XPstyle=1 Użyj motywu do narysowania przycisków (XP lub nowszy)
 
-[ButtonbarCache]
+: '''[ButtonbarCache]'''
 IconDll_default.bar= Ostatnia używana biblioteka ikon podczas ładowania pliku paska narzędziowego default.bar
 IconDll_vertical.bar= Ostatnia używana biblioteka ikon podczas ładowania pliku paska vertical.bar
 
@@ -1169,18 +1222,18 @@ xfields= Pola we wtyczkach wyświetlane, jeżeli nazwa pasuje
 <name>_Wcs=*.* Znaki wieloznaczne
 <name>_Flags=11|63|-8 Opcje. Trzy bloki oznaczają:
 Blok 1: Porównaj opcje. Suma
-    1: Podkatalogi
-    2: Według zawartości
-    4: Pomińaty
-    8: Tryb asymetryczny
+::    1: Podkatalogi
+::    2: Według zawartości
+::    4: Pomińaty
+::    8: Tryb asymetryczny
 Blok 2: Opcje wyświetlania. Suma
-    1: Od lewej do prawej
-    2: Jednakowy
-    4: Nie jednakowy
-    8: Od prawej do lewej
-    8: Od prawej do lewej
-    16: Dupes
-    32: Pojedyczy
+::    1: Od lewej do prawej
+::    2: Jednakowy
+::    4: Nie jednakowy
+::    8: Od prawej do lewej
+::    8: Od prawej do lewej
+::    16: Dupes
+::    32: Pojedyczy
 Blok 3: Kolejność sortowania (negatywna, jeśli jest odwrócona)
 
 [Tabstops] Punkt tabulacji dla okna plików (używany tylko wtedy, gdy nie jest przechowywany dla aktualnej rozdzielczości ekranu!)
@@ -1217,8 +1270,8 @@ podelementy są takie same jak dla [user]
 [Searches] Zapisane opcje okna dialogowego wyszukiwania
 
 [SearchName] Te trzy sekcje zawierają wcześniejsze wyszukiwania
-[SearchIn]
-[SearchText]
+: '''[SearchIn]'''
+: '''[SearchText]'''
 
 [Selection] Zapisuje ostatnio używane znaki wieloznaczne do zaznaczenia (Num +)
 
@@ -1242,8 +1295,8 @@ x_rules= Reguły: Podreguły połączone with  |& (AND) and || (OR)
 x_mode= Tryb, który ma być ustawiony, gdy ma zastosowanie reguła
 
 [packerplugins64], Indeks wszystkich wtyczek, które również mają odpowiednik 64-bitowy
-[ContentPlugins64],
-[FileSystemPlugins64],
+: '''[ContentPlugins64]''',
+: '''[FileSystemPlugins64]''',
 [ListerPlugins64]  $checksum$ Suma kontrolna odpowiedniej sekcji bez części nazwy "64". Używa algorytmu sumy kontrolnej Adler32 na całej sekcji ładowanej za pomocą GetPrivateProfileSection. Służy do określania, kiedy dodano lub usunięto wtyczki, aby można było odtworzyć odpowiednią sekcję 64-bitową
 exts= Tylko w [packerplugins64]:Lista rozszerzeń o wersji 64-bitowej
 0=1 Tylko [ContentPlugins64] i [Lister Plugins 64]: Wtyczki według indeksu, które mają wersję 64-bitową
@@ -1254,9 +1307,9 @@ name=1 Tylko w [FileSystemPlugins64]: Wtyczki według nazwy, które mają wersj�
 
 ==Ustawienia pliku wcx_ftp.ini==
 
-'''Proszę zwrócić uwagę:''' Plik ten jest używany do ustawień klienta FTP. Większość ustawień można zmienić również z okien dialogowych. Wszystkie inne ustawienia dla Total Commandera są przechowywane w pliku [TC-box#|wincmd.ini]].
- 
-[General] Ustawienia ogólne
+'''Proszę zwrócić uwagę:''' Plik ten jest używany do ustawień klienta FTP. Większość ustawień można zmienić również z okien dialogowych. Wszystkie inne ustawienia dla Total Commandera są przechowywane w pliku [TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+
+'''[General]''' &nbsp; &nbsp; Ustawienia ogólne
 AESVerify Używane w celu sprawdzenia, czy użytkownik wprowadził prawidłowe hasło główne AES do zarządzania hasłem.
 Allowhook=2 Ta opcja kontroluje wprowadzanie danych z klawiatury w oknie dialogowym hasła głównego:
 0: Nie dopuszcza do przejęcia klawiatury w ustawieniach, pokazuje ikonę ostrzeżenia
@@ -1357,17 +1410,17 @@ ZlibRatioBin=3 0..9: współczynnik kompresji biblioteki zip, dla wysyłania. 0=
 ZlibRatioTxt=3 0..9: tak samo jak zlibratiobin, ale dla plików tekstowych. Można tutaj ustawić wyższą wartość, ponieważ zazwyczaj kompresja plików tekstowych jest lepsza. Uwaga: Zapora Cisco PIX nie toleruje wartości 1 i przerywa przeysyłanie!
 
 
-[CertAlias] Przechowuje aliasy serwerów, gdy użytkownik zdecyduje się zaufać serwerowi ftps (ftp przez ssl), klikając na ikonę otwartej szafki
-server.com=hostcompany.com Przykład:
+'''[CertAlias]''' <br /> Przechowuje aliasy serwerów, gdy użytkownik zdecyduje się zaufać serwerowi ftps (ftp przez ssl), klikając na ikonę otwartej szafki
+server.com=hostcompany.com <br /> '''Przykład:'''
 Użytkownik łączy się z serwerem.com, ale certyfikat serwera należy do hostcompany.com
-[default]  pasvmode=0 1: Zawsze używaj trybu pasywnego dla nowych połączeń
+'''[default]'''  pasvmode=0 1: Zawsze używaj trybu pasywnego dla nowych połączeń
 0: Zawsze używaj trybu aktywnego
 PreserveDates=0 Zarezerwuj datę/czas pobierania plików
 PreserveDatesUpload=0 Zachowaj datę/godzinę pliku w przesyłanych plikach (jeżeli serwer je obsługuje)
 LowercaseUpload=0 1: Konwertuj nazwy plików na małe litery podczas przesyłania
 0: Prześlij nazwy plików, takie jak na dysku
 
-[firewall] Ustawienia zapory lub serwera proxy
+'''[firewall]''' Ustawienia zapory lub serwera proxy
 host=localhost:80 Nazwa i numer portu zapory
 password= Hasło (nie jest to konieczne dla wszystkich zapór)
 username= Nazwa użytkownika (nie jest wymagana w przypadku wszystkich zapór)
@@ -1380,15 +1433,15 @@ Nazwa i numer portu zapory
 httpuser= Nazwa użytkownika (http)
 httppass= Hasło (http)
 
-[connections] Lista skonfigurowanych połączeń wyświetlanych w Oknie dialogowym połączenia
+'''[connections]''' Lista skonfigurowanych połączeń wyświetlanych w [[TC-box#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] połączenia
 1=Site1
 2=Site2
 
-[OldConnections] Lista połączeń utworzonych wcześniej w oknie dialogowym Nowe połączenie
+[OldConnections] Lista połączeń utworzonych wcześniej w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/new_connection.htm Nowe połączenie]
 0=ftp://ftp.anysite.com/pub/subdir/
 1=user@ftp.anyprovider.com
 
-[Site1] Szczegóły połączenia jednego z połączeń według [połączenia]
+'''[Site1]''' Szczegóły połączenia jednego z połączeń według [połączenia]
 anonymous=1 1: Połączenie anonimowe 0: Połączenie z hasłem
 directory=/pub/subdir Katalog w serwerze, który jest ustawiany po połączeniu
 localdir=c:\local Katalog w lokalnym komputerze, który jest ustawiany po połączeniu
@@ -1411,16 +1464,145 @@ CacheDirs=1 0: Ponowne odczytanie katalogu każdorazowo po odwiedzeniu katalogu
 1: Zachowuje zawartość odwiedzanych katalogów w pamięci podręcznej
 SpecialFlags=0 Zobacz sekcję [Ogólne]. Opcje sieciowe mają pierwszeństwo
 
-[ServerType1] Zdefiniowany przez użytkownika typ serwera
-Template1= Definiowanie serwera, zobacz Definiowanie typu serwera
+'''[ServerType1]''' Zdefiniowany przez użytkownika typ serwera
+Template1= Definiowanie serwera, zobacz [[TC-box#definiowanie typu serwera|Definiowanie typu serwera]]
 Template2=
 
-[TimeZone]
+'''[TimeZone]'''
 Site1= Zapisuje różnicę stref czasowych osobno dla każdej strony (dla synchronizacji katalogów)
 
-[|empty_folders|] Zapisuje nazwy wszystkich pustych folderów w oknie dialogowym połączenia FTP
+'''[|empty_folders|]''' Zapisuje nazwy wszystkich pustych folderów w oknie dialogowym połączenia FTP
 
-[|FSPlugin|PluginName] Zapisuje zaszyfrowane hasła z wtyczki systemu plików "PluginName". Pozwala zmienić główne hasło. 
+'''[|FSPlugin|PluginName]''' Zapisuje zaszyfrowane hasła z wtyczki systemu plików "PluginName". Pozwala zmienić główne hasło. 
+
+
+==Okno dialogowe: Połączenie z serwerem FTP==
+
+Z tego okna można otworzyć połączenia z serwerem FTP. Wybierz zapisane połączenie z listy, lub utwórz nowe połączenie. Kursor umieszczany jest na ostatnim używanym połączeniu.
+
+: '''Połącz z:''' Zawiera listę wszystkich zapisanych wcześniej połączeń. Total Commander pokazuje inną ikonę dla normalnych połączeń FTP (arkusz papieru z globusem) i inną dla połączeń bezpiecznych FTP (arkusz z małym zamkiem w środku). Połączenia, w których hasło jest zabezpieczone hasłem głównym pokazywane jest z małym dodatkowym zamkiem, w lewym górnym rogu.
+
+: '''Połącz''' Otwiera połączenie.
+
+Nowe połączenie Otwiera okno dialogowe które pozwala na zdefiniowanie nowego połączenia. Połączenia zostaną zapisane w kolejności alfabetycznej.
+
+Nowy URL W tym oknie dialogowym można wprowadzić nazwę serwera, jak ftp.microsoft.com lub adres URL, np. ftp://użytkownik@ftp.microsoft.com/windows/
+
+Duplikowanie wpisu Tworzy nowy wpis połączenia, który zawiera te same ustawienia co wpis pod kursorem.
+
+Nowy folder Tworzy nowy folder, w którym można poruszać poprzez połączenia przeciągnij & upuść.
+
+Edycja Otwiera okno dialogowe z danymi dotyczącymi połączenia pod kursorem.
+
+Usuń Usuwa połączenie pod kursorem. Zmiana ta będzie natychmiast zapisana.
+
+Szyfruj Pozwala na ochronę haseł dla wszystkich lub tylko wybranych połączeń z hasłem głównym, lub zmianę istniejącego hasła głównego. Połączenia, w których hasło jest szyfrowane są oznaczone specjalną ikonką (blokady w prawym dolnym rogu). Wprowadzone hasło główne jest pamiętane dopóki użytkownik minimalizuje Total Commandera, lub uruchamia wygaszacz ekranu.
+Zaleca się stosowanie hasła głównego w celu zabezpieczenia połączenia. Jeżeli go nie używasz, wirus lub robak może odczytać hasła i zmodyfikować Twoją witrynę sieci Web!
+
+Anuluj Zamyka okno dialogowe bez otwierania połączenia.
+
+
+==Definiowanie typu serwera==
+
+To okno dialogowe umożliwia skonfigurowanie serwerów, które nie są rozpoznawane przez funkcję automatycznego wykrywania Total Commandera. Może się to zdarzyć, ponieważ lista plików zwracanych przez serwery FTP nie jest znormalizowana. Większość serwerów w Internecie używa stylu listy Unix (ls-l), ale wiele struktur głównych i serwerów intranetowych używa własnego zastrzeżonego formatu.
+
+Uwaga: Kiedy polecenie MLSD jest używane zamiast LISTY, to okno dialogowe nie będzie wyświetlane, ponieważ format MLSD (katalog listy urządzenia) jest ściśle określony w normie.
+
+Ciąg definicji: Ciąg, który można tutaj zdefiniować będzie użyty do analizowania składni listy raw, serwera pokazanego w polu poniżej. Ciąg używa znaków specjalnych dla każdego typu pola, np. 'n' dla nazwy pliku. Zobacz poniżej definicje wszystkich typów pól.
+Katalog danych Raw z serwera:
+To jest lista zwrócona przez serwer FTP dla bieżącego katalogu zdalnego. Jeżeli katalog ten nie zawiera żadnych użytecznych plików, należy rozłączyć się i użyć opcji Sieć - Połączenie FTP do określenia innego katalogu zdalnego.
+Podczas łączenia się przez serwer proxy HTTP, lista jest przetwarzana w celu usunięcia znaczników HTML i innych danych, które utrudniają analizę składniową listy.
+
+Dodatkowe ciągi definicji (opcjonalnie, dla bardzo skomplikowanych serwerów):
+Jeżeli serwer zwraca bardzo różne ciągi znaków, np. jeden dla plików i jeden inny dla katalogów, można określić więcej niż jeden zdefiniowany ciąg. Total Commander będzie używał ciągu, który zwraca najmniej błędów.
+Interpretowane dane dla wybranego wiersza z danych raw:
+Ta sekcja pozwala sprawdzić, czy zdefiniowany ciąg pracuje tak jak powinien. Po zdefiniowaniu ciągu, należy umieścić kursor na wszystkich wierszach w raw, aby upewnić się, czy wszystkie wiersze danych zwracają właściwe dane.
+
+Załaduj istniejący typ...
+Jeżeli masz już zdefiniowany specjalny typ serwera, można załadować swój ciąg(i) zdefiniowane tutaj. Można także importować typy serwerów zdefiniowane przez innych. Pozwala to administratorom systemu do zaoferowania predefiniowanego pliku szablonu dla serwera(ów) firmowych. Aby utworzyć taki plik, określ serwer w tym oknie dialogowym, a następnie skopiuj definicję serwera z wcx_ftp.ini do oddzielnego pliku ini. Następnie można udostępnić go wszystkim innym użytkownikom.
+OK Przypisuje bieżące połączenie do zdefiniowanego typu serwera. Jeżeli masz zmodyfikowany ciąg definicji, zostaniesz poproszony o zapisanie nowej definicji serwera.
+Anuluj Zamyka okno dialogowe bez zapisywania. Total Commander będzie używał trybu 'automatycznego'.
+
+Lista znaków specjalnych definicji (rozróżniane są duże/małe litery!):
+
+Nazwa określonych znaków:
+n Nazwa pliku (nnnnnnnn oznacza 8 literową nazwę pliku, n* zobacz definicja * poniżej)
+v Nazwa pliku stylu VMS: nazwa.ext;1 lub nazwa katalogu.dir;1
+. (kropka) Usuwa końcowe spacje z nazwy pliku i dołącza dalsze znaki oddzielone kropką (np. nnnnnnnn.nnn), zobacz przykład poniżej PC-NFSD.
+
+Znaki daty i godziny:
+D Dzień
+M Miesiąc
+TTT Trzyliterowe nazwy miesiąca (Sty, Lut, Mar, ...), obsługują język angielski, niemiecki i francuski.
+TTT=12 nazw miesięcy po 3 litery każda
+Umożliwia zdefiniowanie nazw obcojęzycznych miesięcy. Przykład (polski):
+TTT=stylutmarkwimajczelipsiewrzpaĄlisgru
+UUUUU Styl Unix rok/mieszana godzina, np. jakiekolwiek "2000 " lub "20:30" w tym samym miejscu
+Y Rok
+h Godzina
+H Litera modyfikatora godzin (a - a.m. godzina przed południem, p - p.m. godzina po południu)
+m Minuta
+s Sekunda
+
+Znaki dla innych atrybutów pliku:
+S Rozmiar
+S=1024 Rozmiar mnożony przez podaną wartość (tutaj: 1024). Przydatne dla serwerów, które zwracają rozmiar w blokach.
+p Uprawnienia w stylu Unix (np.-rwxrwxrwx, określają uprawnienia użytkownika)
+d flaga katalogu, określa katalog, jeżeli tym znakiem jest D lub d, np. część tekstu <DIR> lub [DIR]
+d=x flaga katalogu, znak definiujący katalog podany jest po = (patrz przykład VOS poniżej)
+
+Pozostałe znaki:
+* 1. Po dowolnym polu numerycznym: użyj wszystkich cyfr do pierwszego znaku nie będącego cyfrą
+2. Dla pola nazwy nie na końcu wiersza: użyj wszystkich znaków do następnej spacji
+3. Dla pola nazwy nie na końcu wiersza: użyj wszystkich znaków aż do końca wiersza
+! Pomiń wszystkie znaki do pierwszej spacji lub końca wiersza
+$ Pomiń wszystkie spacje/tabulatory do następnego znaku lub końca wiersza
+\ Dane są kontynuowane w kolejnym wierszu (maksymalnie są obsługiwane 2 wiersze)
+<space> Ignoruj znak. Nie może być na początku wiersza, ponieważ system Windows usuwa wszystkie spacje na początku!
+- (myślnik) Ignoruj znak. Tego znaku należy użyć na początku wiersza zamiast spacji.
+x Dokładnie 1 spacja. Jeżeli istnieje inny znak w tym miejscu, ignorowany jest cały wiersz (np. ignoruje wiersze powyżej lub poniżej listy plików, która pokazuje ilość wolnego miejsca na dysku itp.).
+x=c Dokładnie 1 znak (w tym przypadku 'c'). Jeżeli istnieje inny charakter w tym miejscu, ignorowany jest cały wiersz (np. do używania wykrywania wielu złożonych list ciągów, TC używa jednego innego potężnego wykrywania ciągów).
+X Dokładnie 1 znak z wyjątkiem dla spacji. Jeżeli istnieje spacja w tej pozycji, ignorowany jest cały wiersz.
+X=c Dokładnie 1 znak z wyjątkiem dla wskazanego (w tym przypadku 'c'). Jeżeli wskazany jest w tym miejscu znak, ignorowany jest cały wiersz.
+
+Przykładowe ciągi definicji:
+
+1. Serwer AIX Unix:
+Przykładowe listy:
+-rw-rw-r--   1 dso      posgroup    2913 Mar 25 1999  .Xdefaults
+drw-rw-r--   1 dso      posgroup    2913 Mar 25 13:30 podkatalog1
+Ciągi definicji:
+pppppppppp                       SSSSSSS TTT DD UUUUU n*
+Lub lepiej:
+pppppppppp                     !S* TTT DD UUUUU n*
+Uwagi: Druga definicja jest lepsza, ponieważ nazwy właściciela i grupy mogą być dłuższe, co powoduje przesunięcie ciągu wielkości w prawo.
+
+2. PC-NFSD:
+Przykładowe listy:
+prog1    exe     2,563,136 06-10-99  10:00a
+temp         <dir>         01-27-97   3:41p
+Ciągi definicji:
+nnnnnnnn.nnn  dSSSSSSSSSSS MM DD YY  hh mmH
+Uwagi: Przecinki w polach liczbowych są wykrywane automatycznie. Ten ciąg daje błąd 1 dla wszystkich katalogów, ponieważ nie ma rozmiaru pola, ale błędy do 2 są ignorowane przez Total Commandera, jeżeli nie ma drugiego ciągu definicji - inny używany ciąg ciąg daje mniejszy błąd. Kropka w ciągu definicji usuwa spacje pomiędzy nazwą prog1 i exe, oraz wstawia kropkę.
+
+3. VOS (Stratus):
+Przykładowe listy:
+w     10  seq       99-04-20 11:15:42  abbreviations
+m      4  99-07-02 10:11:25  arsffs32
+Ciągi definicji:
+-   SSSSS            YY MM DD hh mm ss  n*
+- d=  SSSSS  YY MM DD hh mm ss  n*
+Uwagi: Ten serwer ma różne wiersze dla plików i folderów, więc potrzebuje 2 ciągów definicji.
+
+4. Unisys Clearpath:
+Przykładowa lista:
+UCF/CONFIG/SAMPLE/TSA             SEQDATA            1428 09/22/1998 18:37
+FF990628/BD/0009942/0009943/000PRINT
+                                  BACKUPPRINTER      7200 01/01/2000 04:22
+Ciągi definicji:
+nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn               SSSSSSSSS MM DD YYYY hh mm
+n*\x                                               SSSSSSSSS MM DD YYYY hh mm
+Uwagi: Jest przykładem serwera zawijającego dane do drugiego wiersza, jeżeli nazwa pliku jest zbyt długa, wymaga to użycia 2 ciągów definicji.
 
 
 ==Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)==
@@ -1489,6 +1671,104 @@ Edycja plików w archiwum
 Aby edytować plik w wybranym edytorze, po prostu naciśnij klawisz F4. Plik jest automatycznie rozpakowywany i będzie przepakowany w archiwum, jeżeli był zmieniony w edytorze. Przepakowywanie NIE pracuje w TGZ, GZ oraz archiwach CAB! Zamiast tego zmodyfikowany plik nie zostanie usunięty, a pozostanie w katalogu tymczasowym.
 
 Aby edytować plik ze skojarzonym z nim programem, naciśnij klawisz ENTER, a następnie wybierz Rozpakuj i Uruchom. Plik zostanie automatycznie rozpakowany. Może być również przepakowany jeżeli był zmieniony.
+
+
+==Konfiguracja - Paker==                     
+<!--                     Wstecz-->
+
+Dzięki tej stronie można przygotować Total Commandera do korzystania z kompresji (ZIP, ARJ, LHA, RAR, UC2 oraz ACE). Kompresory umożliwiają pakowanie plików do znacznie mniejszych rozmiarów. Programy nie mogą być uruchamiane w postaci spakowanej i najpierw muszą być rozpakowane. Total Commander może to zrobić automatycznie. Paker ZIP jest konfigurowany na oddzielnej stronie.
+
+Zobacz także: Obsługa archiwów (ZIP, ARJ, LZH, RAR, UC2, ACE)
+
+Pole Opis
+
+Traktowanie archiwów tak jak katalogów
+Jeżeli wybierzesz tą opcję, możesz dwukrotnie kliknąć na archiwach, aby wyświetlić ich zawartość. Można wtedy kopiować, usuwać i przeglądać pliki w archiwum oraz dodawać do niego pliki normalnymi funkcjami Total Commandera. Jeżeli tego NIE zrobisz, Total Commander uruchomi program skojarzony z archiwum. Jeżeli żaden program nie jest skojarzony, plik będzie otwarty przez samego Total Commandera.
+
+Paker ARJ WPROWADŹ nazwę i ścieżkę do pakera ARJ (zalecane: ARJ32.EXE)
+Jeżeli to możliwe, użyj wewnętrznego un-ARJ
+Total Commander zawiera wewnętrzny unarj. Aby go użyć, należy zaznaczyć to pole wyboru. Wewnętrzne rozpakowywanie archiwów nie obsługuje plików zaszyfrowanych.
+
+Paker LHA WPROWADŹ nazwę i ścieżkę do pakera LHA (zalecane: lha32.exe). Nie działa w 64-bitowym systemie Windows '.lzh'.
+Jeżeli to możliwe, używa wewnętrznego un-LZH
+Użyj wbudowanego un-LZH.
+
+Paker RAR WPROWADŹ nazwę i ścieżkę do pakera RAR (zalecane: winrar.exe). Będzie on tworzyć pliki z rozszerzeniem '.rar'.
+Jeżeli to możliwe, używa wewnętrznego un-RAR
+Użyj UnRAR.DLL (UnRAR64.DLL dla 64-bitowego Windows), która pochodzi z Total Commandera.
+
+Paker UC2 WPROWADŹ nazwę i ścieżkę do pakera UC2 (uc.exe). Będzie on tworzyć pliki z rozszerzeniem '.uc2'. Nie działa w 64-bitowym systemie Windows.
+
+ACE (>= 1.2b) WPROWADŹ nazwę i ścieżkę do pakera ACE (zalecane: winace.exe). Będzie on tworzyć pliki z rozszerzeniem '.ace'. Potrzebujesz ACE w wersji 1.2b lub nowszej.
+Jeżeli to możliwe, użyj wewnętrznego un-ACE
+Użyj UnACEv2.DLL która pochodzi z Total Commandera (obecnie nie ma wersji 64-bitowej).
+
+>> Otwiera okno dialogowe, aby wyszukać żądany plik.
+
+Tworzenie archiwów TAR dla Linuxa (niesprawdzone: dla SunOS)
+Różnica pomiędzy tymi dwoma formatami występuje tylko w przypadku bardzo długich nazw (>99 znaków). Są one zapisywane inaczej w systemie Linux (GNU-TAR) oraz SunOS.
+
+Wtyczki pakera Tutaj można dodać kolejne Pakery/Unpakery. Dodatkowe pakery można znaleźć na www.ghisler.com, np. paker formatu bzip2. Ten paker może obsługiwać tylko pojedyncze pliki, ale jest bardzo wydajny.
+
+
+==Konfiguracja - Paker-ZIP==
+<!--                            Wstecz--->
+
+Pole Opis
+
+Paker-ZIP WPROWADŹ nazwę i ścieżkę do ZIP-packer (pkzip.exe). Można użyć >> zamiast przycisku.
+
+Użyj wewnętrznego pakera ZIP
+Użyj kompresora ZIP wbudowanego bezpośrednio do Total Commandera. Po zapakowaniu plik ZIP jest automatycznie sprawdzany pod kątem błędów. Może to być przerwane bez ZIP przed usunięciem. Sprawdzanie można wyłączyć całkowicie, ustawiając VerifyZip=0 w wincmd.ini, sekcja [Packer].
+
+Użyj ZIP-NT 2.0.1 (obsługuje długie nazwy!)
+Paker określony jako Info-Zip dla Windows NT 2.0.1 lub nowszego (ZIP-NT). Zip 2.0.1 musi być poprawiony w celu współpracy z Total Commanderem. W przeciwnym wypadku pliki zawierające w nazwie spacje nie będą pakowane! Total Commander wykonuje tą poprawkę automatycznie, jeżeli wykryje niezałataną wersję Info-zip 2.0.1. Btw, można znaleźć jako ZIP-NT ftp://ftp.uu.net/pub/archiving/zip/ w Internecie (użyj Internet Explorera, Netscape lub Total Commandera, aby pobrać ją z tego adresu).
+ Jeżeli posiadasz nowszą wersję ZIP-NT, ta poprawkę nie jest konieczna. W tym przypadku, można odpowiedzieć 'tak' na ??pytanie, czy chcesz korzystać z pakera, ale należy zapakować test-archiwum z plikami zawierającymi spacje w nazwach plików.
+
+Rozpakowywanie ZIP WPROWADŹ swoją nazwę ZIP-Unpacker (pkunzip.exe), łącznie ze ścieżką.
+
+Użyj wewnętrznego rozpakowywania
+Total Commander posiada wewnętrzny unzip zapisany przez Info-ZIP, który pozwala rozpakować nie wymagająć PKunzip. Aby go użyć, należy zaznaczyć to pole wyboru. Jeżeli zaznaczono to pole wyboru zawsze jest użyty wewnętrzny unzip.
+
+
+
+Następujące opcje są tylko dla wewnętrznego kompresora ZIP:
+
+Kompresja Tutaj można wybrać współczynnik kompresji (siła kompresji). Współczynnik kompresji sięga od 1 (najszybsza kompresja) do 9 (najlepsza, ale najwolniejsza kompresja). Jest również możliwe 0 (bez kompresji). Ponieważ 9 jest bardzo powolne, a tylko kilka promili lepsze niż normalna kompresja (6), ostatnie jest domyślne.
+
+Katalog dla plików tymczasowych
+Określa katalog, w którym wewnętrzny kompresor ZIP wstawia swoje pliki tymczasowe (konieczne tylko przy pakowaniu do dysków wymiennych):
+
+domyślnie Total Commander używa zmiennej środowiskowej temp, która jest zdefiniowana w autoexec.bat. Jeżeli nie ma temp w autoexec.bat należy go określić! Dodając wiersz set temp=c:\temp do autoexec.bat i utworzyć katalog c:\temp!
+
+inne Tutaj można podać inny katalog, który będzie używany przez Total Commandera zamiast normalnego katalogu temp. Katalog musi istnieć!
+
+Ustawienia dodatkowe
+Użyj krótkiej nazwy pliku 8.3
+W przypadku plików o długich nazwach tylko krótki alias z 8 znakami i 3 rozszerzeniami jest zapisywany w pliku ZIP. Pozwala to rozpakować plik ZIP również DOS.
+Ustaw datę ZIP do najnowszej daty pliku
+Po zapakowaniu daty pliku ZIP jest ustawiana data najmłodszego pliku w archiwum.
+Otwórz częściowe pliki ZIP
+Pozwala otworzyć tylko częściowo pobrane pliki ZIP, nawet podczas pobierania. Pozwala to zobaczyć zawarte w nim pliki przed zakończeniem pobierania. Przydatne dla bardzo dużych plików ZIP.
+Zachowaj uszkodzone pliki (zła CRC)
+Normalnie pliki ze złym CRC, suma kontrolna jest automatycznie usuwana po rozpakowaniu. Jeżeli suma kontrolna jest zła a plik zawiera ważne dane może okazać się rozsądne zachowanie w każdym razie prawdopodobnie uszkodzonego pliku. W każdym przypadku należy sprawdzić plik, który jest zgłoszony jako uszkodzony.
+
+Nazwy pakietu Unicode:
+Określa sposób obsługi znaków, które są poza normalnym zestawem znaków obsługiwanych przez oryginalny standard ZIP
+Zawsze pytaj, jeżeli napotkano nazwy Unicode
+W oknie dialogowym, które się pojawi pyta użytkowników jak przechowywać nazwy plików
+Przechowywanie nazw Unicode jako UTF-8 (metoda PKZip 4.5/Winzip 11,2)
+Nazwy Unicode będą przechowywane przy użyciu standardu UTF-8. Metoda ta nie jest kompatybilna ze starszymi pakerami ZIP, takimi jak Eksplorator Windows lub starszymi wersjami Total Commandera, jednak plik może być nadal rozpakowany (jednak znaki Unicode pojawią się jako wiele znaków akcentowanych).
+Wszystkie jako UTF-8 jeżeli co najmniej jedna zawiera Unicode
+Jeżeli co najmniej jeden plik Unicode napotka, wszystkie pliki (także z normalnymi akcentami i umlautami) będą kodowane jako UTF-8. Jednakże, jeżeli istnieją tylko angielskie nazwy i znaki z tej samej strony kodowej, będą zakodowane starą kompatybilną metodą.
+Wszystkie jako UTF-8 jeżeli co najmniej jedna zawiera znaki inne niż angielskie
+Jak wyżej, ale wszystkie nazwy z nie-angielskimi znakami są przechowywane jako UTF-8. Metoda ta jest użyteczna, jeżeli chcesz wysłać pliki z akcentami do kogoś z inną formą zapisu, np. do kogoś z łacińskimi (angielskimi) znakami do kogoś z cyrylicą (rosyjskie) znaki.
+Przechowywanie nazwy Unicode w dodatkowym polu (metoda Info-Zip)
+Metoda ta jest przydatna, jeżeli chcesz wysłać pliki do kogoś w systemie Unix/Linux. Przechowuje nazwę Unicode info-zip w oddzielnym polu i nie rusza nazwy oryginalnego pola. Zaleta: Nazwy plików z normalnymi akcentami można jeszcze rozpakować przez starsze pakery.
+Przechowywanie wszystkich nazw zawierających nie-angielskojęzyczne nazwy w dodatkowym polu
+Jak wyżej, ale wszystkie nazwy z nie-angielskimi znakami otrzymają dodatkowe pole. Użyteczne, jeżeli chcesz wysłać pliki z akcentami do kogoś z inną formą zapisu, np. do kogoś z łacińskimi (angielskimi) znakami do kogoś z cyrylicą (rosyjskie) znaki.
+Przechowywanie znaków Unicode jako '?'
+To jest stara metoda stosowana przez Total Commandera 7.0x oraz starszy. Po rozpakowaniu, znaki zapytania będą zamienione na podkreślenia. Metoda ta jest przydatna jeżeli pakowane nazwy zawierają tylko bardzo niewiele znaków Unicode, a chcesz wysłać archiwum do kogoś ze starym unpakerem zip, które nie jest w stanie Unicode.
 
 
 ==Wyrażenia regularne==
@@ -1742,7 +2022,6 @@ Plik Edycja Opcje             Kodowanie             xxx %
 
 
 <!--[[https://github.com/althil/pl-TC/blob/main/doc/chm.png]]-->
-''.ini''
 ;<tt>                                              </tt>
 <br />&nbsp;
 
