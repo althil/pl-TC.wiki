@@ -213,7 +213,7 @@ Aby edytować plik ze skojarzonym z nim programem, naciśnij klawisz ENTER, a na
 
 <a id="Okno dialogowe: Pakowanie">Okno dialogowe: Pakowanie</a>
 
-Z tego okna można wprowadzić ustawienia dla pakowania plików. Pliki są następnie pakowane przy użyciu jednego z zewnętrznych pakerów '''pkZIP''', '''ARJ''', '''LHA''', '''RAR, UC2''' or '''ACE'''. Total Commander zawiera wewnętrzny paker ZIP. Ten paker obsługuje większość funkcji PKZip. Po zapakowaniu za pomocą wewnętrznego pakera ZIP, pliki ZIP są automatycznie sprawdzane pod kątem błędów. Może to być przerwane bez usuwania pliku ZIP. Sprawdzanie można całkowicie wyłączyć, ustawiając VerifyZip=0 w [[TC-box#wincmd.ini|wincmd.ini]], sekcji [Packer].
+Z tego okna można wprowadzić ustawienia dla pakowania plików. Pliki są następnie pakowane przy użyciu jednego z zewnętrznych pakerów '''pkZIP''', '''ARJ''', '''LHA''', '''RAR, UC2''' or '''ACE'''. Total Commander zawiera wewnętrzny paker ZIP. Ten paker obsługuje większość funkcji PKZip. Po zapakowaniu za pomocą wewnętrznego pakera ZIP, pliki ZIP są automatycznie sprawdzane pod kątem błędów. Może to być przerwane bez usuwania pliku ZIP. Sprawdzanie można całkowicie wyłączyć, ustawiając VerifyZip=0 w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]], sekcji [Packer].
 
 '''Ważne:''' Tutaj '''musisz''' określić właściwy paker (zip, arj, lha, rar, uc2 lub ace) przed plikiem archiwum, oddzielone dwukropkiem (:). W przeciwnym razie, zamiast tego wybrane pliki będą kopiowane/przenoszone!
 
