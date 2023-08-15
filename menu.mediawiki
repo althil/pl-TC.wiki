@@ -133,7 +133,7 @@ Pakowanie/rozpakowanie (ZIP i zewnętrzne pakery) oraz operacje kopiowania mogą
 
 Umożliwia rozpakowywanie wszystkich lub określonych plików z archiwum pod paskiem kursora lub z otwartego archiwum. Przesuń pasek kursora do właściwego archiwum i wybierz Rozpakuj... z poziomu menu Pliki lub naciśnij '''ALT+F9'''.
 
-Spowoduje to otwarcie [https://www.ghisler.ch/help/totalcmd/dialog_box__unpack.htm Okna dialogowego] do wybrania katalogu docelowego. Następnie można wpisać symbole wieloznaczne (jak *.doc *.txt), aby określić, które pliki rozpakować. Jeżeli chcesz, aby rozpakować plik zawierający spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
+Spowoduje to otwarcie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__unpack.htm Okna dialogowego]-->[[przyciski#okno dialogowe: wypakuj|Okna dialogowego]] do wybrania katalogu docelowego. Następnie można wpisać symbole wieloznaczne (jak *.doc *.txt), aby określić, które pliki rozpakować. Jeżeli chcesz, aby rozpakować plik zawierający spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
 
 '''Wskazówka:''' W celu rozpakowania jedynie kilku plików, wystarczy dwukrotnie kliknąć na archiwum. Spowoduje to otwarcie archiwum i pokazanie jego zawartości. Następnie można skopiować pliki do wybranego katalogu za pomocą '''F5''' - kopiuj. Należy pamiętać, że w niektórych plikach RAR, także nazwy plików są szyfrowane. Total Commander to pokazuje, <nowiki><</nowiki>Zaszyfrowany -> F5>. Takie archiwa można rozpakowywać jedynie całkowicie za pomocą '''ALT+F9''' lub '''F5'''.
 <br /><br />
