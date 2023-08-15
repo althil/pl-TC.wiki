@@ -142,10 +142,154 @@ Przycisk 10 . Spakuje pliki
 <br /><br />
 
 
+<a id="Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)">'''Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)'''</a>
+
+
+'''Ważna uwaga:'''
+
+Większość kompresorów '''NIE''' obsługuje długich nazw plików w systemach Win95/98 i WinNT! Wyjątek to wewnętrzny kompresor ZIP wbudowany w Total Commander, Zip-NT (ftp://ftp.uu.net/pub/archiving/zip/) i najnowsze wersje kompresorów UC2, RAR, LHA i ACE. Zawsze jeżeli to możliwe należy używać wewnętrznego kompresora ZIP! Total Commander sprawdza utworzone archiwum bezpośrednio po spakowaniu w celu sprawdzenia czy nie jest uszkodzone. Można to wyłączyć przez dodanie wiersza VerifyZip=0 do sekcji [Packer] w [[TC-box#ustawienia pliku wincmd.ini (Część 1)|wincmd.ini]].
+
+'''Co to są archiwa?'''
+
+Archiwa (spakowane pliki) są normalnymi plikami z rozszerzeniami '''.ZIP, .ARJ, .LZH, .RAR, .UC2, .CAB, .ACE'''. Takie pliki zawierają inne pliki w formie skompresowanej, co zajmuje mniej miejsca na dysku niż pliki nieskompresowane. Aby uzyskać dostęp do tych plików, muszą najpierw zostać rozkompresowane. Pliki z rozszerzeniem '''.TAR''' pochodzą ze środowiska UNIX - zwykle są one pakowane do pliku GZIP (zakończenie '''.GZ'''). Mogą być teraz modyfikowane Total Commander. Format archiwum '''CAB''' (cabinet), jest używany przez Microsoft dla programów instalacyjnych. Archiwa '''CAB''' można tylko rozpakowywać (nie spakować) Total Commanderem.
+
+'''Archiwa samorozpakowujące'''
+
+Total Commander obsługuje również archiwa samorozpakowujące z rozszerzeniem '''EXE''' lub '''COM'''. W celu otwarcia takiego archiwum, umieść kursor na pliku i naciśnij '''CTRL+PgDn'''. Aby utworzyć archiwum samorozpakowujące ZIP, zmień nazwę pliku '''ZIP''' na plik '''EXE'''. Total Commander zapyta, czy chcesz utworzyć samorozpakowujące archiwum ZIP.
+Nowości w TC 6.55 i późniejszych: Moduł samorozpakowujący jest 32-bitowy. Nadal jednak działa pod Windows 3.1. Jednakże Win32s musi być zainstalowany. Stary moduł samorozpakowujący (16 bit sfxhead.sfx) można pobrać z naszej strony internetowej.
+
+'''Jak tworzyć archiwa?'''
+
+Do pakowania i rozpakowywania plików, potrzebne są specjalne pakiety programu takie jak '''pkzip.exe''', '''pkunzip.exe''', '''arj.exe''', '''lha.exe''', '''rar.exe''', '''uc.exe''' oraz '''ace.exe'''. Total Commander może działać jako powłoka dla tych programów. Dodatkowo Total Commander zawiera '''PKzip-kompatybilny paker wewnętrzny''', który obsługuje prawie wszystkie funkcje PKZip, nawet tworzenie wielowoluminowych plików ZIP! Paker oparty jest na Zlib przez Jean-loup Gailly. Źródło C jest swobodnie dostępne pod następującym adresem FTP w Internecie: ftp://ftp.uu.net/pub/archiving/zip
+Archiwum '''.CAB''' można rozpakować, tylko NIE utworzyć Total Commanderem.
+Dodatkowe wtyczki pakera dostępne są na naszej stronie dodatków na www.ghisler.com .
+Nowości w wersji 5.0: Wewnętrzny '''.TAR''', '''.GZ''' oraz paker '''.TGZ'''! '''.TGZ''' tworzy bezpośrednio plik '''.TAR''' wewnątrz pliku '''.GZ''' w jednej operacji.
+
+'''Użycie Total Commander jako powłoki archiwizatora'''
+
+Total Commander może pracować ze spakowanymi plikami tak, jakby to były katalogi. Oznacza to, że można '''dwukrotnie kliknąć''' (lub nacisnąć ENTER) na takim archiwum, a Total Commander wyświetli zawartość tego pliku. Wszystkie pliki spakowane w archiwum są pokazane w normalnym oknie pliku.
+
+Jeżeli plik był pakowany do archiwum wraz z jego ścieżką, odpowiednie katalogi są w normalnych katalogach. Można poruszać się w tych katalogach, jak w normalnych i rozpakowywać dowolne pliki , a nawet katalogi. Jeżeli chcesz wiedzieć więcej o spakowanym pliku, po prostu naciśnij klawisz ENTER, aby wyświetlić szczegóły, takie jak pełna ścieżka, metoda oraz współczynnik kompresji.
+
+Total Commander może teraz otworzyć archiwa w archiwach! Rozpakować archiwum do katalogu tymczasowego, po prostu naciśnij klawisz ENTER na tym archiwum. Jeżeli archiwum posiada nietypowe rozszerzenie, czy archiwum samorozpakowujące, należy nacisnąć CTRL+PgDn. Po opuszczeniu archiwum, przełączeniu do jego katalogu nadrzędnego, lub przejściu na inny dysk, archiwum zostanie automatycznie usunięte z katalogu tymczasowego.
+
+'''Pakowanie / rozpakowywanie z Total Commander'''
+
+'''Rozpakowywanie'''
+
+Otwarty plik należy rozpakować w jednym z plików systemu Windows (klikając dwukrotnie na nazwie tego pliku).Zmień ścieżkę na inne okno pliku w miejscu docelowym, gdzie chcesz umieścić pliki. W katalogu źródłowym, wybierz pliki, które chcesz rozpakować. Naciśnij '''F5 (kopiowanie)'''. Otworzy się [[przyciski#okno dialogowe: wypakuj|okno dialogowe rozpakowania]] plików. W celu rozpakowania wszystkich plików, wystarczy nacisnąć '''ALT+F9'''. Total Commander ma wbudowane depakery dla plików ZIP, ARJ, LZH, .RAR, .TAR, .GZ, .CAB oraz .ACE.
+
+'''Pakowanie'''
+
+Należy wybrać pliki do spakowania. Wybrać opcję ''pakuj'' z menu ''Pliki'' lub nacisnąć '''ALT+F5'''. Pojawi się [[przyciski#okno dialogowe: pakowanie|okno dialogowe]] , w którym można wybrać opcje pakowania plików. Wpisz żądaną nazwę pliku archiwum, które chcesz utworzyć. Po naciśnięciu klawisza ENTER, pliki są pakowane do archiwum.
+
+'''Ważne:''' W oknie dialogowym, przed nazwą pliku, należy podać '''nazwę kompresora''' (zip, arj, lha, rar, uc2 lub ace) i dwukropek przed nazwą pliku, np. '''zip:c:\test.zip, w przeciwnym razie pliki zostaną skopiowane/przeniesione normalnie (bez kompresji)!!'''
+
+Jeżeli skonfigurowano programu Total Commander do korzystania z wewnętrznego kompresora ZIP, można nadal używać zewnętrznego pakera (PKZip ZIP-NT): Zamiast '''ZIP:''' umieść ciąg '''EXT:''' (dla '''zewn'''ętrznego pakera) przed nazwą pliku ZIP! Możesz również wymusić wewnętrzny paker ZIP, określając '''INT:'''.
+
+'''Dodawanie plików do istniejącego archiwum'''
+
+Jeżeli chcesz dodać pliki do istniejącego archiwum, wykonaj następujące czynności: otwórz plik archiwum w jednym oknie pliku. Wybierz w drugim oknie pliki i katalogi, które chcesz dodać. Naciśnij '''F5''', aby spakować wybrane pliki. Ponownie pokaże się [[przyciski#okno dialogowe: pakowanie|okno dialogowe pakowania]], Naciśnięcie przycisku ENTER uruchamia odpowiedni packer. Archiwa TGZ, GZ oraz CAB nie mogą być modyfikowane.
+
+Naciśnięcie klawisza '''F6''' przenosi (pakuje & usuwa) wybrane pliki.
+
+'''Ograniczenie:''' Nie można dodawać plików do dowolnego podkatalogu w archiwum, '''z wyjątkiem''' kompresora '''wewnętrznego ZIP''' oraz '''UC2'''. Jednakże można dodawać całe katalogi ze wszystkimi ich plikami. Można wybrać, czy chcesz zapisać spakowane pliki z ich ścieżkami, czy po prostu same pliki. Aby dodać pliki do podkatalogu z wewnętrznego kompresora lub z Uc2 należy oddzielić podkatalogi '''ukośnikiem /''' , a nie odwrotnym ukośnikiem!
+'''Przykład:''' zip:c:\test.zip/this\is\a\subdir
+
+'''Usuwanie plików z archiwum'''
+
+Otwórz archiwum, z którego chcesz usunąć pliki dwukrotnie klikając na nim. Zaznacz pliki i/lub katalogi, które chcesz usunąć i naciśnij klawisz '''F8''', aby je usunąć.
+
+'''Lista plików z archiwum'''
+
+Aby wyświetlić pliki w wbudowanej lub zewnętrznej przeglądarce, po prostu naciśnij klawisz '''F3'''. Po wyświetleniu okna dialogowego ostrzeżenia, plik jest rozpakowywany, a następnie pokazywany. Po zamknięciu przeglądarki, plik tymczasowy zostanie usunięty, chociaż oryginalne archiwum nie jest naruszone.
+
+'''Edycja plików w archiwum'''
+
+Aby edytować plik w wybranym edytorze, po prostu naciśnij klawisz '''F4'''. Plik jest automatycznie rozpakowywany i będzie przepakowany w archiwum, jeżeli był zmieniony w edytorze. Przepakowywanie NIE pracuje w TGZ, GZ oraz archiwach CAB! Zamiast tego zmodyfikowany plik nie zostanie usunięty, a pozostanie w katalogu tymczasowym.
+
+Aby edytować plik ze skojarzonym z nim programem, naciśnij klawisz ENTER, a następnie wybierz Rozpakuj i Uruchom. Plik zostanie automatycznie rozpakowany. Może być również przepakowany jeżeli był zmieniony.
+
+
+<a id="Okno dialogowe: Pakowanie">Okno dialogowe: Pakowanie</a>
+
+Z tego okna można wprowadzić ustawienia dla pakowania plików. Pliki są następnie pakowane przy użyciu jednego z zewnętrznych pakerów '''pkZIP''', '''ARJ''', '''LHA''', '''RAR, UC2''' or '''ACE'''. Total Commander zawiera wewnętrzny paker ZIP. Ten paker obsługuje większość funkcji PKZip. Po zapakowaniu za pomocą wewnętrznego pakera ZIP, pliki ZIP są automatycznie sprawdzane pod kątem błędów. Może to być przerwane bez usuwania pliku ZIP. Sprawdzanie można całkowicie wyłączyć, ustawiając VerifyZip=0 w [[TC-box#wincmd.ini|wincmd.ini]], sekcji [Packer].
+
+'''Ważne:''' Tutaj '''musisz''' określić właściwy paker (zip, arj, lha, rar, uc2 lub ace) przed plikiem archiwum, oddzielone dwukropkiem (:). W przeciwnym razie, zamiast tego wybrane pliki będą kopiowane/przenoszone!
+
+'''Spakuj n plików do archiwum'''
+: &nbsp; WPROWADŹ nazwę archiwum, w którym chcesz umieścić wybrane pliki. Jeżeli archiwum nie istnieje, to zostanie utworzone. Kiedy pojawi się okno dialogowe, proponowana jest nazwa pliku, która składa się ze ścieżki docelowej i katalogu źródłowego. Można wybrać dowolny prawidłowy plik DOS. Jeśli używasz ZIP-NT i chcesz nadać archiwum długie nazwy zawierającą spacje, NALEŻY ją umieścić w podwójnym cudzysłów, np.
+'''zip:"c:\długa nazwa.zip" '''
+Można nawet zapakować do podkatalogu w archiwum, ale tylko przy pomocy wewnętrznego kompresora ZIP i UC2. Aby to zrobić, dołącz podkatalog do nazwy pliku ZIP, oddzielony ukośnikiem, np.
+'''zip:c:\test.zip/this/is/a/subdir'''
+: &nbsp; '''Wskazówka:''' Po naciśnięciu '''CTRL''' podczas wybierania Plik->elementu menu zapakuj, domyślnie będzie utworzenie archiwum w katalogu źródłowym, a nie w katalogu docelowym.
+
+'''również spakować nazwy ścieżek (tylko rekursywnie)'''
+: &nbsp; Jeżeli oznaczone podkatalogi do pakowania, będą przechowywane w swej ścieżce '''w stosunku do katalogu źródłowego'''. Przykład: Wybrany katalog ''' '[test]' ''', zawierający plik ''' 'dokument.txt' '''. Plik będzie zapisany w archiwum, jako ''' 'test\dokument.txt' '''. Jeżeli ta opcja nie jest zaznaczona, wszystkie pliki są pakowane bez ich nazw ścieżek.
+
+'''Rekursywne pakowanie podkatalogów'''
+: &nbsp; Jeżeli zaznaczono katalogi do pakowania i wybrano tą opcję, zaznaczone katalogi będą szukane w podkatalogach, które są również pakowane. Przykład: Jeżeli zaznaczono katalog ''' '[Windows]' ''', wtedy katalog ''' 'windows\system' ''' będzie również spakowany. W przeciwnym razie spakowane będą tylko pliki w wybranych katalogach.
+
+'''Wiele archiwów dysku (ZIP, ARJ, RAR, ACE)'''
+: &nbsp; Wybierz tę opcję, aby spakować jedno archiwum na wiele dysków lub pamięci USB. Działa to tylko z '''zip, arj, rar''' oraz '''ace'''. Metoda ZIP pozwala rozpakować wybrane pliki z wszystkich dysków, metoda ARJ pozwala tylko na rozpakowanie wszystkich plików lub wybranych plików z jednego dysku w tym samym czasie. Dlatego zaleca się, aby użyć metody '''ZIP'''. Będziesz proszony do wymiany dysku/pendrive lub podania innej lokalizacji, gdy nośnik jest zapełniony.
+
+: '''Przenieś do archiwum''' &nbsp; Jeżeli ta opcja jest zaznaczona, pliki zostaną usunięte po '''pomyślnej''' operacji pakowania. 
+
+'''Utwórz archiwum samorozpakowujące'''
+: &nbsp; Zaznacz tą opcję, aby utworzyć plik wykonywalny (plik exe), który rozpakuje zawarte w nim pliki, gdy będzie uruchomiony. Funkcja ta obsługuje ZIP, RAR, ACE oraz ARJ, a także kilka wtyczek takich jak SQX. Dekompresor dla ZIP jest dołączony: Domyślnie pliki spakowane w formacie ZIP-SFX są rozpakowywane do katalogu bieżącego, ale można również wybrać inny katalog przed rozpakowaniem. Archiwum samorozpakowujące jest teraz programem 32-bitowym, ale nadal działa w Windows 3.1 jeżeli jest zainstalowany Win32s. Dystrybucja samorozpakowujących archiwów nie '''nie''' wymaga licencji dystrybucyjnej.
+
+'''Utwórz oddzielne archiwa, jedno na wybrany plik/katalog'''
+: &nbsp; Pozwala utworzyć jedno archiwum na plik. Jest to użyteczne dla typów archiwów, które obsługują jeden plik archiwum, np. GZ. Jeżeli nie jest podany katalog docelowy, pakowany plik będzie umieszczony w tym samym katalogu co plik oryginalny.
+<!--  -->'''Pomiń katalog bazowy podczas pakowania folderów'''
+: &nbsp; Ta opcja należy do opcji bezpośrednio nad:
+: &nbsp; Jeżeli odznaczone, pakowanie foldera takiego jak "folder test" będzie pakować folder do archiwum z pełną nazwą.
+: &nbsp; Jeżeli jest zaznaczone, archiwum nie będzie zawierać samego "testfolder", tylko pliki i foldery wewnątrz "testfolder".
+
+: '''Szyfrowanie''' &nbsp; Umożliwia szyfrowanie plików. Wymaga zarówno wewnętrznego kompresora ZIP lub pakerów zewnętrznych (RAR, ARJ) lub wtyczki obsługującej szyfrowanie (np. SQX).
+: &nbsp; '''Ważna uwaga:''' Oryginalne szyfrowanie ZIP 2.0 nie jest bardzo silne. Może być łatwo odszyfrowane, gdy części zaszyfrowanego pliku są dostępne w postaci zwykłego tekstu, np. plik readme, który jest szyfrowany przy użyciu tego samego hasła, co reszta. O wiele bardziej bezpieczne jest szyfrowanie AES z 128, 192 lub 256 bitową długością klucza , ale nie może być odszyfrowane przez wszystkie pakery ZIP, jednak jest obsługiwane przez nowsze wersje WinZip i PKZip.
+
+: '''Paker''' &nbsp; Tutaj można wybrać żądany paker ('''ZIP, ARJ, LHA, RAR, UC2, ACE'''). Jeżeli wybrany paker nie znajduje się w ścieżce, należy WPISAĆ pełną ścieżkę w '''Konfiguracja - Opcje - Paker...''' dołączając nazwę pliku. Jeżeli skonfigurowano wewnętrzny kompresor ZIP nadal można używać pakera zewnętrznego (PKzip lub zip-nt): Zamiast '''ZIP:''' umieść ciąg '''EXT:''' (dla zewnętrznego) przed nazwą pliku ZIP! Można również użyć pakera wewnętrznego ZIP, określając '''INT:'''.
+
+: '''Konfiguruj''' &nbsp; Otwiera okno dialogowe [[Monfiguracja#konfiguracja - paker|Konfiguracja - paker]].
+
+: '''OK''' &nbsp; &nbsp; Zamyka okno i uruchamia wybrany paker.
+
+: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez pakowania plików.
+
+Zobacz również:
+- [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Praca z archiwami]]
+- [[przyciski#okno dialogowe: wypakuj|Okno dialogowe: Rozpakuj]]
+
+
 ====cm_UnpackFiles====
 
 Przycisk 11 . Rozpakowanie (wszystko)
 <br />
+
+<a id="Okno dialogowe: Wypakuj">Okno dialogowe: Wypakuj</a>
+
+Z tego okna można wybrać ustawienia dla rozpakowywania plików. Te pliki są rozpakowywane przez jeden z zewnętrznych dekompresorów '''PKunZIP''', '''ARJ''', '''LHA''', '''RAR''', '''UC2''' lub '''ACE'''. Istnieją dekompresory wewnętrzne dla '''ZIP''', '''ARJ''', '''LZH''', '''RAR''', '''ACE''', '''TAR''', '''GZ''' oraz '''CAB''' plików, które również obsługują długie nazwy plików.
+
+: '''Rozpakuj n plików do''' &nbsp; Wprowadź ścieżkę docelową, gdzie chcesz umieścić wybrane pliki. Jako domyślna, podana jest ścieżka do katalogu docelowego. Można jednak wprowadzić jakąkolwiek poprawną ścieżkę. Jeżeli to pole pozostanie puste, pliki zostaną rozpakowane do katalogu archiwum.
+
+: '''Pliki do rozpakowania''' &nbsp; To pole pojawia się tylko podczas rozpakowywania plików przy pomocy ALT+F9. Tutaj można wpisać symbole wieloznaczne (jak '''*.doc *.txt'''), aby określić, które pliki do rozpakowania. Jeżeli chcesz rozpakować plik zawierający w nazwie spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
+
+'''Rozpakuj nazwy ścieżek, jeżeli są przechowywane w plikach'''
+: &nbsp; Jeżeli zaznaczono katalogi do rozpakowania, wszystkie pliki w tych katalogach będą rozpakowane ze ścieżkami.
+
+'''Zastąp istniejące pliki'''
+: &nbsp; Jeżeli ta opcja jest zaznaczona, a plik w archiwum już istnieje w ścieżce docelowej, plik docelowy zostanie nadpisany. W przeciwnym razie do rozpakowania archiwów wyświetlane jest zapytanie dla każdego pliku, jeżeli może być zastąpiony.
+
+'''Rozpakuj każde archiwum do oddzielnego podkatalogu (nazwa archiwum)'''
+: &nbsp; Przydatne podczas rozpakowywania wielu wybranych archiwów na raz. Każde będzie rozpakowane do katalogu, który jest tworzony w ten sposób: "nazwa pliku.zip" -> "nazwa pliku".
+
+'''OK''' &nbsp; &nbsp; Zamyka okno i rozpoczyna rozpakowywanie.
+
+'''Anuluj''' &nbsp; Zamyka okno dialogowe bez rozpakowywania plików.
+
+Zobacz również:
+- [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Praca z archiwami]]
+- [[przyciski#okno dialogowe: pakowanie|Okno dialogowe: Spakuj]]
 
 
 SEPARATOR
