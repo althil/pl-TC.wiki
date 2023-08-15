@@ -549,7 +549,7 @@ Anuluj Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w okn
 
 <a id="Znajdź-pliki:-Zaawansowane">'''Znajdź pliki: Zaawansowane'''</a>
 
-[[przyciskix#znajdź pliki: ogólne|Ogólne]] | Zaawansowane | [[przyciski#znajdź pliki: wtyczki|Wtyczki]] | [[przyciski#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronę)
+[[przyciski#znajdź pliki: ogólne|Ogólne]] | Zaawansowane | [[przyciski#znajdź pliki: wtyczki|Wtyczki]] | [[przyciski#znajdź pliki: ładuj/zapisz|Ładuj/Zapisz]]  (kliknij na stronę)
 
 ;Zaawansowane
 
