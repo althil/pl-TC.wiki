@@ -607,7 +607,7 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 <br />
-<a id="Konfiguracja - Paker-ZIP">'''Konfiguracja''' - '''''Paker-ZIP'''''</a>
+<a id="Konfiguracja---Paker-ZIP">'''Konfiguracja''' - '''''Paker-ZIP'''''</a>
 <br /><br />
 <!--                            Wstecz--->
 
