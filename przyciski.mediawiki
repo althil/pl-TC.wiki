@@ -545,6 +545,7 @@ Przejdź do pliku Jeżeli wybrany plik jest na liście znalezionych plików, mo�
 Rozpocznij szukanie: Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwane przez naciśnięcie ESC lub przycisku Anuluj.
 
 Anuluj Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
+<br />
 
 
 <a id="Znajdź-pliki:-Zaawansowane">'''Znajdź pliki: Zaawansowane'''</a>
@@ -573,6 +574,7 @@ Te opcje zaawansowanego wyszukiwania są używane tylko w niektórych szczególn
 : '''taka sama zawartość''' &nbsp; Jeżeli jest włączone, sprawdza, czy pliki mają taka samą zawartość. Mimo, że trwa to dość długo jest pewność, że pliki są w 100% identyczne.
 : '''takie same pola wtyczki''' &nbsp; Jeżeli określono, sprawdź czy pliki mają taką samą określoną zawartość właściwości wtyczki (np. rozszerzenie, znacznik czasu itp.). Jeżeli określono wiele właściwości wtyczki, wszystkie z nich muszą być identyczne (ANDing). Obsługuje także zakresy wartości, np. [=tc.name:1-3] będą pasować tylko pierwsze 3 znaki z nazwy.
 : &nbsp; Uwaga: Opcja "Wszystkie identyczne" (ORing) nie będzie możliwa, ponieważ z trzech plików, pliki 1 i 2 mogą mieć taką samą właściwość A, pliki 2 i 3 mogą mieć taką samą właściwość B, a pliki 1 i 3 mogą być różne.
+<br />
 
 
 <a id="Znajdź-pliki:-Wtyczki">'''Znajdź pliki: Wtyczki'''</a>
@@ -617,6 +619,7 @@ regex [[TC-box#Wyraenia_regularne|wyrażenia regularne]]
 : '''Więcej reguł''' &nbsp; Dodaje nowy wiersz dla dodatkowej reguły
 
 : '''Mniej reguł''' &nbsp; Usuwa ostatnią regułę.
+<br />
 
 
 <a id="Znajdź-pliki:-Ładuj-Zapisz">'''Znajdź pliki: Ładuj/Zapisz'''</a>
