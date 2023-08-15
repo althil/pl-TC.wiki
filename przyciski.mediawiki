@@ -266,7 +266,8 @@ Zobacz również:
 ====cm_UnpackFiles====
 
 Przycisk 11 . Rozpakowanie (wszystko)
-<br />
+<br /><br />
+
 
 <a id="Okno-dialogowe:-Wypakuj">Okno dialogowe: Wypakuj</a>
 
@@ -292,6 +293,7 @@ Z tego okna można wybrać ustawienia dla rozpakowywania plików. Te pliki są r
 Zobacz również:
 - [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Praca z archiwami]]
 - [[przyciski#okno dialogowe: pakowanie|Okno dialogowe: Spakuj]]
+<br />
 
 
 SEPARATOR
@@ -327,6 +329,7 @@ Szyfruj Pozwala na ochronę haseł dla wszystkich lub tylko wybranych połącze�
 Zaleca się stosowanie hasła głównego w celu zabezpieczenia połączenia. Jeżeli go nie używasz, wirus lub robak może odczytać hasła i zmodyfikować Twoją witrynę sieci Web!
 
 Anuluj Zamyka okno dialogowe bez otwierania połączenia.
+<br />
 
 
 <a id="Definiowanie typu serwera">'''Definiowanie typu serwera'''</a>
@@ -430,12 +433,13 @@ Ciągi definicji:
 nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn               SSSSSSSSS MM DD YYYY hh mm
 n*\x                                               SSSSSSSSS MM DD YYYY hh mm
 Uwagi: Jest przykładem serwera zawijającego dane do drugiego wiersza, jeżeli nazwa pliku jest zbyt długa, wymaga to użycia 2 ciągów definicji.
+<br />
 
 
 ====cm_FtpNew====
 
 Przycisk 13 . Nowe połączenie FTP
-<br />
+<br /><br />
 
 
 SEPARATOR
@@ -578,6 +582,7 @@ Wstaw pole o nazwie "nazwa pola" z wtyczki zawartości o nazwie "Nazwa wtyczki".
 [=pluginname.fieldname.unit:4-7]
 Tak samo jak powyżej, ale dla ciągów częściowych (tutaj: 4-7 liter).
 Obsługuje te same zakresy jak pola [N] (patrz powyżej), w tym spacje i zera.
+<br />
 
 
 ====cm_FileSync====
@@ -589,7 +594,7 @@ Przycisk 16 . Synchronizuje katalogi
 ====cm_CopyFullNamesToClip====
 
 Przycisk 17 . Kopiuje nazwy z pełną ścieżką dostępu
-<br />
+<br /><br />
 
 
 SEPARATOR
