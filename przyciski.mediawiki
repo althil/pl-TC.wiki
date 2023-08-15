@@ -251,7 +251,7 @@ Można nawet zapakować do podkatalogu w archiwum, ale tylko przy pomocy wewnęt
 
 : '''Paker''' &nbsp; Tutaj można wybrać żądany paker ('''ZIP, ARJ, LHA, RAR, UC2, ACE'''). Jeżeli wybrany paker nie znajduje się w ścieżce, należy WPISAĆ pełną ścieżkę w '''Konfiguracja - Opcje - Paker...''' dołączając nazwę pliku. Jeżeli skonfigurowano wewnętrzny kompresor ZIP nadal można używać pakera zewnętrznego (PKzip lub zip-nt): Zamiast '''ZIP:''' umieść ciąg '''EXT:''' (dla zewnętrznego) przed nazwą pliku ZIP! Można również użyć pakera wewnętrznego ZIP, określając '''INT:'''.
 
-: '''Konfiguruj''' &nbsp; Otwiera okno dialogowe [[Monfiguracja#konfiguracja - paker|Konfiguracja - paker]].
+: '''Konfiguruj''' &nbsp; Otwiera okno dialogowe [[Konfiguracja#konfiguracja - paker|Konfiguracja - paker]].
 
 : '''OK''' &nbsp; &nbsp; Zamyka okno i uruchamia wybrany paker.
 
@@ -260,6 +260,7 @@ Można nawet zapakować do podkatalogu w archiwum, ale tylko przy pomocy wewnęt
 Zobacz również:
 - [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Praca z archiwami]]
 - [[przyciski#okno dialogowe: wypakuj|Okno dialogowe: Rozpakuj]]
+<br />
 
 
 ====cm_UnpackFiles====
