@@ -660,7 +660,7 @@ Maska zmiany nazwy: nazwa pliku
 W tym polu, można utworzyć definicję nowej nazwy pliku. Poniższe przyciski pozwalają wstawić symbole zastępcze do poprzedniej nazwy, fragmenty nazwy, licznik, lub datę/godzinę pliku. Symbole zastępcze są zawsze w nawiasach [], podczas gdy wszystkie pozostałe litery (bez nawiasów) zostaną umieszczone w nowej nazwie bez zmian.
 Poniżej znajduje się opis wszystkich dostępnych symboli zastępczych! Użyj Shift+Del do usunięcia nie chcianych wpisów z listy.
 Pliki mogą być teraz przenoszone do innych katalogów, poprzez określenie separatorów w nazwie katalogu "\" (ukośnik). Katalogi, które jeszcze nie istnieją zostaną utworzone automatycznie.
- Rozszerzenie Ciąg definicji dla rozszerzenia. W zasadzie wszystkie symbole zastępcze mogą być dodawane do jednego z dwóch pól definicji. Narzędzie zmiany nazwy utworzy ciąg znaków w następujący sposób: Pola w nazwie maski + "." + Pola w rozszerzeniu maski. Powodem, dla którego te dwa pola są rozdzielone jest, zapobieganie przypadkowemu usunięciu rozszerzeń plików, które mogłyby usunąć skojarzenia plików z określonym programem.
+&nbsp; Rozszerzenie Ciąg definicji dla rozszerzenia. W zasadzie wszystkie symbole zastępcze mogą być dodawane do jednego z dwóch pól definicji. Narzędzie zmiany nazwy utworzy ciąg znaków w następujący sposób: Pola w nazwie maski + "." + Pola w rozszerzeniu maski. Powodem, dla którego te dwa pola są rozdzielone jest, zapobieganie przypadkowemu usunięciu rozszerzeń plików, które mogłyby usunąć skojarzenia plików z określonym programem.
 
 Szukaj & Zastąp Ciąg wprowadzony w polu 'Szukaj' zastępuje ciąg w 'Zastąp'. Tekst w 'Szukaj' NIE uwzględniana wielkości liter! Oba pola obsługują symbole zastępcze (wieloznaczne) * oraz ?. A * Oznacza dowolną ilość znaków, a ? dokładność jednego znaku.
 Funkcja ta jest stosowana PO zmianie nazwy maski!
@@ -671,7 +671,7 @@ Szukaj: ä|ö|ü|é|č|ę|ŕ  Zastąp ae|oe|ue|e|e|e|a
 ^ Przestrzega dużych/małych liter. Może być stosowane w celu zastąpienia dużych liter innymi znakami niż małe litery.
 Przykład: Zastąp Znaki specjalne+Podkreślenia biorące pod uwagę duże/małe litery:
 Szukaj: ä|ö|ü|é|č|ę|ŕ|Ä|Ö|Ü|É|Č|Ę|Ŕ  Zastąp: ae|oe|ue|e|e|e|a|AE|OE|UE|E|E|E|A
- 
+
 1x Zastępuje tylko pierwsze wystąpienie szukanego ciągu jeżeli okaże się wielokrotne w nazwie pliku
 
 [E] Zastępuje również szukany tekst w rozszerzeniu.
@@ -685,7 +685,7 @@ Subst. Podstawianie: Cała nazwa pliku będzie zastąpiona znakami wprowadzonymi
 
 Duże/małe litery Konwertuje wielkość liter całego ciągu na wielkie litery/małe litery/pierwsza litera wielka, pozostałe małe. Funkcja ta jest stosowana PO zastosowaniu maski zmiany nazw i funkcji szukaj&zastąp. Użyj [U], [L] oraz [n] Symbole zastępcze poddają konwersji tylko niektóre części nazwy na duże/małe litery!
 
- Otwiera menu kontekstowe z następującymi opcjami:
+&nbsp; Otwiera menu kontekstowe z następującymi opcjami:
 Ładowanie nazwy z pliku: Określa plik tekstowy, z którego powinny być załadowane nowe nazwy
 Edycja nazw: Zapisuje bieżące nazwy docelowe w pliku tekstowym, edytuje je i wkleja z powrotem.
 Konfiguracja edytora: Wybierz inny edytor do edycji plików. Upewnij się, że edytor zapisuje jako zwykły tekst!
