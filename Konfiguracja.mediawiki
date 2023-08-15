@@ -541,9 +541,9 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 <br /><br />
 <!--                     Wstecz-->
 
-'''Dzięki tej stronie można przygotować Total Commandera do korzystania z kompresji (ZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''). Kompresory umożliwiają pakowanie plików do znacznie mniejszych rozmiarów. Programy nie mogą być uruchamiane w postaci spakowanej i najpierw muszą być rozpakowane. Total Commander może to zrobić automatycznie. Paker ZIP jest konfigurowany na [[Konfiguracja#Konfiguracja - Paker-ZIP|oddzielnej stronie]].
+'''Dzięki tej stronie można przygotować Total Commandera do korzystania z kompresji (ZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''). Kompresory umożliwiają pakowanie plików do znacznie mniejszych rozmiarów. Programy nie mogą być uruchamiane w postaci spakowanej i najpierw muszą być rozpakowane. Total Commander może to zrobić automatycznie. Paker ZIP jest konfigurowany na [[Konfiguracja#konfiguracja - paker-zip|oddzielnej stronie]].
 
-Zobacz także: [[TC-box#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Obsługa archiwów (ZIP, ARJ, LZH, RAR, UC2, ACE)]]
+Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Obsługa archiwów (ZIP, ARJ, LZH, RAR, UC2, ACE)]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
