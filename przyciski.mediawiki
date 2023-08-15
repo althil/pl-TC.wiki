@@ -545,7 +545,7 @@ Przejdź do pliku Jeżeli wybrany plik jest na liście znalezionych plików, mo�
 Rozpocznij szukanie: Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwane przez naciśnięcie ESC lub przycisku Anuluj.
 
 Anuluj Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
-<br />
+<br /><br />
 
 
 <a id="Znajdź-pliki:-Zaawansowane">'''Znajdź pliki: Zaawansowane'''</a>
