@@ -255,7 +255,7 @@ Pozwala zmienić nazwę wszystkich <!--[https://www.ghisler.ch/help/totalcmd/sel
 
 Wyniki przedstawione są bezpośrednio w polu wyników, poniżej opcji zmiany nazwy, przed wykonaniem zmiany nazw plików.
 
-Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box___multi_rename_tool.htm Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy] szczegóły!
+Zobacz <!--[https://www.ghisler.ch/help/totalcmd/dialog_box___multi_rename_tool.htm Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy]-->[[przyciski#okno dialogowe - narzędzie wielokrotnej zmiany nazwy|Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy]] szczegóły!
 <br /><br />
 
 
