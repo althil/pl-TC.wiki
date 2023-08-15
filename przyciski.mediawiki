@@ -142,7 +142,7 @@ Przycisk 10 . Spakuje pliki
 <br /><br />
 
 
-<a id="Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)">'''Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)'''</a>
+<a id="Praca-z-archiwami-(ZIP,-ARJ,-LZH,-RAR,-UC2,-CAB,-ACE)">'''Praca z archiwami (ZIP, ARJ, LZH, RAR, UC2, CAB, ACE)'''</a>
 
 
 '''Ważna uwaga:'''
