@@ -147,7 +147,7 @@ Przycisk 10 . Spakuje pliki
 
 '''Ważna uwaga:'''
 
-Większość kompresorów '''NIE''' obsługuje długich nazw plików w systemach Win95/98 i WinNT! Wyjątek to wewnętrzny kompresor ZIP wbudowany w Total Commander, Zip-NT (ftp://ftp.uu.net/pub/archiving/zip/) i najnowsze wersje kompresorów UC2, RAR, LHA i ACE. Zawsze jeżeli to możliwe należy używać wewnętrznego kompresora ZIP! Total Commander sprawdza utworzone archiwum bezpośrednio po spakowaniu w celu sprawdzenia czy nie jest uszkodzone. Można to wyłączyć przez dodanie wiersza VerifyZip=0 do sekcji [Packer] w [[TC-box#ustawienia pliku wincmd.ini (Część 1)|wincmd.ini]].
+Większość kompresorów '''NIE''' obsługuje długich nazw plików w systemach Win95/98 i WinNT! Wyjątek to wewnętrzny kompresor ZIP wbudowany w Total Commander, Zip-NT (ftp://ftp.uu.net/pub/archiving/zip/) i najnowsze wersje kompresorów UC2, RAR, LHA i ACE. Zawsze jeżeli to możliwe należy używać wewnętrznego kompresora ZIP! Total Commander sprawdza utworzone archiwum bezpośrednio po spakowaniu w celu sprawdzenia czy nie jest uszkodzone. Można to wyłączyć przez dodanie wiersza VerifyZip=0 do sekcji [Packer] w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
 
 '''Co to są archiwa?'''
 
