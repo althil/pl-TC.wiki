@@ -648,7 +648,7 @@ Przycisk 15 . Zmienia nazwę wielu plikom
 <br /><br />
 
 
-<a id="Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy">'''Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy'''</a>
+<a id="Okno-dialogowe---Narzędzie-wielokrotnej-zmiany-nazwy">'''Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy'''</a>
 
 Z tego okna można zmienić nazwę wybranej listy plików w Total Commanderze. Zamiast * i symboli wieloznacznych ?, funkcja ta wykorzystuje symbole zastępcze w nawiasach []. Nowe nazwy są widoczne natychmiast na liście wyników, ale pliki są zmieniane dopiero po naciśnięciu przycisku Rozpocznij!
 
