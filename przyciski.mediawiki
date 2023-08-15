@@ -209,7 +209,7 @@ Aby wyświetlić pliki w wbudowanej lub zewnętrznej przeglądarce, po prostu na
 Aby edytować plik w wybranym edytorze, po prostu naciśnij klawisz '''F4'''. Plik jest automatycznie rozpakowywany i będzie przepakowany w archiwum, jeżeli był zmieniony w edytorze. Przepakowywanie NIE pracuje w TGZ, GZ oraz archiwach CAB! Zamiast tego zmodyfikowany plik nie zostanie usunięty, a pozostanie w katalogu tymczasowym.
 
 Aby edytować plik ze skojarzonym z nim programem, naciśnij klawisz ENTER, a następnie wybierz Rozpakuj i Uruchom. Plik zostanie automatycznie rozpakowany. Może być również przepakowany jeżeli był zmieniony.
-<br />
+<br /><br />
 
 
 <a id="Okno-dialogowe:-Pakowanie">'''Okno dialogowe: Pakowanie'''</a>
@@ -267,7 +267,7 @@ Zobacz również:
 Przycisk 11 . Rozpakowanie (wszystko)
 <br />
 
-<a id="Okno dialogowe: Wypakuj">Okno dialogowe: Wypakuj</a>
+<a id="Okno-dialogowe:-Wypakuj">Okno dialogowe: Wypakuj</a>
 
 Z tego okna można wybrać ustawienia dla rozpakowywania plików. Te pliki są rozpakowywane przez jeden z zewnętrznych dekompresorów '''PKunZIP''', '''ARJ''', '''LHA''', '''RAR''', '''UC2''' lub '''ACE'''. Istnieją dekompresory wewnętrzne dla '''ZIP''', '''ARJ''', '''LZH''', '''RAR''', '''ACE''', '''TAR''', '''GZ''' oraz '''CAB''' plików, które również obsługują długie nazwy plików.
 
