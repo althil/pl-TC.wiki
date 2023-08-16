@@ -139,7 +139,7 @@ Pokaż ikony napędu z Eksploratora
 Pokazuje ikony napędu z Eksploratora w panelu napędu, napęd rozwijanego pola wyboru i folderów zakładek.
 Ustaw domyślną ikonę biblioteki
 Jeżeli zainstalowanych jest kilka bibliotek ikon dla menu głównego i paska przycisków, domyślna biblioteka może być wybrana tutaj. Wszystkie przyciski zdefiniowane z wcmicons.dll biblioteki (bez ścieżki!) będą używać zamiast wybranej biblioteki.
-<br />
+<br /><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -279,7 +279,7 @@ Edycja Otwiera okno dialogowe do edycji aktualnie wybranego widoku kolumn niesta
 Usuń Usuwa widok aktualnie wybranych niestandardowych kolumn. Zmiany zostaną zapisane dopiero po kliknięciu na "Zastosuj" lub "OK".
 
 Kopiuj Tworzy kopię aktualnie wybranych kolumn niestandardowych, i otwiera okno dialogowe aby je edytować.
-<br />
+<br /><br />
 
 
 === Tryb widoku ===
@@ -327,6 +327,7 @@ Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym kata
 Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
 rzykład: cm_100percent|cm_50percent
 Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
+<br />
 
 
 ==== Automatyczne przełączanie ====
@@ -387,6 +388,7 @@ Mniej podreguł Usuwa regułą na dole
 
 
 Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do katalogu. 
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -543,6 +545,7 @@ Aktualizuj nagłówek (wolnej przestrzeni na dysku)
 Po zmianie pliku, Total Commander będzie również ponownie odczytywał całkowitą i wolną ilość miejsca w bieżącym dysku, pojawi się w nagłówku. Może być wolniejsze w niektórych sytuacjach.
 Nie odświeżaj tych napędów:
 Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone, np. powolne dyski sieciowe.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -589,6 +592,7 @@ Jeżeli jest zaznaczone i kropka jest wpisana, a następnie wpisana nazwa do tej
 Przykład: Szukaj ciągu znaków "Te.tx"
 - Jeżeli jest zaznaczone: "Te.tx" znajdź "Te.txt", lecz nie "Test.txt"
 - Jeżeli nie jest zaznaczone: "Te.tx" znajduje również "Test.txt" (niedopasowanie przed kropką)
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -742,6 +746,7 @@ Kiedy plik dziennika staje się większy niż ___ kBajtów
 Jeżeli plik dziennika stanie się większy niż podany rozmiar, Total Commander zmienia jego nazwę na LogFileName.1.ext. Jeżeli inny plik o tej nazwie już istnieje, zmieniana jest nazwa z LogfileName.ext na LogFileName.2.ext, itp.
 Zachowaj maksymalnie ___ kopii plików dziennika
 Pozwala na ograniczenie ilości kopii plików dziennika do przechowania. Jeżeli zostanie osiągnięta określona ilość, najstarszy plik dziennika będzie usunięty.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -783,6 +788,7 @@ Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym pa
 Dodaj wybrane nazwy Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi bez ścieżki, co oznacza, że będą one ukryte we WSZYSTKICH katalogach.
 
 Uwaga: Użyj polecenia wewnętrznego cm_SwitchIgnoreList, aby włączyć tę opcję i wyłączyć za pomocą przycisku, menu elementu lub skrótu.
+<br />
 
 
 === Historia ===
