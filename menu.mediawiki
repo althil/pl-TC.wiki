@@ -1311,7 +1311,7 @@ Wyświetl <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__d
 &nbsp;  Folder-Zakładki<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__folder_tabs.htm </nowiki></sup> <br />
 &nbsp;  [[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]] <!--<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__custom_columns.htm </nowiki></sup>--> <br />
 &nbsp;  [[Konfiguracja#konfiguracja - tryb widoku|Tryb widoku]] <br />
-&nbsp;  [[Konfiguracja#Konfiguracja - tryb automatycznego przełączania|Automatyczne przełączanie trybu]] <br />
+&nbsp;  [[Konfiguracja#konfiguracja - tryb automatycznego przełączania|Automatyczne przełączanie trybu]] <br />
 &nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
 Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
 &nbsp;  Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup> <br />
@@ -1347,7 +1347,7 @@ Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 Pozwala zmienić przyciski bezpośrednio pod menu głównym. 
 
 Zobacz
-[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków].
+[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>.
 <br /><br />
 
 
@@ -1358,13 +1358,13 @@ Zobacz
 Pozwala zmienić przyciski dodatkowe w pionie między panelami.
 
 Zobacz
-[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków].
+[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>.
 <br /><br />
 
 
 =====Edytuj bezpośrednio pliki konfiguracyjne=====
 
-Otwiera pliki <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] oraz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
+Otwiera pliki <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] oraz <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini]-->[[TC-box#Ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
 <br /><br />
 
 
