@@ -1435,7 +1435,7 @@ Nazwa i numer portu zapory
 httpuser= Nazwa użytkownika (http)
 httppass= Hasło (http)
 
-'''[connections]''' Lista skonfigurowanych połączeń wyświetlanych w [[TC-box#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] połączenia
+'''[connections]''' Lista skonfigurowanych połączeń wyświetlanych w [[przyciski#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] połączenia
 1=Site1
 2=Site2
 
