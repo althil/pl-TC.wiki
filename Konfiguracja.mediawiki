@@ -664,7 +664,7 @@ Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone,
 </div><br />
 
 
-<a id="Konfiguracja - FTP">'''Konfiguracja -''' '''''FTP'''''</a>;                            [[Konfiguracja#FTP|Wstecz]]
+<a id="Konfiguracja - FTP">'''Konfiguracja -''' '''''FTP'''''</a><!--;-->                            &nbsp;''[[Konfiguracja#FTP|Wstecz]]''
 
 Ustawienia dla wbudowanego klienta FTP
 
