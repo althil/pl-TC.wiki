@@ -1606,6 +1606,7 @@ Opis menu przeglądarki:
 Plik Edycja Opcje             Kodowanie             xxx %
 
 
+<a id="Przeglądarka:-Menu-edycja:"></a>
 ===Przeglądarka: Menu edycja:===
 
 : '''Kopiuj jako tekst:''' &nbsp; Kopiuje wybrany myszką tekst do schowka. Wszystkie zakończone ciągi znaków (#0) zamienia na spacje (#32). Skrót: '''CTRL+C'''.
