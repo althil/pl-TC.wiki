@@ -1,5 +1,7 @@
 == ==
 
+<!--[[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]-->
+;<tt>                                              </tt>
 <!--Pisanie wtyczek pakujących WCX dla Total Commander -->
 <!--Pisanie wtyczek systemu plików dla Total Commander -->
 <!--Pisanie wtyczek 'listera' dla Total Commander -->
