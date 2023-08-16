@@ -305,7 +305,7 @@ Przycisk 12 . Połączenie z serwerem FTP
 <br /><br />
 
 
-<a id="Okno dialogowe: Połączenie z serwerem FTP">'''Okno dialogowe: Połączenie z serwerem FTP'''</a>
+<a id="Okno-dialogowe:-Połączenie-z-serwerem-FTP">'''Okno dialogowe: Połączenie z serwerem FTP'''</a>
 
 Z tego okna można otworzyć połączenia z serwerem FTP. Wybierz zapisane połączenie z listy, lub utwórz nowe połączenie. Kursor umieszczany jest na ostatnim używanym połączeniu.
 
