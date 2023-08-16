@@ -67,7 +67,7 @@ totalcmd.exe /O /T /L=c:\dowolna_ścieżka  Otwiera nową zakładkę katalogu w 
 ==Ustawienia pliku wincmd.ini (Część 1)==
 
 Proszę zauważyć: większość ustawień w wincmd.ini można również zmienić w oknach dialogowych. Niektóre ustawienia można zmienić tylko bezpośrednio, ponieważ nie są przeznaczone do modyfikacji przez użytkownika końcowego, lub dotyczą rozwiązań specyficznych problemów. Ustawienia klienta FTP są przechowywane w pliku [[TC-box#ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]].
-'''Uwaga:'' Położenie ini można zobaczyć w menu Pomoc - O Total Commanderze. Można go zmienić podczas instalacji (przechowywany w rejestrze), lub używając [[TC-box#parametry wiersza poleceń|parametrów wiersza poleceń]]. Samodzielny program do zmiany lokalizacji (inireloc.exe) jest dostępny na stronie www.ghisler.com, Sekcja dodatki. Wreszcie, jeżeli plik wincmd.ini znajduje się w katalogu programu Total Commander, możesz użyć klawisza UseIniInProgramDir (patrz poniżej).
+'''Uwaga:''' Położenie ini można zobaczyć w menu Pomoc - O Total Commanderze. Można go zmienić podczas instalacji (przechowywany w rejestrze), lub używając [[TC-box#parametry wiersza poleceń|parametrów wiersza poleceń]]. Samodzielny program do zmiany lokalizacji (inireloc.exe) jest dostępny na stronie www.ghisler.com, Sekcja dodatki. Wreszcie, jeżeli plik wincmd.ini znajduje się w katalogu programu Total Commander, możesz użyć klawisza UseIniInProgramDir (patrz poniżej).
 
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|Idź do części 2]]
 
