@@ -791,8 +791,8 @@ Uwaga: to tylko przełączniki! Użyj ich z innymi symbolami zastępczymi czasu,
 : '''[%x%]''' &nbsp; Wstaw wartość [[przyciski#zmienne środowiskowe|zmiennej środowiskowej]] "x". Obsługuje również zakresy takie jak [%x%1-5]
 : '''[%x%\]''' &nbsp; To samo co '''[%x%]''', ale tylko ostatnia część ścieżki (np. c:\temp -> temp)
 : '''[%x%_]''' &nbsp; To samo co '''[%x%]''', ale zamień wszystkie ukośniki odwrotne w ścieżkach na podany znak (tutaj: "_") i usuń ":"
-: '''[[]''' &nbsp; Wstaw nawias kwadratowy: otwórz
-: '''[]]''' &nbsp; Wstaw nawias kwadratowy: zamknij (nie można łączyć z innymi poleceniami wewnątrz nawiasu kwadratowego!)
+: '''<nowiki>[[]</nowiki>''' &nbsp; Wstaw nawias kwadratowy: otwórz
+: '''<nowiki>[]]</nowiki>''' &nbsp; Wstaw nawias kwadratowy: zamknij (nie można łączyć z innymi poleceniami wewnątrz nawiasu kwadratowego!)
 '''[=pluginname.fieldname.unit]'''
 : &nbsp; Wstaw pole o nazwie "nazwa pola" z wtyczki zawartości o nazwie "Nazwa wtyczki". "Jednostka" może być opcjonalna (jeżeli jest obsługiwan przez te pole), lub formater pola podobnie jak YMD dla pól daty. Można użyć '''[=?] Przycisku Wtyczka''' do wstawienia pól wtyczki.
 '''[=pluginname.fieldname.unit:4-7]'''
@@ -801,7 +801,7 @@ Uwaga: to tylko przełączniki! Użyj ich z innymi symbolami zastępczymi czasu,
 <br /><br />
 
 
-<a id="Zmienne środowiskowe">Zmienne środowiskowe</a>
+<a id="Zmienne-środowiskowe">Zmienne środowiskowe</a>
 
 Total Commander obsługuje 5 typów zmiennych środowiskowych:
 : '''1. Zwykłe zmienne środowiskowe Windows''', np. %TEMP% lub %USERNAME%, które można ustawić za pomocą Panelu sterowania - System. Możesz zobaczyć zmienne środowiskowe zdefiniowane w twoim systemie, wybierając "Polecenia" - "Otwórz okno wiersza poleceń" i wprowadź polecenie '''set'''.
