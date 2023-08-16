@@ -1618,12 +1618,12 @@ Opis menu przeglądarki:
 : '''Drukuj...''' &nbsp; Drukuje wyświetlany tekst z pliku w trybie binarnym i szesnastkowym, w zależności od aktualnych ustawień wyświetlania. Co więcej, można drukować również obrazy. W trybie 'Zmniejsz bitmapy' obraz zostaje zmniejszony do wielkości dostępnego obszaru wydruku i '''zostaje powiększony''', gdyby był mniejszy. W przeciwnym razie jest on drukowany w rozmiarze 1:1.
 : &nbsp; W trybie tekstowym, binarnym lub szesnastkowym, można wydrukować cały plik, zaznaczony tekst lub określony zakres stron.
 
-: '''Opcje drukowania...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print_options__lister_.htm okno dialogowe] do ustawienia czcionki drukarki i obramowania.
+: '''Opcje drukowania...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print_options__lister_.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__print_options__lister_.htm </nowiki></sup> do ustawienia czcionki drukarki i obramowania.
 
 : '''Przeładuj plik''' &nbsp; Przeładowuje aktualnie wyświetlany plik. Klawisz skrótu: '''F2'''
 
 : '''Zamknij:''' &nbsp; Zamyka przeglądarkę. Klawisze: '''ESC''' lub '''q''' lub '''ALT+F4'''
-<br /><br />
+<br />
 
 
 <a id="Przeglądarka:-Menu-kodowanie:"></a>
@@ -1642,7 +1642,7 @@ Opis menu przeglądarki:
 '''Inne (wprowadź ręcznie stronę kodową)'''
 : &nbsp; Tutaj można albo podać tylko numer strony kodowej do użycia kodu tymczasowego, lub wprowadzić nazwę strony kodowej zdefiniowanej przez użytkownika, po której następuje numer strony kodowej w nawiasach klamrowych, aby dodać go do menu. Można znaleźć numery zainstalowanych stron kodowych, przechodząc do Panela sterowania - Opcje regionalne i językowe - Zaawansowane.
 : &nbsp; '''Przykład:''' Cyrylica DOS (866)
-<br /><br />
+<br />
 
 
 <a id="Przeglądarka:-Menu-edycja:"></a>
