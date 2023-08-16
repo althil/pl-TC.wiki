@@ -332,7 +332,7 @@ Anuluj Zamyka okno dialogowe bez otwierania połączenia.
 <br /><br />
 
 
-<a id="Definiowanie typu serwera">'''Definiowanie typu serwera'''</a>
+<a id="Definiowanie-typu-serwera">'''Definiowanie typu serwera'''</a>
 
 To okno dialogowe umożliwia skonfigurowanie serwerów, które nie są rozpoznawane przez funkcję automatycznego wykrywania Total Commandera. Może się to zdarzyć, ponieważ lista plików zwracanych przez serwery FTP nie jest znormalizowana. Większość serwerów w Internecie używa stylu listy Unix (ls-l), ale wiele struktur głównych i serwerów intranetowych używa własnego zastrzeżonego formatu.
 
