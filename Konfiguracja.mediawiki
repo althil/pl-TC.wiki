@@ -471,6 +471,46 @@ Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do kat
 </div><br />
 
 
+<a id="Konfiguracja---Edycja/Widok">'''Konfiguracja - Edycja/Widok'''</a>
+<!--                            Wstecz-->
+
+Pozwala na ustawienie przeglądarki klawiszem F3 oraz edytora klawiszem F4.
+
+Klawiszem F3 można użyć wbudowanej Przeglądarki, lub wybrać program zewnętrzny do przeglądania. Istnieją dwie możliwości, aby wywołać Przeglądarkę wewnętrzną: Dla F3, można wyświetlić plik pod kursorem - wybierz Przeglądarkę wewnętrzną pliku pod kursorem dla tej opcji. Alternatywnie, można wybrać otwarcie wbudowanego podglądu dla wszystkich wybranych plików, a następnie przejść pomiędzy tymi plikami za pomocą klawisza n oraz p. Po wybraniu jednej z tych dwóch metod dla F3, można nadal korzystać z tej drugiej za pomocą Shift+F3.
+
+Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętrznych (np. IrfanView). Można przypisać osobną przeglądarkę dla każdego rozszerzenia pliku, jak również jedną dla wszystkich pozostałych plików. Alt+F3 zazwyczaj wywołują przeglądarkę zewnętrzną. Kiedy nie zdefiniowano skojarzenia, TC wywoła szybki podgląd systemu Windows. Jeżeli obsługa szybkiego podglądu nie jest określona, TC wywoła domyślną Przeglądarkę.
+
+Pole Opis
+
+Przeglądarka dla F3 Umożliwia wybór przeglądarki plików klawiszem funkcyjnym F3 oraz przyciskiem 3 poniżej wiersza poleceń:
+
+Przeglądarka wewnętrzna pliku pod kursorem
+F3 będzie uruchamiał przeglądarkę dla pliku pod kursorem, a nie wybranych plików.
+
+Przeglądarka wewnętrzna dla wybranych plików
+F3 będzie uruchomiać przeglądarkę wybranych plików w katalogu źródłowym. Za pomocą klawisza n oraz p można przeglądać te pliki.
+
+Porada:  Naciskając klawisz F3, przy wciśniętym klawiszu SHIFT, będzie wybrana inna metoda z dwóch metod opisanych powyżej!
+
+Przeglądarka zewnętrzna Można wybrać dowolną inną Przeglądarkę(i), jeżeli nie chcesz używać wbudowanej przeglądarki.
+
+Skojarzenia Tutaj można wybrać inną przeglądarkę dla każdego rozszerzenia pliku. Wybór działa tak samo jak w oknie dialogowym skojarzenia. Niemniej jednak skojarzenia są zapisywane w pliku Wincmd.ini.
+
+Domyślnie Tutaj można wybrać przeglądarkę plików, która będzie uruchomiona, jeżeli nie istnieje skojarzenie dla określonego pliku. Jeżeli nie określono przeglądarki, będzie używana przeglądarka wewnętrzna.
+
+Konfiguracja wewnętrznej przeglądarki
+Otwiera okno dialogowe do konfiguracji wewnętrznej przeglądarki plików (Lister).
+
+Edytor dla F4 Wpisz nazwę edytora do użycia z F4. Domyślnym jest notepad.exe.
+
+>> Otwiera okno dialogowe do wyszukania żądanego pliku.
+
+Wtyczki/FTP: Automatycznie przeładuj zmienione pliki
+Określa jak traktowane są pliki tymczasowe, które są przeglądane za pomocą F3 lub edytowane za pomocą F4:
+Jeżeli jest zaznaczone, pliki będą ponownie dodane automatycznie kiedy są zapisane w edytorze, także wielokrotnie.
+Jeżeli zaznaczone, plik zostanie ponownie przesłany dopiero po zamknięciu edytora i tylko wtedy, gdy użytkownik potwierdzi ponowne przesyłanie. Jest to metoda stosowana przez Total Commander 8.0x oraz starsze.
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Kopiuj/Usuń ===
