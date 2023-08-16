@@ -471,7 +471,7 @@ Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do kat
 </div><br />
 
 
-<a id="Konfiguracja---Edycja/Widok">'''Konfiguracja - Edycja/Widok'''</a>
+<a id="Konfiguracja---Edycja-Widok">'''Konfiguracja - Edycja/Widok'''</a>
 <!--                            Wstecz-->
 
 Pozwala na ustawienie przeglądarki klawiszem F3 oraz edytora klawiszem F4.
