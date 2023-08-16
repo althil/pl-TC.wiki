@@ -1323,9 +1323,9 @@ Allowhook=2 Ta opcja kontroluje wprowadzanie danych z klawiatury w oknie dialogo
 2: Pozwala na ustawienie haczyka klawiatury, nie pokazuj ikony, aby go wskazać (domyślnie)
 Objaśnienie: Total Commander odczytuje naciśnięcia klawiszy za pomocą punktu zaczepienia całego systemu, a następnie czyści naciśnięcie klawisza, więc proste "keyloggery" nie mogą odczytać naciśnięcia klawiszy z zastosowaniem tej samej metody. Może to być wyłączone, ponieważ niektóre programy antywirusowe mogą nie tolerować zaczepienia systemu.
 Ascii=*.txt *.htm* Rozszerzenia plików, które powinny być uznawane jako pliki tekstowe
-AutoDisconnect=Określa, co się dzieje, gdy użytkownik próbuje połączyć się z innym serwerem w tym samym oknie, podczas gdy inne połączenie jest aktywne:
-0: pyta użytkownika (domyślnie)
-1: rozłącza poprzednie
+AutoDisconnect=Określa, co się dzieje, gdy użytkownik próbuje połączyć się z innym serwerem w tym samym oknie, podczas gdy inne połączenie jest aktywne: <br /> 
+0: pyta użytkownika (domyślnie) <br /><br />
+1: rozłącza poprzednie <br /><br />
 2: utrzymuje poprzednie
 AutoResume=30 Limit czasu w sekundach, aż Total Commander spróbuje przywrócić zawieszone połączenie i wznowi przesyłanie pliku. Ustawienie na -1 Wyłącza.
 ConnectRetries=10Ilość ponawianych prób połączenia dla połączeń anonimowych
