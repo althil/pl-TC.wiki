@@ -1304,7 +1304,7 @@ CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję we
 : name=1 Tylko w [FileSystemPlugins64]: Wtyczki według nazwy, które mają wersję 64-bitową
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Wróć do części 1: [Configuration] ]]
-<br />
+<br /><br />
 
 
 [[https://www.ghisler.ch/wiki/images/0/0f/Buttonbar_dialog.png]]
@@ -1313,9 +1313,9 @@ CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję we
 <a id="Ustawienia-pliku-wcx_ftp.ini"></a>
 ==Ustawienia pliku wcx_ftp.ini==
 
-'''Proszę zwrócić uwagę:''' Plik ten jest używany do ustawień klienta FTP. Większość ustawień można zmienić również z okien dialogowych. Wszystkie inne ustawienia dla Total Commandera są przechowywane w pliku [TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+'''Proszę zwrócić uwagę:''' Plik ten jest używany do ustawień klienta FTP. Większość ustawień można zmienić również z okien dialogowych. Wszystkie inne ustawienia dla Total Commandera są przechowywane w pliku [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
 
-'''[General]''' &nbsp; &nbsp; Ustawienia ogólne
+'''[General]''' &nbsp; &nbsp; Ustawienia ogólne<br />
 AESVerify Używane w celu sprawdzenia, czy użytkownik wprowadził prawidłowe hasło główne AES do zarządzania hasłem.
 Allowhook=2 Ta opcja kontroluje wprowadzanie danych z klawiatury w oknie dialogowym hasła głównego:
 0: Nie dopuszcza do przejęcia klawiatury w ustawieniach, pokazuje ikonę ostrzeżenia
