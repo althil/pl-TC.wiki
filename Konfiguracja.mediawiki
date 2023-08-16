@@ -909,10 +909,8 @@ Ignoruj określone pliki/foldery: Nie będą one wyświetlane ani kopiowane. Wy�
 </div><br />
 
 
-<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
-
 <a id="Konfiguracja---Paker">'''Konfiguracja''' - '''''Paker'''''</a>
-<br /><br />
+<!--<br />-->
 ;                     [[Konfiguracja#Paker|Wstecz]]
 
 '''Dzięki tej stronie można przygotować Total Commandera do korzystania z kompresji (ZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''). Kompresory umożliwiają pakowanie plików do znacznie mniejszych rozmiarów. Programy nie mogą być uruchamiane w postaci spakowanej i najpierw muszą być rozpakowane. Total Commander może to zrobić automatycznie. Paker ZIP jest konfigurowany na [[Konfiguracja#konfiguracja - paker-zip|oddzielnej stronie]].
@@ -951,6 +949,8 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 <br />
 
 
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+
 === Paker-Zip ===
 
 '''ZIP'''
@@ -979,11 +979,9 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 </div>
 
 
-<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
-
 <br />
 <a id="Konfiguracja---Paker-ZIP">'''Konfiguracja''' - '''''Paker-ZIP'''''</a>
-<br /><br />
+<!--<br />-->
 ;                            [[Konfiguracja#paker-zip|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
@@ -995,7 +993,7 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 
 '''Użyj ZIP-NT 2.0.1 (obsługuje długie nazwy!)'''
 : &nbsp; Paker określony jako Info-Zip dla Windows NT 2.0.1 lub nowszego (ZIP-NT). Zip 2.0.1 musi być poprawiony w celu współpracy z Total Commanderem. W przeciwnym wypadku pliki zawierające w nazwie spacje nie będą pakowane! Total Commander wykonuje tą poprawkę automatycznie, jeżeli wykryje niezałataną wersję Info-zip 2.0.1. Btw, można znaleźć jako ZIP-NT '''ftp://ftp.uu.net/pub/archiving/zip/''' w Internecie (użyj Internet Explorera, Netscape lub Total Commandera, aby pobrać ją z tego adresu).
- Jeżeli posiadasz nowszą wersję ZIP-NT, ta poprawkę nie jest konieczna. W tym przypadku, można odpowiedzieć 'tak' na ??pytanie, czy chcesz korzystać z pakera, ale należy zapakować test-archiwum z plikami zawierającymi spacje w nazwach plików.
+: &nbsp; Jeżeli posiadasz nowszą wersję ZIP-NT, ta poprawkę nie jest konieczna. W tym przypadku, można odpowiedzieć 'tak' na ??pytanie, czy chcesz korzystać z pakera, ale należy zapakować test-archiwum z plikami zawierającymi spacje w nazwach plików.
 
 '''Rozpakowywanie''' <br /> '''ZIP''' &nbsp; WPROWADŹ swoją nazwę '''ZIP'''-Unpacker ('''pkunzip.exe'''), łącznie ze ścieżką.
 
@@ -1042,6 +1040,8 @@ ____<br />
 '''Przechowywanie znaków Unicode jako '?' '''
 : &nbsp; To jest stara metoda stosowana przez Total Commandera 7.0x oraz starszy. Po rozpakowaniu, znaki zapytania będą zamienione na podkreślenia. Metoda ta jest przydatna jeżeli pakowane nazwy zawierają tylko bardzo niewiele znaków Unicode, a chcesz wysłać archiwum do kogoś ze starym unpakerem zip, które nie jest w stanie Unicode.
 
+
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 == Różne ==
 
