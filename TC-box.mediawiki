@@ -1693,7 +1693,7 @@ Zmienia rozmiar bitmapy tylko wtedy, gdy jest większa niż w bieżącym oknie.
 <br />
 
 
-<a id="Okno dialogowe:-Konfiguracja-wbudowanej-przeglądarki"></a>
+<a id="Okno-dialogowe:-Konfiguracja-wbudowanej-przeglądarki"></a>
 ===Okno dialogowe: Konfiguracja wbudowanej przeglądarki===
 
 : '''Wyświetl przy uruchamianiu:''' &nbsp;Wybierz tutaj jak przeglądarka jest uruchamiana kiedy przycisk '''F3''' jest wciskany w Total Commander. Przeglądarkę można uruchomić pokazując plik jako '''tekstowe''', '''binarne''' (o stałej szerokości) lub '''hex'''. kiedy '''automatycznie wykrywanie''' jest wybrane, przeglądarka może rozróżniać w sposób ograniczony pliki tekstowe i pliki binarne.
