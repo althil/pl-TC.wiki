@@ -1488,10 +1488,10 @@ Site1= Zapisuje różnicę stref czasowych osobno dla każdej strony (dla synchr
 Wyrażenia regularne to potężne narzędzie wyszukiwania. Umożliwiają one wyszukiwanie złożonych klas słów. Wyrażenia regularne są przeznaczone dla profesjonalistów, lecz także przydatne w zastosowaniach biurowych, przy wyszukiwaniu dokumentów (patrz przykłady poniżej).
 
 Total Commander obsługuje wyrażenia regularne w następujących funkcjach: <br />
-- Polecenia - Szukaj (w nazwach i zawartości plików) <br />
-- W przeglądarce wbudowanej <br />
-- W narzędziu wielokrotnej zmiany nazw <br />
-- W oknie wybierania <br />
+- Polecenia - [[przyciski#znajdź pliki: ogólne|Szukaj]] (w nazwach i zawartości plików) <br />
+- W [[TC-box#przeglądarka: menu edycja:|przeglądarce wbudowanej]] <br />
+- W [[menu#narzędzie wielokrotnej zmiany nazwy|narzędziu wielokrotnej zmiany nazw]] <br />
+- W [[przyciski#zaznaczanie plików|oknie wybierania]] <br />
 
 Wyrażenia regularne składają się ze znaków normalnych i specjalnych, tak zwanych meta-znaków. Następujące znaki są meta-znakami lub początkowymi częściami meta-znaków:
 .  \  (  )  [  ]  {  }  ^  $  +  *  ?    (tylko w klasach znaków: - )
