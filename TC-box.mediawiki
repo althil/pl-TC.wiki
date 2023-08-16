@@ -1150,7 +1150,7 @@ tworzy nowe archiwum w katalogu TEMP, usuwa stare archiwum, kopiuje nowy dysk wy
 : IviewAdditionalTypes= Dodatkowe typy plików, które powinny być przekazywane do Irfanview/Xnview w celu konwersji
 : Przykład: *.xyz *.abc
 : Jeżeli wcześniej obsługiwany typ został tutaj wymieniony, np. *.tif, i plik nie jest również wykrywany według zawartości. Następujące typy plików są wysyłane do Irfanview/Xnview nawet bez tej opcji:
-jfif, tga, tif, tiff, pcx, ani, acr, cam, clp, cpt, cur, dcx, dib, eps, g3, iff, img, lbm, lwf, pbm, pgm, pcd, ppm, psd, psp, ps, ras, rle, sfw, iw44, djvu, rgb, dcm, acr, wbmp, mos, kdc, xbm, xpm, swf, fpx, sgi, jp2, j2k
+: jfif, tga, tif, tiff, pcx, ani, acr, cam, clp, cpt, cur, dcx, dib, eps, g3, iff, img, lbm, lwf, pbm, pgm, pcd, ppm, psd, psp, ps, ras, rle, sfw, iw44, djvu, rgb, dcm, acr, wbmp, mos, kdc, xbm, xpm, swf, fpx, sgi, jp2, j2k
 : IViewPath= Ścieżka do pliku EXE Irfanview/Xnview.
 : LinkBraces=1 Widok HTML: Pokaż nawiasy klamrowe {} wokół łączy
 : Multimedia=1 1: Zawsze staraj się załadować i odtwarzać pliki dźwiękowe i wideo
@@ -1183,8 +1183,8 @@ jfif, tga, tif, tiff, pcx, ani, acr, cam, clp, cpt, cur, dcx, dib, eps, g3, iff,
 : SyncConfirmOverwrite=1 Ustaw na 0, aby wyłączyć nadpisywanie potwierdzenia w "Synchronizacji katalogów"
 
 : [ContentPlugins] Zainstalowana zawartości wtyczki
-: 0=<nowik><</nowik>pluginpath> Ścieżka do pierwszej wtyczki
-: 0_detect=<nowik><</nowik>detect string> Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy  wtyczka obsługuje plik bez wczytywania wtyczki.
+: 0=<nowiki><</nowiki>pluginpath> Ścieżka do pierwszej wtyczki
+: 0_detect=<nowiki><</nowiki>detect string> Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy  wtyczka obsługuje plik bez wczytywania wtyczki.
 
 : [CustomFields] Zapisane konfiguracje niestandardowych kolumn
 : Titles= Tytuły niestandardowych widoków, oddzielone |
@@ -1199,7 +1199,7 @@ jfif, tga, tif, tiff, pcx, ani, acr, cam, clp, cpt, cur, dcx, dib, eps, g3, iff,
 : pif=c:\windows\pifedit.exe ^.pif np. edytor Pif z *.pif
 
 : [FileSystemPlugins] Zainstalowane wtyczki systemu plików
-: <nowik><</nowik>pluginname>=<nowik><</nowik>pluginpath> Ścieżka do wtyczki systemu plików (zapisana według nazwy)
+: <nowiki><</nowiki>pluginname>=<nowiki><</nowiki>pluginpath> Ścieżka do wtyczki systemu plików (zapisana według nazwy)
 
 : [HintsCustomField] Niestandardowe pola wyświetlane w plikach podpowiedzi
 : xexts= Znaki wieloznaczne do dopasowywania nazw plików
@@ -1210,18 +1210,18 @@ jfif, tga, tif, tiff, pcx, ani, acr, cam, clp, cpt, cur, dcx, dib, eps, g3, iff,
 : [LeftTabs], [RightTabs] Konfiguracja zakładek folderów na lewym i prawym panelu. Aktywna konfiguracja zakładki nie jest tutaj zapisana, ale w sekcjach [left] and [right].
 
 : [ListerPlugins] Zainstalowane wtyczki do przeglądarki
-: 0=<nowik><</nowik>pluginname> Ścieżka do pierwszej wtyczki
-: 0_detect=<nowik><</nowik>detect string> Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy wtyczka obsługuje plik bez wczytywania wtyczki.
+: 0=<nowiki><</nowiki>pluginname> Ścieżka do pierwszej wtyczki
+: 0_detect=<nowiki><</nowiki>detect string> Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy wtyczka obsługuje plik bez wczytywania wtyczki.
 
 : [MkDirHistory] Lista ostatnio utworzonych katalogów (z F7)
 
 : [NewFileHistory] Lista ostatnio utworzonych plików (z Shift+F4)
 
 : [SyncOptions] Zapisane opcje dla "Synchronizacji katalogów"
-: <nowiki><</nowik>name>_L=D:\ Lewa ścieżka
-: <nowiki><</nowik>name>_R=E:\ Prawa ścieżka
-: <nowiki><</nowik>name>_Wcs=*.* Znaki wieloznaczne
-: <nowiki><</nowik>name>_Flags=11|63|-8 Opcje. Trzy bloki oznaczają:
+: <nowiki><</nowiki>name>_L=D:\ Lewa ścieżka
+: <nowiki><</nowiki>name>_R=E:\ Prawa ścieżka
+: <nowiki><</nowiki>name>_Wcs=*.* Znaki wieloznaczne
+: <nowiki><</nowiki>name>_Flags=11|63|-8 Opcje. Trzy bloki oznaczają:
 : Blok 1: Porównaj opcje. Suma
 ::    1: Podkatalogi
 ::    2: Według zawartości
