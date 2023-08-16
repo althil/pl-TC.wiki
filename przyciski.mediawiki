@@ -336,103 +336,103 @@ Z tego okna można otworzyć połączenia z serwerem FTP. Wybierz zapisane poł�
 
 To okno dialogowe umożliwia skonfigurowanie serwerów, które nie są rozpoznawane przez funkcję automatycznego wykrywania Total Commandera. Może się to zdarzyć, ponieważ lista plików zwracanych przez serwery FTP nie jest znormalizowana. Większość serwerów w Internecie używa stylu listy Unix (ls-l), ale wiele struktur głównych i serwerów intranetowych używa własnego zastrzeżonego formatu.
 
-Uwaga: Kiedy polecenie MLSD jest używane zamiast LISTY, to okno dialogowe nie będzie wyświetlane, ponieważ format MLSD (katalog listy urządzenia) jest ściśle określony w normie.
+'''Uwaga:''' Kiedy polecenie MLSD jest używane zamiast LISTY, to okno dialogowe nie będzie wyświetlane, ponieważ format MLSD (katalog listy urządzenia) jest ściśle określony w normie.
 
-Ciąg definicji: Ciąg, który można tutaj zdefiniować będzie użyty do analizowania składni listy raw, serwera pokazanego w polu poniżej. Ciąg używa znaków specjalnych dla każdego typu pola, np. 'n' dla nazwy pliku. Zobacz poniżej definicje wszystkich typów pól.
-Katalog danych Raw z serwera:
-To jest lista zwrócona przez serwer FTP dla bieżącego katalogu zdalnego. Jeżeli katalog ten nie zawiera żadnych użytecznych plików, należy rozłączyć się i użyć opcji Sieć - Połączenie FTP do określenia innego katalogu zdalnego.
-Podczas łączenia się przez serwer proxy HTTP, lista jest przetwarzana w celu usunięcia znaczników HTML i innych danych, które utrudniają analizę składniową listy.
+: '''Ciąg definicji:''' &nbsp; Ciąg, który można tutaj zdefiniować będzie użyty do analizowania składni listy raw, serwera pokazanego w polu poniżej. Ciąg używa znaków specjalnych dla każdego typu pola, np. 'n' dla nazwy pliku. Zobacz poniżej definicje wszystkich typów pól.
+'''Katalog danych Raw z serwera:'''
+: &nbsp; To jest lista zwrócona przez serwer FTP dla bieżącego katalogu zdalnego. Jeżeli katalog ten nie zawiera żadnych użytecznych plików, należy rozłączyć się i użyć opcji Sieć - Połączenie FTP do określenia innego katalogu zdalnego.
+: &nbsp; Podczas łączenia się przez serwer proxy HTTP, lista jest przetwarzana w celu usunięcia znaczników HTML i innych danych, które utrudniają analizę składniową listy.
 
-Dodatkowe ciągi definicji (opcjonalnie, dla bardzo skomplikowanych serwerów):
-Jeżeli serwer zwraca bardzo różne ciągi znaków, np. jeden dla plików i jeden inny dla katalogów, można określić więcej niż jeden zdefiniowany ciąg. Total Commander będzie używał ciągu, który zwraca najmniej błędów.
-Interpretowane dane dla wybranego wiersza z danych raw:
-Ta sekcja pozwala sprawdzić, czy zdefiniowany ciąg pracuje tak jak powinien. Po zdefiniowaniu ciągu, należy umieścić kursor na wszystkich wierszach w raw, aby upewnić się, czy wszystkie wiersze danych zwracają właściwe dane.
+'''Dodatkowe ciągi definicji (opcjonalnie, dla bardzo skomplikowanych serwerów):'''
+: &nbsp; Jeżeli serwer zwraca bardzo różne ciągi znaków, np. jeden dla plików i jeden inny dla katalogów, można określić więcej niż jeden zdefiniowany ciąg. Total Commander będzie używał ciągu, który zwraca najmniej błędów.
+'''Interpretowane dane dla wybranego wiersza z danych raw:'''
+: &nbsp; Ta sekcja pozwala sprawdzić, czy zdefiniowany ciąg pracuje tak jak powinien. Po zdefiniowaniu ciągu, należy umieścić kursor na wszystkich wierszach w raw, aby upewnić się, czy wszystkie wiersze danych zwracają właściwe dane.
 
-Załaduj istniejący typ...
-Jeżeli masz już zdefiniowany specjalny typ serwera, można załadować swój ciąg(i) zdefiniowane tutaj. Można także importować typy serwerów zdefiniowane przez innych. Pozwala to administratorom systemu do zaoferowania predefiniowanego pliku szablonu dla serwera(ów) firmowych. Aby utworzyć taki plik, określ serwer w tym oknie dialogowym, a następnie skopiuj definicję serwera z wcx_ftp.ini do oddzielnego pliku ini. Następnie można udostępnić go wszystkim innym użytkownikom.
-OK Przypisuje bieżące połączenie do zdefiniowanego typu serwera. Jeżeli masz zmodyfikowany ciąg definicji, zostaniesz poproszony o zapisanie nowej definicji serwera.
-Anuluj Zamyka okno dialogowe bez zapisywania. Total Commander będzie używał trybu 'automatycznego'.
+'''Załaduj istniejący typ...'''
+: &nbsp; Jeżeli masz już zdefiniowany specjalny typ serwera, można załadować swój ciąg(i) zdefiniowane tutaj. Można także importować typy serwerów zdefiniowane przez innych. Pozwala to administratorom systemu do zaoferowania predefiniowanego pliku szablonu dla serwera(ów) firmowych. Aby utworzyć taki plik, określ serwer w tym oknie dialogowym, a następnie skopiuj definicję serwera z wcx_ftp.ini do oddzielnego pliku ini. Następnie można udostępnić go wszystkim innym użytkownikom.
+: '''OK''' &nbsp; &nbsp; Przypisuje bieżące połączenie do zdefiniowanego typu serwera. Jeżeli masz zmodyfikowany ciąg definicji, zostaniesz poproszony o zapisanie nowej definicji serwera.
+: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania. Total Commander będzie używał trybu 'automatycznego'.
 
-Lista znaków specjalnych definicji (rozróżniane są duże/małe litery!):
+'''Lista znaków specjalnych definicji (rozróżniane są duże/małe litery!):'''
 
-Nazwa określonych znaków:
-n Nazwa pliku (nnnnnnnn oznacza 8 literową nazwę pliku, n* zobacz definicja * poniżej)
-v Nazwa pliku stylu VMS: nazwa.ext;1 lub nazwa katalogu.dir;1
-. (kropka) Usuwa końcowe spacje z nazwy pliku i dołącza dalsze znaki oddzielone kropką (np. nnnnnnnn.nnn), zobacz przykład poniżej PC-NFSD.
+<u>Nazwa określonych znaków:</u>
+: '''n''' &nbsp; Nazwa pliku (nnnnnnnn oznacza 8 literową nazwę pliku, n* zobacz definicja * poniżej)
+: '''v''' &nbsp;Nazwa pliku stylu VMS: nazwa.ext;1 lub nazwa katalogu.dir;1
+: '''.''' &nbsp; (kropka) Usuwa końcowe spacje z nazwy pliku i dołącza dalsze znaki oddzielone kropką (np. nnnnnnnn.nnn), zobacz przykład poniżej PC-NFSD.
 
-Znaki daty i godziny:
-D Dzień
-M Miesiąc
-TTT Trzyliterowe nazwy miesiąca (Sty, Lut, Mar, ...), obsługują język angielski, niemiecki i francuski.
-TTT=12 nazw miesięcy po 3 litery każda
-Umożliwia zdefiniowanie nazw obcojęzycznych miesięcy. Przykład (polski):
-TTT=stylutmarkwimajczelipsiewrzpaĄlisgru
-UUUUU Styl Unix rok/mieszana godzina, np. jakiekolwiek "2000 " lub "20:30" w tym samym miejscu
-Y Rok
-h Godzina
-H Litera modyfikatora godzin (a - a.m. godzina przed południem, p - p.m. godzina po południu)
-m Minuta
-s Sekunda
+<u>Znaki daty i godziny:</u>
+: '''D''' &nbsp; Dzień
+: '''M''' &nbsp; Miesiąc
+: '''TTT''' &nbsp; Trzyliterowe nazwy miesiąca (Sty, Lut, Mar, ...), obsługują język angielski, niemiecki i francuski.
+'''TTT=12 nazw miesięcy po 3 litery każda'''
+: &nbsp; Umożliwia zdefiniowanie nazw obcojęzycznych miesięcy. Przykład (polski):
+: &nbsp; TTT=stylutmarkwimajczelipsiewrzpaĄlisgru
+: '''UUUUU''' &nbsp; Styl Unix rok/mieszana godzina, np. jakiekolwiek "2000 " lub "20:30" w tym samym miejscu
+: '''Y''' &nbsp; Rok
+: '''h''' &nbsp; Godzina
+: '''H''' &nbsp; Litera modyfikatora godzin (a - a.m. godzina przed południem, p - p.m. godzina po południu)
+: '''m''' &nbsp; Minuta
+: '''s''' &nbsp; Sekunda
 
-Znaki dla innych atrybutów pliku:
-S Rozmiar
-S=1024 Rozmiar mnożony przez podaną wartość (tutaj: 1024). Przydatne dla serwerów, które zwracają rozmiar w blokach.
-p Uprawnienia w stylu Unix (np.-rwxrwxrwx, określają uprawnienia użytkownika)
-d flaga katalogu, określa katalog, jeżeli tym znakiem jest D lub d, np. część tekstu <nowiki><</nowiki>DIR> lub [DIR]
-d=x flaga katalogu, znak definiujący katalog podany jest po = (patrz przykład VOS poniżej)
+<u>Znaki dla innych atrybutów pliku:</u>
+: '''S''' &nbsp; Rozmiar
+: '''S=1024''' &nbsp; Rozmiar mnożony przez podaną wartość (tutaj: 1024). Przydatne dla serwerów, które zwracają rozmiar w blokach.
+: '''p''' &nbsp; Uprawnienia w stylu Unix (np.-rwxrwxrwx, określają uprawnienia użytkownika)
+: '''d''' &nbsp; flaga katalogu, określa katalog, jeżeli tym znakiem jest D lub d, np. część tekstu <nowiki><</nowiki>DIR> lub [DIR]
+: '''d=x''' &nbsp; flaga katalogu, znak definiujący katalog podany jest po = (patrz przykład VOS poniżej)
 
-Pozostałe znaki:
-* 1. Po dowolnym polu numerycznym: użyj wszystkich cyfr do pierwszego znaku nie będącego cyfrą
-2. Dla pola nazwy nie na końcu wiersza: użyj wszystkich znaków do następnej spacji
-3. Dla pola nazwy nie na końcu wiersza: użyj wszystkich znaków aż do końca wiersza
-! Pomiń wszystkie znaki do pierwszej spacji lub końca wiersza
-$ Pomiń wszystkie spacje/tabulatory do następnego znaku lub końca wiersza
-\ Dane są kontynuowane w kolejnym wierszu (maksymalnie są obsługiwane 2 wiersze)
-<nowiki><</nowiki>space> Ignoruj znak. Nie może być na początku wiersza, ponieważ system Windows usuwa wszystkie spacje na początku!
-- (myślnik) Ignoruj znak. Tego znaku należy użyć na początku wiersza zamiast spacji.
-x Dokładnie 1 spacja. Jeżeli istnieje inny znak w tym miejscu, ignorowany jest cały wiersz (np. ignoruje wiersze powyżej lub poniżej listy plików, która pokazuje ilość wolnego miejsca na dysku itp.).
-x=c Dokładnie 1 znak (w tym przypadku 'c'). Jeżeli istnieje inny charakter w tym miejscu, ignorowany jest cały wiersz (np. do używania wykrywania wielu złożonych list ciągów, TC używa jednego innego potężnego wykrywania ciągów).
-X Dokładnie 1 znak z wyjątkiem dla spacji. Jeżeli istnieje spacja w tej pozycji, ignorowany jest cały wiersz.
-X=c Dokładnie 1 znak z wyjątkiem dla wskazanego (w tym przypadku 'c'). Jeżeli wskazany jest w tym miejscu znak, ignorowany jest cały wiersz.
+<u>Pozostałe znaki:</u>
+: * &nbsp; 1. Po dowolnym polu numerycznym: użyj wszystkich cyfr do pierwszego znaku nie będącego cyfrą
+: &nbsp; 2. Dla pola nazwy nie na końcu wiersza: użyj wszystkich znaków do następnej spacji
+: &nbsp; 3. Dla pola nazwy nie na końcu wiersza: użyj wszystkich znaków aż do końca wiersza
+: ! &nbsp; Pomiń wszystkie znaki do pierwszej spacji lub końca wiersza
+: '''$''' &nbsp; Pomiń wszystkie spacje/tabulatory do następnego znaku lub końca wiersza
+: \ &nbsp; Dane są kontynuowane w kolejnym wierszu (maksymalnie są obsługiwane 2 wiersze)
+: '''<nowiki><</nowiki>space>''' Ignoruj znak. Nie może być na początku wiersza, ponieważ system Windows usuwa wszystkie spacje na początku!
+: '''-''' &nbsp; (myślnik) Ignoruj znak. Tego znaku należy użyć na początku wiersza zamiast spacji.
+: '''x''' &nbsp; Dokładnie 1 spacja. Jeżeli istnieje inny znak w tym miejscu, ignorowany jest cały wiersz (np. ignoruje wiersze powyżej lub poniżej listy plików, która pokazuje ilość wolnego miejsca na dysku itp.).
+: '''x=c''' &nbsp; Dokładnie 1 znak (w tym przypadku 'c'). Jeżeli istnieje inny charakter w tym miejscu, ignorowany jest cały wiersz (np. do używania wykrywania wielu złożonych list ciągów, TC używa jednego innego potężnego wykrywania ciągów).
+: '''X''' &nbsp; Dokładnie 1 znak z wyjątkiem dla spacji. Jeżeli istnieje spacja w tej pozycji, ignorowany jest cały wiersz.
+: '''X=c''' &nbsp; Dokładnie 1 znak z wyjątkiem dla wskazanego (w tym przypadku 'c'). Jeżeli wskazany jest w tym miejscu znak, ignorowany jest cały wiersz.
 
-Przykładowe ciągi definicji:
+'''Przykładowe ciągi definicji:'''
 
-1. Serwer AIX Unix:
-Przykładowe listy:
--rw-rw-r--   1 dso      posgroup    2913 Mar 25 1999  .Xdefaults
-drw-rw-r--   1 dso      posgroup    2913 Mar 25 13:30 podkatalog1
-Ciągi definicji:
-pppppppppp                       SSSSSSS TTT DD UUUUU n*
-Lub lepiej:
-pppppppppp                     !S* TTT DD UUUUU n*
-Uwagi: Druga definicja jest lepsza, ponieważ nazwy właściciela i grupy mogą być dłuższe, co powoduje przesunięcie ciągu wielkości w prawo.
+'''1. Serwer AIX Unix:'''
+'''Przykładowe listy:'''
+ -rw-rw-r--   1 dso      posgroup    2913 Mar 25 1999  .Xdefaults
+ drw-rw-r--   1 dso      posgroup    2913 Mar 25 13:30 podkatalog1
+'''Ciągi definicji:'''
+ pppppppppp                       SSSSSSS TTT DD UUUUU n*
+'''Lub lepiej:'''
+ pppppppppp                     !S* TTT DD UUUUU n*
+'''Uwagi:''' Druga definicja jest lepsza, ponieważ nazwy właściciela i grupy mogą być dłuższe, co powoduje przesunięcie ciągu wielkości w prawo.
 
-2. PC-NFSD:
-Przykładowe listy:
-prog1    exe     2,563,136 06-10-99  10:00a
-temp         <nowiki><</nowiki>dir>         01-27-97   3:41p
-Ciągi definicji:
-nnnnnnnn.nnn  dSSSSSSSSSSS MM DD YY  hh mmH
-Uwagi: Przecinki w polach liczbowych są wykrywane automatycznie. Ten ciąg daje błąd 1 dla wszystkich katalogów, ponieważ nie ma rozmiaru pola, ale błędy do 2 są ignorowane przez Total Commandera, jeżeli nie ma drugiego ciągu definicji - inny używany ciąg ciąg daje mniejszy błąd. Kropka w ciągu definicji usuwa spacje pomiędzy nazwą prog1 i exe, oraz wstawia kropkę.
+'''2. PC-NFSD:'''
+'''Przykładowe listy:'''
+ prog1    exe     2,563,136 06-10-99  10:00a
+ temp         <nowiki><</nowiki>dir>         01-27-97   3:41p
+'''Ciągi definicji:'''
+ nnnnnnnn.nnn  dSSSSSSSSSSS MM DD YY  hh mmH
+'''Uwagi:''' Przecinki w polach liczbowych są wykrywane automatycznie. Ten ciąg daje błąd 1 dla wszystkich katalogów, ponieważ nie ma rozmiaru pola, ale błędy do 2 są ignorowane przez Total Commandera, jeżeli nie ma drugiego ciągu definicji - inny używany ciąg ciąg daje mniejszy błąd. Kropka w ciągu definicji usuwa spacje pomiędzy nazwą prog1 i exe, oraz wstawia kropkę.
 
-3. VOS (Stratus):
-Przykładowe listy:
-w     10  seq       99-04-20 11:15:42  abbreviations
-m      4  99-07-02 10:11:25  arsffs32
-Ciągi definicji:
--   SSSSS            YY MM DD hh mm ss  n*
-- d=  SSSSS  YY MM DD hh mm ss  n*
-Uwagi: Ten serwer ma różne wiersze dla plików i folderów, więc potrzebuje 2 ciągów definicji.
+'''3. VOS (Stratus):'''
+'''Przykładowe listy:'''
+ w     10  seq       99-04-20 11:15:42  abbreviations
+ m      4  99-07-02 10:11:25  arsffs32
+'''Ciągi definicji:'''
+ -   SSSSS            YY MM DD hh mm ss  n*
+ - d=  SSSSS  YY MM DD hh mm ss  n*
+'''Uwagi:''' Ten serwer ma różne wiersze dla plików i folderów, więc potrzebuje 2 ciągów definicji.
 
-4. Unisys Clearpath:
-Przykładowa lista:
-UCF/CONFIG/SAMPLE/TSA             SEQDATA            1428 09/22/1998 18:37
-FF990628/BD/0009942/0009943/000PRINT
-&nbsp;                                  BACKUPPRINTER      7200 01/01/2000 04:22
-Ciągi definicji:
-nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn               SSSSSSSSS MM DD YYYY hh mm
+'''4. Unisys Clearpath:'''
+'''Przykładowa lista:'''
+ UCF/CONFIG/SAMPLE/TSA             SEQDATA            1428 09/22/1998 18:37
+ FF990628/BD/0009942/0009943/000PRINT
+&nbsp;<tt>                                  BACKUPPRINTER      7200 01/01/2000 04:22</tt><br />
+'''Ciągi definicji:'''
+ nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn               SSSSSSSSS MM DD YYYY hh mm
 n*\x                                               SSSSSSSSS MM DD YYYY hh mm
-Uwagi: Jest przykładem serwera zawijającego dane do drugiego wiersza, jeżeli nazwa pliku jest zbyt długa, wymaga to użycia 2 ciągów definicji.
+'''Uwagi:''' Jest przykładem serwera zawijającego dane do drugiego wiersza, jeżeli nazwa pliku jest zbyt długa, wymaga to użycia 2 ciągów definicji.
 <br /><br />
 
 
