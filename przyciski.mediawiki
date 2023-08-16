@@ -98,8 +98,7 @@ SEPARATOR
 
 Polecenie z menu , która odwraca zaznaczenie w panelu ( Odwróć zaznaczenie ).
 
-<a id="Zaznaczanie"></a>
-'''Zaznaczanie plików'''
+<a id="Zaznaczanie">'''Zaznaczanie plików'''</a>
 
 Aby zaznaczyć plik, należy kliknąć go myszą lub wskazać kursorem i nacisnąć klawisz ''insert''. Jeżeli w konfiguracji określono, że do zaznaczania używany jest prawy przycisk myszki, lewy przycisk tylko przesuwa kursor. Należy używać prawego przycisku myszki do zaznaczania elementów. Jeżeli zaznaczono folder, używając '''spacji''', pokazana jest całkowita ilość miejsca używana przez ten katalog.
 
