@@ -1496,84 +1496,84 @@ Total Commander obsługuje wyrażenia regularne w następujących funkcjach: <br
 Wyrażenia regularne składają się ze znaków normalnych i specjalnych, tak zwanych meta-znaków. Następujące znaki są meta-znakami lub początkowymi częściami meta-znaków:
 .  \  (  )  [  ]  {  }  ^  $  +  *  ?    (tylko w klasach znaków: - )
 
-Znaki normalne:
+'''Znaki normalne:'''
 
-test znajduje tekst "test" w szukanym tekście. Uwaga: znajduje "test" w DOWOLNYM miejscu w nazwie pliku lub w wierszu tekstu.
+test znajduje tekst "test" w szukanym tekście. '''Uwaga:''' znajduje "test" w DOWOLNYM miejscu w nazwie pliku lub w wierszu tekstu.
 
-Sekwencje escape:
+'''Sekwencje escape:'''
 
-Odwrotny ukośnik \ rozpoczyna sekwencję Escape. Przykłady sekwencji escape:
-\t Tabulator
-\xnn Znak z kodem szesnastkowym nn. Przykład: \x20 jest znakiem spacji. Tabela znaków charmap.exe (jeżeli jest zainstalowana) pokazuje kod większości znaków specjalnych. Można korzystać z kalkulatora systemu Windows w trybie naukowym do konwertowania kodu dziesiętnego na szesnastkowy.
-\x{nnnn}
-Znak Unicode o kodzie szesnastkowym nn. Należy pamiętać, że Total Commander używa teraz znaków Unicode w nazwach plików, więc trzeba korzystać z tego zapisu dla znaków innych niż podstawowe angielskie.
-\[ Lewy nawias kwadratowy. Ponieważ nawiasy kwadratowe są meta-znakami, należy je zapisywać przy wyszukiwaniu w ciągu docelowym jako \[.
-\\ Znajdź odwrotny ukośnik.
-\. Znajdź kropki (sam znak "." wyszukuje dowolny znak, patrz poniżej).
+Odwrotny ukośnik \ rozpoczyna sekwencję Escape. Przykłady sekwencji escape: <br />
+: \t &nbsp; Tabulator
+: \xnn &nbsp; Znak z kodem szesnastkowym nn. Przykład: \x20 jest znakiem spacji. Tabela znaków charmap.exe (jeżeli jest  zainstalowana) pokazuje kod większości znaków specjalnych. Można korzystać z kalkulatora systemu Windows w trybie naukowym do konwertowania kodu dziesiętnego na szesnastkowy.
+: \x{nnnn}
+: &nbsp; Znak Unicode o kodzie szesnastkowym nn. Należy pamiętać, że Total Commander używa teraz znaków Unicode w nazwach plików, więc trzeba korzystać z tego zapisu dla znaków innych niż podstawowe angielskie.
+: \[ &nbsp; Lewy nawias kwadratowy. Ponieważ nawiasy kwadratowe są meta-znakami, należy je zapisywać przy wyszukiwaniu w ciągu docelowym jako \[.
+: \\ &nbsp; Znajdź odwrotny ukośnik.
+: \. &nbsp; Znajdź kropki (sam znak "." wyszukuje dowolny znak, patrz poniżej).
 
-Klasy znaku
+'''Klasy znaku'''
 
 Znaki w nawiasach kwadratowych budują klasę znaków. Będzie szukać dokładnie jednego znaku z tej klasy. Kreska umożliwia zdefiniowanie grup, np. [a-z]. Znak ^ na początku, wyszukuje wszystkie znaki z wyjątkiem tych wymienionych.
-Przykłady:
-[aeiou] Znajduje dokładnie jedną z wymienionych samogłosek.
-[^aeiou] Znajduje wszystko, za wyjątkiem samogłosek.
-M[ae][iy]er Znajduje nazwiska na wszystkie możliwe sposoby zapisu: Mayer, Meyer, Maier, Meier. Bardzo przydatne, jeżeli nie pamięta się dokładnie zapisanej nazwy.
+'''Przykłady:'''
+:: [aeiou] &nbsp; Znajduje dokładnie jedną z wymienionych samogłosek.
+:: [^aeiou] &nbsp; Znajduje wszystko, za wyjątkiem samogłosek.
+:: M[ae][iy]er &nbsp; Znajduje nazwiska na wszystkie możliwe sposoby zapisu: Mayer, Meyer, Maier, Meier. Bardzo przydatne, jeżeli nie pamięta się dokładnie zapisanej nazwy.
 
-Meta-znaki
+'''Meta-znaki'''
 
 Tutaj jest lista najważniejszych meta-znaków:
-^ Początek wiersza
-$ Koniec wiersza
-. Dowolny znak
-\w Litera, cyfra lub podkreślenie _
-\W Przeciwieństwo \w
-\d Cyfra
-\D Bez cyfry
-\s Separator wyrazu (spacja, tabulator itp.)
-\S Bez separatora wyrazu
-\b Znajduje granicę wyrazu (kombinacja \s oraz \S)
-\B Przeciwieństwo \b
+:: ^ &nbsp; Początek wiersza
+:: $ &nbsp; Koniec wiersza
+:: . &nbsp; Dowolny znak
+:: \w &nbsp; Litera, cyfra lub podkreślenie _
+:: \W &nbsp; Przeciwieństwo \w
+:: \d &nbsp; Cyfra
+:: \D &nbsp; Bez cyfry
+:: \s &nbsp; Separator wyrazu (spacja, tabulator itp.)
+:: \S &nbsp; Bez separatora wyrazu
+:: \b &nbsp; Znajduje granicę wyrazu (kombinacja \s oraz \S)
+:: \B &nbsp; Przeciwieństwo \b
 
-Iteratory
+'''Iteratory'''
 
 Iteratory są używane do powtórzenia znaku lub wyrażenia z lewej strony iteratora.
-* zero lub więcej powtórzeń
-+ jedno lub więcej powtórzeń
-{n} dokładnie n powtórzeń
-{n,} co najmniej n powtórzeń
-{n,m} co najmniej n i maksymalnie m powtórzeń
-Wszystkie te operatory są "chciwe", co oznacza, że biorą tyle znaków, ile mogą uzyskać. Umieszczenie znaku zapytania ? po operatorze sprawia, że "nie jest zachłanny", tzn. że zajmuje tylko tyle znaków, ile potrzeba.
-Przykład: "b+" stosowane do ciągu docelowego "abbbbc" znajduje "bbbb", "b+?" znajduje tylko "b".
+:: * &nbsp; zero lub więcej powtórzeń
+:: + &nbsp; jedno lub więcej powtórzeń
+:: {n} &nbsp; dokładnie n powtórzeń
+:: {n,} &nbsp; co najmniej n powtórzeń
+:: {n,m} &nbsp; co najmniej n i maksymalnie m powtórzeń
+Wszystkie te operatory są "chciwe", co oznacza, że biorą tyle znaków, ile mogą uzyskać. Umieszczenie znaku zapytania  ? po operatorze sprawia, że "nie jest zachłanny", tzn. że zajmuje tylko tyle znaków, ile potrzeba.
+'''Przykład:''' "b+" stosowane do ciągu docelowego "abbbbc" znajduje "bbbb", "b+?" znajduje tylko "b".
 
-Alternatywny
+'''Alternatywny'''
 
 Alternatywy są umieszczane w nawiasach okrągłych i oddzielone pionowym myślnikiem (|).
-Przykład: (Wiesiek|Jerzy|Dariusz)  wyszukuje jedno z imion Wiesiek, Jerzy lub Dariusz.
+'''Przykład:''' (Wiesiek|Jerzy|Dariusz)  wyszukuje jedno z imion Wiesiek, Jerzy lub Dariusz.
 
-Podwyrażenia dla wyszukiwania + zastępowanie
+'''Podwyrażenia dla wyszukiwania + zastępowanie'''
 
 Części tekstu w nawiasach okrągłych są traktowane jako podwyrażenia. Teraz jest obsługiwane do 32 podwyrażeń.
-Przykład: Aby zamienić tytuł i interpretować w nazwie pliku plik mp3, gdy są one oddzielone myślnikiem (Tytuł - Wykonawca.mp3), należy użyć następujących opcji:
+'''Przykład:''' Aby zamienić tytuł i interpretować w nazwie pliku plik mp3, gdy są one oddzielone myślnikiem (Tytuł - Wykonawca.mp3), należy użyć następujących opcji:
 Szukaj: (.*) - (.*)\.mp3
 Zastąp: $2 - $1.mp3
 1$ oznacza tekst w pierwszym nawiasie, a tekst 2$ w drugim nawiasie.
-Nowość: W "Zamień na" użyj parametrów \U, \L, \F, \n konwertować z tego punktu na wielkie litery, małe litery, pierwsze znaki w wielkich literach i z powrotem do niezmienionych, np.
+'''Nowość:''' W "Zamień na" użyj parametrów \U, \L, \F, \n konwertować z tego punktu na wielkie litery, małe litery, pierwsze znaki w wielkich literach i z powrotem do niezmienionych, np.
 Szukaj: (.*) - (.*)\.mp3
 Replace by: \U$2 - \L$1.mp3
 
-Odwołania wsteczne
+'''Odwołania wsteczne'''
 
-\n Wyszukuje podwyrażenie kolejny n-ty raz w wyniku wyszukiwania.
-Przykład: (.+)\1+  wyszukuje np.  abab  (gdzie pierwsze ab jest szukane przez .+  a drugie przez \1+ )
+::\n &nbsp; Wyszukuje podwyrażenie kolejny n-ty raz w wyniku wyszukiwania.
+'''Przykład:''' (.+)\1+  wyszukuje np.  abab  (gdzie pierwsze ab jest szukane przez .+  a drugie przez \1+ )
 
-Modyfikatory
+'''Modyfikatory'''
 
 Modyfikatory są używane do zmiany zachowań wyrażeń regularnych.
 
-(?i) Ignoruje wielkość liter. W programie Total Commander jest to modyfikator domyślny dla nazw plików.
-(?-i) Dopasowywanie z uwzględnianiem wielkości liter.
-(?g) Włącza tryb "zachłanny" (domyślnie aktywny)
-(?-g) Wyłącza tryb "zachłanny", więc "+" oznacza to samo co "+?"
+:: (?i) &nbsp; Ignoruje wielkość liter. W programie Total Commander jest to modyfikator domyślny dla nazw plików.
+:: (?-i) &nbsp; Dopasowywanie z uwzględnianiem wielkości liter.
+:: (?g) &nbsp; Włącza tryb "zachłanny" (domyślnie aktywny)
+:: (?-g) &nbsp; Wyłącza tryb "zachłanny", więc "+" oznacza to samo co "+?"
 
 Inne modyfikatory nie są istotne dla Total Commandera, ponieważ program obsługuje tylko jeden wiersz wyszukiwania.
 
