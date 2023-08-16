@@ -624,19 +624,19 @@ Ta strona umożliwia wyszukiwanie za pomocą wtyczek, np. treści dla specjalnyc
 : '''Właściwość''' &nbsp; Właściwości obsługiwane przez wtyczki.
 
 : '''OP''' &nbsp; &nbsp; Jedna z poniższych operacji porównywania:
-=  jednakowe
-!= nie jednakowe
-=(case) jednakowa, wielkość liter
-!=(case) nie jednakowa, wielkość liter
-> większy
-<nowiki><</nowiki> mniejszy
->= większy lub jednakowy
-<nowiki><</nowiki>= mniejszy lub jednakowy
-contains ciąg zawiera określony tekst
-!contains ciąg nie zawiera określonego tekstu
-cont.(case) ciąg zawiera określony tekst, rozróżniana jest wielkość liter
-!cont.(case) ciąg nie zawiera określonego tekstu, rozróżniana jest wielkość liter
-regex [[TC-box#Wyraenia_regularne|wyrażenia regularne]]
+: &nbsp; =  jednakowe
+: &nbsp; != nie jednakowe
+: &nbsp; =(case) jednakowa, wielkość liter
+: &nbsp; !=(case) nie jednakowa, wielkość liter
+: &nbsp; > większy
+: &nbsp; <nowiki><</nowiki> mniejszy
+: &nbsp; >= większy lub jednakowy
+: &nbsp; <nowiki><</nowiki>= mniejszy lub jednakowy
+: &nbsp; contains ciąg zawiera określony tekst
+: &nbsp; !contains ciąg nie zawiera określonego tekstu
+: &nbsp; cont.(case) ciąg zawiera określony tekst, rozróżniana jest wielkość liter
+: &nbsp; !cont.(case) ciąg nie zawiera określonego tekstu, rozróżniana jest wielkość liter
+: &nbsp; regex [[TC-box#Wyraenia_regularne|wyrażenia regularne]]
 
 : '''Wartość''' &nbsp; Wartość, dla której chcesz szukać. Data i godzina, należy użyć formatu wyświetlania pliku w głównym oknie Total Commandera. Dla niektórych pól numerycznych, będzie również możliwość wybrania jednostek np. bajty lub kilobajty.
 
