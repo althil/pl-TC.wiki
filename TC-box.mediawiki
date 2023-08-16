@@ -1615,7 +1615,7 @@ Nowość: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
 
 
 <!--[[https://github.com/althil/pl-TC/blob/main/doc/chm.png]]-->
-;<tt>                                              </tt>
+<!--;<tt>                                              </tt>-->
 <br />&nbsp;
 
 
