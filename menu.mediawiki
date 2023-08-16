@@ -244,7 +244,7 @@ Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest d
 <br /><br />
 
 
-<a id="narzędzie wielokrotnej zmiany nazw"></a>
+<a id="narzędzie-wielokrotnej-zmiany-nazw"></a>
 =====Narzędzie wielokrotnej zamiany=====
 
 Pozwala zmienić nazwę wszystkich <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm zaznaczonych]-->[[przyciski#zaznaczanie|zaznaczonych]] plików, używając zaawansowanych opcji zmiany nazwy:
