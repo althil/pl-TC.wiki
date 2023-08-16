@@ -472,7 +472,7 @@ Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do kat
 
 
 <a id="Konfiguracja---Edycja-Widok">'''Konfiguracja -''' '''''Edycja/Widok'''''</a>
-;                            [[Konfiguracja#Edycja-Widok|Wstecz]]
+;                            [[Konfiguracja#edycja-widok|Wstecz]]
 
 Pozwala na ustawienie przeglądarki klawiszem '''F3''' oraz edytora klawiszem '''F4'''.
 
