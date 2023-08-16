@@ -94,7 +94,7 @@ __TOC__
 </div><br />
 
 
-<a id="Konfiguracja - Ikony">'''Konfiguracja -''' '''''Ikony'''''</a>
+<a id="Konfiguracja---Ikony">'''Konfiguracja -''' '''''Ikony'''''</a>
 ;                            [[Konfiguracja#Ikony|Wstecz]]
 
 Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar ikon jest zapisany dla każdej rozdzielczości ekranu oddzielnie, co jest bardzo praktyczne w pracy z różnymi rozdzielczościami. <br />
@@ -261,7 +261,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
-<a id="Konfiguracja - Kolumny niestandardowe">'''Konfiguracja -''' '''''Kolumny niestandardowe'''''</a>
+<a id="Konfiguracja---Kolumny-niestandardowe">'''Konfiguracja -''' '''''Kolumny niestandardowe'''''</a>
 ;                            [[Konfiguracja#własne kolumny|Wstecz]]
 
 Tutaj możesz zdefiniować kolumny w niestandardowym widoku kolumn.
@@ -288,7 +288,7 @@ Tutaj możesz zdefiniować kolumny w niestandardowym widoku kolumn.
 <br /><br />
 
 
-<a id="Konfiguracja - Tryb widoku">'''Konfiguracja -''' '''''Tryb widoku'''''</a>
+<a id="Konfiguracja---Tryb-widoku">'''Konfiguracja -''' '''''Tryb widoku'''''</a>
 ;                           [[Konfiguracja#tryb widoku|Wstecz]]
 
 Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
@@ -337,7 +337,7 @@ Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest try
 <br /><br />
 
 
-<a id="Konfiguracja - Tryb automatycznego przełączania">'''Konfiguracja -''' '''''Tryb automatycznego przełączania'''''</a>
+<a id="Konfiguracja---Tryb-automatycznego-przełączania">'''Konfiguracja -''' '''''Tryb automatycznego przełączania'''''</a>
 ;                            [[Konfiguracja#automatyczne przełączanie|Wstecz]]
 
 Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycznie za pomocą reguł. Na tej stronie można zdefiniować zasady automatycznej zmiany trybu, na przykład pokazać inny kolor tła dla połączeń FTP.
@@ -559,7 +559,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 </div><br />
 
 
-<a id="Konfiguracja - Odśwież">'''Konfiguracja -''' '''''Odśwież'''''</a>
+<a id="Konfiguracja---Odśwież">'''Konfiguracja -''' '''''Odśwież'''''</a>
 ;                            [[Konfiguracja#odświeżanie|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
@@ -608,7 +608,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 <div><br />
 
 
-<a id="Konfiguracja - Szybkie wyszukiwanie">'''Konfiguracja -''' '''''Szybkie wyszukiwanie'''''</a>
+<a id="Konfiguracja---Szybkie-wyszukiwanie">'''Konfiguracja -''' '''''Szybkie wyszukiwanie'''''</a>
 ;                            [[Konfiguracja#szybkie szukanie|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
@@ -794,7 +794,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 </div><br />
 
 
-<a id="Konfiguracja - Plik dziennika">'''Konfiguracja -''' '''''Plik dziennika'''''</a>
+<a id="Konfiguracja---Plik-dziennika">'''Konfiguracja -''' '''''Plik dziennika'''''</a>
 ;                            [[Konfiguracja#Log|Wstecz]]
 
 Ustaw nazwę pliku dziennika oraz opcje dziennika w dzienniku operacji na plikach w Total Commanderze.
@@ -841,7 +841,7 @@ Ustaw nazwę pliku dziennika oraz opcje dziennika w dzienniku operacji na plikac
 </div><br />
 
 
-<a id="Konfiguracja - Lista ignorowanych">'''Konfiguracja -''' '''''Lista ignorowanych'''''</a>
+<a id="Konfiguracja---Lista-ignorowanych">'''Konfiguracja -''' '''''Lista ignorowanych'''''</a>
 ;                            [[Konfiguracja#Ignoruj|Wstecz]]
 
 Ignoruj określone pliki/foldery: Nie będą one wyświetlane ani kopiowane. Wyłącznie pliki w systemie plików mogą być ignorowane. Pliki na serwerach FTP, w ramach archiwów, wtyczki lub foldery wirtualne, takie jak pulpit nie mogą być ignorowane.
