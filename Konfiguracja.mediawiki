@@ -340,7 +340,7 @@ Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest try
 <a id="Konfiguracja---Tryb-automatycznego-przełączania">'''Konfiguracja -''' '''''Tryb automatycznego przełączania'''''</a>
 ;                            [[Konfiguracja#automatyczne przełączanie|Wstecz]]
 
-Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycznie za pomocą reguł. Na tej stronie można zdefiniować zasady automatycznej zmiany trybu, na przykład pokazać inny kolor tła dla połączeń FTP.
+Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycznie za pomocą reguł. Na tej stronie można zdefiniować zasady automatycznej zmiany trybu, na przykład pokazać inny kolor tła dla połączeń FTP. <br />
 
 '''Automatyczne przełączanie trybu widoku przy zmianie katalogu'''
 : &nbsp; Włącza lub wyłącza automatyczną zmianę trybu widoku WŁ/WYŁ.
@@ -475,7 +475,7 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 <a id="Konfiguracja---Edycja-Widok">'''Konfiguracja -''' '''''Edycja/Widok'''''</a>
 ;                            [[Konfiguracja#edycja-widok|Wstecz]]
 
-Pozwala na ustawienie przeglądarki klawiszem '''F3''' oraz edytora klawiszem '''F4'''.
+Pozwala na ustawienie przeglądarki klawiszem '''F3''' oraz edytora klawiszem '''F4'''. <br />
 
 Klawiszem F3 można użyć wbudowanej Przeglądarki, lub wybrać program zewnętrzny do przeglądania. Istnieją dwie możliwości, aby wywołać Przeglądarkę wewnętrzną: Dla F3, można wyświetlić plik pod kursorem - wybierz '''Przeglądarkę wewnętrzną pliku pod kursorem''' dla tej opcji. Alternatywnie, można wybrać otwarcie wbudowanego podglądu dla wszystkich '''wybranych plików''', a następnie przejść pomiędzy tymi plikami za pomocą klawisza '''n''' oraz '''p'''. Po wybraniu jednej z tych dwóch metod dla '''F3''', można nadal korzystać z tej drugiej za pomocą '''Shift+F3'''.
 
