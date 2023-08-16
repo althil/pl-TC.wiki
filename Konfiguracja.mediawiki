@@ -449,7 +449,7 @@ Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do kat
 </div><br />
 
 
-<div id="Edycja-Widok" style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;"><a id="Edycja-Widok"></a>
 
 === Edycja/Widok ===
 
