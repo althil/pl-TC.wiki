@@ -1314,17 +1314,17 @@ Wyświetl <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__d
 &nbsp;  [[Konfiguracja#konfiguracja - tryb automatycznego przełączania|Automatyczne przełączanie trybu]] <br />
 &nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
 Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
-&nbsp;  Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup> <br />
+&nbsp;  <!--Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - edycja/widok|Edycja/Widok]] <br />
 &nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
 &nbsp;  [[Konfiguracja#konfiguracja - odśwież|Odświeżanie]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
-&nbsp;  FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>  <br />
+&nbsp;  <!--FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>-->[[Konfiguracja#Konfiguracja - FTP|-FTP]]  <br />
 &nbsp;  Wtyczki  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__plugins.htm</nowiki></sup>  <br />
 &nbsp;  Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>  <br />
 &nbsp;  [[Konfiguracja#konfiguracja - plik dziennika|Plik dziennika]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - lista ignorowanych|Lista ignorowanych]] <br />
-Paker <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__packer.htm </nowiki></sup> <br />
-&nbsp; Paker ZIP <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__zip_packer.htm</nowiki></sup>  <br />
+<!--Paker <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__packer.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - paker|Paker]] <br />
+&nbsp; <!--Paker ZIP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__zip_packer.htm</nowiki></sup> -->[[Konfiguracja#konfiguracja - paker-zip|Paker ZIP]] <br />
 Różne <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>
 <!-- -->
 Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
