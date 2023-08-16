@@ -1300,19 +1300,19 @@ Klawisz skrótu: '''F2''' lub '''CTRL+R'''
 To jest główne okno konfiguracji dla Total Commandera. Większość ustawień może być zmieniona na jednej ze stron tego dialogu.
 
 Do wyboru są podstrony z nagłówkiem:
-<!--
-Układ <nowiki><sup>www.ghisler.ch/help/totalcmd/dialog_box__configuration__layout.htm</sup></nowiki> <br />
-Wyświetl <sup><nowiki>https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> <br />
+<!-- -->
+Układ <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__layout.htm</nowiki></sup> <br />
+Wyświetl <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> <br />
 &nbsp;  Ikony <br />
-&nbsp;  Czcionka <sup><nowiki>https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>  <br />
+&nbsp;  Czcionka <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>  <br />
 &nbsp;  Kolor <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__colors.htm </nowiki></sup> <br />
-&nbsp;  Tabulator  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__tabstops.htm </nowiki></sup> <br />
-&nbsp;  Folder-Zakładki<nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__folder_tabs.htm </nowiki></sup> <br />
+&nbsp;  <span title=Tabulator>Kolumny</span>  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__tabstops.htm </nowiki></sup> <br />
+&nbsp;  Folder-Zakładki<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__folder_tabs.htm </nowiki></sup> <br />
 &nbsp;  Kolumny niestandardowe <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__custom_columns.htm </nowiki></sup> <br />
 &nbsp;  Tryb widoku <br />
 &nbsp;  Automatyczne przełączanie trybu <br />
 &nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
-Operacja <sup><nowiki>>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
+Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
 &nbsp;  Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup> <br />
 &nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
 &nbsp;  Odśwież <br />
@@ -1324,8 +1324,8 @@ Operacja <sup><nowiki>>www.ghisler.ch/help/totalcmd/dialog_box__configuration__o
 &nbsp;  Lista ignorowanych <br />
 Paker <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__packer.htm </nowiki></sup> <br />
 &nbsp; Paker ZIP <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__zip_packer.htm</nowiki></sup>  <br />
-Różne <sup><nowiki>>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>
--->
+Różne <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>
+<!-- -->
 Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 
 : '''Pole &nbsp; &nbsp; &nbsp; &nbsp; Opis'''
