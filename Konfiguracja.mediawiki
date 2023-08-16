@@ -692,7 +692,7 @@ Ustawienia dla wbudowanego klienta FTP
 : &nbsp; Można podać jedną z następujących opcji, jak adres zewnętrzny:
 : &nbsp; 1. Jeżeli otrzymałeś statyczny adres IP od dostawcy usługi dostępu, można wprowadzić go bezpośrednio
 : &nbsp; 2. Jeżeli używasz usługi DynDNS.org, można wprowadzić tutaj nazwę DynDNS
-: &nbsp; 3. Jeżeli masz dostęp do serwera sieci Web, na przykład dostawcy usługi dostępu do Internetu, można utworzyć plik skryptu na serwerze, któremu zgłosi się swój własny adres IP. Następnie wpisz adres pliku skryptu tutaj, np. <nowiki>http://</nowiki><code>www.myservername.com/directory/scriptfile.php</code>
+: &nbsp; 3. Jeżeli masz dostęp do serwera sieci Web, na przykład dostawcy usługi dostępu do Internetu, można utworzyć plik skryptu na serwerze, któremu zgłosi się swój własny adres IP. Następnie wpisz adres pliku skryptu tutaj, np. http:<code>//www.myservername.com/directory/scriptfile.php</code>
 : &nbsp; '''Przykładowy skrypt w php:'''  <nowiki><</nowiki>?php print $_SERVER["REMOTE_ADDR"]; ?>
 '''Kompresuj podczas przesyłania (TRYB Z)'''
 : &nbsp; Kompresji plików "w locie" podczas ich przesyłania, jeżeli serwer ją obsługuje. Używana jest metoda kompresji kompatybilna z ZIP.
