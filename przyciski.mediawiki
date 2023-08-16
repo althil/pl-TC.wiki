@@ -664,6 +664,7 @@ Ta strona pozwala zapisać parametry wyszukiwania częstych wyszukiwań, np. wys
 : &nbsp; '''''Nowość:''''' Umieścić znak '>' w polu "Szukaj" lub "Szukaj w" przed zapisaniem wyszukiwania, aby zachować pole "Szukaj"/"Szukaj w" bez zmian podczas ładowania zapisanego wyszukiwania.
 
 : '''Usuń''' &nbsp; Usuwa wybrane parametry wyszukiwania.
+<br />
 
 
 ====cm_MultiRenameFiles====
@@ -674,131 +675,256 @@ Przycisk 15 . Zmienia nazwę wielu plikom
 
 <a id="Okno-dialogowe---Narzędzie-wielokrotnej-zmiany-nazwy">'''Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy'''</a>
 
-Z tego okna można zmienić nazwę wybranej listy plików w Total Commanderze. Zamiast * i symboli wieloznacznych ?, funkcja ta wykorzystuje symbole zastępcze w nawiasach []. Nowe nazwy są widoczne natychmiast na liście wyników, ale pliki są zmieniane dopiero po naciśnięciu przycisku Rozpocznij!
+Z tego okna można zmienić nazwę wybranej listy plików w Total Commanderze. Zamiast * i symboli wieloznacznych ?, funkcja ta wykorzystuje symbole zastępcze w nawiasach []. Nowe nazwy są widoczne natychmiast na liście wyników, ale pliki są zmieniane dopiero po naciśnięciu przycisku '''Rozpocznij'''!
 
-Nowość w TC9: Gdy istnieją kolizje nazw, np.ponieważ maska zmiany nazwy wielu plików prowadzi do wielu plików o tej samej nazwie, lub plik o tej nazwie już istniał, to masz opcję automatycznie mieniać nazwy plików na "nazwa (2).ext", "nazwa (3).ext" itd. Nie będą wyświetlane w podglądzie.
+('''v>=9'''): Gdy istnieją kolizje nazw, np.ponieważ maska zmiany nazwy wielu plików prowadzi do wielu plików o tej samej nazwie, lub plik o tej nazwie już istniał, to masz opcję automatycznie mieniać nazwy plików na "nazwa (2).ext", "nazwa (3).ext" itd. Nie będą wyświetlane w podglądzie.
 
-Pole Opis
+: '''Pole''' &nbsp; '''Opis'''
 
-Maska zmiany nazwy: nazwa pliku
-W tym polu, można utworzyć definicję nowej nazwy pliku. Poniższe przyciski pozwalają wstawić symbole zastępcze do poprzedniej nazwy, fragmenty nazwy, licznik, lub datę/godzinę pliku. Symbole zastępcze są zawsze w nawiasach [], podczas gdy wszystkie pozostałe litery (bez nawiasów) zostaną umieszczone w nowej nazwie bez zmian.
-Poniżej znajduje się opis wszystkich dostępnych symboli zastępczych! Użyj Shift+Del do usunięcia nie chcianych wpisów z listy.
-Pliki mogą być teraz przenoszone do innych katalogów, poprzez określenie separatorów w nazwie katalogu "\" (ukośnik). Katalogi, które jeszcze nie istnieją zostaną utworzone automatycznie.
-&nbsp; Rozszerzenie Ciąg definicji dla rozszerzenia. W zasadzie wszystkie symbole zastępcze mogą być dodawane do jednego z dwóch pól definicji. Narzędzie zmiany nazwy utworzy ciąg znaków w następujący sposób: Pola w nazwie maski + "." + Pola w rozszerzeniu maski. Powodem, dla którego te dwa pola są rozdzielone jest, zapobieganie przypadkowemu usunięciu rozszerzeń plików, które mogłyby usunąć skojarzenia plików z określonym programem.
+'''Maska zmiany nazwy: nazwa pliku'''
+: &nbsp; W tym polu, można utworzyć definicję nowej nazwy pliku. Poniższe przyciski pozwalają wstawić symbole zastępcze do poprzedniej nazwy, fragmenty nazwy, licznik, lub datę/godzinę pliku. Symbole zastępcze są zawsze w nawiasach [], podczas gdy wszystkie pozostałe litery (bez nawiasów) zostaną umieszczone w nowej nazwie bez zmian.
+: &nbsp; Poniżej znajduje się opis wszystkich dostępnych symboli zastępczych! Użyj Shift+Del do usunięcia nie chcianych wpisów z listy.
+: &nbsp; Pliki mogą być teraz przenoszone do innych katalogów, poprzez określenie separatorów w nazwie katalogu "\" (ukośnik). Katalogi, które jeszcze nie istnieją zostaną utworzone automatycznie.
+: '''Rozszerzenie''' &nbsp; Ciąg definicji dla rozszerzenia. W zasadzie wszystkie symbole zastępcze mogą być dodawane do jednego z dwóch pól definicji. Narzędzie zmiany nazwy utworzy ciąg znaków w następujący sposób: Pola w nazwie maski + "." + Pola w rozszerzeniu maski. Powodem, dla którego te dwa pola są rozdzielone jest, zapobieganie przypadkowemu usunięciu rozszerzeń plików, które mogłyby usunąć skojarzenia plików z określonym programem.
 
-Szukaj & Zastąp Ciąg wprowadzony w polu 'Szukaj' zastępuje ciąg w 'Zastąp'. Tekst w 'Szukaj' NIE uwzględniana wielkości liter! Oba pola obsługują symbole zastępcze (wieloznaczne) * oraz ?. A * Oznacza dowolną ilość znaków, a ? dokładność jednego znaku.
-Funkcja ta jest stosowana PO zmianie nazwy maski!
-Nowość: Teraz można szukać+zastąpić wiele ciągów w jednym kroku! Łańcuchy muszą być oddzielone linią pionową (Alt+124).
-Przykład: Zastąp zaki specjalne+Podkreślenia:
-Szukaj: ä|ö|ü|é|č|ę|ŕ  Zastąp ae|oe|ue|e|e|e|a
+: '''Szukaj & Zastąp''' &nbsp; Ciąg wprowadzony w polu 'Szukaj' zastępuje ciąg w 'Zastąp'. Tekst w 'Szukaj' NIE uwzględniana wielkości liter! Oba pola obsługują symbole zastępcze (wieloznaczne) * oraz ?. A * Oznacza dowolną ilość znaków, a ? dokładność jednego znaku.
+: &nbsp; Funkcja ta jest stosowana PO zmianie nazwy maski!
+: &nbsp; (''v>=9.12''): Teraz można szukać+zastąpić wiele ciągów w jednym kroku! Łańcuchy muszą być oddzielone linią pionową (Alt+124).
+: '''Przykład:''' &nbsp; Zastąp zaki specjalne+Podkreślenia:
+: &nbsp; Szukaj: ä|ö|ü|é|č|ę|ŕ  Zastąp ae|oe|ue|e|e|e|a
 
-^ Przestrzega dużych/małych liter. Może być stosowane w celu zastąpienia dużych liter innymi znakami niż małe litery.
-Przykład: Zastąp Znaki specjalne+Podkreślenia biorące pod uwagę duże/małe litery:
-Szukaj: ä|ö|ü|é|č|ę|ŕ|Ä|Ö|Ü|É|Č|Ę|Ŕ  Zastąp: ae|oe|ue|e|e|e|a|AE|OE|UE|E|E|E|A
+: '''^''' &nbsp; Przestrzega dużych/małych liter. Może być stosowane w celu zastąpienia dużych liter innymi znakami niż małe litery.
+: &nbsp; '''Przykład:''' Zastąp Znaki specjalne+Podkreślenia biorące pod uwagę duże/małe litery:
+: &nbsp; Szukaj: ä|ö|ü|é|č|ę|ŕ|Ä|Ö|Ü|É|Č|Ę|Ŕ  Zastąp: ae|oe|ue|e|e|e|a|AE|OE|UE|E|E|E|A
 
-1x Zastępuje tylko pierwsze wystąpienie szukanego ciągu jeżeli okaże się wielokrotne w nazwie pliku
+: '''1x''' &nbsp; Zastępuje tylko pierwsze wystąpienie szukanego ciągu jeżeli okaże się wielokrotne w nazwie pliku
 
-[E] Zastępuje również szukany tekst w rozszerzeniu.
-Zasady dotyczące postępowania, kiedy ta opcja nie jest zaznaczona:
-1. Podczas używania maski zmiany nazwy, tylko część w "Nazwa pliku" zostanie zmodyfikowana przez szukaj+zastąp.
-2. Podczas ładowania nazw z zewnętrznego pliku tekstowego, część rozpoczynająca się od ostatniej kropki nie będzie zmodyfikowana.
-Przykład: Aby zastąpić wszystkie kropki w nazwie pliku z wyjątkiem rozdzielenia jednej nazwy i rozszerzenia, usuń zaznaczenie tego pola.
+: '''[E]''' &nbsp; Zastępuje również szukany tekst w rozszerzeniu.
+: &nbsp; Zasady dotyczące postępowania, kiedy ta opcja nie jest zaznaczona:
+: &nbsp; 1. Podczas używania maski zmiany nazwy, tylko część w "Nazwa pliku" zostanie zmodyfikowana przez szukaj+zastąp.
+: &nbsp; 2. Podczas ładowania nazw z zewnętrznego pliku tekstowego, część rozpoczynająca się od ostatniej kropki nie będzie zmodyfikowana.
+: &nbsp; '''Przykład:''' Aby zastąpić wszystkie kropki w nazwie pliku z wyjątkiem rozdzielenia jednej nazwy i rozszerzenia, usuń zaznaczenie tego pola.
 
-RegEx Teraz obsługuje wyrażenia regularne.
-Subst. Podstawianie: Cała nazwa pliku będzie zastąpiona znakami wprowadzonymi w polu 'Zastąp'. Jeżeli ta opcja nie jest zaznaczona, będzie zastąpione tylko znalezione wyrażenie. Możesz pracować z podwyrażeniami, zobacz przykład w wyrażenia regularne.
+: '''RegEx''' &nbsp; Teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne.]]
+: '''Subst.''' &nbsp; Podstawianie: Cała nazwa pliku będzie zastąpiona znakami wprowadzonymi w polu 'Zastąp'. Jeżeli ta opcja nie jest zaznaczona, będzie zastąpione tylko znalezione wyrażenie. Możesz pracować z podwyrażeniami, zobacz przykład w [[TC-box#wyrażenia regularne|wyrażenia regularne]].
 
-Duże/małe litery Konwertuje wielkość liter całego ciągu na wielkie litery/małe litery/pierwsza litera wielka, pozostałe małe. Funkcja ta jest stosowana PO zastosowaniu maski zmiany nazw i funkcji szukaj&zastąp. Użyj [U], [L] oraz [n] Symbole zastępcze poddają konwersji tylko niektóre części nazwy na duże/małe litery!
+: '''Duże/małe litery''' &nbsp; Konwertuje wielkość liter całego ciągu na wielkie litery/małe litery/pierwsza litera wielka, pozostałe małe. Funkcja ta jest stosowana PO zastosowaniu maski zmiany nazw i funkcji szukaj&zastąp. Użyj [U], [L] oraz [n] Symbole zastępcze poddają konwersji tylko niektóre części nazwy na duże/małe litery!
 
-&nbsp; Otwiera menu kontekstowe z następującymi opcjami:
-Ładowanie nazwy z pliku: Określa plik tekstowy, z którego powinny być załadowane nowe nazwy
-Edycja nazw: Zapisuje bieżące nazwy docelowe w pliku tekstowym, edytuje je i wkleja z powrotem.
-Konfiguracja edytora: Wybierz inny edytor do edycji plików. Upewnij się, że edytor zapisuje jako zwykły tekst!
-Menu można otworzyć za pomocą F10.
+: &nbsp; &nbsp; Otwiera menu kontekstowe z następującymi opcjami:
+: &nbsp; '''Ładowanie nazwy z pliku:''' Określa plik tekstowy, z którego powinny być załadowane nowe nazwy
+: &nbsp; '''Edycja nazw:''' Zapisuje bieżące nazwy docelowe w pliku tekstowym, edytuje je i wkleja z powrotem.
+: &nbsp; '''Konfiguracja edytora:''' Wybierz inny edytor do edycji plików. Upewnij się, że edytor zapisuje jako zwykły tekst!
+: &nbsp; Menu można otworzyć za pomocą F10.
 
-Definiowanie licznika [C] Pozwala na zdefiniowanie licznika dla pola(ól) [C].
-Rozpocznij od: Numer pierwszego pliku. Pliki są numerowane w taki sam sposób, jak są one widoczne na liście wyników. Można sortować listę wyników, podobnie jak w oknie głównym programu Total Commandera. Dodatkowo można zmienić kolejność poszczególnych elementów za pomocą przeciągnij&upuść, lub klawiszami Shift+Kursor.
-Krok po: Licznik jest zwiększony/zmniejszony o tą wartość.
-Cyfry: Szerokość pola licznika. Jeżeli cyfrą jest >1, narzędzie zmiany nazwy wstawi zera, aby uzyskać stałą szerokość pola numerycznego.
+: '''Definiowanie licznika [C]''' &nbsp; Pozwala na zdefiniowanie licznika dla pola(ól) [C].
+: '''Rozpocznij od:''' &nbsp; Numer pierwszego pliku. Pliki są numerowane w taki sam sposób, jak są one widoczne na liście wyników. Można sortować listę wyników, podobnie jak w oknie głównym programu Total Commandera. Dodatkowo można zmienić kolejność poszczególnych elementów za pomocą przeciągnij&upuść, lub klawiszami Shift+Kursor.
+: '''Krok po:''' &nbsp; Licznik jest zwiększony/zmniejszony o tą wartość.
+: '''Cyfry:''' &nbsp; Szerokość pola licznika. Jeżeli cyfrą jest >1, narzędzie zmiany nazwy wstawi zera, aby uzyskać stałą szerokość pola numerycznego.
 
-F2 Ładuj/zapisz ustawienia
-Umożliwia załadowanie lub zapisanie ustawień narzędzia wielokrotnej zmiany nazwy.
-<nowiki><</nowiki>Domyślne> Ustawia domyślne ustawienia (bez zmian w nazwach)
-Zapisz ustawienia
-Umożliwia zapis aktualnych ustawień
-Usuń wpisy Usuwa ostatnio wybrany wpis z listy
-Wpis nazwy Ładuje zapisane wcześniej ustawienia
+'''F2 Ładuj/zapisz ustawienia'''
+: &nbsp; Umożliwia załadowanie lub zapisanie ustawień narzędzia wielokrotnej zmiany nazwy.
+: '''<nowiki><</nowiki>Domyślne>''' &nbsp; Ustawia domyślne ustawienia (bez zmian w nazwach)
+'''Zapisz ustawienia'''
+: &nbsp; Umożliwia zapis aktualnych ustawień
+: '''Usuń wpisy''' &nbsp; Usuwa ostatnio wybrany wpis z listy
+: '''Wpis nazwy''' &nbsp; Ładuje zapisane wcześniej ustawienia
 
-<Nagłówek listy plików> Pozwala na sortowanie według starych nazw, rozszerzeń, rozmiarów lub znaczników czasu
-<nowiki><</nowiki>Lista plików> Zmodyfikowane nazwy pokazano w kolumnie Nowa nazwa. Wszystkie zmiany w powyższych polach są natychmiast pokazane w tej kolumnie, lecz pliki nie są faktycznie zmienione aż do momentu naciśnięcia przycisku Rozpocznij!. Jeżeli maska ??zmiany nazwy zawiera błąd, jest wyświetlany jest strumień <nowiki><</nowiki>Błąd!>.
-Poszczególne pozycje mogą być przenoszone w górę/w dół za pomocą przeciągnij&upuść lub klawiszami Shift+Kursor. Jest to przydatne do zmiany kolejności pliku dla funkcji licznika.
+: '''<nowiki><</nowiki>Nagłówek listy plików>''' &nbsp; Pozwala na sortowanie według starych nazw, rozszerzeń, rozmiarów lub znaczników czasu
+: '''<nowiki><</nowiki>Lista plików>''' &nbsp; Zmodyfikowane nazwy pokazano w kolumnie '''Nowa nazwa'''. Wszystkie zmiany w powyższych polach są natychmiast pokazane w tej kolumnie, lecz pliki nie są faktycznie zmienione aż do momentu naciśnięcia przycisku '''Rozpocznij!'''. Jeżeli maska <!--??-->zmiany nazwy zawiera błąd, jest wyświetlany jest strumień '''<nowiki><</nowiki>Błąd!>'''.
+: &nbsp; Poszczególne pozycje mogą być przenoszone w górę/w dół za pomocą przeciągnij&upuść lub klawiszami Shift+Kursor. Jest to przydatne do zmiany kolejności pliku dla funkcji licznika.
 
-(następny krok) Ładuje wyniki zmiany nazwy w następnym etapie zmiany nazwy. Przydatne, jeżeli chcesz zastosować wiele reguł Zmiany nazwy w tym samym zestawie plików. Skrót: F5.
-Start! Rozpoczyna zmieniać nazwy plików. Nie będzie ostrzeżenia jeżeli występują konflikty nazw.
-Cofnij Próbuje cofnąć operację Zmiany nazwy w odwrotnej kolejności (najpierw ostatnio zmienione pliki). Działa to również PO zamknięciu Narzędzia wielokrotnej zmiany nazwy! Wystarczy je ponownie otworzyć z dowolnego pliku(ów).
-Lista wyników Tworzy sprawozdanie ze zmiany nazwy plików.
-Zamknij Zamyka okno dialogowe bez żadnych dalszych działań.
+: &nbsp; (następny krok) &nbsp; Ładuje wyniki zmiany nazwy w następnym etapie zmiany nazwy. Przydatne, jeżeli chcesz zastosować wiele reguł Zmiany nazwy w tym samym zestawie plików. Skrót: F5.
+: '''Start!''' &nbsp; Rozpoczyna zmieniać nazwy plików. Nie będzie ostrzeżenia jeżeli występują konflikty nazw.
+: '''Cofnij''' &nbsp; Próbuje cofnąć operację Zmiany nazwy w odwrotnej kolejności (najpierw ostatnio zmienione pliki). Działa to również PO zamknięciu Narzędzia wielokrotnej zmiany nazwy! Wystarczy je ponownie otworzyć z dowolnego pliku(ów).
+: '''Lista wyników''' &nbsp; Tworzy sprawozdanie ze zmiany nazwy plików.
+: '''Zamknij''' &nbsp; Zamyka okno dialogowe bez żadnych dalszych działań.
 
+____
 
-
-Tutaj znajdziesz opis wszystkich dostępnych symboli zastępczych. WAŻNE: Istotne są duże/małe litery!
-[N] stara nazwa pliku BEZ rozszerzenia
-[N1] Pierwszy znak nazwy oryginalnej
-[N2-5] Znaki od 2 do 5 ze starej nazwy (sumarycznie do 4 znaki). Dwubajtowe (np. znaki chińskie, japońskie) są liczone jako 1 znak! Pierwsza litera jest dostępna z '1'.
-[N2,5] 5 znaków rozpoczyna się od 2 znaku
-[N2-] Wszystkie znaki rozpoczynając od 2 znaku
-[N02-9] Znaki 2-9, wypełniają lewą stronę zerami jeżeli nazwa krótszy niż wymagana (w tym przykładzie 8): "abc" -> "000000bc"
-[N 2-9] Znaki 2-9, wypełniają lewą stronę spacjami jeżeli nazwa jest krótsza niż wymagana (w tym przykładzie 8): "abc" -> "      bc"
-[N-8,5] 5 znaków rozpoczynając od 8 ostatniego znaku (licząc od końca nazwy)
-[N-8-5] Znaki od 8-ego ostatniego do 5-ego ostatniego znaku
-[N2--5] Znaki od 2-go do 5-go ostatniego znaku
-[N-5-] Znaki od 5-go ostatniego znaku do końca nazwy
-[A] Stara nazwa pliku Z rozszerzeniem (A11 znaków w nazwie), bez ścieżki
-[2-5] Znaki 2-5 z nazwy WŁĄCZNIE ze ścieżkamii i rozszerzeniami (inne liczby jak w definicji [N])
-[P] Wklej nazwę z katalogu nadrzędnego, np. po zmianie nazwy c:\katalog\plik.txt -> wklejany "katalog".
-Współpracuje również z: [P2-5], [P2,5], [P-8,5], [P-8-5] oraz [P2-], zobacz opis powyżej [N].
-[G] Katalog poziom wyżej (użycie: zobacz [P]).
-[E] Rozszerzenie
-[E1-2] Znaki 1-2 z rozszerzeniem (takie same zakresy jak w definicji [N])
-[C] Wklej licznik, jak zdefiniowano w Definicji licznika pole
-[C10+5:3] Wklej licznik, z ustawieniami licznika zdefiniowanymi bezpośrednio. W tym przykładzie, rozpoczynając od 10, krok to 5, ilość użytych cyfr 3.
-Częściowe definicje, takie jak [C10] lub [C+5] lub [C:3] są również akceptowane.
-Wskazówka: pola w Definicji licznika będą ignorowane, jeżeli opcje określono bezpośrednio w polu [C].
-[C+1/100] Nowość: Liczba ułamkowa: Wklej licznik, lecz zwiększy to tylko co n plików (w tym przykładzie: co 100 plików).
-Może być używane do przenoszenia określonej ilości plików do podkatalogu, np. [C+1/100]\[N]
-[Caa+1] Wklej licznik z ustawieniami licznika zdefiniowanymi bezpośrednio. W tym przykładzie, rozpoczyna się od aa, krok to 1 litera, użyj 2 cyfr (zdefiniowane przez długość 'aa')
-[C:a] Wklej licznik, określając automatycznie długość cyfr, w zależności od ilości plików. kombinacje takie jak [C10+10:a] są również dozwolone.
-[T1] After this position, use last modification date/time from renamed file for all date/time fields (default).
-Note: These are just switches! Use them with the other time placeholders, e.g. [T1][YMD] [hms]
-[T2] After this position, use current date/time (when rename dialog was opened)
-[T3] After this position, use current date/time (when rename options were last changed)
-[d] Paste date as defined in current country settings. / is replaced by a dash
-[Y] Paste year in 4 digit form
-[y] Paste year in 2 digit form
-[M] Paste month, always 2 digit
-[D] Paste day, always 2 digit
-[t] Paste time, as defined in current country settings. : is replaced by a dot.
-[h] Paste hours, always in 24 hour 2 digit format (0-23)
-[H] Paste hours, always in 12 hour 2 digit format (1-12)
-[i] am/pm indicator in English, e.g. for time format 10.30pm. Use [i1] for just a or p, e.g. 10.30p.
-[m] Paste minutes, always in 2 digit format
-[s] Paste seconds, always in 2 digit format
-[u] Convert all composite characters (e.g. separate a and ^) to precomposed characters (â). Must be the first placeholder in the command.
-[U] All characters after this position in uppercase
-[L] All characters after this position in lowercase
-[F] First letter of each word uppercase after this position, all others lowercase
-[n] All characters after this position again as in original name (upper/lowercase unchanged)
-[%x%] Insert value of environment variable "x". Also supports ranges like [%x%1-5]
-[%x%\] Same as [%x%], but only the last part of a path (e.g. c:\temp -> temp)
-[%x%_] Same as [%x%], but replace all backslashes in paths by the provided character (here: "_") and remove the ":"
-[[] Insert square bracket: open
-[]] Insert square bracket: close (cannot be combined with other commands inside the square bracket!)
-[=pluginname.fieldname.unit]
-Wstaw pole o nazwie "nazwa pola" z wtyczki zawartości o nazwie "Nazwa wtyczki". "Jednostka" może być opcjonalna (jeżeli jest obsługiwan przez te pole), lub formater pola podobnie jak YMD dla pól daty. Można użyć [=?] Przycisku Wtyczka do wstawienia pól wtyczki.
-[=pluginname.fieldname.unit:4-7]
-Tak samo jak powyżej, ale dla ciągów częściowych (tutaj: 4-7 liter).
-Obsługuje te same zakresy jak pola [N] (patrz powyżej), w tym spacje i zera.
+Tutaj znajdziesz opis wszystkich dostępnych symboli zastępczych. '''WAŻNE:''' Istotne są duże/małe litery!
+: '''[N]''' &nbsp; stara nazwa pliku BEZ rozszerzenia
+: '''[N1]''' &nbsp; Pierwszy znak nazwy oryginalnej
+: '''[N2-5]''' &nbsp; Znaki od 2 do 5 ze starej nazwy (sumarycznie do 4 znaki). Dwubajtowe (np. znaki chińskie, japońskie) są liczone jako 1 znak! Pierwsza litera jest dostępna z '1'.
+: '''[N2,5]''' &nbsp; 5 znaków rozpoczyna się od 2 znaku
+: '''[N2-]''' &nbsp; Wszystkie znaki rozpoczynając od 2 znaku
+: '''[N02-9]''' &nbsp; Znaki 2-9, wypełniają lewą stronę zerami jeżeli nazwa krótszy niż wymagana (w tym przykładzie 8): "abc" -> "000000bc"
+: '''[N 2-9]''' &nbsp; Znaki 2-9, wypełniają lewą stronę spacjami jeżeli nazwa jest krótsza niż wymagana (w tym przykładzie 8): "abc" -> "      bc"
+: '''[N-8,5]''' &nbsp; 5 znaków rozpoczynając od 8 ostatniego znaku (licząc od końca nazwy)
+: '''[N-8-5]''' &nbsp; Znaki od 8-ego ostatniego do 5-ego ostatniego znaku
+: '''[N2--5]''' &nbsp; Znaki od 2-go do 5-go ostatniego znaku
+: '''[N-5-]''' &nbsp; Znaki od 5-go ostatniego znaku do końca nazwy
+: '''[A]''' &nbsp; Stara nazwa pliku Z rozszerzeniem (A11 znaków w nazwie), bez ścieżki
+: '''[2-5]''' &nbsp; Znaki 2-5 z nazwy WŁĄCZNIE ze ścieżkamii i rozszerzeniami (inne liczby jak w definicji [N])
+: '''[P]''' &nbsp; Wklej nazwę z katalogu nadrzędnego, np. po zmianie nazwy c:\katalog\plik.txt -> wklejany "katalog".
+: &nbsp; &nbsp; Współpracuje również z: '''[P2-5]''', '''[P2,5]''', '''[P-8,5]''', '''[P-8-5]''' oraz '''[P2-]''', zobacz opis powyżej '''[N]'''.
+: '''[G]''' &nbsp; Katalog poziom wyżej (użycie: zobacz [P]).
+: '''[E]''' &nbsp; Rozszerzenie
+: '''[E1-2]''' &nbsp; Znaki 1-2 z rozszerzeniem (takie same zakresy jak w definicji [N])
+: '''[C]''' &nbsp; Wklej licznik, jak zdefiniowano w '''Definicji licznika''' pole
+: '''[C10+5:3]''' &nbsp; Wklej licznik, z ustawieniami licznika zdefiniowanymi bezpośrednio. W tym przykładzie, rozpoczynając od 10, krok to 5, ilość użytych cyfr 3.
+: &nbsp; &nbsp; Częściowe definicje, takie jak '''[C10]''' lub '''[C+5]''' lub '''[C:3]''' są również akceptowane.
+: &nbsp; '''Wskazówka:''' pola w '''Definicji licznika''' będą ignorowane, jeżeli opcje określono bezpośrednio w polu [C].
+: '''[C+1/100]''' &nbsp; ('''v>=9.12'''): Liczba ułamkowa: Wklej licznik, lecz zwiększy to tylko co n plików (w tym przykładzie: co 100 plików).
+: &nbsp; Może być używane do przenoszenia określonej ilości plików do podkatalogu, np. '''[C+1/100]\[N]'''
+: '''[Caa+1]''' &nbsp; Wklej licznik z ustawieniami licznika zdefiniowanymi bezpośrednio. W tym przykładzie, rozpoczyna się od aa, krok to 1 litera, użyj 2 cyfr (zdefiniowane przez długość 'aa')
+: '''[C:a]''' &nbsp; Wklej licznik, określając automatycznie długość cyfr, w zależności od ilości plików. kombinacje takie jak '''[C10+10:a]''' są również dozwolone.
+: '''[T1]''' &nbsp; Po tej pozycji użyj daty/czasu ostatniej modyfikacji z pliku o zmienionej nazwie dla wszystkich pól daty/czasu (domyślnie).
+Uwaga: to tylko przełączniki! Użyj ich z innymi symbolami zastępczymi czasu, np. '''[T1][YMD] [hms]'''
+: '''[T2]''' &nbsp; Po tej pozycji użyj bieżącej daty/godziny (kiedy zostało otwarte okno dialogowe zmiany nazwy)
+: '''[T3]''' &nbsp; Po tej pozycji użyj bieżącej daty/godziny (kiedy ostatnio zmieniono opcje zmiany nazwy)
+: '''[d]''' &nbsp; Wklej datę zdefiniowaną w bieżących ustawieniach kraju. / jest zastępowane myślnikiem
+: '''[T]''' &nbsp; Wklej rok w formie 4-cyfrowej
+: '''[y]''' &nbsp; Wklej rok w postaci 2-cyfrowej
+: '''[M]''' &nbsp; Wklej miesiąc, zawsze 2 cyfry
+: '''[D]''' &nbsp; Wklej dzień, zawsze 2 cyfry
+: '''[t]''' &nbsp; Czas wklejenia, zgodnie z ustawieniami bieżącego kraju. : jest zastępowane kropką.
+: '''[h]''' &nbsp; Wklej godziny, zawsze w 24-godzinnym formacie 2-cyfrowym (0-23)
+: '''[H]''' &nbsp; Wklej godziny, zawsze w 12-godzinnym formacie 2-cyfrowym (1-12)
+: '''[i]''' &nbsp; wskaźnik am/pm w języku angielskim, np. dla formatu czasu 22:30. Użyj [i1] tylko dla a lub p, np. 10:30
+: '''[m]''' &nbsp; Wklej minuty, zawsze w formacie 2-cyfrowym
+: '''[s]''' &nbsp; Wklej sekundy, zawsze w formacie 2-cyfrowym
+: '''[u]''' &nbsp; Zamień wszystkie znaki złożone (np. oddziel a i ^) na znaki złożone (â). Musi być pierwszym symbolem zastępczym w poleceniu.
+: '''[U]''' &nbsp; Wszystkie znaki po tej pozycji pisane są wielkimi literami
+: '''[L]''' &nbsp; Wszystkie znaki po tej pozycji małymi literami
+: '''[F]''' &nbsp; Pierwsza litera każdego słowa wielka po tej pozycji, wszystkie pozostałe małe
+: '''[n]''' &nbsp; Wszystkie znaki po tej pozycji ponownie jak w oryginalnej nazwie (wielkie/małe litery bez zmian)
+: '''[%x%]''' &nbsp; Wstaw wartość [[przyciski#zmienne środowiskowe|zmiennej środowiskowej]] „x”. Obsługuje również zakresy takie jak [%x%1-5]
+: '''[%x%\]''' &nbsp; To samo co '''[%x%]''', ale tylko ostatnia część ścieżki (np. c:\temp -> temp)
+: '''[%x%_]''' &nbsp; To samo co '''[%x%]''', ale zamień wszystkie ukośniki odwrotne w ścieżkach na podany znak (tutaj: „_”) i usuń „:”
+: '''[[]''' &nbsp; Wstaw nawias kwadratowy: otwórz
+: '''[]]''' &nbsp; Wstaw nawias kwadratowy: zamknij (nie można łączyć z innymi poleceniami wewnątrz nawiasu kwadratowego!)
+'''[=pluginname.fieldname.unit]'''
+: &nbsp; Wstaw pole o nazwie "nazwa pola" z wtyczki zawartości o nazwie "Nazwa wtyczki". "Jednostka" może być opcjonalna (jeżeli jest obsługiwan przez te pole), lub formater pola podobnie jak YMD dla pól daty. Można użyć '''[=?] Przycisku Wtyczka''' do wstawienia pól wtyczki.
+'''[=pluginname.fieldname.unit:4-7]'''
+: &nbsp; Tak samo jak powyżej, ale dla ciągów częściowych (tutaj: 4-7 liter).
+: &nbsp; Obsługuje te same zakresy jak pola [N] (patrz powyżej), w tym spacje i zera.
 <br /><br />
 
+
+<a id="Zmienne środowiskowe">Zmienne środowiskowe</a>
+
+Total Commander obsługuje 5 typów zmiennych środowiskowych:
+: '''1. Zwykłe zmienne środowiskowe Windows''', np. %TEMP% lub %USERNAME%, które można ustawić za pomocą Panelu sterowania - System. Możesz zobaczyć zmienne środowiskowe zdefiniowane w twoim systemie, wybierając "Polecenia" - "Otwórz okno wiersza poleceń" i wprowadź polecenie '''set'''.
+
+: '''2. Wewnętrzne zmienne Total Commandera:'''
+:: %COMMANDER_DRIVE% &nbsp; &nbsp; Dysk, na którym jest zainstalowany Total Commander
+:: %COMMANDER_EXE% &nbsp; &nbsp; Nazwa pliku Total Commander wraz ze ścieżką
+:: %COMMANDER_INI% &nbsp; &nbsp; Plik ustawień Total Commander, w tym ścieżka
+:: %COMMANDER_INSTANCE% &nbsp; &nbsp; Numer instancji, jak pokazano na pasku tytułu (pierwsza instancja = 1)
+:: %COMMANDER_PATH% &nbsp; &nbsp; %$name%Katalog Total Commander
+
+: '''3. Pseudozmienne środowiskowe z parametrów funkcji ShGetSpecialFolderLocation'''. Składnia: %$name%
+: Obsługiwane są następujące zmienne:
+: APPDATA,
+: DESKTOP,
+: PERSONAL,
+: PROGRAMS,
+: STARTMENU,
+: STARTUP,
+: FONTS,
+: MYPICTURES,
+: LOCAL_APPDATA,
+: COMMON_APPDATA,
+: COMMON_DESKTOPDIRECTORY,
+: COMMON_DOCUMENTS,
+: COMMON_PROGRAMS,
+: COMMON_STARTMENU,
+: COMMON_STARTUP,
+: COMMON_PICTURES,
+: MYVIDEO,
+: MYMUSIC
+
+: '''4. Pseudozmienne środowiskowe z parametrów funkcji SHGetKnownFolderPath'''. Składnia: %$name%
+: Obsługiwane są następujące zmienne:
+: AccountPictures,
+: AdminTools,
+: CameraRoll,
+: CDBurning,
+: CommonAdminTools,
+: CommonOEMLinks,
+: CommonPrograms,
+: CommonStartMenu,
+: CommonStartup,
+: CommonTemplates,
+: Contacts,
+: Cookies,
+: Desktop,
+: DeviceMetadataStore,
+: Documents,
+: Downloads,
+: Favorites,
+: GameTasks,
+: History,
+: ImplicitAppShortcuts,
+: InternetCache,
+: Libraries,
+: : Links,
+: LocalAppData,
+: LocalAppDataLow,
+: LocalizedResourcesDir,
+: Music,
+: NetHood,
+: OriginalImages,
+: PhotoAlbums,
+: Pictures,
+: Playlists,
+: PrintHood,
+: Profile,
+: ProgramData,
+: ProgramFiles,
+: ProgramFilesX64,
+: ProgramFilesX86,
+: ProgramFilesCommon,
+: ProgramFilesCommonX64,
+: ProgramFilesCommonX86,
+: Public,
+: PublicDesktop,
+: PublicDocuments,
+: PublicDownloads,
+: PublicGameTasks,
+: PublicLibraries,
+: PublicMusic,
+: PublicPictures,
+: PublicRingtones,
+: PublicUserTiles,
+: PublicVideos,
+: QuickLaunch,
+: Recent,
+: ResourceDir,
+: Ringtones,
+: RoamingAppData,
+: RoamedTileImages,
+: RoamingTiles,
+: SampleMusic,
+: SamplePictures,
+: SamplePlaylists,
+: SampleVideos,
+: SavedGames,
+: SavedPictures,
+: SavedSearches,
+: Screenshots,
+: SearchHistory,
+: SearchTemplates,
+: SendTo,
+: SidebarDefaultParts,
+: SidebarParts,
+: SkyDrive,
+: SkyDriveCameraRoll,
+: SkyDriveDocuments,
+: SkyDrivePictures,
+: System,
+: SystemX86,
+: Templates,
+: UserPinned,
+: UserProfiles,
+: UserProgramFiles,
+: UserProgramFilesCommon,
+: Videos,
+: Windows
+
+: '''5. Przekazywanie identyfikatora GUID bezpośrednio do funkcji SHGetKnownFolderPath'''. Składnia: %${GUID}%
+:: Przykład:
+: &nbsp; %${374DE290-123F-4565-9164-39C4925E467B}%  -> folder pobierania, taki sam jak %$Downloads%
 
 ====cm_FileSync====
 
