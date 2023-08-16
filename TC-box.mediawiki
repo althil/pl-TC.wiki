@@ -40,7 +40,7 @@ L<nowiki><</nowiki>x> Jako OSTATNI parametr: Ładuj szukanie z nazwą <nowiki><<
 : '''/O=list_name''' &nbsp; Tylko w połączeniu z /S=S: Przekazuje plik listy dla funkcji "Tylko wybrane (w oknie głównym)", np. /O=%F
 : '''/T''' &nbsp; Otwiera podany katalog(i) w nowej zakładce(ach). Teraz pracuje również gdy Total Commander nie jest jeszcze otwarty.
 : '''/P=''' &nbsp; Ustawia aktywny panel po uruchomieniu programu: /P=L lewy, /P=R prawy. Nadpisuje wincmd.ini opcja ActiveRight=.
-: '''/i=name.ini''' &nbsp; Używa innego pliku INI nazwa.ini, zamiast wincmd.ini do zapisania ustawień (zobacz również: [https://www.ghisler.ch/help/totalcmd/ini_file_settings.htm Opis pliku INI] ).
+: '''/i=name.ini''' &nbsp; Używa innego pliku INI nazwa.ini, zamiast wincmd.ini do zapisania ustawień (zobacz również: <!--[https://www.ghisler.ch/help/totalcmd/ini_file_settings.htm Opis pliku INI]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|Opis pliku INI]] ).
 : '''/F=ftpname.ini''' &nbsp; Używa innego pliku INI nazwa.ini, zamiast wcx_ftp.ini do zapisania ustawień dla wbudowanego klienta FTP.
 : '''/d=<nowiki><</nowiki>x>''' &nbsp; Opóźnia uruchomienie Total Commandera o <nowiki><</nowiki>x> sekund (przeznaczone dla foldera startowego, jeżeli są problemy z innymi programami, które uruchamiają się w tym samym czasie)
 : '''/INSTALLDRIVER''' &nbsp; Systemy oparte na systemie Windows NT) Zainstaluj sterownik portu równoległego - wystarczy, jeżeli chcesz używać [https://www.ghisler.ch/help/totalcmd/direct_cable_connection_through_parallel_port.htm połączenia portu równoległego] jako zwykły użytkownik, a nie jako administrator. Musi być uruchamiany jako administrator 
