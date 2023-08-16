@@ -517,7 +517,7 @@ Ta strona pozwala na wyszukiwanie nazw plików, części nazw plików oraz tekst
 
 : '''Napędy''' &nbsp; Wybiera napęd(y), które chcesz wyszukać. Można wybrać wiele napędów.
 
-: '''RegEx''' &nbsp; Szukaj w nazwach plików przy użyciu [[TC-box#Wyrażenia regularne|wyrażeń regularnych]].
+: '''RegEx''' &nbsp; Szukaj w nazwach plików przy użyciu [[TC-box#wyrażenia regularne|wyrażeń regularnych]].
 
 '''Wyszukiwanie tylko w wybranych katalogach/plikach'''
 : &nbsp; Wyszukuje tylko w wybranych plików i katalogów w oknie pliku aktywnego Total Commandera. Pozwala uwzględnić/wykluczyć poszczególne pliki i katalogi z wyszukiwania. Obecnie nie jest dostępne w "Szukaj w osobnym procesie" (Alt+Shift+F7).
@@ -531,44 +531,44 @@ Ta strona pozwala na wyszukiwanie nazw plików, części nazw plików oraz tekst
 
 ____
 
-Znajdź tekst Jeżeli ta opcja jest zaznaczona, można wpisać tekst do wyszukania. Dzięki \t znajdziesz pozycje tabulacji oraz \n podziały wiersza (ENTER) w tekstach. Aby znaleźć lewy ukośnik, należy podać go dwukrotnie: \\ .
+: &nbsp; '''Znajdź tekst''' &nbsp; Jeżeli ta opcja jest zaznaczona, można wpisać tekst do wyszukania. Dzięki \t znajdziesz pozycje tabulacji oraz \n podziały wiersza (ENTER) w tekstach. Aby znaleźć lewy ukośnik, należy podać go dwukrotnie: \\ .
 
-Tylko całe wyrażenia Ogranicza wyszukiwanie tylko do całych wyrażeń.
-Z uwzględnieniem wielkości liter Rozpoznaje przypadki (małe lub duże litery) wyrażenia.
-Przykład: Windows znajduje tylko "Windows", ale nie "WINDOWS"
-RegEx (2) Szukaj w zawartości pliku za pomocą wyrażeń regularnych.
-Hex Szukaj znaków szesnastkowych, np. 00 FF 12, lub mieszanych, np. "PK"0102
-Uwaga: Kiedy wielkość liter nie jest zaznaczona, znaki o różnej wielkości liter będzie można także znaleźć. Przykład: 4B nie tylko znalezione 'K', ale również mała litera 'k' (Hex. 6B)
-Znajdź pliki NIE zawierające tekstu
-Wyszukuje wszystkie pliki, które nie zawierają danego tekstu, ale spełniają wszystkie pozostałe kryteria wyszukiwania. Aplikacja: Wiele plików musi być modyfikowane, a tylko jeszcze nie modyfikowane powinny być pokazane.
+: &nbsp; '''Tylko całe wyrażenia''' &nbsp; Ogranicza wyszukiwanie tylko do całych wyrażeń.
+: '''Z uwzględnieniem wielkości liter''' &nbsp; Rozpoznaje przypadki (małe lub duże litery) wyrażenia.
+: &nbsp; Przykład: '''Windows''' znajduje tylko "Windows", ale nie "WINDOWS"
+: '''RegEx (2)''' &nbsp; Szukaj w zawartości pliku za pomocą wyrażeń regularnych.
+: '''Hex''' &nbsp; Szukaj znaków szesnastkowych, np. 00 FF 12, lub mieszanych, np. "PK"0102
+: &nbsp; '''Uwaga:''' Kiedy wielkość liter nie jest zaznaczona, znaki o różnej wielkości liter będzie można także znaleźć. Przykład: '''4B''' nie tylko znalezione 'K', ale również mała litera 'k' (Hex. '''6B''')
+'''Znajdź pliki NIE zawierające tekstu'''
+: &nbsp; Wyszukuje wszystkie pliki, które nie zawierają danego tekstu, ale spełniają wszystkie pozostałe kryteria wyszukiwania. Aplikacja: Wiele plików musi być modyfikowane, a tylko jeszcze nie modyfikowane powinny być pokazane.
 
 Kodowanie: Teraz można sprawdzić więcej niż jedną z następujących opcji w tym samym czasie:
-Zestaw znaków ANSI (Windows)
-Używa zestawu znaków Windows z kodowaniem języka domyślnego
-Zestaw znaków ASCII (DOS) Znaki specjalne, takie jak znak funta (€) są tłumaczone na ich odpowiedniki DOS (mają inne miejsce w zestawie znaków DOS niż w zestawie znaków systemu Windows).
-Unicode UTF-16 Szukaj w plikach Unicode. W tych przypadkach, każda litera jest kodowana przez 2 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000.
-UTF8 Szukaj w plikach Unicode zakodowanych UTF-8. W nich, każda litera jest kodowana przez 1 do 4 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000. Uwaga: W tej chwili wyszukiwania UTF-8 jest rozróżniana wielkość liter (ze względu na ograniczenia używanej funkcji wyszukiwania).
-Office xml (docx, xlsx, odt itp.)+EPUB Wyszukiwanie w Microsoft Office, OpenOffice/LibreOffice oraz plikach EPUB, które właśnie zmieniły nazwę plików ZIP zawierające tekst HTML lub XML. Nie ma potrzeby sprawdzania opcji "Szukaj archiwów".
-Wtyczki: ... Szukaj w określoej zawartości wtyczek dla tekstu podanego w "Szukanie tekstu". Użyteczne np. znajdź komentarze lub tekst pdf.
+'''Zestaw znaków ANSI (Windows)'''
+: &nbsp; Używa zestawu znaków Windows z kodowaniem języka domyślnego
+: '''Zestaw znaków ASCII (DOS)''' &nbsp; Znaki specjalne, takie jak znak funta (€) są tłumaczone na ich odpowiedniki DOS (mają inne miejsce w zestawie znaków DOS niż w zestawie znaków systemu Windows).
+: '''Unicode UTF-16''' &nbsp; Szukaj w plikach Unicode. W tych przypadkach, każda litera jest kodowana przez 2 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000.
+: '''UTF8''' &nbsp; Szukaj w plikach Unicode zakodowanych UTF-8. W nich, każda litera jest kodowana przez 1 do 4 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000. Uwaga: W tej chwili wyszukiwania UTF-8 jest rozróżniana wielkość liter (ze względu na ograniczenia używanej funkcji wyszukiwania).
+: '''Office xml (docx, xlsx, odt itp.)+EPUB''' &nbsp; Wyszukiwanie w Microsoft Office, OpenOffice/LibreOffice oraz plikach EPUB, które właśnie zmieniły nazwę plików ZIP zawierające tekst HTML lub XML. Nie ma potrzeby sprawdzania opcji "Szukaj archiwów".
+: '''Wtyczki: ...''' &nbsp; Szukaj w określoej zawartości wtyczek dla tekstu podanego w "Szukanie tekstu". Użyteczne np. znajdź komentarze lub tekst pdf.
 
+____
 
+: '''<nowiki><</nowiki>Lista wyników>''' &nbsp; Pokazuje listę wszystkich plików znajdujących się w aktualnej operacji wyszukiwania. Szczegóły (data, godzina, rozmiar) są przedstawione w stopce, ze względu na ograniczoną ilość miejsca. Kliknij dwukrotnie na pliku, aby przejść do katalogu, w którym się znajduje. Aby skopiować całą listę plików do schowka, kliknij w tym okienku i naciśnij '''Ctrl+C'''.
 
-<nowiki><</nowiki>Lista wyników> Pokazuje listę wszystkich plików znajdujących się w aktualnej operacji wyszukiwania. Szczegóły (data, godzina, rozmiar) są przedstawione w stopce, ze względu na ograniczoną ilość miejsca. Kliknij dwukrotnie na pliku, aby przejść do katalogu, w którym się znajduje. Aby skopiować całą listę plików do schowka, kliknij w tym okienku i naciśnij Ctrl+C.
+: '''<nowiki><</nowiki>Stan wiersza>''' &nbsp; Wiersz stanu (stopka) pokazuje katalog aktualnie przeszukiwany, oraz po zakończeniu szczegóły wyszukiwania plików. Klikając na część katalogu możliwe jest pominięcie tego katalogu (po potwierdzeniu).
 
-<nowiki><</nowiki>Stan wiersza> Wiersz stanu (stopka) pokazuje katalog aktualnie przeszukiwany, oraz po zakończeniu szczegóły wyszukiwania plików. Klikając na część katalogu możliwe jest pominięcie tego katalogu (po potwierdzeniu).
+____
 
+: '''Zasil pole listy''' &nbsp; Przesyła pliki, które znajdują się w oknie plików źródłowych, w którym mogą być podglądane, kopiowane lub nawet usuwane. Lista wyników będzie otwarta w nowej zakładce, jeżeli przytrzymasz wciśnięty klawisz Shift. F2 lub Ctrl+R, można powrócić do normalnego trybu wyświetlania plików.
+: &nbsp; Istnieją dwa możliwe przypadki wyszukwania w archiwach: Jeżeli wszystkie pliki zostały znalezione w jednym archiwum, pliki będą pokazane w oknie plików źródłowych. W przeciwnym razie pojawią się archiwa, same w sobie.
 
+: '''Przejdź do pliku''' &nbsp; Jeżeli wybrany plik jest na liście znalezionych plików, można przejść do katalogu tego pliku przez naciśnięcie przejdź do pliku. Będzie otwarta nowa zakładka, jeżeli przytrzymasz wciśnięty klawisz Shift.
 
-Zasil pole listy Przesyła pliki, które znajdują się w oknie plików źródłowych, w którym mogą być podglądane, kopiowane lub nawet usuwane. Lista wyników będzie otwarta w nowej zakładce, jeżeli przytrzymasz wciśnięty klawisz Shift. F2 lub Ctrl+R, można powrócić do normalnego trybu wyświetlania plików.
-Istnieją dwa możliwe przypadki wyszukwania w archiwach: Jeżeli wszystkie pliki zostały znalezione w jednym archiwum, pliki będą pokazane w oknie plików źródłowych. W przeciwnym razie pojawią się archiwa, same w sobie.
+____
 
-Przejdź do pliku Jeżeli wybrany plik jest na liście znalezionych plików, można przejść do katalogu tego pliku przez naciśnięcie przejdź do pliku. Będzie otwarta nowa zakładka, jeżeli przytrzymasz wciśnięty klawisz Shift.
+: '''Rozpocznij szukanie:''' &nbsp; Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwane przez naciśnięcie '''ESC''' lub przycisku '''Anuluj'''.
 
-
-
-Rozpocznij szukanie: Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwane przez naciśnięcie ESC lub przycisku Anuluj.
-
-Anuluj Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
+: '''Anuluj''' &nbsp; Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
 <br /><br />
 
 
