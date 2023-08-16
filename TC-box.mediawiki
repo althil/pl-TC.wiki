@@ -1467,7 +1467,7 @@ CacheDirs=1 0: Ponowne odczytanie katalogu każdorazowo po odwiedzeniu katalogu
 SpecialFlags=0 Zobacz sekcję [Ogólne]. Opcje sieciowe mają pierwszeństwo
 
 '''[ServerType1]''' Zdefiniowany przez użytkownika typ serwera
-Template1= Definiowanie serwera, zobacz [[TC-box#definiowanie typu serwera|Definiowanie typu serwera]]
+Template1= Definiowanie serwera, zobacz [[przyciski#definiowanie typu serwera|Definiowanie typu serwera]]
 Template2=
 
 '''[TimeZone]'''
