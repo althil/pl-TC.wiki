@@ -475,7 +475,7 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 <a id="Konfiguracja---Edycja-Widok">'''Konfiguracja -''' '''''Edycja/Widok'''''</a>
 ;                            [[Konfiguracja#edycja-widok|Wstecz]]
 
-Pozwala na ustawienie przeglądarki klawiszem '''F3''' oraz edytora klawiszem '''F4'''. <br />
+Pozwala na ustawienie przeglądarki klawiszem '''F3''' oraz edytora klawiszem '''F4'''. <br /><br />
 
 Klawiszem F3 można użyć wbudowanej Przeglądarki, lub wybrać program zewnętrzny do przeglądania. Istnieją dwie możliwości, aby wywołać Przeglądarkę wewnętrzną: Dla F3, można wyświetlić plik pod kursorem - wybierz '''Przeglądarkę wewnętrzną pliku pod kursorem''' dla tej opcji. Alternatywnie, można wybrać otwarcie wbudowanego podglądu dla wszystkich '''wybranych plików''', a następnie przejść pomiędzy tymi plikami za pomocą klawisza '''n''' oraz '''p'''. Po wybraniu jednej z tych dwóch metod dla '''F3''', można nadal korzystać z tej drugiej za pomocą '''Shift+F3'''.
 
