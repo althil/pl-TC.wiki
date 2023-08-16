@@ -865,10 +865,10 @@ Zawsze domyślnie 1
 ZipMagic=0 Pomiń wykrywanie ZipMagic podczas otwierania plików ZIP
 
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|idź do części 2]] (Wszystkie sekcje z wyjątkiem [Configuration])
-
+<br /><br />
 
 <a id="Ustawienia w pliku wincmd.ini - Część 2"></a>
-==Ustawienia w pliku wincmd.ini - Część 2==
+===Ustawienia w pliku wincmd.ini - Część 2===
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Powrót do części 1: [Configuration] ]]
 
@@ -1303,6 +1303,8 @@ exts= Tylko w [packerplugins64]:Lista rozszerzeń o wersji 64-bitowej
 name=1 Tylko w [FileSystemPlugins64]: Wtyczki według nazwy, które mają wersję 64-bitową
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Wróć do części 1: [Configuration] ]]
+
+[[https://www.ghisler.ch/wiki/images/0/0f/Buttonbar_dialog.png]]
 
 
 ==Ustawienia pliku wcx_ftp.ini==
