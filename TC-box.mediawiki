@@ -1413,7 +1413,7 @@ WaitDelay=5 Czas opóźnienia pomiędzy dwoma próbami połączenia (w sekundach
 WarnWrongMode=1 1: Ostrzega, podczas wysyłania/pobierania plików binarnych w trybie tekstowym <br /><br />
 0: Brak ostrzeżenia (jak w Total Commander 3.5x)
 ZlibRatioBin=3 0..9: współczynnik kompresji biblioteki zip, dla wysyłania. 0=brak, 1=najszybsza, 9=najlepsza
-ZlibRatioTxt=3 0..9: tak samo jak zlibratiobin, ale dla plików tekstowych. Można tutaj ustawić wyższą wartość, ponieważ zazwyczaj kompresja plików tekstowych jest lepsza. Uwaga: Zapora Cisco PIX nie toleruje wartości 1 i przerywa przeysyłanie! <br /><br />
+ZlibRatioTxt=3 0..9: tak samo jak zlibratiobin, ale dla plików tekstowych. Można tutaj ustawić wyższą wartość, ponieważ zazwyczaj kompresja plików tekstowych jest lepsza. Uwaga: Zapora Cisco PIX nie toleruje wartości 1 i przerywa przeysyłanie! <br />
 
 
 '''[CertAlias]''' <br /> Przechowuje aliasy serwerów, gdy użytkownik zdecyduje się zaufać serwerowi ftps (ftp przez ssl), klikając na ikonę otwartej szafki
@@ -1424,7 +1424,7 @@ Użytkownik łączy się z serwerem.com, ale certyfikat serwera należy do hostc
 PreserveDates=0 Zarezerwuj datę/czas pobierania plików
 PreserveDatesUpload=0 Zachowaj datę/godzinę pliku w przesyłanych plikach (jeżeli serwer je obsługuje)
 LowercaseUpload=0 1: Konwertuj nazwy plików na małe litery podczas przesyłania <br /><br />
-0: Prześlij nazwy plików, takie jak na dysku <br /><br />
+0: Prześlij nazwy plików, takie jak na dysku <br />
 
 '''[firewall]''' <br /> Ustawienia zapory lub serwera proxy
 host=localhost:80 Nazwa i numer portu zapory
@@ -1437,15 +1437,15 @@ Ta opcja jest zmieniana automatycznie przy każdym zapisaniu połączenia.
 httphost= Te 3 opcje dotyczą przesyłania http <br /><br />
 Nazwa i numer portu zapory
 httpuser= Nazwa użytkownika (http)
-httppass= Hasło (http) <br /><br />
+httppass= Hasło (http) <br />
 
 '''[connections]''' <br /> Lista skonfigurowanych połączeń wyświetlanych w [[przyciski#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] połączenia
 1=Site1
-2=Site2 <br /><br />
+2=Site2 <br />
 
 '''[OldConnections]''' <br /> Lista połączeń utworzonych wcześniej w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/new_connection.htm Nowe połączenie]
 0=ftp://ftp.anysite.com/pub/subdir/
-1=user@ftp.anyprovider.com <br /><br />
+1=user@ftp.anyprovider.com <br />
 
 '''[Site1]''' <br /> Szczegóły połączenia jednego z połączeń według [połączenia]
 anonymous=1 1: Połączenie anonimowe 0: Połączenie z hasłem
@@ -1468,18 +1468,19 @@ MLSD=-1 -1: Użyj MLSD jeżeli serwer raportuje, aby go wspierać, w przeciwnym 
 1: Użyj polecenia MLSD dla przeglądania katalogu 
 CacheDirs=1 0: Ponowne odczytanie katalogu każdorazowo po odwiedzeniu katalogu
 1: Zachowuje zawartość odwiedzanych katalogów w pamięci podręcznej
-SpecialFlags=0 Zobacz sekcję [Ogólne]. Opcje sieciowe mają pierwszeństwo <br /><br />
+SpecialFlags=0 Zobacz sekcję [Ogólne]. Opcje sieciowe mają pierwszeństwo <br />
 
 '''[ServerType1]''' <br /> Zdefiniowany przez użytkownika typ serwera
 Template1= Definiowanie serwera, zobacz [[przyciski#definiowanie typu serwera|Definiowanie typu serwera]]
-Template2= <br /><br />
+Template2= <br />
 
 '''[TimeZone]''' <br />
-Site1= Zapisuje różnicę stref czasowych osobno dla każdej strony (dla synchronizacji katalogów) <br /><br />
+Site1= Zapisuje różnicę stref czasowych osobno dla każdej strony (dla synchronizacji katalogów) <br />
 
-'''[|empty_folders|]''' <br /> Zapisuje nazwy wszystkich pustych folderów w oknie dialogowym połączenia FTP <br /><br />
+'''[|empty_folders|]''' <br /> Zapisuje nazwy wszystkich pustych folderów w oknie dialogowym połączenia FTP <br />
 
 '''[|FSPlugin|PluginName]''' <br /> Zapisuje zaszyfrowane hasła z wtyczki systemu plików "PluginName". Pozwala zmienić główne hasło. 
+<br />
 
 
 ==Wyrażenia regularne==
