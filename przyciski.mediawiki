@@ -788,9 +788,9 @@ Uwaga: to tylko przełączniki! Użyj ich z innymi symbolami zastępczymi czasu,
 : '''[L]''' &nbsp; Wszystkie znaki po tej pozycji małymi literami
 : '''[F]''' &nbsp; Pierwsza litera każdego słowa wielka po tej pozycji, wszystkie pozostałe małe
 : '''[n]''' &nbsp; Wszystkie znaki po tej pozycji ponownie jak w oryginalnej nazwie (wielkie/małe litery bez zmian)
-: '''[%x%]''' &nbsp; Wstaw wartość [[przyciski#zmienne środowiskowe|zmiennej środowiskowej]] „x”. Obsługuje również zakresy takie jak [%x%1-5]
+: '''[%x%]''' &nbsp; Wstaw wartość [[przyciski#zmienne środowiskowe|zmiennej środowiskowej]] "x". Obsługuje również zakresy takie jak [%x%1-5]
 : '''[%x%\]''' &nbsp; To samo co '''[%x%]''', ale tylko ostatnia część ścieżki (np. c:\temp -> temp)
-: '''[%x%_]''' &nbsp; To samo co '''[%x%]''', ale zamień wszystkie ukośniki odwrotne w ścieżkach na podany znak (tutaj: „_”) i usuń „:”
+: '''[%x%_]''' &nbsp; To samo co '''[%x%]''', ale zamień wszystkie ukośniki odwrotne w ścieżkach na podany znak (tutaj: "_") i usuń ":"
 : '''[[]''' &nbsp; Wstaw nawias kwadratowy: otwórz
 : '''[]]''' &nbsp; Wstaw nawias kwadratowy: zamknij (nie można łączyć z innymi poleceniami wewnątrz nawiasu kwadratowego!)
 '''[=pluginname.fieldname.unit]'''
@@ -925,6 +925,8 @@ Total Commander obsługuje 5 typów zmiennych środowiskowych:
 : '''5. Przekazywanie identyfikatora GUID bezpośrednio do funkcji SHGetKnownFolderPath'''. Składnia: %${GUID}%
 :: Przykład:
 : &nbsp; %${374DE290-123F-4565-9164-39C4925E467B}%  -> folder pobierania, taki sam jak %$Downloads%
+<br />
+
 
 ====cm_FileSync====
 
