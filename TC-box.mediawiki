@@ -1610,38 +1610,38 @@ Opis menu przeglądarki:
 <a id="Przeglądarka:-Menu-plik"></a>
 ===Przeglądarka: Menu plik===
 
-Otwórz: Pozwala załadować pojedynczy plik w Przeglądarce.
-Zapisz jako... Pozwala zapisać bieżący plik pod inną nazwą, co przydatne jest na przykład podczas oglądania pliku pobranego przez FTP lub otwartego z archiwum za pomocą F3.
-Następny plik: Jeżeli wiele plików jest ładowanych do Przeglądarki, można przełączyć do następnego pliku przy użyciu tego elementu menu. Można również nacisnąć przycisk n aby to zrobić.
-Poprzedni: Przełącza do poprzedniego pliku. Można również nacisnąć przycisk p, aby to zrobić.
+: '''Otwórz:''' &nbsp; Pozwala załadować pojedynczy plik w Przeglądarce.
+: '''Zapisz jako...''' &nbsp; Pozwala zapisać bieżący plik pod inną nazwą, co przydatne jest na przykład podczas oglądania pliku pobranego przez FTP lub otwartego z archiwum za pomocą F3.
+: '''Następny plik:''' &nbsp; Jeżeli wiele plików jest ładowanych do Przeglądarki, można przełączyć do następnego pliku przy użyciu tego elementu menu. Można również nacisnąć przycisk n aby to zrobić.
+: '''Poprzedni:''' &nbsp; Przełącza do poprzedniego pliku. Można również nacisnąć przycisk p, aby to zrobić.
 
-Drukuj... Drukuje wyświetlany tekst z pliku w trybie binarnym i szesnastkowym, w zależności od aktualnych ustawień wyświetlania. Co więcej, można drukować również obrazy. W trybie 'Zmniejsz bitmapy' obraz zostaje zmniejszony do wielkości dostępnego obszaru wydruku i zostaje powiększony, gdyby był mniejszy. W przeciwnym razie jest on drukowany w rozmiarze 1:1.
-W trybie tekstowym, binarnym lub szesnastkowym, można wydrukować cały plik, zaznaczony tekst lub określony zakres stron.
+: '''Drukuj...''' &nbsp; Drukuje wyświetlany tekst z pliku w trybie binarnym i szesnastkowym, w zależności od aktualnych ustawień wyświetlania. Co więcej, można drukować również obrazy. W trybie 'Zmniejsz bitmapy' obraz zostaje zmniejszony do wielkości dostępnego obszaru wydruku i '''zostaje powiększony''', gdyby był mniejszy. W przeciwnym razie jest on drukowany w rozmiarze 1:1.
+: &nbsp; W trybie tekstowym, binarnym lub szesnastkowym, można wydrukować cały plik, zaznaczony tekst lub określony zakres stron.
 
-Opcje drukowania... Otwiera okno dialogowe do ustawienia czcionki drukarki i obramowania.
+: '''Opcje drukowania...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print_options__lister_.htm okno dialogowe] do ustawienia czcionki drukarki i obramowania.
 
-Przeładuj plik Przeładowuje aktualnie wyświetlany plik. Klawisz skrótu: F2
+: '''Przeładuj plik''' &nbsp; Przeładowuje aktualnie wyświetlany plik. Klawisz skrótu: '''F2'''
 
-Zamknij: Zamyka przeglądarkę. Klawisze: ESC lub q lub ALT+F4
+: '''Zamknij:''' &nbsp; Zamyka przeglądarkę. Klawisze: '''ESC''' lub '''q''' lub '''ALT+F4'''
 <br /><br />
 
 
 <a id="Przeglądarka:-Menu-kodowanie:"></a>
 ===Przeglądarka: Menu kodowanie:===
 
-Jak skonfigurować dla aktualnej czcionki
-Aktualnie wybrana czcionka w ASCII/ANSI/Zmienna określa używane opcje kodowania.
-ANSI (lokalna strona kodowa) (0)
-Ustawia kodowanie do lokalnej strony kodowej, np. Rosyjski na systemie, w którym rosyjski został skonfigurowany jako strona kodowa dla programów nie obsługujących kodu Unicode.
-ASCII/DOS (lokalna strona kodowa) (1)
-Podobnie jak ANSI, ale przy użyciu lokalnej strony kodowej OEM (DOS.
-MacOS (2) Użyj kodowania MacOS. Nie nadaje się to do pracy w Windows 9x/ME.
-Europa Wschodnia (1250)..
-Cyrylica KOI8-R (20866)
-Użyj określonej strony kodowej. Liczba w nawiasach to numer strony kodowej, jaka jest używana w systemie Windows.
-Inne (wprowadź ręcznie stronę kodową)
-Tutaj można albo podać tylko numer strony kodowej do użycia kodu tymczasowego, lub wprowadzić nazwę strony kodowej zdefiniowanej przez użytkownika, po której następuje numer strony kodowej w nawiasach klamrowych, aby dodać go do menu. Można znaleźć numery zainstalowanych stron kodowych, przechodząc do Panela sterowania - Opcje regionalne i językowe - Zaawansowane.
-Przykład: Cyrylica DOS (866)
+'''Jak skonfigurować dla aktualnej czcionki'''
+: &nbsp; Aktualnie wybrana czcionka w ASCII/ANSI/Zmienna określa używane opcje kodowania.
+'''ANSI (lokalna strona kodowa) (0)'''
+: &nbsp; Ustawia kodowanie do lokalnej strony kodowej, np. Rosyjski na systemie, w którym rosyjski został skonfigurowany jako strona kodowa dla programów nie obsługujących kodu Unicode.
+'''ASCII/DOS (lokalna strona kodowa) (1)'''
+: &nbsp; Podobnie jak ANSI, ale przy użyciu lokalnej strony kodowej OEM (DOS.
+: '''MacOS (2)''' &nbsp; Użyj kodowania MacOS. Nie nadaje się to do pracy w Windows 9x/ME.
+'''Europa Wschodnia (1250)..'''
+'''Cyrylica KOI8-R (20866)'''
+: &nbsp; Użyj określonej strony kodowej. Liczba w nawiasach to numer strony kodowej, jaka jest używana w systemie Windows.
+'''Inne (wprowadź ręcznie stronę kodową)'''
+: &nbsp; Tutaj można albo podać tylko numer strony kodowej do użycia kodu tymczasowego, lub wprowadzić nazwę strony kodowej zdefiniowanej przez użytkownika, po której następuje numer strony kodowej w nawiasach klamrowych, aby dodać go do menu. Można znaleźć numery zainstalowanych stron kodowych, przechodząc do Panela sterowania - Opcje regionalne i językowe - Zaawansowane.
+: &nbsp; '''Przykład:''' Cyrylica DOS (866)
 <br /><br />
 
 
@@ -1663,33 +1663,64 @@ Przykład: Cyrylica DOS (866)
 <a id="Wbudowana-Przeglądarka:-Menu-element-:"></a>
 ===Wbudowana Przeglądarka: Menu element xxx%:===
 
-Ten element menu pokazuje aktualne położenie pliku w procentach. Położenie ostatniego wiersza jest wyświetlane na ekranie. Kliknięcie tego elementu menu pozwala bezpośrednio przejść do określonego położenia.
+Ten element menu pokazuje aktualne położenie pliku w procentach.  Położenie '''ostatniego wiersza''' jest wyświetlane na ekranie. Kliknięcie tego elementu menu pozwala bezpośrednio przejść do określonego położenia.
 <br /><br />
 
 
 <a id="Wbudowana-Przeglądarka:-Menu-Opcje:"></a>
 ===Wbudowana Przeglądarka: Menu Opcje:===
 
-1. Tylko tekst: Aktualnie załadowany plik jest interpretowany jako tekst. Znaki  #13 (powrót karetki) oraz #10 (wysunięcie wiersza) są interpretowane (łącznie lub każdy z nich), jak znak nowego wiersza. Wiersze ponad 80 znaków (może być zmienione) są podzielone na wiele wierszy.
-2. Binarny: Tutaj jest używana stała szerokość wiersza z 74 znakami (domyślnie). Jest to przydatne, aby spojrzeć na pliki wykonywalne lub inne plików nie-tekstowe.
-3. Hex: Pokazany jest następujący (z lewej do prawej): 32-bitowe przesunięcie (odległość w bajtach od początku pliku), 16 znaków w hex, te same 16 znaków jako zwykły tekst.
-4. Obraz Jeżeli to możliwe, plik jest wyświetlany jako obraz bitmapowy. W zależności od rozszerzenia pliku, plik jest ładowany jako bitmapa z wewnętrznej przeglądarki bmp, lub za pomocą Irfanview.
-5. Tekst HTML Spróbuj zinterpretować plik jako plik HTML: usuwa wszystkie znaczniki i wyświetla łącza. Łącza względne będą otwierać przeglądarkę z połączonego pliku, natomiast bezwzględne łącza ( z łącza http://) otwiera łącze w przeglądarce domyślnej. Kursor myszki zmieni się w strzałkę z małym "e" dla łączy zewnętrznych. Teraz obsługuje również UTF-8 oraz UTF-16 zakodowane HTML, jeżeli plik zawiera odpowiedni nagłówek META HTTP-EQUIV.
-6. Unicode Pokaż pliki Unicode. Unicode to format pliku, w którym każdy znak zajmuje 2 bajty. Ten format jest stosowany np. przez Windows NT polecenie Regedit lub Notatnik-NT.
-7. UTF8 Pokaż pliki UTF-8. UTF-8 jest specjalną formą Unicode, gdzie każdy znak może mieć od 1 do 4 bajtów. Format ten może być utworzony przez Notatnik-NT.
-ANSI (Windows): Ten zestaw znaków powinien być stosowane do wszystkich plików utworzonych w systemie Windows. Zestaw znaków ANSI może być wybrany klawiszem a.
-ASCII (DOS): Ten zestaw znaków jest przeznaczony dla tekstów DOS zawierających znaki graficzne DOS, takie jak linie, lub znaki specyficzne dla danego kraju (umlauty) może być aktywowana za pomocą klawisza s.
-Zmienna szerokość znaków:
-Zestaw znaków tekstu jest optymalny dla systemu Windows bez tabel lub innych uzasadnionych części tekstu. Klawisz: v.
-Zawijanie tekstu: Jeżeli jest zaznaczone, tekst jest zawijany po (maksymalnie) ilości liter określonych w oknie dialogowym konfiguracji. Tekst jest zawijany na granicy słów. Jeżeli jest zaznaczone, w granicach wyrażeń. Jeżeli zaznaczone, tekst jest zawijany po 1024 znakach dla tekstu oraz 512 dla Unicode (maksymalna możliwa długość wiersza).
-Pokaż kursor tekstowy Wyświetla kursor tekstowy, aby wybrać i skopiować tekst (bez edycji). Klawisz: F6
-Dopasuj obraz do okna
-Zmienia rozmiar bitmapy tak, że pasuje do okna przeglądarki. Prawidłowy współczynnik proporcji jest zachowany. Jeżeli drukujesz plik w tym trybie, zostanie on przeskalowany do wybranego obszaru wydruku (rozmiar papieru bez marginesów). Skrót: f. Nowość: Ta funkcja obecnie pracuje także dla wideo w Windows.
+: '''1. Tylko tekst:''' &nbsp; Aktualnie załadowany plik jest interpretowany jako tekst. Znaki  #13 (powrót karetki) oraz #10 (wysunięcie wiersza) są interpretowane (łącznie lub każdy z nich), jak znak nowego wiersza. Wiersze ponad 80 znaków (może być zmienione) są podzielone na wiele wierszy.
+: '''2. Binarny:''' &nbsp; Tutaj jest używana stała szerokość wiersza z 74 znakami (domyślnie). Jest to przydatne, aby spojrzeć na pliki wykonywalne lub inne plików nie-tekstowe.
+: '''3. Hex:''' &nbsp; Pokazany jest następujący (z lewej do prawej): 32-bitowe przesunięcie (odległość w bajtach od początku pliku), 16 znaków w hex, te same 16 znaków jako zwykły tekst.
+: '''4. Obraz''' &nbsp; Jeżeli to możliwe, plik jest wyświetlany jako obraz bitmapowy. W zależności od rozszerzenia pliku, plik jest ładowany jako bitmapa z wewnętrznej przeglądarki bmp, lub za pomocą Irfanview.
+: '''5. Tekst HTML''' &nbsp; Spróbuj zinterpretować plik jako plik HTML: usuwa wszystkie znaczniki i wyświetla łącza. Łącza względne będą otwierać przeglądarkę z połączonego pliku, natomiast bezwzględne łącza ( z łącza http://) otwiera łącze w przeglądarce domyślnej. Kursor myszki zmieni się w strzałkę z małym "e" dla łączy zewnętrznych. Teraz obsługuje również UTF-8 oraz UTF-16 zakodowane HTML, jeżeli plik zawiera odpowiedni nagłówek META HTTP-EQUIV.
+: '''6. Unicode''' &nbsp; Pokaż pliki Unicode. Unicode to format pliku, w którym każdy znak zajmuje 2 bajty. Ten format jest stosowany np. przez Windows NT polecenie Regedit lub Notatnik-NT.
+: '''7. UTF8''' &nbsp; Pokaż pliki UTF-8. UTF-8 jest specjalną formą Unicode, gdzie każdy znak może mieć od 1 do 4 bajtów. Format ten może być utworzony przez Notatnik-NT.
+: '''ANSI (Windows):''' &nbsp; Ten zestaw znaków powinien być stosowane do wszystkich plików utworzonych w systemie Windows. Zestaw znaków ANSI może być wybrany klawiszem '''a'''.
+: '''ASCII (DOS):''' &nbsp; Ten zestaw znaków jest przeznaczony dla tekstów DOS zawierających znaki graficzne DOS, takie jak linie, lub znaki specyficzne dla danego kraju (umlauty) może być aktywowana za pomocą klawisza '''s'''.
+'''Zmienna szerokość znaków:'''
+: &nbsp; &nbsp; Zestaw znaków tekstu jest optymalny dla systemu Windows bez tabel lub innych uzasadnionych części tekstu. Klawisz: '''v'''.
+: '''Zawijanie tekstu:''' &nbsp; Jeżeli jest zaznaczone, tekst jest zawijany po (maksymalnie) ilości liter określonych w oknie dialogowym konfiguracji. Tekst jest zawijany na granicy słów. Jeżeli jest zaznaczone, w granicach wyrażeń. Jeżeli zaznaczone, tekst jest zawijany po 1024 znakach dla tekstu oraz 512 dla Unicode (maksymalna możliwa długość wiersza).
+: '''Pokaż kursor''' <br /> '''tekstowy''' &nbsp; Wyświetla kursor tekstowy, aby wybrać i skopiować tekst (bez edycji). Klawisz: <br /> '''F6''' <br />
+'''Dopasuj obraz do okna'''
+: &nbsp; Zmienia rozmiar bitmapy tak, że pasuje do okna przeglądarki. Prawidłowy współczynnik proporcji jest zachowany. Jeżeli drukujesz plik w tym trybie, zostanie on przeskalowany do wybranego obszaru wydruku (rozmiar papieru bez marginesów). Skrót: f. Nowość: Ta funkcja obecnie pracuje także dla wideo w Windows.
 Dopasuj do okna tylko większe obrazy
 Zmienia rozmiar bitmapy tylko wtedy, gdy jest większa niż w bieżącym oknie.
-WYpośrodkuj obrazy Obrazy są wyśrodkowane w przeglądarce zamiast pokazanych w lewym górnym rogu.
-Konfiguracja: Aktywuje okno dialogowe do konfiguracji przeglądarki.
-Zapisz położenie: Zapisuje aktualne położenie przeglądarki w pliku wincmd.ini.
+: '''Wypośrodkuj''' <br /> '''obrazy''' &nbsp; Obrazy są wyśrodkowane w przeglądarce zamiast pokazanych w lewym górnym rogu.
+: '''Konfiguracja:''' &nbsp; Aktywuje [[TC-box#okno dialogowe: konfiguracja wbudowanej przeglądarki|okno dialogowe do konfiguracji przeglądarki]].
+: '''Zapisz położenie:''' &nbsp; Zapisuje aktualne położenie przeglądarki w pliku [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+<br />
+
+
+<a id="Okno dialogowe:-Konfiguracja-wbudowanej-przeglądarki"></a>
+===Okno dialogowe: Konfiguracja wbudowanej przeglądarki===
+
+: '''Wyświetl przy uruchamianiu:''' &nbsp;Wybierz tutaj jak przeglądarka jest uruchamiana kiedy przycisk '''F3''' jest wciskany w Total Commander. Przeglądarkę można uruchomić pokazując plik jako '''tekstowe''', '''binarne''' (o stałej szerokości) lub '''hex'''. kiedy '''automatycznie wykrywanie''' jest wybrane, przeglądarka może rozróżniać w sposób ograniczony pliki tekstowe i pliki binarne.
+: '''Czcionka przy uruchamianiu:''' &nbsp; Wybierz tutaj, jeżeli przeglądarka powinna uruchomić się w '''ANSI'''- (Windows), '''ASCII'''- (DOS) lub '''zmienna''' czcionka (Windows, tylko tekst). Kiedy '''automatycznie wykrywanie''' jest wybrane przeglądarka próbuje odróżnić ANSI i tekst ASCII.
+: '''Czcionka:''' &nbsp; Tutaj można wybrać czcionkę dla trzech możliwych wyborów czcionek. '''Ostrzeżenie:''' Przy wyborze czcionki DOS, także czcionki nie-DOS są wymienione z powodu błędu w standardowym oknie dialogowym systemu Windows. Przeglądarka teraz współpracuje również z wieloma rodzinami czcionek w systemie Windows NT, dzięki czemu można wyświetlić cyrylicę (rosyjski) oraz teksty wschodnioeuropejskie z prawidłową czcionką.
+: '''Szerokość wyświetlania:''' &nbsp; Wybierz szerokość wiersza dla tekstu i trybów binarnych.
+
+: '''Wynik wyszukiwania:''' &nbsp; Określa ile wierszy z górnego obramowania okna znalezionego tekstu będzie wyświetlane.
+
+: '''Wyświetlacz multimedialny''' &nbsp; Różne opcje kontroli sposobu wyświetlania treści multimedialnych
+
+'''Używaj wtyczek lub załaduj bitmapy, jako grafiki przy uruchamiania'''
+: &nbsp; Określa, czy zdjęcia powinny być wyświetlane jako grafiki lub tekst podczas uruchamiania przeglądarki.
+'''Multimedia (AVI,WAV,...)'''
+: &nbsp; Ta opcja pozwala ładować przeglądarkę oraz odtwarzać domyślnie dźwięk i pliki wideo. Jeżeli odznaczone, można przełączyć się na tryb "obraz", aby otworzyć takie pliki.
+: '''RTF''' &nbsp; Ta opcja wyświetla pliki RTF (tekst sformatowany) używając kontroli Microsoft RTF, która jest również używana przez WordPad. Obrazy i inne obiekty osadzone NIE będą wyświetlane.
+'''Użycie Irfanview/Xnview do ładowania grafik innych niż BMP'''
+: &nbsp; Dzięki opcji, przeglądarka IrfanView lub XnView może być używana jako filtr do importu innych plików niż bmp do Total Commandera. Ta opcja wymaga dużo pamięci dla dużych plików graficznych.
+: &nbsp; Można znaleźć Irfanview poprzez "Dodatki - Narzędzia" na naszej stronie internetowej, www.ghisler.com . Wymagany jest Irfanview w wersji co najmniej 2.90!
+: &nbsp; Jako alternatywę, można użyć XNView 1.14 lub nowszy ( www.xnview.com ). Program ten istnieje również w wersji dla Windows 3.1!
+'''Pokaż HTML jako tekst z łączami'''
+: &nbsp; Można wybrać wyświetlanie plików html albo jak interpretować tekst z łączami czy jako zwykły kod źródłowy HTML.
+'''Pokaż łącza w formacie HTML obramowując {}'''
+: &nbsp; Tutaj można wybrać, czy pokazać nawiasy klamrowe wokół łączy czy też nie.
+
+: '''Wtyczki-LS:''' &nbsp; Przycisk ten pozwala zainstalować/usunąć wtyczki wbudowanej przeglądarki. Wtyczki będą wywoływane w kolejności, w jakiej są one wymienione w polu listy zainstalowanych wtyczek. Można zmienić kolejność sortowania za pomocą klawiszy Shift+strzałka. W przeglądarce wbudowanej można przełączać się między wszystkimi pasującymi wtyczkami przez naciśnięcie klawisza'4'.
+: &nbsp; Wtyczki można znaleźć na stronie www.ghisler.com .
 
 
 <!--[[https://github.com/althil/pl-TC/blob/main/doc/chm.png]]-->
