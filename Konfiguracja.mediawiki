@@ -510,7 +510,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 : &nbsp; Określa jak traktowane są pliki tymczasowe, które są przeglądane za pomocą F3 lub edytowane za pomocą F4:
 : &nbsp; Jeżeli jest zaznaczone, pliki będą ponownie dodane automatycznie kiedy są zapisane w edytorze, także wielokrotnie.
 : &nbsp; Jeżeli zaznaczone, plik zostanie ponownie przesłany dopiero po zamknięciu edytora i tylko wtedy, gdy użytkownik potwierdzi ponowne przesyłanie. Jest to metoda stosowana przez Total Commander 8.0x oraz starsze.
-<br /><br />
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -566,27 +566,27 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 
 '''Automatyczne odświeżanie przy aktywacji programu'''
 : &nbsp; Normalnie Total Commander odświeża swoje listy plików po przełączeniu się z jednego programu do innego programu i z powrotem, lub po zamknięciu i ponownym uruchomieniu programu. Ta sekcja pozwala wyłączyć to zachowanie dla poszczególnych dysków.
-Nie odświeżaj tych napędów:
-Tutaj można określić litery dysków, których nie chcesz automatycznie odświeżać. Użyj jednego odwrotnego ukośnika, aby wyłączyć automatyczne odświeżanie dla wszystkich ścieżek UNC w postaci \\server\share, / dla wtyczek systemu plików, oraz : dla wirtualnych folderów.
-Nie pamiętaj tych dysków przy zamykaniu:
-Tutaj można określić litery dysków, których nie chcesz zachować podczas zamykania i ponownego otwierania programu. Przydatne na przykład dla wolnych dysków sieciowych lub dysków, które nie zawsze są dostępne.
+'''Nie odświeżaj tych napędów:'''
+: &nbsp; Tutaj można określić litery dysków, których nie chcesz automatycznie odświeżać. Użyj jednego odwrotnego ukośnika, aby wyłączyć automatyczne odświeżanie dla wszystkich ścieżek UNC w postaci \\server\share, / dla wtyczek systemu plików, oraz : dla wirtualnych folderów.
+'''Nie pamiętaj tych dysków przy zamykaniu:'''
+: &nbsp; Tutaj można określić litery dysków, których nie chcesz zachować podczas zamykania i ponownego otwierania programu. Przydatne na przykład dla wolnych dysków sieciowych lub dysków, które nie zawsze są dostępne.
 
-Automatyczne odświeżanie podczas zmiany systemu plików
-Jeżeli włączysz tą opcję, Total Commander będzie obserwować zmiany w systemie plików (w obecnie pokazanych katalogach), i wyświetla wszystkie zmiany z krótkim opóźnieniem zaledwie 1 sekundy.
-Odśwież gdy pliki są tworzone, usuwane i przemianowane
-Przełącznik główny do włączenia tej opcji włączania i wyłączania. Jeżeli tylko ta opcja jest zaznaczona, Total Commander będzie reagować tylko w poważnych zmianach w plikach (tworzenie, usuwanie, zmiana nazwy).
-Również wtedy, gdy rozmiar, data, lub zmiana atrybutów
-Reaguje również w niewielkich zmianach w plikach, np. gdy zmienia się rozmiar pliku podczas pobierania.
-Umieścić dodane pliki na końcu listy plików (domyślnie: sortowanie)
-Zazwyczaj pliki są sortowane do listy plików we właściwym położeniu, zgodnie z obowiązującą kolejnością sortowania. Jeżeli ta opcja jest zaznaczona, zostaną one umieszczone na końcu listy, tak jak w Eksploratorze.
-Nie reaguj na aktualizacje, gdy są tle
-Wyłącza obserwację katalogów, podczas gdy Total Commander nie jest na pierwszym planie (podczas pracy z innym programem).
-Aktualizuj nagłówek (całkowita ilość plików)
-Gdy zmienia się plik, Total Commander będzie również aktualizować całkowity rozmiar oraz całkowitą ilość plików w nagłówku. Może być wolniejsze w niektórych sytuacjach.
-Aktualizuj nagłówek (wolnej przestrzeni na dysku)
-Po zmianie pliku, Total Commander będzie również ponownie odczytywał całkowitą i wolną ilość miejsca w bieżącym dysku, pojawi się w nagłówku. Może być wolniejsze w niektórych sytuacjach.
-Nie odświeżaj tych napędów:
-Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone, np. powolne dyski sieciowe.
+'''Automatyczne odświeżanie podczas zmiany systemu plików'''
+: &nbsp; Jeżeli włączysz tą opcję, Total Commander będzie obserwować zmiany w systemie plików (w obecnie pokazanych katalogach), i wyświetla wszystkie zmiany z krótkim opóźnieniem zaledwie 1 sekundy.
+'''Odśwież gdy pliki są tworzone, usuwane i przemianowane'''
+: &nbsp; Przełącznik główny do włączenia tej opcji włączania i wyłączania. Jeżeli tylko ta opcja jest zaznaczona, Total Commander będzie reagować tylko w poważnych zmianach w plikach (tworzenie, usuwanie, zmiana nazwy).
+'''Również wtedy, gdy rozmiar, data, lub zmiana atrybutów'''
+: &nbsp; Reaguje również w niewielkich zmianach w plikach, np. gdy zmienia się rozmiar pliku podczas pobierania.
+'''Umieścić dodane pliki na końcu listy plików (domyślnie: sortowanie)'''
+: &nbsp; Zazwyczaj pliki są sortowane do listy plików we właściwym położeniu, zgodnie z obowiązującą kolejnością sortowania. Jeżeli ta opcja jest zaznaczona, zostaną one umieszczone na końcu listy, tak jak w Eksploratorze.
+'''Nie reaguj na aktualizacje, gdy są tle'''
+: &nbsp; Wyłącza obserwację katalogów, podczas gdy Total Commander nie jest na pierwszym planie (podczas pracy z innym programem).
+'''Aktualizuj nagłówek (całkowita ilość plików)'''
+: &nbsp; Gdy zmienia się plik, Total Commander będzie również aktualizować całkowity rozmiar oraz całkowitą ilość plików w nagłówku. Może być wolniejsze w niektórych sytuacjach.
+'''Aktualizuj nagłówek (wolnej przestrzeni na dysku)'''
+: &nbsp; Po zmianie pliku, Total Commander będzie również ponownie odczytywał całkowitą i wolną ilość miejsca w bieżącym dysku, pojawi się w nagłówku. Może być wolniejsze w niektórych sytuacjach.
+'''Nie odświeżaj tych napędów:'''
+: &nbsp; Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone, np. powolne dyski sieciowe.
 <br /><br />
 
 
