@@ -1603,7 +1603,7 @@ Podczas przeglądania plików multimedialnych lub słuchania dźwięku, Przeglą
 
 Opis menu przeglądarki:
 
-[[TC-box#przeglądarka: menu plik|Plik]] 		&nbsp; &nbsp; [[TC-box#przeglądarka: menu edycja:|Edycja]] 		&nbsp; &nbsp; [[TC-box#wbudowana przeglądarka: menu opcje:|Opcje]]<br />             &nbsp; &nbsp; [[TC-box#przeglądarka: menu kodowanie:|Kodowanie]]             	&nbsp; &nbsp; [[TC-box#wbudowana przeglądarka: menu element :|xxx %]]
+[[TC-box#przeglądarka: menu plik|Plik]] 		&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [[TC-box#przeglądarka: menu edycja:|Edycja]] 		&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [[TC-box#wbudowana przeglądarka: menu opcje:|Opcje]]<br />             &nbsp; &nbsp; &nbsp; [[TC-box#przeglądarka: menu kodowanie:|Kodowanie]]             	&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [[TC-box#wbudowana przeglądarka: menu element :|xxx %]]
 <br /><br />
 
 
