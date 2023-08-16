@@ -1303,25 +1303,25 @@ Do wyboru są podstrony z nagłówkiem:
 <!-- -->
 Układ <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__layout.htm</nowiki></sup> <br />
 Wyświetl <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> <br />
-&nbsp;  Ikony <br />
+&nbsp;  [[Konfiguracja#konfiguracja - ikony|Ikony]]<br />
 &nbsp;  Czcionka <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>  <br />
 &nbsp;  Kolor <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__colors.htm </nowiki></sup> <br />
 &nbsp;  <span title=Tabulator>Kolumny</span>  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__tabstops.htm </nowiki></sup> <br />
 &nbsp;  Folder-Zakładki<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__folder_tabs.htm </nowiki></sup> <br />
-&nbsp;  Kolumny niestandardowe <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__custom_columns.htm </nowiki></sup> <br />
-&nbsp;  Tryb widoku <br />
-&nbsp;  Automatyczne przełączanie trybu <br />
+&nbsp;  [[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]] <!--<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__custom_columns.htm </nowiki></sup>--> <br />
+&nbsp;  [[Konfiguracja#konfiguracja - tryb widoku|Tryb widoku]] <br />
+&nbsp;  [[Konfiguracja#Konfiguracja - tryb automatycznego przełączania|Automatyczne przełączanie trybu]] <br />
 &nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
 Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
 &nbsp;  Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup> <br />
 &nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
-&nbsp;  Odśwież <br />
-&nbsp;  Szybkie wyszukiwanie <br />
+&nbsp;  [[Konfiguracja#konfiguracja - odśwież|Odświeżanie]] <br />
+&nbsp;  [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
 &nbsp;  FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>  <br />
 &nbsp;  Wtyczki  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__plugins.htm</nowiki></sup>  <br />
 &nbsp;  Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>  <br />
-&nbsp;  Plik dziennika <br />
-&nbsp;  Lista ignorowanych <br />
+&nbsp;  [[Konfiguracja#konfiguracja - plik dziennika|Plik dziennika]] <br />
+&nbsp;  [[Konfiguracja#konfiguracja - lista ignorowanych|Lista ignorowanych]] <br />
 Paker <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__packer.htm </nowiki></sup> <br />
 &nbsp; Paker ZIP <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__zip_packer.htm</nowiki></sup>  <br />
 Różne <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>
