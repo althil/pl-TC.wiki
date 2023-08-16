@@ -93,6 +93,55 @@ __TOC__
 
 </div><br />
 
+
+<a id="Konfiguracja - Ikony">'''Konfiguracja - Ikony'''</a>
+<!--                            Wstecz-->
+
+Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar ikon jest zapisany dla każdej rozdzielczości ekranu oddzielnie, co jest bardzo praktyczne w pracy z różnymi rozdzielczościami.
+
+Pole Opis
+
+Pokaż ikony po lewej stronie nazwy pliku
+Wszystkie skojarzone+EXE/LNK (wolniej)
+Ta opcja wyodrębnia ikonę z każdego pliku EXE i LNK. Jeżeli komputer jest to zbyt wolny, przejdź do następnej opcji w której będą wyświetlane tylko ikony skojarzonych plików.
+Wszystkie Wszystkie pliki, które są skojarzone z programem, po lewej stronie pliku wyświetlają ikony tego programu. Archiwa jako symbol mają paczkę. Katalogi pojawiają się jako foldery. Programy wyglądają jak okna. Nie skojarzone pliki mają biały arkusz, pliki ukryte i systemowe, jako symbol mają dodatkowo wykrzyknik.
+Tylko ikony standardowe Wszystkie pliki mają symbol białego arkusza, skojarzenia nie są pokazywane. Opcja ta jest szczególnie przydatna dla wolnych komputerów (i dysków twardych).
+Bez ikon Brak wyświetlanych symboli (dla nienawidzących ikon i purystów NC)
+EXE/LNK nie na dyskietce Jeżeli ta opcja jest zaznaczona, ikony z plików EXE i LNK nie będą wydobywane z plików na dyskietce (napęd a: lub b :). Przyczyna: wydobywanie ikon sporo spowalnia dostęp do napędów dyskietek.
+EXE/LNK nie w sieci Jak powyżej, ale dla plików na dyskach sieciowych oraz w otoczeniu sieciowym. Przydatne dla wolnych sieci, np. podczas łączenia przez modem do sieci firmowej.
+Pokaż ikony dla folderów specjalnych: Normalny system plików
+Pokaż ikony dla wirtualnych folderów lokalnych, takich jak ikony kosza
+Pokaż ikony dla folderów specjalnych: wirtualne foldery (np. sieć)
+Pokaż ikony dla folderów wirtualnych, takich jak serwery w otoczeniu sieciowym
+Pokaż ikony domyślnego folderu/pliku z Eksploratora
+Pokaż takie same ikony jak w Eksploratorze dla plików bez skojarzenia i folderów bez specjalnej ikony.
+Pokaż nakładki ikon, na przykład dla łączy
+Jeżeli zaznaczone, Total Commander pokazuje nakładki ikon, takie jak małe strzałki plików LNK. Istnieją również pewne rozszerzenia Eksploratora wykorzystujące nakładki ikon, jak w niektóre systemy wersji plików.
+Pokaż '!' na ukrytych/systemowych
+Ukryte i pliki systemowe będą oznaczone wykrzyknikiem na ikonie
+Przyciemnione ukryte pliki
+Pliki Ukryte będą wyświetlane jaśniejszą ikoną niż pliki normalne, jak w Eksploratorze
+
+Rozmiar ikony Wybór rozmiaru symboli na lewo od nazwy pliku. Jeżeli symbole nie są wyświetlane, rozmiar ten określa wysokość jednego wpisu w pliku. Tylko 16x16 i 32x32 jest oferowane, ale inne rozmiary mogą być wpisane ręcznie. Jednak nie jest to zalecane, ponieważ nowe ikony folderów nie skalują się dobrze.
+Dodatkowe miejsce: Poziomo:
+Suma z dodatkowego miejsca (w pikselach) po lewej i prawej stronie ikony. Przykład: Ustaw to na 2, aby dodać jeden piksel po lewej i jeden po prawiej.
+Pionowo: Suma z dodatkowego miejsca (w pikselach) powyżej i poniżej ikony. Uwaga: Jeżeli czcionka nazwy pliku jest większa niż ikona, zostanie dodana do rozmiaru czcionki.
+
+Ikony w menu głównym
+Pokaż ikony dla poleceń w menu głównym
+Pokaż ikony z wcmicons.dll dla poleceń wewnętrznych w menu głównym. Rozmiar można wybrać pomiędzy 16x16 i 48x48 pikseli w ustalonych krokach.
+Pokaż ramkę wokół ikon 3d
+Symbole są wyświetlane jako przyciski (bez motywów XP)
+Pokaż sprawdzone elementy, jako wciśnięte przyciski zamiast znaczników wyboru
+Jeżeli ta opcja jest wybrana, aktywne elementy menu, takie jak kolejność sortowania są symbolizowane przez wciśnięty przycisk. Jeżeli nie, to po lewej stronie ikony jest wyświetlany znacznik lub kula.
+
+Pokaż ikony napędu z Eksploratora
+Pokazuje ikony napędu z Eksploratora w panelu napędu, napęd rozwijanego pola wyboru i folderów zakładek.
+Ustaw domyślną ikonę biblioteki
+Jeżeli zainstalowanych jest kilka bibliotek ikon dla menu głównego i paska przycisków, domyślna biblioteka może być wybrana tutaj. Wszystkie przyciski zdefiniowane z wcmicons.dll biblioteki (bez ścieżki!) będą używać zamiast wybranej biblioteki.
+<br />
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Czcionka ===
@@ -212,16 +261,132 @@ __TOC__
 </div><br />
 
 
+<a id="Konfiguracja - Kolumny niestandardowe">'''Konfiguracja - Kolumny niestandardowe'''</a>
+<!--                            Wstecz-->
+
+Tutaj możesz zdefiniować kolumny w niestandardowym widoku kolumn.
+
+Konfigurowanie kolumn dla systemu plików:
+Wtyczki systemu plików mogą teraz obsługiwać niestandardowe kolumny. Konieczna jest aktualizacja wtyczki do korzystania z tej funkcji. Funkcja ta jest przydatna np. dla wtyczki rejestru aby wyświetlić wartości rejestru, lub wtyczki systemu plików Linux aby zobaczyć uprawnienia. Wybierz <Ogólne> dla kolumn z normalnym system plików.
+
+Niestandardowa konfiguracja kolumn:
+Widok listy wszystkich skonfigurowanych kolumn niestandardowych. Maksymalnie 29 widoków, które mogą być konfigurowane. Można je po prostu sortować poprzez przeciągnij & upuść.
+
+Nowe Tworzy nowy widok kolumn niestandardowych, i otwiera okno dialogowe aby je edytować.
+
+Edycja Otwiera okno dialogowe do edycji aktualnie wybranego widoku kolumn niestandardowych.
+
+Usuń Usuwa widok aktualnie wybranych niestandardowych kolumn. Zmiany zostaną zapisane dopiero po kliknięciu na "Zastosuj" lub "OK".
+
+Kopiuj Tworzy kopię aktualnie wybranych kolumn niestandardowych, i otwiera okno dialogowe aby je edytować.
+<br />
+
+
 === Tryb widoku ===
 
 [[https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png|link=https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png]]
 <br />
 
 
+<a id="Konfiguracja - Tryb widoku">'''Konfiguracja - Tryb widoku'''</a>
+<!--                            Wstecz-->
+
+Określa jeden lub więcej trybów widoku. <domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
+
+Tryby widoku: Tryby widoku określone przez użytkownika. Użyj prawego przycisku w celu dodania nowego trybu, usunięcia istniejącego trybu lub zmiany nazwy trybu.
+
+Dodaj... Dodaje nowy tryb. Wprowadź odpowiednią nazwę dla widoku, np. "Zdjęcia" lub "Czerwony".
+
+Usuń... Usuwa zaznaczony tryb z listy.
+
+Zmień nazwę... Pozwala na zmianę nazwy trybu zaznaczonego na liście.
+
+Strzałki Zmienia kolejność trybów widoku.
+
+Szczegóły wybranego trybu:
+
+Widok kolumn: Pożądane kolumny można zobaczyć, jako "Pełne" lub "Krótkie". Jeżeli zdefiniowano własne kolumny w "Kolumnach niestandardowych" będą one oferowane tutaj.
+
+Kolejność sortowania: Określa kolejności sortowania, np. według nazwy pliku.
+
+Odwrócona: Malejąca kolejność sortowania, np. najnowsze i największe pliki jako pierwsze.
+
+Dodatkowe kolejności sortowania
+Pozwala na sortowanie według dodatkowych kolumn, np. najpierw według rozszerzenia, następnie według rozmiaru
+
+Kolor zakładki i ikony: Jeżeli pracujesz z zakładkami folderu (Ctrl+T), można zdefiniować tutaj kolor i ikony.
+
+Priority: Gives the view mode icon priority over icons loaded by other methods, e.g. from desktop.ini, or drive icon for root directory.
+
+Tło: Ustaw kolor tła w panelu plików. Na przykład, jest to przydatne do określenia innego koloru tła dla połączeń FTP lub wtyczek. Pozwala to natychmiast zobaczyć, kiedy panel pliku pokazuje taką lokalizację. Zaleca się wybranie koloru, który nieznacznie różni się od domyślnego koloru tła, np. bardzo jasnoniebieski podczas korzystania z białego tła.
+
+Tło 2: Kolor tła panela plików dla wierszy nieparzystych.
+
+Automatyczne uruchamianie poleceń: Polecenia do uruchomienia, gdy zmienia się tryb widoku. Obsługuje polecenia wewnętrzne cm_x oraz polecenia zdefiniowane przez użytkownika em_x.
+Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym katalogu oraz w tym trybie widoku. Bez *, polecenia są wykonywane tylko przy przełączaniu z innego trybu wyświetlania do tego widoku.
+Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
+rzykład: cm_100percent|cm_50percent
+Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
+
+
 ==== Automatyczne przełączanie ====
 
 [[https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png|link=https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png]]
 <br />
+
+
+<a id="Konfiguracja - Tryb automatycznego przełączania">'''Konfiguracja - Tryb automatycznego przełączania'''</a>
+<!--                            Wstecz-->
+
+Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycznie za pomocą reguł. Na tej stronie można zdefiniować zasady automatycznej zmiany trybu, na przykład pokazać inny kolor tła dla połączeń FTP.
+
+Automatyczne przełączanie trybu widoku przy zmianie katalogu
+Włącza lub wyłącza automatyczną zmianę trybu widoku WŁ/WYŁ.
+
+Reguły Reguły zdefiniowane przez użytkownika do zmiany trybu wyświetlania. Każda reguła może składać się z kilku podreguł, które mogą być połączone z & (AND) lub | (OR). & oznacza, że wszystkie reguy muszą być zgodne. | oznacza, że tylko jedna z reguł musi być zgodna.
+
+Dodaj... Dodaje nową regułę.
+
+Usuń... Usuwa zaznaczoną regułę z listy.
+
+Strzałki Zmiana kolejności reguł. Po zmianie katalogu, reguły są sprawdzane w podanej kolejności do dopasowania reguły.
+
+Podreguły zaznaczonej reguły:
+
+Reguła: Wybór reguły. Wiele reguł można łączyć z & (AND) lub | (OR).
+Dostępne reguły:
++ W katalogu oraz/lub wszystkie określone typy plików muszą pasować
+- W katalogu oraz/lub określone typy plików nie muszą pasować
+% Przynajmniej połowa nazwy plików musi być zgodna z podanymi typami plików, np. 50% zdjęć
+? Przynajmniej jedna z nazw pliku musi być zgodna z podanymi typami pliku
+Typem foldera jest:
+D katalog w postaci c:\directory lub \\server\share
+L katalog w postaci c:\directory
+1=removable harddisk, 2=USB stick, 3=fixed, 4=remote, 5=CD-ROM, 6=RAM disk.
+U ścieżka UNC w postaci \\server\share
+V wirtualny folder podobnie jak pulpit
+F połączenie FTP (Ctrl+F lub Ctrl+N)
+A plik archiwum, taki jak c:\directory\file.zip
+P wtyczka systemu plików np. \\Secure FTP\connection
+S wynik wyszukiwania (Polecenie - Szukaj - Wypełnij pole listy)
+
+Katalog: Nazwa katalogu dopasowana do bieżącego katalogu. Przez dołączenie * na końcu, będą dopasowane również wszystkie podkatalogi. Ścieżka może zawierać symbole wieloznaczne, gdzie indziej również.
+Przykłady:
+c:\zdjęcia\ tylko folder "zdjęcia"
+c:\zdjęcia\* Folder "zdjęcia" i wszystkie podfoldery
+c:\zdjęcia\*2016*\* Poniższy folder "zdjęcia" zawierający ciąg "2016" i wszystkie podfoldery
+
+Typy plików: Nazwy plików w bieżącym katalogu są porównywane z podanymi typami plików. W zależności od reguły (+, - %, ?), wszystkie pliki muszą pasować do podanch typów lub żaden lub co najmniej połowa, a przynajmniej jeden. Reguły pozwalają na określanie wielu typów, oddzielonych spacjami lub wykluczanie typów (za |).
+Przykłady:
+*.doc *.docx *.xlsx Znajdź określone pliki biurowe
+a*.* | *.bak *.org * .~* Znajdź wszystkie pliki zaczynające się na "a", ale nie znaleziono określonych typów kopii zapasowych
+
+Więcej podreguł Dodaje kolejną regułę
+
+Mniej podreguł Usuwa regułą na dole
+
+
+Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do katalogu. 
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -349,6 +514,37 @@ __TOC__
 
 </div><br />
 
+
+<a id="Konfiguracja - Odśwież">'''Konfiguracja - Odśwież'''</a>
+<!--                            Wstecz-->
+
+Pole Opis
+
+Automatyczne odświeżanie przy aktywacji programu
+Normalnie Total Commander odświeża swoje listy plików po przełączeniu się z jednego programu do innego programu i z powrotem, lub po zamknięciu i ponownym uruchomieniu programu. Ta sekcja pozwala wyłączyć to zachowanie dla poszczególnych dysków.
+Nie odświeżaj tych napędów:
+Tutaj można określić litery dysków, których nie chcesz automatycznie odświeżać. Użyj jednego odwrotnego ukośnika, aby wyłączyć automatyczne odświeżanie dla wszystkich ścieżek UNC w postaci \\server\share, / dla wtyczek systemu plików, oraz : dla wirtualnych folderów.
+Nie pamiętaj tych dysków przy zamykaniu:
+Tutaj można określić litery dysków, których nie chcesz zachować podczas zamykania i ponownego otwierania programu. Przydatne na przykład dla wolnych dysków sieciowych lub dysków, które nie zawsze są dostępne.
+
+Automatyczne odświeżanie podczas zmiany systemu plików
+Jeżeli włączysz tą opcję, Total Commander będzie obserwować zmiany w systemie plików (w obecnie pokazanych katalogach), i wyświetla wszystkie zmiany z krótkim opóźnieniem zaledwie 1 sekundy.
+Odśwież gdy pliki są tworzone, usuwane i przemianowane
+Przełącznik główny do włączenia tej opcji włączania i wyłączania. Jeżeli tylko ta opcja jest zaznaczona, Total Commander będzie reagować tylko w poważnych zmianach w plikach (tworzenie, usuwanie, zmiana nazwy).
+Również wtedy, gdy rozmiar, data, lub zmiana atrybutów
+Reaguje również w niewielkich zmianach w plikach, np. gdy zmienia się rozmiar pliku podczas pobierania.
+Umieścić dodane pliki na końcu listy plików (domyślnie: sortowanie)
+Zazwyczaj pliki są sortowane do listy plików we właściwym położeniu, zgodnie z obowiązującą kolejnością sortowania. Jeżeli ta opcja jest zaznaczona, zostaną one umieszczone na końcu listy, tak jak w Eksploratorze.
+Nie reaguj na aktualizacje, gdy są tle
+Wyłącza obserwację katalogów, podczas gdy Total Commander nie jest na pierwszym planie (podczas pracy z innym programem).
+Aktualizuj nagłówek (całkowita ilość plików)
+Gdy zmienia się plik, Total Commander będzie również aktualizować całkowity rozmiar oraz całkowitą ilość plików w nagłówku. Może być wolniejsze w niektórych sytuacjach.
+Aktualizuj nagłówek (wolnej przestrzeni na dysku)
+Po zmianie pliku, Total Commander będzie również ponownie odczytywał całkowitą i wolną ilość miejsca w bieżącym dysku, pojawi się w nagłówku. Może być wolniejsze w niektórych sytuacjach.
+Nie odświeżaj tych napędów:
+Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone, np. powolne dyski sieciowe.
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Szybkie szukanie ===
@@ -365,6 +561,35 @@ __TOC__
 * Zakończenie (ostatni znak przed wpisaną kropką . musi się zgadzać)
 
 <div><br />
+
+
+<a id="Konfiguracja - Szybkie wyszukiwanie">'''Konfiguracja - Szybkie wyszukiwanie'''</a>
+<!--                            Wstecz-->
+
+Pole Opis
+
+Szybkie wyszukiwanie w katalogu bieżącym
+CTRL+ALT+Litery Okno szybkiego wyszukiwania jest otwierane za pomocą CTRL+ALT+litera. Kiedy okno jest otwarte, klawisze Ctrl i Alt mogą być zwolnione. Klawisz ALT razem z literą aktywuje element menu, który jest podkreślony.
+ALT+Litery Przy tym ustawieniu, ALT+Litera aktywuje okno szybkiego wyszukiwania. Menu może być aktywowane przez F9, F10 lub ALT - zwolnienie ALT - Litera.
+Tylko litera Podobnie jak w menedżerze plików/Eksploratora, wpisując literę przechodzi do następnego pliku zaczynającego się od tej litery. Aby skorzystać z wiersza poleceń, należy nacisnąć prawy klawisz kursora, lub Shift+prawy klawisz, jeżeli krótki plik jest wyświetlany. Możesz wpisać kilka pierwszych znaków z pliku, nie tylko pierwszą literę. Total Commander będzie 'zapominał' początkowe litery po około 1 sekundowym opóźnieniu.
+Litery - w oknie wyszukiwania
+Podobnie jak "Tylko litera", lecz z okna szybkiego wyszukiwania. Wpisując * (nie w klawiaturze numerycznej!), jako pierwszy znak będzie wyszukiwany ciąg znaków w dowolnym miejscu w nazwie pliku.
+Wyłącz Wyłącza wszystkie powyższe metody do wywołania funkcji szybkiego wyszukiwania. Przydatne w połączeniu z wewnętrznym poleceniem cm_ShowQuickSearch, które mogą być wprowadzone do skrótu, aby wywołać szybkie wyszukiwanie.
+
+Uwaga: Przy użyciu jednej z opcji szybkiego wyszukiwania w oknie wyszukiwania, pojawi się przycisk, który powoduje, że Total Commander odfiltrowuje wszystkie pliki, które NIE pasują do filtra. Ten filtr pozostaje aktywny również po zamknięciu okna szybkiego wyszukiwania, i może być usunięty przez zmianę katalogu na inny. Klawisz ESC, lub odświeżenie bieżącego katalogu za pomocą F2 lub Ctrl+R. Aktywny filtr jest sygnalizowany przez ikonę filtra w panelu na pasku stanu. Można otworzyć to okno dialogowe filtra wyszukiwania i przełącz filtr również za pomocą Ctrl+S. Ostatni filtr może być użyty ponownie za pomocą Ctrl+Shift+S.
+
+Dokładnie pasująca nazwa:
+Począwszy od (nazwa musi zaczynać się od pierwszego znaku)
+Jeżeli jest zaznaczone, nazwa musi rozpoczynać się wpisaną literą, w przeciwnym razie może występować w nazwie (* umieszczone przed wpisywanymi literami).
+Przykład: Szukaj ciągu znaków "est"
+- Jeżeli jest zaznaczone: "est" wyszukuje tylko nazwy, które zaczynają się "est" ale nie"Test.txt"
+- Jeżeli nie jest zaznaczone: "est" znajduje również "Test.txt"
+Kończąc (ostatni znak przed wpisywaną kropką . musi być zgodny)
+Jeżeli jest zaznaczone i kropka jest wpisana, a następnie wpisana nazwa do tej pory musi być dokładnie dopasowana. Jeżeli ta opcja nie jest zaznaczona, kropka jest zostanie automatycznie zastąpiony przez *. (wszystkie znaki przed kropką są dozwolone).
+Przykład: Szukaj ciągu znaków "Te.tx"
+- Jeżeli jest zaznaczone: "Te.tx" znajdź "Te.txt", lecz nie "Test.txt"
+- Jeżeli nie jest zaznaczone: "Te.tx" znajduje również "Test.txt" (niedopasowanie przed kropką)
+
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
@@ -457,6 +682,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 </div><br />
 
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Log ===
@@ -484,6 +710,40 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 
 </div><br />
 
+
+<a id="Konfiguracja - Plik dziennika">'''Konfiguracja - Plik dziennika'''</a>
+<!--                            Wstecz-->
+
+Ustaw nazwę pliku dziennika oraz opcje dziennika w dzienniku operacji na plikach w Total Commanderze.
+
+Utwórz plik dziennika Lokalizacja i nazwa pliku dziennika. Domyślna lokalizacja: Katalog TEMP.
+
+Kopiuj/Przenieś/Utwórz skrót
+Dziennik tych operacji na plikach. Zawiera również zmianę nazwy.
+
+Usuń Dziennik usunięcia plików.
+
+Utwórz/Usuń foldery Dziennik wszystkich operacji foldera.
+
+Spakuj/Rozpakuj/Testuj archiwa
+Dziennik operacji archiwizowania, w tym wtyczek pakera oraz "weryfikacji sum kontrolnych". Niestety błędy z rozpakowywania archiwów CAB nie mogą być rejestrowane.
+
+Wtyczki systemu plików Dziennik wszystkich operacji wtyczek systemu plików.
+
+Uwaga: Aby ustawić opcje rejestrowania FTP, przejdź do strony Konfiguracja FTP.
+
+Obracanie plików dziennika: Określa, czy/kiedy pliki dziennika powinny być zastąpione.
+
+Nigdy (zawsze dziennik do takiego samego pliku dziennika)
+Wyłącza obrót pliku dziennika.
+Codziennie po północy
+Po pierwszym zapisie do pliku dziennika po północy, plik dziennika jest zmieniany z LogfileName.ext na LogfileName.Date.ext, oraz jest tworzony nowy plik dziennika .
+Kiedy plik dziennika staje się większy niż ___ kBajtów
+Jeżeli plik dziennika stanie się większy niż podany rozmiar, Total Commander zmienia jego nazwę na LogFileName.1.ext. Jeżeli inny plik o tej nazwie już istnieje, zmieniana jest nazwa z LogfileName.ext na LogFileName.2.ext, itp.
+Zachowaj maksymalnie ___ kopii plików dziennika
+Pozwala na ograniczenie ilości kopii plików dziennika do przechowania. Jeżeli zostanie osiągnięta określona ilość, najstarszy plik dziennika będzie usunięty.
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Ignoruj ===
@@ -495,6 +755,35 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 * Dodaj wybrane nazwy (przycisk)
 
 </div><br />
+
+
+<a id="Konfiguracja - Lista ignorowanych">'''Konfiguracja - Lista ignorowanych'''</a>
+<!--                            Wstecz-->
+
+Ignoruj określone pliki/foldery: Nie będą one wyświetlane ani kopiowane. Wyłącznie pliki w systemie plików mogą być ignorowane. Pliki na serwerach FTP, w ramach archiwów, wtyczki lub foldery wirtualne, takie jak pulpit nie mogą być ignorowane.
+
+Ignoruj (nie pokazuj) następujących plików i folderów:
+Przełącznik główny, aby włączyć i wyłączyć opcję.
+<Listbox> Lista plików i folderów, którą chcesz ignorować. Obsługiwane są następujące typy wejściowe:
+1. Pełna ścieżka do pliku. Przykład: c:\config.sys
+2. Ścieżka względna do katalogu głównego WSZYSTKICH dysków. Przykład: \RECYCLER
+3. Nazwa, która będzie ukryta we wszystkich ścieżkach. Przykład: descript.ion
+Uwagi:
+- Wszystkie 3 opcje powyżej obsługują również symbole wieloznaczne * oraz ?, np. *.br1
+- Wiele nazw ze znakami można umieścić w 1 wierszu, oddzielone spacją lub ";", np. *.bak *.old
+- Względne lub absolutne elementy ścieżki muszą być wprowadzone każdy w osobnym wierszu.
+- Kiedy nazwa jest zakończona ukośnikiem, to pasują tylko katalogi
+- Uwaga: Jeżeli nazwa zawiera spacje i symbole wieloznaczne oba muszą być zapisane w podwójnym cudzysłowie w następujący sposób: \"Wolumin Systemowy*" lub c:\ścieżka\"długa nazwa*"
+
+Zapisz w: Lokalizacja i nazwa, w których będą przechowywane listy ignorowanych. Domyślnie jest tcignore.txt
+
+Dodaj wybrane nazwy z pełną ścieżką
+Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi z pełną ścieżką do powyższej listy.
+
+Dodaj wybrane nazwy Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi bez ścieżki, co oznacza, że będą one ukryte we WSZYSTKICH katalogach.
+
+Uwaga: Użyj polecenia wewnętrznego cm_SwitchIgnoreList, aby włączyć tę opcję i wyłączyć za pomocą przycisku, menu elementu lub skrótu.
+
 
 === Historia ===
 
