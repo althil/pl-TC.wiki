@@ -1652,10 +1652,10 @@ Przykład: Cyrylica DOS (866)
 : '''zaznacz wszystko''' &nbsp; Zaznacza cały plik w celu skopiowania do schowka. Skrót: CTRL+A.
 : Znajdź: &nbsp; Pozwala na wyszukanie tekstu od aktualnej pozycji do przodu. Opcja "tylko całe wyrazy" pozwala na wyszukanie wyrazów, ale nie ich części ('człowiek' znajdzie tylko 'człowiek', ale nie 'zarządca'). Opcja "uwzględnia wielkość liter" przestrzega przypadków określonego wyrazu. <br />:'''"Szukaj ciągu hex"''' &nbsp; pozwala wprowadzić wyszukiwany tekst jako Hex, np. 00 FF 12, lub w trybie mieszanym, jako "PK"0102. Wyszukiwanie może być także uruchomione przez naciśnięcie '''F7'''. Jeżeli ciąg zostanie znaleziony, wiersz jest przewijany w przeglądarce do miejsca gdzie on się znajduje i pokazany jest jako ciąg odwrócony.
 : '''Podczas szukania znaków specjalnych:'''
-\t Tabulator
-\n Nowy wiersz
-\\ Pojedynczy ukośnik
-Nowość: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
+: \t Tabulator
+: \n Nowy wiersz
+: \\ Pojedynczy ukośnik
+: &nbsp; &nbsp; Nowość: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
 : '''Znajdź następne:''' &nbsp; Kontynuuje wyszukiwanie. Znalezione aktualnie ciągi są przechowywane zarówno w Total Commander jak i Przeglądarce dla przyszłych wyszukiwań. Klawisz: '''F5, F3''' lub '''SHIFT+F7'''. '''Ctrl+F3''' oraz '''Ctrl+F5''' odwraca kierunek szukania. '''Shift+F3''' oraz '''Shift+F5''' zawsze szukają do tyłu.
 <br />
 
