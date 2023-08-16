@@ -97,7 +97,7 @@ __TOC__
 <a id="Konfiguracja - Ikony">'''Konfiguracja -''' '''''Ikony'''''</a>
 ;                            [[Konfiguracja#Ikony|Wstecz]]
 
-Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar ikon jest zapisany dla każdej rozdzielczości ekranu oddzielnie, co jest bardzo praktyczne w pracy z różnymi rozdzielczościami.
+Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar ikon jest zapisany dla każdej rozdzielczości ekranu oddzielnie, co jest bardzo praktyczne w pracy z różnymi rozdzielczościami. <br />
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
@@ -252,7 +252,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 <!-- Kolumny niestandardowe -->
 * Skonfiguruj kolumny dla systemu plików
 # Ogólny
-# inne (zależy od systemu plików [https://www.ghisler.ch/wiki/index.php?title=Plugins wtyczki] )
+# inne (zależy od systemu plików <!--[https://www.ghisler.ch/wiki/index.php?title=Plugins wtyczki]-->[[Pluginy|wtyczki]] )
 
 '''Niestandardowe konfiguracje kolumn (sortowanie metodą przeciągnij i upuść)'''
 # Standardowe
@@ -295,39 +295,40 @@ Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest try
 
 : '''Tryby widoku:''' &nbsp; Tryby widoku określone przez użytkownika. Użyj prawego przycisku w celu dodania nowego trybu, usunięcia istniejącego trybu lub zmiany nazwy trybu.
 
-Dodaj... Dodaje nowy tryb. Wprowadź odpowiednią nazwę dla widoku, np. "Zdjęcia" lub "Czerwony".
+: '''Dodaj...''' &nbsp; Dodaje nowy tryb. Wprowadź odpowiednią nazwę dla widoku, np. "Zdjęcia" lub "Czerwony".
 
-Usuń... Usuwa zaznaczony tryb z listy.
+: '''Usuń...''' &nbsp; Usuwa zaznaczony tryb z listy.
 
-Zmień nazwę... Pozwala na zmianę nazwy trybu zaznaczonego na liście.
+: '''Zmień nazwę...''' &nbsp; Pozwala na zmianę nazwy trybu zaznaczonego na liście.
 
-Strzałki Zmienia kolejność trybów widoku.
+: '''Strzałki''' &nbsp; Zmienia kolejność trybów widoku.
 
-Szczegóły wybranego trybu:
+'''Szczegóły wybranego trybu:'''
 
-Widok kolumn: Pożądane kolumny można zobaczyć, jako "Pełne" lub "Krótkie". Jeżeli zdefiniowano własne kolumny w "Kolumnach niestandardowych" będą one oferowane tutaj.
+: '''Widok kolumn:''' &nbsp; Pożądane kolumny można zobaczyć, jako "Pełne" lub "Krótkie". Jeżeli zdefiniowano własne kolumny w "Kolumnach niestandardowych" będą one oferowane tutaj.
 
-Kolejność sortowania: Określa kolejności sortowania, np. według nazwy pliku.
+: '''Kolejność sortowania:''' &nbsp; Określa kolejności sortowania, np. według nazwy pliku.
 
-Odwrócona: Malejąca kolejność sortowania, np. najnowsze i największe pliki jako pierwsze.
+: '''Odwrócona:''' &nbsp; Malejąca kolejność sortowania, np. najnowsze i największe pliki jako pierwsze.
 
-Dodatkowe kolejności sortowania
-Pozwala na sortowanie według dodatkowych kolumn, np. najpierw według rozszerzenia, następnie według rozmiaru
+'''Dodatkowe kolejności sortowania'''
+: &nbsp; Pozwala na sortowanie według dodatkowych kolumn, np. najpierw według rozszerzenia, następnie według rozmiaru
 
-Kolor zakładki i ikony: Jeżeli pracujesz z zakładkami folderu (Ctrl+T), można zdefiniować tutaj kolor i ikony.
+: '''Kolor zakładki i ikony:''' &nbsp; Jeżeli pracujesz z zakładkami folderu (Ctrl+T), można zdefiniować tutaj kolor i ikony.
 
-Priority: Gives the view mode icon priority over icons loaded by other methods, e.g. from desktop.ini, or drive icon for root directory.
+<!--: '''Priority:''' Gives the view mode icon priority over icons loaded by other methods, e.g. from desktop.ini, or drive icon for root directory.-->
+: '''Priorytet:''' Nadaje ikonie trybu widoku pierwszeństwo przed ikonami ładowanymi innymi metodami, np. z pulpitu.ini lub ikoną dysku dla katalogu głównego
 
-Tło: Ustaw kolor tła w panelu plików. Na przykład, jest to przydatne do określenia innego koloru tła dla połączeń FTP lub wtyczek. Pozwala to natychmiast zobaczyć, kiedy panel pliku pokazuje taką lokalizację. Zaleca się wybranie koloru, który nieznacznie różni się od domyślnego koloru tła, np. bardzo jasnoniebieski podczas korzystania z białego tła.
+: '''Tło:''' &nbsp; Ustaw kolor tła w panelu plików. Na przykład, jest to przydatne do określenia innego koloru tła dla połączeń FTP lub wtyczek. Pozwala to natychmiast zobaczyć, kiedy panel pliku pokazuje taką lokalizację. Zaleca się wybranie koloru, który nieznacznie różni się od domyślnego koloru tła, np. bardzo jasnoniebieski podczas korzystania z białego tła.
 
-Tło 2: Kolor tła panela plików dla wierszy nieparzystych.
+: '''Tło 2:''' &nbsp; Kolor tła panela plików dla wierszy nieparzystych.
 
-Automatyczne uruchamianie poleceń: Polecenia do uruchomienia, gdy zmienia się tryb widoku. Obsługuje polecenia wewnętrzne cm_x oraz polecenia zdefiniowane przez użytkownika em_x.
-Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym katalogu oraz w tym trybie widoku. Bez *, polecenia są wykonywane tylko przy przełączaniu z innego trybu wyświetlania do tego widoku.
-Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
-rzykład: cm_100percent|cm_50percent
-Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
-<br /><br />
+: '''Automatyczne uruchamianie poleceń:''' Polecenia do uruchomienia, gdy zmienia się tryb widoku. Obsługuje polecenia wewnętrzne cm_x oraz polecenia zdefiniowane przez użytkownika em_x.
+: &nbsp; Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym katalogu oraz w tym trybie widoku. Bez *, polecenia są wykonywane tylko przy przełączaniu z innego trybu wyświetlania do tego widoku.
+: &nbsp; Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
+: &nbsp; '''Przykład:''' cm_100percent|cm_50percent
+: &nbsp; Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
+<br />
 
 
 ==== Automatyczne przełączanie ====
@@ -344,51 +345,51 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 '''Automatyczne przełączanie trybu widoku przy zmianie katalogu'''
 : &nbsp; Włącza lub wyłącza automatyczną zmianę trybu widoku WŁ/WYŁ.
 
-Reguły Reguły zdefiniowane przez użytkownika do zmiany trybu wyświetlania. Każda reguła może składać się z kilku podreguł, które mogą być połączone z & (AND) lub | (OR). & oznacza, że wszystkie reguy muszą być zgodne. | oznacza, że tylko jedna z reguł musi być zgodna.
+: '''Reguły''' &nbsp; Reguły zdefiniowane przez użytkownika do zmiany trybu wyświetlania. Każda reguła może składać się z kilku podreguł, które mogą być połączone z & (AND) lub | (OR). & oznacza, że wszystkie reguy muszą być zgodne. | oznacza, że tylko jedna z reguł musi być zgodna.
 
-Dodaj... Dodaje nową regułę.
+: '''Dodaj...''' &nbsp; Dodaje nową regułę.
 
-Usuń... Usuwa zaznaczoną regułę z listy.
+: '''Usuń...''' &nbsp; Usuwa zaznaczoną regułę z listy.
 
-Strzałki Zmiana kolejności reguł. Po zmianie katalogu, reguły są sprawdzane w podanej kolejności do dopasowania reguły.
+: '''Strzałki''' &nbsp; Zmiana kolejności reguł. Po zmianie katalogu, reguły są sprawdzane w podanej kolejności do dopasowania reguły.
 
-Podreguły zaznaczonej reguły:
+'''Podreguły zaznaczonej reguły:'''
 
-Reguła: Wybór reguły. Wiele reguł można łączyć z & (AND) lub | (OR).
-Dostępne reguły:
-+ W katalogu oraz/lub wszystkie określone typy plików muszą pasować
-- W katalogu oraz/lub określone typy plików nie muszą pasować
-% Przynajmniej połowa nazwy plików musi być zgodna z podanymi typami plików, np. 50% zdjęć
-? Przynajmniej jedna z nazw pliku musi być zgodna z podanymi typami pliku
-Typem foldera jest:
-D katalog w postaci c:\directory lub \\server\share
-L katalog w postaci c:\directory
-1=removable harddisk, 2=USB stick, 3=fixed, 4=remote, 5=CD-ROM, 6=RAM disk.
-U ścieżka UNC w postaci \\server\share
-V wirtualny folder podobnie jak pulpit
-F połączenie FTP (Ctrl+F lub Ctrl+N)
-A plik archiwum, taki jak c:\directory\file.zip
-P wtyczka systemu plików np. \\Secure FTP\connection
-S wynik wyszukiwania (Polecenie - Szukaj - Wypełnij pole listy)
+: '''Reguła:''' &nbsp; Wybór reguły. Wiele reguł można łączyć z & (AND) lub | (OR).
+: &nbsp; '''Dostępne reguły:'''
+: &nbsp; + W katalogu oraz/lub wszystkie określone typy plików muszą pasować
+: &nbsp; - W katalogu oraz/lub określone typy plików nie muszą pasować
+: &nbsp; % Przynajmniej połowa nazwy plików musi być zgodna z podanymi typami plików, np. 50% zdjęć
+: &nbsp; ? Przynajmniej jedna z nazw pliku musi być zgodna z podanymi typami pliku
+: &nbsp; Typem foldera jest:
+: &nbsp; D katalog w postaci c:\directory lub \\server\share
+: &nbsp;L katalog w postaci c:\directory
+: &nbsp; 1=removable harddisk, 2=USB stick, 3=fixed, 4=remote, 5=CD-ROM, 6=RAM disk.
+: &nbsp; U ścieżka UNC w postaci \\server\share
+: &nbsp; V wirtualny folder podobnie jak pulpit
+: &nbsp; F połączenie FTP (Ctrl+F lub Ctrl+N)
+: &nbsp; A plik archiwum, taki jak c:\directory\file.zip
+: &nbsp; P wtyczka systemu plików np. \\Secure FTP\connection
+: &nbsp; S wynik wyszukiwania (Polecenie - Szukaj - Wypełnij pole listy)
 
-Katalog: Nazwa katalogu dopasowana do bieżącego katalogu. Przez dołączenie * na końcu, będą dopasowane również wszystkie podkatalogi. Ścieżka może zawierać symbole wieloznaczne, gdzie indziej również.
-Przykłady:
-c:\zdjęcia\ tylko folder "zdjęcia"
-c:\zdjęcia\* Folder "zdjęcia" i wszystkie podfoldery
-c:\zdjęcia\*2016*\* Poniższy folder "zdjęcia" zawierający ciąg "2016" i wszystkie podfoldery
+: '''Katalog:''' &nbsp; Nazwa katalogu dopasowana do bieżącego katalogu. Przez dołączenie * na końcu, będą dopasowane również wszystkie podkatalogi. Ścieżka może zawierać symbole wieloznaczne, gdzie indziej również.
+: &nbsp; '''Przykłady:'''
+: &nbsp; c:\zdjęcia\ tylko folder "zdjęcia"
+: &nbsp; c:\zdjęcia\* Folder "zdjęcia" i wszystkie podfoldery
+: &nbsp; c:\zdjęcia\*2016*\* Poniższy folder "zdjęcia" zawierający ciąg "2016" i wszystkie podfoldery
 
-Typy plików: Nazwy plików w bieżącym katalogu są porównywane z podanymi typami plików. W zależności od reguły (+, - %, ?), wszystkie pliki muszą pasować do podanch typów lub żaden lub co najmniej połowa, a przynajmniej jeden. Reguły pozwalają na określanie wielu typów, oddzielonych spacjami lub wykluczanie typów (za |).
-Przykłady:
-*.doc *.docx *.xlsx Znajdź określone pliki biurowe
-a*.* | *.bak *.org * .~* Znajdź wszystkie pliki zaczynające się na "a", ale nie znaleziono określonych typów kopii zapasowych
+: '''Typy plików:''' &nbsp; Nazwy plików w bieżącym katalogu są porównywane z podanymi typami plików. W zależności od reguły (+, - %, ?), wszystkie pliki muszą pasować do podanch typów lub żaden lub co najmniej połowa, a przynajmniej jeden. Reguły pozwalają na określanie wielu typów, oddzielonych spacjami lub wykluczanie typów (za |).
+: &nbsp; '''Przykłady:'''
+: *.doc *.docx *.xlsx &nbsp; Znajdź określone pliki biurowe
+: a*.* | *.bak *.org * .~* &nbsp; Znajdź wszystkie pliki zaczynające się na "a", ale nie znaleziono określonych typów kopii zapasowych
 
-Więcej podreguł Dodaje kolejną regułę
+: '''Więcej podreguł''' &nbsp; Dodaje kolejną regułę
 
-Mniej podreguł Usuwa regułą na dole
+: '''Mniej podreguł''' &nbsp; Usuwa regułą na dole <br /><br />
 
 
-Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do katalogu. 
-<br /><br />
+: '''Ustaw ten tryb:''' &nbsp; Określony tryb będzie ustawiony, jeżeli reguła pasuje do katalogu. 
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -482,33 +483,33 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
-Przeglądarka dla F3 Umożliwia wybór przeglądarki plików klawiszem funkcyjnym F3 oraz przyciskiem 3 poniżej wiersza poleceń:
+: '''Przeglądarka dla F3''' &nbsp; Umożliwia wybór przeglądarki plików klawiszem funkcyjnym F3 oraz przyciskiem 3 poniżej wiersza poleceń:
 
-Przeglądarka wewnętrzna pliku pod kursorem
-F3 będzie uruchamiał przeglądarkę dla pliku pod kursorem, a nie wybranych plików.
+'''Przeglądarka wewnętrzna pliku pod kursorem'''
+: &nbsp; '''F3''' będzie uruchamiał przeglądarkę dla pliku pod kursorem, a nie wybranych plików.
 
-Przeglądarka wewnętrzna dla wybranych plików
-F3 będzie uruchomiać przeglądarkę wybranych plików w katalogu źródłowym. Za pomocą klawisza n oraz p można przeglądać te pliki.
+'''Przeglądarka wewnętrzna dla wybranych plików'''
+: &nbsp; '''F3''' będzie uruchomiać przeglądarkę wybranych plików w katalogu źródłowym. Za pomocą klawisza ''n'' oraz ''p'' można przeglądać te pliki.
 
-Porada:  Naciskając klawisz F3, przy wciśniętym klawiszu SHIFT, będzie wybrana inna metoda z dwóch metod opisanych powyżej!
+: ''Porada:'' &nbsp; Naciskając klawisz F3, przy wciśniętym klawiszu SHIFT, będzie wybrana inna metoda z dwóch metod opisanych powyżej!
 
-Przeglądarka zewnętrzna Można wybrać dowolną inną Przeglądarkę(i), jeżeli nie chcesz używać wbudowanej przeglądarki.
+: '''Przeglądarka zewnętrzna''' &nbsp; Można wybrać dowolną inną Przeglądarkę(i), jeżeli nie chcesz używać wbudowanej przeglądarki.
 
-Skojarzenia Tutaj można wybrać inną przeglądarkę dla każdego rozszerzenia pliku. Wybór działa tak samo jak w oknie dialogowym skojarzenia. Niemniej jednak skojarzenia są zapisywane w pliku Wincmd.ini.
+: '''Skojarzenia''' &nbsp; Tutaj można wybrać inną przeglądarkę dla każdego rozszerzenia pliku. Wybór działa tak samo jak w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm skojarzenia]. Niemniej jednak skojarzenia są zapisywane w pliku '''Wincmd.ini'''.
 
-Domyślnie Tutaj można wybrać przeglądarkę plików, która będzie uruchomiona, jeżeli nie istnieje skojarzenie dla określonego pliku. Jeżeli nie określono przeglądarki, będzie używana przeglądarka wewnętrzna.
+: '''Domyślnie''' &nbsp; Tutaj można wybrać przeglądarkę plików, która będzie uruchomiona, jeżeli '''nie''' istnieje skojarzenie dla określonego pliku. Jeżeli '''nie określono''' przeglądarki, będzie używana przeglądarka wewnętrzna.
 
-Konfiguracja wewnętrznej przeglądarki
-Otwiera okno dialogowe do konfiguracji wewnętrznej przeglądarki plików (Lister).
+'''Konfiguracja wewnętrznej przeglądarki'''
+: &nbsp; Otwiera [[TC-box#okno dialogowe: konfiguracja wbudowanej przeglądarki|okno dialogowe]] do konfiguracji wewnętrznej przeglądarki plików (Lister).
 
-Edytor dla F4 Wpisz nazwę edytora do użycia z F4. Domyślnym jest notepad.exe.
+: '''Edytor dla F4''' &nbsp; Wpisz nazwę edytora do użycia z F4. Domyślnym jest notepad.exe.
 
->> Otwiera okno dialogowe do wyszukania żądanego pliku.
+: '''>>''' &nbsp; Otwiera okno dialogowe do wyszukania żądanego pliku.
 
-Wtyczki/FTP: Automatycznie przeładuj zmienione pliki
-Określa jak traktowane są pliki tymczasowe, które są przeglądane za pomocą F3 lub edytowane za pomocą F4:
-Jeżeli jest zaznaczone, pliki będą ponownie dodane automatycznie kiedy są zapisane w edytorze, także wielokrotnie.
-Jeżeli zaznaczone, plik zostanie ponownie przesłany dopiero po zamknięciu edytora i tylko wtedy, gdy użytkownik potwierdzi ponowne przesyłanie. Jest to metoda stosowana przez Total Commander 8.0x oraz starsze.
+'''Wtyczki/FTP: Automatycznie przeładuj zmienione pliki'''
+: &nbsp; Określa jak traktowane są pliki tymczasowe, które są przeglądane za pomocą F3 lub edytowane za pomocą F4:
+: &nbsp; Jeżeli jest zaznaczone, pliki będą ponownie dodane automatycznie kiedy są zapisane w edytorze, także wielokrotnie.
+: &nbsp; Jeżeli zaznaczone, plik zostanie ponownie przesłany dopiero po zamknięciu edytora i tylko wtedy, gdy użytkownik potwierdzi ponowne przesyłanie. Jest to metoda stosowana przez Total Commander 8.0x oraz starsze.
 <br /><br />
 
 
