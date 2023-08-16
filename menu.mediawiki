@@ -390,7 +390,7 @@ Nowość: Możesz teraz sprawdzić sumę kontrolną pliku pod kursorem, kopiują
 
 =====Zakończ=====
 
-Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w [https://www.ghisler.ch/help/totalcmd/ini_file_settings.htm wincmd.ini].
+Ten element menu zamyka Total Commandera i zapisuje aktualne ustawienia w <!--[https://www.ghisler.ch/help/totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
 <br /><br />
 
 
@@ -1109,7 +1109,7 @@ Jeżeli wybierzesz drzewo '''w lewym panelu''', drzewo dla '''prawego napędu'''
 
 Jeśli dodano lub usunięto katalogi z zewnętrznego programu, należy przeskanować drzewo, naciskając '''F2''' lub '''CTRL+R''' w przypadku korzystania z pełnego rozwiniętego drzewa.
 
-Możesz teraz ustawić inną lokalizację pliku treeinfo.wc poprzez [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini], TreeFileLocation= w sekcji [Configuration]. Zobacz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm opis w pliku wincmd.ini], aby uzyskać więcej szczegółów.
+Możesz teraz ustawić inną lokalizację pliku treeinfo.wc poprzez <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]], TreeFileLocation= w sekcji [Configuration]. Zobacz <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm opis w pliku wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|opis w pliku wincmd.ini]], aby uzyskać więcej szczegółów.
 <br />
 
 
@@ -1330,7 +1330,7 @@ Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 
 : '''Pole &nbsp; &nbsp; &nbsp; &nbsp; Opis'''
 
-: OK &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje zmiany wprowadzone do pliku [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini].
+: OK &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje zmiany wprowadzone do pliku <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
 
 : Anuluj &nbsp; &nbsp; Ignoruje zmiany i powraca do Total Commandera.
 
@@ -1363,7 +1363,7 @@ Zobacz
 
 =====Edytuj bezpośrednio pliki konfiguracyjne=====
 
-Otwiera pliki [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini] oraz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
+Otwiera pliki <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] oraz [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
 <br /><br />
 
 
