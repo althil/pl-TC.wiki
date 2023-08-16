@@ -913,7 +913,7 @@ Ignoruj określone pliki/foldery: Nie będą one wyświetlane ani kopiowane. Wy�
 
 <a id="Konfiguracja---Paker">'''Konfiguracja''' - '''''Paker'''''</a>
 <br /><br />
-<!--                     Wstecz-->
+;                     [[Konfiguracja#Paker|Wstecz]]
 
 '''Dzięki tej stronie można przygotować Total Commandera do korzystania z kompresji (ZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''). Kompresory umożliwiają pakowanie plików do znacznie mniejszych rozmiarów. Programy nie mogą być uruchamiane w postaci spakowanej i najpierw muszą być rozpakowane. Total Commander może to zrobić automatycznie. Paker ZIP jest konfigurowany na [[Konfiguracja#konfiguracja - paker-zip|oddzielnej stronie]].
 
@@ -984,7 +984,7 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 <br />
 <a id="Konfiguracja---Paker-ZIP">'''Konfiguracja''' - '''''Paker-ZIP'''''</a>
 <br /><br />
-<!--                            Wstecz--->
+;                            [[Konfiguracja#paker-zip|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
