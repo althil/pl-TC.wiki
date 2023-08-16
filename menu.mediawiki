@@ -1318,7 +1318,7 @@ Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__op
 &nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
 &nbsp;  [[Konfiguracja#konfiguracja - odśwież|Odświeżanie]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
-&nbsp;  <!--FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>-->[[Konfiguracja#Konfiguracja - FTP|-FTP]]  <br />
+&nbsp;  <!--FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - ftp|FTP]]  <br />
 &nbsp;  Wtyczki  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__plugins.htm</nowiki></sup>  <br />
 &nbsp;  Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>  <br />
 &nbsp;  [[Konfiguracja#konfiguracja - plik dziennika|Plik dziennika]] <br />
