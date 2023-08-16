@@ -1603,8 +1603,8 @@ Podczas przeglądania plików multimedialnych lub słuchania dźwięku, Przeglą
 
 Opis menu przeglądarki:
 
-[[TC-box#przeglądarka: menu plik|Plik]] 	[[TC-box#przeglądarka: menu edycja:|Edycja]] 	[[TC-box#wbudowana przeglądarka: menu opcje:|Opcje]]<br />             [[TC-box#przeglądarka: menu kodowanie:|Kodowanie]]             [[TC-box#wbudowana przeglądarka: menu element xxx%:|xxx %]]
-<br />
+[[TC-box#przeglądarka: menu plik|Plik]] 		[[TC-box#przeglądarka: menu edycja:|Edycja]] 		[[TC-box#wbudowana przeglądarka: menu opcje:|Opcje]]<br />             [[TC-box#przeglądarka: menu kodowanie:|Kodowanie]]             	[[TC-box#wbudowana przeglądarka: menu element xxx%:|xxx %]]
+<br /><br />
 
 
 <a id="Przeglądarka:-Menu-plik"></a>
@@ -1623,8 +1623,10 @@ Opcje drukowania... Otwiera okno dialogowe do ustawienia czcionki drukarki i obr
 Przeładuj plik Przeładowuje aktualnie wyświetlany plik. Klawisz skrótu: F2
 
 Zamknij: Zamyka przeglądarkę. Klawisze: ESC lub q lub ALT+F4
+<br />
 
 
+<a id="Przeglądarka:-Menu-kodowanie:"></a>
 ===Przeglądarka: Menu kodowanie:===
 
 Jak skonfigurować dla aktualnej czcionki
@@ -1640,6 +1642,7 @@ Użyj określonej strony kodowej. Liczba w nawiasach to numer strony kodowej, ja
 Inne (wprowadź ręcznie stronę kodową)
 Tutaj można albo podać tylko numer strony kodowej do użycia kodu tymczasowego, lub wprowadzić nazwę strony kodowej zdefiniowanej przez użytkownika, po której następuje numer strony kodowej w nawiasach klamrowych, aby dodać go do menu. Można znaleźć numery zainstalowanych stron kodowych, przechodząc do Panela sterowania - Opcje regionalne i językowe - Zaawansowane.
 Przykład: Cyrylica DOS (866)
+<br />
 
 
 <a id="Przeglądarka:-Menu-edycja:"></a>
@@ -1654,13 +1657,17 @@ Przykład: Cyrylica DOS (866)
 \\ Pojedynczy ukośnik
 Nowość: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
 : '''Znajdź następne:''' &nbsp; Kontynuuje wyszukiwanie. Znalezione aktualnie ciągi są przechowywane zarówno w Total Commander jak i Przeglądarce dla przyszłych wyszukiwań. Klawisz: '''F5, F3''' lub '''SHIFT+F7'''. '''Ctrl+F3''' oraz '''Ctrl+F5''' odwraca kierunek szukania. '''Shift+F3''' oraz '''Shift+F5''' zawsze szukają do tyłu.
+<br />
 
 
+<a id="Wbudowana-Przeglądarka:-Menu-element-xxx%:"></a>
 ===Wbudowana Przeglądarka: Menu element xxx%:===
 
 Ten element menu pokazuje aktualne położenie pliku w procentach. Położenie ostatniego wiersza jest wyświetlane na ekranie. Kliknięcie tego elementu menu pozwala bezpośrednio przejść do określonego położenia.
+<br />
 
 
+<a id="Wbudowana-Przeglądarka:-Menu-Opcje:"></a>
 ===Wbudowana Przeglądarka: Menu Opcje:===
 
 1. Tylko tekst: Aktualnie załadowany plik jest interpretowany jako tekst. Znaki  #13 (powrót karetki) oraz #10 (wysunięcie wiersza) są interpretowane (łącznie lub każdy z nich), jak znak nowego wiersza. Wiersze ponad 80 znaków (może być zmienione) są podzielone na wiele wierszy.
