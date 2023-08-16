@@ -94,7 +94,7 @@ __TOC__
 </div><br />
 
 
-<a id="Konfiguracja - Ikony">'''Konfiguracja - Ikony'''</a>
+<a id="Konfiguracja - Ikony">'''Konfiguracja -''' '''''Ikony'''''</a>
 ;                            [[Konfiguracja#Ikony|Wstecz]]
 
 Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar ikon jest zapisany dla każdej rozdzielczości ekranu oddzielnie, co jest bardzo praktyczne w pracy z różnymi rozdzielczościami.
@@ -139,7 +139,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 : &nbsp; Pokazuje ikony napędu z Eksploratora w panelu napędu, napęd rozwijanego pola wyboru i folderów zakładek.
 '''Ustaw domyślną ikonę biblioteki'''
 : &nbsp; Jeżeli zainstalowanych jest kilka bibliotek ikon dla menu głównego i paska przycisków, domyślna biblioteka może być wybrana tutaj. Wszystkie przyciski zdefiniowane z wcmicons.dll biblioteki (bez ścieżki!) będą używać zamiast wybranej biblioteki.
-<br /><br />
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -261,7 +261,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
-<a id="Konfiguracja - Kolumny niestandardowe">'''Konfiguracja - Kolumny niestandardowe'''</a>
+<a id="Konfiguracja - Kolumny niestandardowe">'''Konfiguracja -''' '''''Kolumny niestandardowe'''''</a>
 ;                            [[Konfiguracja#własne kolumny|Wstecz]]
 
 Tutaj możesz zdefiniować kolumny w niestandardowym widoku kolumn.
@@ -279,16 +279,16 @@ Tutaj możesz zdefiniować kolumny w niestandardowym widoku kolumn.
 : '''Usuń''' &nbsp; Usuwa widok aktualnie wybranych niestandardowych kolumn. Zmiany zostaną zapisane dopiero po kliknięciu na "Zastosuj" lub "OK".
 
 : '''Kopiuj''' &nbsp; Tworzy kopię aktualnie wybranych kolumn niestandardowych, i otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup> aby je edytować.
-<br /><br />
+<br />
 
 
 === Tryb widoku ===
 
 [[https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png|link=https://github.com/althil/pl-TC/blob/main/doc/Tryb_widoku.png]]
-<br />
+<br /><br />
 
 
-<a id="Konfiguracja - Tryb widoku">'''Konfiguracja - Tryb widoku'''</a>
+<a id="Konfiguracja - Tryb widoku">'''Konfiguracja -''' '''''Tryb widoku'''''</a>
 ;                           [[Konfiguracja#tryb widoku|Wstecz]]
 
 Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
@@ -327,16 +327,16 @@ Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym kata
 Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
 rzykład: cm_100percent|cm_50percent
 Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
-<br />
+<br /><br />
 
 
 ==== Automatyczne przełączanie ====
 
 [[https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png|link=https://github.com/althil/pl-TC/blob/main/doc/Automatyczne.png]]
-<br />
+<br /><br />
 
 
-<a id="Konfiguracja - Tryb automatycznego przełączania">'''Konfiguracja - Tryb automatycznego przełączania'''</a>
+<a id="Konfiguracja - Tryb automatycznego przełączania">'''Konfiguracja -''' '''''Tryb automatycznego przełączania'''''</a>
 ;                            [[Konfiguracja#automatyczne przełączanie|Wstecz]]
 
 Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycznie za pomocą reguł. Na tej stronie można zdefiniować zasady automatycznej zmiany trybu, na przykład pokazać inny kolor tła dla połączeń FTP.
@@ -388,7 +388,7 @@ Mniej podreguł Usuwa regułą na dole
 
 
 Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do katalogu. 
-<br />
+<br /><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -449,7 +449,7 @@ Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do kat
 </div><br />
 
 
-<div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
+<div id="Edycja-Widok" style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Edycja/Widok ===
 
@@ -471,7 +471,7 @@ Ustaw ten tryb: Określony tryb będzie ustawiony, jeżeli reguła pasuje do kat
 </div><br />
 
 
-<a id="Konfiguracja---Edycja-Widok">'''Konfiguracja - Edycja/Widok'''</a>
+<a id="Konfiguracja---Edycja-Widok">'''Konfiguracja -''' '''''Edycja/Widok'''''</a>
 ;                            [[Konfiguracja#Edycja-Widok|Wstecz]]
 
 Pozwala na ustawienie przeglądarki klawiszem '''F3''' oraz edytora klawiszem '''F4'''.
@@ -558,7 +558,7 @@ Jeżeli zaznaczone, plik zostanie ponownie przesłany dopiero po zamknięciu edy
 </div><br />
 
 
-<a id="Konfiguracja - Odśwież">'''Konfiguracja - Odśwież'''</a>
+<a id="Konfiguracja - Odśwież">'''Konfiguracja -''' '''''Odśwież'''''</a>
 ;                            [[Konfiguracja#odświeżanie|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
@@ -586,7 +586,7 @@ Aktualizuj nagłówek (wolnej przestrzeni na dysku)
 Po zmianie pliku, Total Commander będzie również ponownie odczytywał całkowitą i wolną ilość miejsca w bieżącym dysku, pojawi się w nagłówku. Może być wolniejsze w niektórych sytuacjach.
 Nie odświeżaj tych napędów:
 Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone, np. powolne dyski sieciowe.
-<br />
+<br /><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -607,7 +607,7 @@ Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone,
 <div><br />
 
 
-<a id="Konfiguracja - Szybkie wyszukiwanie">'''Konfiguracja - Szybkie wyszukiwanie'''</a>
+<a id="Konfiguracja - Szybkie wyszukiwanie">'''Konfiguracja -''' '''''Szybkie wyszukiwanie'''''</a>
 ;                            [[Konfiguracja#szybkie szukanie|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
@@ -664,40 +664,41 @@ Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone,
 </div><br />
 
 
-<a id="Konfiguracja - FTP">'''Konfiguracja -''' '''''FTP<'''''/a>;                            [[Konfiguracja#FTP|Wstecz]]
+<a id="Konfiguracja - FTP">'''Konfiguracja -''' '''''FTP<'''''</a>;                            [[Konfiguracja#FTP|Wstecz]]
 
 Ustawienia dla wbudowanego klienta FTP
 
-Ilość ponownych prób jeżeli serwer FTP zajęty
-Pozwala Total Commander ponownie połączyć się z serwerem ftp, gdy serwer jest zajęty. Przydatne dla przepełnionych serwerów ftp (anonimowe, a teraz także z nazwą użytkownika/hasłem). Ustaw na 0, jeżeli nie chcesz używać tej funkcji.
-Przerwa między ponowieniami (sekund)
-Total Commander będzie czekał przez określony czas, przed rozpoczęciem ponowienia połączenia.
-Domyślny tryb przesyłania
-Określa tryb wysyłania i pobierania plików. W Uniksie, tekst (txt, html itp.), pliki są przechowywane inaczej niż w DOS i Windows. Dlatego muszą być skopiowane w innym trybie. Tryb "automatyczny" używa rozszerzenia do określenia, które pliki są traktowane jako tekstowe i które jako binarne.
-Otwórz nowe połączenia
-Domyślnie nowe połączenia są zawsze otwierane w aktywnym panelu plików. Ta opcja pozwala na zmianę lewego lub prawego okna, lub nieaktywnego panela (docelowego).
-Utwórz plik dziennika
-Dołącza komunikaty wyświetlane w małym oknie dziennika FTP dla danego pliku.
-Wszystkie przesłane/odebrane pliki w tle
-Rozpoczyna wszystkie nowe przesyłania w tle jako domyślne.
-Użyj domyślnie trybu pasywnego
-Używa trybu pasywnego dla nowych połączeń. To jest przede wszystkim przeznaczona do omijania zapór, kiedy połączenia z zewnątrz nie są dozwolone. Kiedy nowe połączenie zostanie skonfigurowane, ustawienia trybu pasywnego stają się automatycznie domyślne.
-Tryb PORT: Należy używać tylko portów z ograniczonego zakresu:
-Opcja ta jest przydatna, gdy masz otwarte zapory dla ograniczonej liczby portów dla połączeń przychodzących przesyłania FTP, np. gdy serwer nie obsługuje trybu pasywnego. Należy użyć co najmniej 100 portów dla każdego komputera, lepiej 1000. Zauważ, że musisz korzystać z portów od 1024 do 65535.
-Opcja ta jest również stosowana razem z następującym (adres zewnętrzny).
-Tryb PORT: adres zewnętrzny (IP/DNS/http):
-Opcja ta jest niezbędna tylko w przypadku routerów, które nie zawierają automatycznej obsługi FTP. Dla wielu routerów, opcja ta nie jest konieczna, a nawet szkodliwa, ponieważ sam router umożliwia przekształcenie lokalnego adresu IP na zewnętrzny adres.
-Jeżeli router nie obsługuje bezpośrednio trybu portu FTP, należy zdefiniować port do przodu na routerze dla zakresu portów, np. Porty 10000 do 11000. Następnie należy poinformować Total Commandera o tych portach, przekazanych z powyższej opcji "Używaj tylko portów z ograniczonego zakresu".
-Można podać jedną z następujących opcji, jak adres zewnętrzny:
-1. Jeżeli otrzymałeś statyczny adres IP od dostawcy usługi dostępu, można wprowadzić go bezpośrednio
-2. Jeżeli używasz usługi DynDNS.org, można wprowadzić tutaj nazwę DynDNS
-3. Jeżeli masz dostęp do serwera sieci Web, na przykład dostawcy usługi dostępu do Internetu, można utworzyć plik skryptu na serwerze, któremu zgłosi się swój własny adres IP. Następnie wpisz adres pliku skryptu tutaj, np. http://www.myservername.com/directory/scriptfile.php
-Przykładowy skrypt w php:  <?php print $_SERVER["REMOTE_ADDR"]; ?>
-Kompresuj podczas przesyłania (TRYB Z)
-Kompresji plików "w locie" podczas ich przesyłania, jeżeli serwer ją obsługuje. Używana jest metoda kompresji kompatybilna z ZIP.
-Nie w LAN Wyłącza tryb MODE Z dla serwerów w tej samej podsieci, lub używanych adresów prywatnych, jak 192.168.*.*. Zalecane w sieci firmowej, gdzie skompresowanie danych byłaby znacznie wolniejsze niż wysłanie go bez kompresji. Należy wyłączyć tą opcję, jeżeli są tele pracownicy i uzyskują dostęp do sieci firmowej z powolnego połączenia modemowego.
-Automatyczne wznawianie przesyłania jeżeli nie ma danych otrzymanych z
-Jeżeli nie otrzymano danych, przez dłużej niż określona ilość sekund, Total Commander usuwa połączenie, połączy się ponownie i wznowi przesyłanie.
+'''Ilość ponownych prób jeżeli serwer FTP zajęty'''
+: &nbsp; Pozwala Total Commander ponownie połączyć się z serwerem ftp, gdy serwer jest zajęty. Przydatne dla przepełnionych serwerów ftp (anonimowe, a teraz także z nazwą użytkownika/hasłem). Ustaw na 0, jeżeli nie chcesz używać tej funkcji.
+'''Przerwa między ponowieniami (sekund)'''
+: &nbsp; Total Commander będzie czekał przez określony czas, przed rozpoczęciem ponowienia połączenia.
+'''Domyślny tryb przesyłania'''
+: &nbsp; Określa tryb wysyłania i pobierania plików. W Uniksie, tekst (txt, html itp.), pliki są przechowywane inaczej niż w DOS i Windows. Dlatego muszą być skopiowane w innym trybie. Tryb "automatyczny" używa rozszerzenia do określenia, które pliki są traktowane jako tekstowe i które jako binarne.
+'''Otwórz nowe połączenia'''
+: &nbsp; Domyślnie nowe połączenia są zawsze otwierane w aktywnym panelu plików. Ta opcja pozwala na zmianę lewego lub prawego okna, lub nieaktywnego panela (docelowego).
+'''Utwórz plik dziennika'''
+: &nbsp; Dołącza komunikaty wyświetlane w małym oknie dziennika FTP dla danego pliku.
+'''Wszystkie przesłane/odebrane pliki w tle'''
+: &nbsp; Rozpoczyna wszystkie nowe przesyłania w tle jako domyślne.
+'''Użyj domyślnie trybu pasywnego'''
+: &nbsp; Używa trybu pasywnego dla nowych połączeń. To jest przede wszystkim przeznaczona do omijania zapór, kiedy połączenia z zewnątrz nie są dozwolone. Kiedy nowe połączenie zostanie skonfigurowane, ustawienia trybu pasywnego stają się automatycznie domyślne.
+'''Tryb PORT: Należy używać tylko portów z ograniczonego zakresu:'''
+: &nbsp; Opcja ta jest przydatna, gdy masz otwarte zapory dla ograniczonej liczby portów dla połączeń przychodzących przesyłania FTP, np. gdy serwer nie obsługuje trybu pasywnego. Należy użyć co najmniej 100 portów dla każdego komputera, lepiej 1000. Zauważ, że musisz korzystać z portów od 1024 do 65535.
+: &nbsp; Opcja ta jest również stosowana razem z następującym (adres zewnętrzny).
+'''Tryb PORT: adres zewnętrzny (IP/DNS/http):'''
+: &nbsp; Opcja ta jest niezbędna tylko w przypadku routerów, które nie zawierają automatycznej obsługi FTP. Dla wielu routerów, opcja ta nie jest konieczna, a nawet szkodliwa, ponieważ sam router umożliwia przekształcenie lokalnego adresu IP na zewnętrzny adres.
+: &nbsp; Jeżeli router nie obsługuje bezpośrednio trybu portu FTP, należy zdefiniować port do przodu na routerze dla zakresu portów, np. Porty 10000 do 11000. Następnie należy poinformować Total Commandera o tych portach, przekazanych z powyższej opcji "Używaj tylko portów z ograniczonego zakresu".
+: &nbsp; Można podać jedną z następujących opcji, jak adres zewnętrzny:
+: &nbsp; 1. Jeżeli otrzymałeś statyczny adres IP od dostawcy usługi dostępu, można wprowadzić go bezpośrednio
+: &nbsp; 2. Jeżeli używasz usługi DynDNS.org, można wprowadzić tutaj nazwę DynDNS
+: &nbsp; 3. Jeżeli masz dostęp do serwera sieci Web, na przykład dostawcy usługi dostępu do Internetu, można utworzyć plik skryptu na serwerze, któremu zgłosi się swój własny adres IP. Następnie wpisz adres pliku skryptu tutaj, np. http://www.myservername.com/directory/scriptfile.php
+: '''Przykładowy skrypt w php:'''  <?php print $_SERVER["REMOTE_ADDR"]; ?>
+'''Kompresuj podczas przesyłania (TRYB Z)'''
+: &nbsp; Kompresji plików "w locie" podczas ich przesyłania, jeżeli serwer ją obsługuje. Używana jest metoda kompresji kompatybilna z ZIP.
+: '''Nie w LAN''' &nbsp; Wyłącza tryb MODE Z dla serwerów w tej samej podsieci, lub używanych adresów prywatnych, jak 192.168.*.*. Zalecane w sieci firmowej, gdzie skompresowanie danych byłaby znacznie wolniejsze niż wysłanie go bez kompresji. Należy wyłączyć tą opcję, jeżeli są tele pracownicy i uzyskują dostęp do sieci firmowej z powolnego połączenia modemowego.
+'''Automatyczne wznawianie przesyłania jeżeli nie ma danych otrzymanych z'''
+: &nbsp; Jeżeli nie otrzymano danych, przez dłużej niż określona ilość sekund, Total Commander usuwa połączenie, połączy się ponownie i wznowi przesyłanie.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -823,7 +824,7 @@ Kiedy plik dziennika staje się większy niż ___ kBajtów
 Jeżeli plik dziennika stanie się większy niż podany rozmiar, Total Commander zmienia jego nazwę na LogFileName.1.ext. Jeżeli inny plik o tej nazwie już istnieje, zmieniana jest nazwa z LogfileName.ext na LogFileName.2.ext, itp.
 Zachowaj maksymalnie ___ kopii plików dziennika
 Pozwala na ograniczenie ilości kopii plików dziennika do przechowania. Jeżeli zostanie osiągnięta określona ilość, najstarszy plik dziennika będzie usunięty.
-<br />
+<br /><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -839,7 +840,7 @@ Pozwala na ograniczenie ilości kopii plików dziennika do przechowania. Jeżeli
 </div><br />
 
 
-<a id="Konfiguracja - Lista ignorowanych">'''Konfiguracja -''' ''''Lista ignorowanych'''''</a>
+<a id="Konfiguracja - Lista ignorowanych">'''Konfiguracja -''' '''''Lista ignorowanych'''''</a>
 ;                            [[Konfiguracja#Ignoruj|Wstecz]]
 
 Ignoruj określone pliki/foldery: Nie będą one wyświetlane ani kopiowane. Wyłącznie pliki w systemie plików mogą być ignorowane. Pliki na serwerach FTP, w ramach archiwów, wtyczki lub foldery wirtualne, takie jak pulpit nie mogą być ignorowane.
@@ -865,7 +866,7 @@ Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym pa
 Dodaj wybrane nazwy Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi bez ścieżki, co oznacza, że będą one ukryte we WSZYSTKICH katalogach.
 
 Uwaga: Użyj polecenia wewnętrznego cm_SwitchIgnoreList, aby włączyć tę opcję i wyłączyć za pomocą przycisku, menu elementu lub skrótu.
-<br />
+<br /><br />
 
 
 === Historia ===
