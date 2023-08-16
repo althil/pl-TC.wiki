@@ -847,25 +847,25 @@ Ignoruj określone pliki/foldery: Nie będą one wyświetlane ani kopiowane. Wy�
 
 '''Ignoruj (nie pokazuj) następujących plików i folderów:'''
 : &nbsp; Przełącznik główny, aby włączyć i wyłączyć opcję.
-<nowiki><</nowiki>Listbox> Lista plików i folderów, którą chcesz ignorować. Obsługiwane są następujące typy wejściowe:
-1. Pełna ścieżka do pliku. Przykład: c:\config.sys
-2. Ścieżka względna do katalogu głównego WSZYSTKICH dysków. Przykład: \RECYCLER
-3. Nazwa, która będzie ukryta we wszystkich ścieżkach. Przykład: descript.ion
-Uwagi:
-- Wszystkie 3 opcje powyżej obsługują również symbole wieloznaczne * oraz ?, np. *.br1
-- Wiele nazw ze znakami można umieścić w 1 wierszu, oddzielone spacją lub ";", np. *.bak *.old
-- Względne lub absolutne elementy ścieżki muszą być wprowadzone każdy w osobnym wierszu.
-- Kiedy nazwa jest zakończona ukośnikiem, to pasują tylko katalogi
-- Uwaga: Jeżeli nazwa zawiera spacje i symbole wieloznaczne oba muszą być zapisane w podwójnym cudzysłowie w następujący sposób: \"Wolumin Systemowy*" lub c:\ścieżka\"długa nazwa*"
+: '''<nowiki><</nowiki>Listbox>''' &nbsp;Lista plików i folderów, którą chcesz ignorować. Obsługiwane są następujące typy wejściowe:
+: &nbsp; 1. Pełna ścieżka do pliku. Przykład: c:\config.sys
+: &nbsp; 2. Ścieżka względna do katalogu głównego WSZYSTKICH dysków. Przykład: \RECYCLER
+: &nbsp; 3. Nazwa, która będzie ukryta we wszystkich ścieżkach. Przykład: descript.ion
+: &nbsp; '''Uwagi:'''
+: &nbsp; - Wszystkie 3 opcje powyżej obsługują również symbole wieloznaczne * oraz ?, np. *.br1
+: &nbsp; - Wiele nazw ze znakami można umieścić w 1 wierszu, oddzielone spacją lub ";", np. *.bak *.old
+: &nbsp; - Względne lub absolutne elementy ścieżki muszą być wprowadzone każdy w osobnym wierszu.
+: &nbsp; - Kiedy nazwa jest zakończona ukośnikiem, to pasują tylko katalogi
+: &nbsp; - '''Uwaga:''' Jeżeli nazwa zawiera spacje i symbole wieloznaczne oba muszą być zapisane w podwójnym cudzysłowie w następujący sposób: \"Wolumin Systemowy*" lub c:\ścieżka\"długa nazwa*"
 
-Zapisz w: Lokalizacja i nazwa, w których będą przechowywane listy ignorowanych. Domyślnie jest tcignore.txt
+: '''Zapisz w:''' &nbsp; Lokalizacja i nazwa, w których będą przechowywane listy ignorowanych. Domyślnie jest tcignore.txt
 
-Dodaj wybrane nazwy z pełną ścieżką
-Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi z pełną ścieżką do powyższej listy.
+'''Dodaj wybrane nazwy z pełną ścieżką'''
+: &nbsp; Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi z pełną ścieżką do powyższej listy.
 
-Dodaj wybrane nazwy Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi bez ścieżki, co oznacza, że będą one ukryte we WSZYSTKICH katalogach.
+: '''Dodaj wybrane nazwy''' &nbsp; Włączone tylko wtedy, gdy niektóre pliki są wybierane w ostatnim aktywnym panelu Total Commandera. Pozwala dodać te pliki/katalogi bez ścieżki, co oznacza, że będą one ukryte we WSZYSTKICH katalogach.
 
-Uwaga: Użyj polecenia wewnętrznego cm_SwitchIgnoreList, aby włączyć tę opcję i wyłączyć za pomocą przycisku, menu elementu lub skrótu.
+'''Uwaga:''' Użyj polecenia wewnętrznego cm_SwitchIgnoreList, aby włączyć tę opcję i wyłączyć za pomocą przycisku, menu elementu lub skrótu.
 <br /><br />
 
 
@@ -918,7 +918,7 @@ Uwaga: Użyj polecenia wewnętrznego cm_SwitchIgnoreList, aby włączyć tę opc
 
 Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Obsługa archiwów (ZIP, ARJ, LZH, RAR, UC2, ACE)]]<br /><br />
 
-: '''Pole''' &nbsp; &nbsp; '''Opis'''
+: '''Pole''' &nbsp; '''Opis'''
 
 '''Traktowanie archiwów tak jak katalogów'''
 : &nbsp; Jeżeli wybierzesz tą opcję, możesz dwukrotnie kliknąć na archiwach, aby wyświetlić ich zawartość. Można wtedy kopiować, usuwać i przeglądać pliki w archiwum oraz dodawać do niego pliki normalnymi funkcjami Total Commandera. Jeżeli tego NIE zrobisz, Total Commander uruchomi program skojarzony z archiwum. Jeżeli żaden program nie jest skojarzony, plik będzie otwarty przez samego Total Commandera.
