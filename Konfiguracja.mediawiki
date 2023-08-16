@@ -509,6 +509,7 @@ Wtyczki/FTP: Automatycznie przeładuj zmienione pliki
 Określa jak traktowane są pliki tymczasowe, które są przeglądane za pomocą F3 lub edytowane za pomocą F4:
 Jeżeli jest zaznaczone, pliki będą ponownie dodane automatycznie kiedy są zapisane w edytorze, także wielokrotnie.
 Jeżeli zaznaczone, plik zostanie ponownie przesłany dopiero po zamknięciu edytora i tylko wtedy, gdy użytkownik potwierdzi ponowne przesyłanie. Jest to metoda stosowana przez Total Commander 8.0x oraz starsze.
+<br /><br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
