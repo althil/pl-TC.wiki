@@ -873,13 +873,13 @@ TabEnterDirChange=1 Co powinno nastąpić, gdy użytkownicy nacisną ENTER w kat
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Powrót do części 1: [Configuration] ]]
 
-: '''[shortcuts]''' <br />: Definiuje skróty klawiaturowe zastępujące skróty domyślne
+: '''[shortcuts]''' <br /> Definiuje skróty klawiaturowe zastępujące skróty domyślne
 CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję wewnętrzną cm_renameonly.
 (C=Ctrl, A=Alt, S=Shift)
-: '''[shortcutswin]''' <br />: Tak samo jak [shortcuts], ale razem z kluczem Windows.
+: '''[shortcutswin]''' <br /> Tak samo jak [shortcuts], ale razem z kluczem Windows.
 
-: '''[packerplugins]''' <br />: Listy wszystkich skonfigurowanych wtyczek pakujących (zobacz konfiguracja - paker)
-bz2=27,c:\totalcmd\bzip2dll.dll Wtyczka dla pakera bzip2. 27 jest sumą wszystkich możliwości DLL:
+: '''[packerplugins]''' <br /> Listy wszystkich skonfigurowanych wtyczek pakujących (zobacz konfiguracja - paker)
+: bz2=27,c:\totalcmd\bzip2dll.dll Wtyczka dla pakera bzip2. 27 jest sumą wszystkich możliwości DLL:
 : 1: Może tworzyć nowe archiwa
 : 2: Może modyfikować istniejące archiwa
 : 4: Może obsługiwać wiele plików w jednym archiwum
@@ -903,9 +903,9 @@ bz2=27,c:\totalcmd\bzip2dll.dll Wtyczka dla pakera bzip2. 27 jest sumą wszystki
 : Domyślny czasownik (otwórz) dla tego filtra, będzie używany, gdy użytkownik naciśnie klawisz Enter. Czasowniki rozdzielono w filtrze poprzez podkreślenie "_".
 : Filter1_View=""%commander_path%\totalcmd.exe" /S=L "%1""
 : Dodatkowy czasownik (tutaj: Widok), który będzie wyświetlany po kliknięciu prawym przyciskiem w menu kontekstowym
-Filter1.icon=notepad.exe,-1 Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
+: Filter1.icon=notepad.exe,-1 Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
 : Filter2=*.ini Drugi filtr zdefiniowany przez użytkownika
-etc.
+: etc.
 
 : '''[1024x768 (10x20)]''' <br />: Dane zależne od rozdzielczości
 : x= położenie-x Total Commandera
@@ -1054,7 +1054,7 @@ etc.
 : 0: Wewnętrzne rozpakowanie zawsze ma pierwszeństwo
 : RememberLastPassword=0 Ustawione na 1, aby pamiętać ostatnio używane hasło archiwum dla wszystkich innych archiwów (pakowanie+rozpakowywanie) dopóki TC jest zamknięty, zminimalizowany lub Windows przechodzi w stan uśpienia
 : RemovableInTemp=0 1: Total Commander modyfikuje pliki ZIP na dyskach wymiennych, takich jak ten:
-tworzy nowe archiwum w katalogu TEMP, usuwa stare archiwum, kopiuje nowy dysk wymienny
+: tworzy nowe archiwum w katalogu TEMP, usuwa stare archiwum, kopiuje nowy dysk wymienny
 : 0: Dla dyskietek jest 1, dla większych nośników (ZIP, JAZ) bezpośrednio na nośniku bez katalogu TEMP
 : SkipFirstDir=0 Ustawia początkową wartość opcji "Pomijaj katalog podstawowy podczas pakowania folderów". Opcja nie jest automatycznie zapisywana, ale pamiętana podczas uruchamiania TC
 : UnZIPOverwrite=0 Podczas rozpakowywania zawsze nadpisuj
@@ -1304,6 +1304,7 @@ tworzy nowe archiwum w katalogu TEMP, usuwa stare archiwum, kopiuje nowy dysk wy
 : name=1 Tylko w [FileSystemPlugins64]: Wtyczki według nazwy, które mają wersję 64-bitową
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Wróć do części 1: [Configuration] ]]
+<br />
 
 
 [[https://www.ghisler.ch/wiki/images/0/0f/Buttonbar_dialog.png]]
