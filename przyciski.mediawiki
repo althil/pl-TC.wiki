@@ -329,7 +329,7 @@ Szyfruj Pozwala na ochronę haseł dla wszystkich lub tylko wybranych połącze�
 Zaleca się stosowanie hasła głównego w celu zabezpieczenia połączenia. Jeżeli go nie używasz, wirus lub robak może odczytać hasła i zmodyfikować Twoją witrynę sieci Web!
 
 Anuluj Zamyka okno dialogowe bez otwierania połączenia.
-<br />
+<br /><br />
 
 
 <a id="Definiowanie typu serwera">'''Definiowanie typu serwera'''</a>
