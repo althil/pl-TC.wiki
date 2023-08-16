@@ -309,27 +309,27 @@ Przycisk 12 . Połączenie z serwerem FTP
 
 Z tego okna można otworzyć połączenia z serwerem FTP. Wybierz zapisane połączenie z listy, lub utwórz nowe połączenie. Kursor umieszczany jest na ostatnim używanym połączeniu.
 
-: '''Połącz z:''' Zawiera listę wszystkich zapisanych wcześniej połączeń. Total Commander pokazuje inną ikonę dla normalnych połączeń FTP (arkusz papieru z globusem) i inną dla połączeń bezpiecznych FTP (arkusz z małym zamkiem w środku). Połączenia, w których hasło jest zabezpieczone hasłem głównym pokazywane jest z małym dodatkowym zamkiem, w lewym górnym rogu.
+: '''Połącz z:''' &nbsp; Zawiera listę wszystkich zapisanych wcześniej połączeń. Total Commander pokazuje inną ikonę dla normalnych połączeń FTP (arkusz papieru z globusem) i inną dla połączeń bezpiecznych FTP (arkusz z małym zamkiem w środku). Połączenia, w których hasło jest zabezpieczone hasłem głównym pokazywane jest z małym dodatkowym zamkiem, w lewym górnym rogu.
 
-: '''Połącz''' Otwiera połączenie.
+: '''Połącz''' &nbsp; Otwiera połączenie.
 
-Nowe połączenie Otwiera okno dialogowe które pozwala na zdefiniowanie nowego połączenia. Połączenia zostaną zapisane w kolejności alfabetycznej.
+: '''Nowe połączenie''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__connection_details.htm okno dialogowe]<!--Okno dialogowe: Szczegóły połączenia--> które pozwala na zdefiniowanie nowego połączenia. Połączenia zostaną zapisane w kolejności alfabetycznej.
 
-Nowy URL W tym oknie dialogowym można wprowadzić nazwę serwera, jak ftp.microsoft.com lub adres URL, np. ftp://użytkownik@ftp.microsoft.com/windows/
+: '''Nowy URL''' &nbsp; W tym [[przyciski#okno dialogowe: nowe połączenie (ftp)|oknie dialogowym]] można wprowadzić nazwę serwera, jak ftp.microsoft.com lub adres URL, np. ftp://użytkownik@ftp.microsoft.com/windows/
 
-Duplikowanie wpisu Tworzy nowy wpis połączenia, który zawiera te same ustawienia co wpis pod kursorem.
+: '''Duplikowanie wpisu''' &nbsp; Tworzy nowy wpis połączenia, który zawiera te same ustawienia co wpis pod kursorem.
 
-Nowy folder Tworzy nowy folder, w którym można poruszać poprzez połączenia przeciągnij & upuść.
+: '''Nowy folder''' &nbsp; Tworzy nowy folder, w którym można poruszać poprzez połączenia przeciągnij & upuść.
 
-Edycja Otwiera okno dialogowe z danymi dotyczącymi połączenia pod kursorem.
+: '''Edycja''' &nbsp; Otwiera okno dialogowe z danymi dotyczącymi połączenia pod kursorem.
 
-Usuń Usuwa połączenie pod kursorem. Zmiana ta będzie natychmiast zapisana.
+: '''Usuń''' &nbsp; Usuwa połączenie pod kursorem. Zmiana ta będzie natychmiast zapisana.
 
-Szyfruj Pozwala na ochronę haseł dla wszystkich lub tylko wybranych połączeń z hasłem głównym, lub zmianę istniejącego hasła głównego. Połączenia, w których hasło jest szyfrowane są oznaczone specjalną ikonką (blokady w prawym dolnym rogu). Wprowadzone hasło główne jest pamiętane dopóki użytkownik minimalizuje Total Commandera, lub uruchamia wygaszacz ekranu.
-Zaleca się stosowanie hasła głównego w celu zabezpieczenia połączenia. Jeżeli go nie używasz, wirus lub robak może odczytać hasła i zmodyfikować Twoją witrynę sieci Web!
+: '''Szyfruj''' &nbsp; Pozwala na ochronę haseł dla wszystkich lub tylko wybranych połączeń z hasłem głównym, lub zmianę istniejącego hasła głównego. Połączenia, w których hasło jest szyfrowane są oznaczone specjalną ikonką (blokady w prawym dolnym rogu). Wprowadzone hasło główne jest pamiętane dopóki użytkownik minimalizuje Total Commandera, lub uruchamia wygaszacz ekranu.
+: &nbsp; Zaleca się stosowanie hasła głównego w celu zabezpieczenia połączenia. Jeżeli go nie używasz, wirus lub robak może odczytać hasła i zmodyfikować Twoją witrynę sieci Web!
 
-Anuluj Zamyka okno dialogowe bez otwierania połączenia.
-<br /><br />
+: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez otwierania połączenia.
+<br /><!--<br />-->
 
 
 <a id="Definiowanie-typu-serwera">'''Definiowanie typu serwera'''</a>
