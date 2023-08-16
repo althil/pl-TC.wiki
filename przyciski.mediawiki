@@ -483,53 +483,53 @@ Ogólne | [[przyciski#znajdź pliki: zaawansowane|Zaawansowane]] | [[przyciski#z
 
 Ta strona pozwala na wyszukiwanie nazw plików, części nazw plików oraz tekstu wewnątrz plików.
 
-: '''Pole''' '''Znaczenie'''
+: '''Pole''' &nbsp; '''Znaczenie'''
 
 : '''Szukaj w:''' &nbsp; W tym polu można wprowadzić maskę wyszukiwania dla plików, które chcesz znaleźć. Znak zapytania ? oznacza dokładnie jeden znak, a gwiazdka * oznacza dowolną liczbę znaków. Wiele masek wyszukiwania może być wprowadzone, oddzielone spacjami (patrz przykłady poniżej). Wszystkie maski po znaku symbolu potoku | będą traktowane jako wykluczenie maski.
 : &nbsp; '''Uwaga:''' &nbsp; Nazwy ze spacjami nie muszą być umieszczone w cudzysłowach, np. List do Nowakowskiego.doc. Total Commander szuka teraz zarówno całej nazwy i indywidualnie nazwy części. Jednakże gdy używany jest znak symbolu potoku | w wykluczeniu maski, nazwy ze spacjami należy umieścić w podwójnych cudzysłowach.
-Kiedy łańcuch wyszukiwania zawiera kropkę, Total Commander będzie szukać dokładnie pasującej nazwy.
-Użyj Shift+Del do usunięcia nie chcianych wpisów z historii wyszukiwania.
-Aby uwzględnić/wykluczyć niektóre katalogi z wyszukiwania, symbole wieloznaczne mogą być użyte w uwzględnij/wyklucz, a nazwy katalogów muszą mieć końcowy lewy ukośnik \ .
-Wstaw '>' znak w tym polu przed zapisaniem wyszukiwania, aby zachować niezmienione pole "Szukaj w" podczas ładowania zapisanego wyszukiwania.
-<u>Przykłady:</u>
-*.ini znajduje dla przykładu '''win.ini'''
-Smith znajduje "List do Nowakowskiego.doc"
-*.bak *.sik *.old  wyszukuje wszystkie pliki kopii zapasowej z tymi rozszerzeniami
-*n.ini nazwy, które teraz znajduje '''muszą''' zawierać 'n' przed kropką.
-*wof*.doc wyszukuje wszystkie nazwy zawierające "wof" w nazwie i rozszerzeniu ".doc".
-w*.*|*.bak *.old wyszukuje pliki, które zaczynają się w i nie są zakończone .bak lub .old.
-*.ini | windows\ znajduje wszystkie pliki ini z wyjątkiem tych w katalogach o nazwie "Windows" i ich podkatalogach.
-*.htm? | _vti*\ znajduje wszystkie pliki html, z wyjątkiem podkatalogów zaczynających się _vti (używane przez Frontpage)
-windows\ system32\ *.ini  znajduje pliki ini tylko w windows\ oraz katalogu system32
-Wstaw "ev:" przed ciągiem wyszukiwania, aby przekazać je do wszystkiego niezmienionego. Następnie trzeba będzie użyć wszystkiej składni wyszukiwania, zobacz www.voidtools.com.
-Nowość: Wstaw "ed:" przed ciągiem wyszukiwania: Podobnie jak "ev:", ale szukaj tylko w katalogach określonych w polu "Szukaj w". Obsługuje również opcję "szukaj podkatalogów". Jest to obsługiwane przez poprzedzenie ścieżki:c:\Ścieżka i opcjonalnie rodzice:<nowiki><</nowiki>nr do wprowadzonego ciągu wyszukiwania.
+: &nbsp; Kiedy łańcuch wyszukiwania zawiera kropkę, Total Commander będzie szukać dokładnie pasującej nazwy.
+: &nbsp; Użyj Shift+Del do usunięcia nie chcianych wpisów z historii wyszukiwania.
+: &nbsp; Aby uwzględnić/wykluczyć niektóre katalogi z wyszukiwania, symbole wieloznaczne mogą być użyte w uwzględnij/wyklucz, a nazwy katalogów muszą mieć końcowy lewy ukośnik \ .
+: &nbsp; Wstaw '>' znak w tym polu przed zapisaniem wyszukiwania, aby zachować niezmienione pole "Szukaj w" podczas ładowania zapisanego wyszukiwania.
+: &nbsp; <u>Przykłady:</u>
+: &nbsp; *.ini znajduje dla przykładu '''win.ini'''
+: &nbsp; Smith znajduje "List do Nowakowskiego.doc"
+: &nbsp; *.bak *.sik *.old  wyszukuje wszystkie pliki kopii zapasowej z tymi rozszerzeniami
+: &nbsp; *n.ini nazwy, które teraz znajduje '''muszą''' zawierać 'n' przed kropką.
+: &nbsp; *wof*.doc wyszukuje wszystkie nazwy zawierające "wof" w nazwie i rozszerzeniu ".doc".
+: &nbsp; w*.*|*.bak *.old wyszukuje pliki, które zaczynają się w i nie są zakończone .bak lub .old.
+: &nbsp; *.ini | windows\ znajduje wszystkie pliki ini z wyjątkiem tych w katalogach o nazwie "Windows" i ich podkatalogach.
+: &nbsp; *.htm? | _vti*\ znajduje wszystkie pliki html, z wyjątkiem podkatalogów zaczynających się _vti (używane przez Frontpage)
+: &nbsp; windows\ system32\ *.ini  znajduje pliki ini tylko w windows\ oraz katalogu system32
+: &nbsp; Wstaw "ev:" przed ciągiem wyszukiwania, aby przekazać je do wszystkiego niezmienionego. Następnie trzeba będzie użyć wszystkiej składni wyszukiwania, zobacz www.voidtools.com.
+: ('''''v>=9.12'''''): Wstaw "ed:" przed ciągiem wyszukiwania: Podobnie jak "ev:", ale szukaj tylko w katalogach określonych w polu "Szukaj w". Obsługuje również opcję "szukaj podkatalogów". Jest to obsługiwane przez poprzedzenie ścieżki:c:\Ścieżka i opcjonalnie rodzice:<nowiki><</nowiki>nr do wprowadzonego ciągu wyszukiwania.
 
-Szukaj w: Tutaj można wpisać jedno lub kilka katalogów wyjściowych, oddzielonych ";". Można teraz rozpocząć wyszukiwanie wewnątrz archiwum.
-Nowość: Można podać nazwę pliku tekstowego (ANSI, UTF-8 lub UTF-16, dwa ostatnie z BOM) zawierające listę plików i katalogów, które mają być przeszukane, w formie @c:\ścieżka\plik listy.txt. Plik musi zawierać jedną nazwę pliku/katalogu na wiersz, albo ścieżkę bezwzględną lub względną do lokalizacji pliku listy. Plik tekstowy obsługuje również symbole wieloznaczne i wyrażenia regularne.
-Przykładowa lista: Opis
-c:\testdir\ Wyszukuje "c:\testdir" dla plików określonych w "szukaj"
-c:\testdir\*.txt *.doc Wyszukuje "c:\testdir" dla plików txt i doc
-c:\testdir\<nowiki><</nowiki>wyrażenie regularne Wyszukuje "c:\testdir" używając wyrażeń regularnych
-c:\testdir\filename.txt Wyszukuje tylko dla "nazwa_pliku.txt" w "c:\testdir"
-Nowość: Umieść '>' znak w tym polu przed zapisaniem wyszukiwania zachowanego pola "Szukaj w" odznaczonego, podczas ładowania zapisanego wyszukiwania.
+: '''Szukaj w:''' &nbsp; Tutaj można wpisać jedno lub kilka katalogów wyjściowych, oddzielonych ";". Można teraz rozpocząć wyszukiwanie wewnątrz archiwum.
+: &nbsp; ('''v>=9.12'''): Można podać nazwę pliku tekstowego (ANSI, UTF-8 lub UTF-16, dwa ostatnie z BOM) zawierające listę plików i katalogów, które mają być przeszukane, w formie @c:\ścieżka\plik listy.txt. Plik musi zawierać jedną nazwę pliku/katalogu na wiersz, albo ścieżkę bezwzględną lub względną do lokalizacji pliku listy. Plik tekstowy obsługuje również symbole wieloznaczne i wyrażenia regularne.
+: Przykładowa lista: &nbsp; Opis
+: c:\testdir\ &nbsp; Wyszukuje "c:\testdir" dla plików określonych w "szukaj"
+: c:\testdir\*.txt *.doc &nbsp; &nbsp; Wyszukuje "c:\testdir" dla plików txt i doc
+: c:\testdir\<nowiki><</nowiki>wyrażenie regularne &nbsp; Wyszukuje "c:\testdir" używając wyrażeń regularnych
+: c:\testdir\filename.txt &nbsp; Wyszukuje tylko dla "nazwa_pliku.txt" w "c:\testdir"
+: &nbsp; ('''''v>=9.12'''''): Umieść '>' znak w tym polu przed zapisaniem wyszukiwania zachowanego pola "Szukaj w" odznaczonego, podczas ładowania zapisanego wyszukiwania.
 
->> Wybierz katalog początkowy dla wyszukiwania.
+: '''>>''' &nbsp; Wybierz katalog początkowy dla wyszukiwania.
 
-Napędy Wybiera napęd(y), które chcesz wyszukać. Można wybrać wiele napędów.
+: '''Napędy''' &nbsp; Wybiera napęd(y), które chcesz wyszukać. Można wybrać wiele napędów.
 
-RegEx Szukaj w nazwach plików przy użyciu wyrażeń regularnych.
+: '''RegEx''' &nbsp; Szukaj w nazwach plików przy użyciu [[TC-box#Wyrażenia regularne|wyrażeń regularnych]].
 
-Wyszukiwanie tylko w wybranych katalogach/plikach
-Wyszukuje tylko w wybranych plików i katalogów w oknie pliku aktywnego Total Commandera. Pozwala uwzględnić/wykluczyć poszczególne pliki i katalogi z wyszukiwania. Obecnie nie jest dostępne w "Szukaj w osobnym procesie" (Alt+Shift+F7).
+'''Wyszukiwanie tylko w wybranych katalogach/plikach'''
+: &nbsp; Wyszukuje tylko w wybranych plików i katalogów w oknie pliku aktywnego Total Commandera. Pozwala uwzględnić/wykluczyć poszczególne pliki i katalogi z wyszukiwania. Obecnie nie jest dostępne w "Szukaj w osobnym procesie" (Alt+Shift+F7).
 
-Wszystko Użyj programu "Wszystko", aby wyszukać NTFS sformatowanych dysków. Narzędzie daje dostęp do wewnętrznego indeksu plików (Master File Table, MFT) na dysku sformatowanym w systemie NTFS. Dlatego działa to bez własnego tworzenia czasochłonnego indeksu wyszukiwania. Jednak MFT zawiera tylko nazwy pliku. Szukanie innych atrybutów pliku takich jak rozmiar, pole zawartości wtyczki lub zawartość pliku nie jest przyspieszane.
+: '''Wszystko''' &nbsp; Użyj programu "Wszystko", aby wyszukać NTFS sformatowanych dysków. Narzędzie daje dostęp do wewnętrznego indeksu plików (Master File Table, MFT) na dysku sformatowanym w systemie NTFS. Dlatego działa to bez własnego tworzenia czasochłonnego indeksu wyszukiwania. Jednak MFT zawiera tylko nazwy pliku. Szukanie innych atrybutów pliku takich jak rozmiar, pole zawartości wtyczki lub zawartość pliku nie jest przyspieszane.
 
-Szukaj archiwów Umożliwia wyszukiwanie w plikach z rozszerzeniem ZIP, ARJ, LZH, RAR, TAR, GZ, CAB and ACE. Tekst może być również wyszukiwany w archiwach! Pliki są rozpakowywane, wyszukiwane i usuwane w locie.
+: '''Szukaj archiwów''' &nbsp; Umożliwia wyszukiwanie w plikach z rozszerzeniem ZIP, ARJ, LZH, RAR, TAR, GZ, CAB and ACE. Tekst może być również wyszukiwany w archiwach! Pliki są rozpakowywane, wyszukiwane i usuwane w locie.
 
-Szukaj podkatalogów
-Pozwala określić, gdzie szukać: Zarówno we wszystkich podkatalogach, albo tylko w katalogu bieżącym, lub do określonej głębokości w bieżącym katalogu.
+'''Szukaj podkatalogów'''
+: &nbsp; Pozwala określić, gdzie szukać: Zarówno we wszystkich podkatalogach, albo tylko w katalogu bieżącym, lub do określonej głębokości w bieżącym katalogu.
 
-
+____
 
 Znajdź tekst Jeżeli ta opcja jest zaznaczona, można wpisać tekst do wyszukania. Dzięki \t znajdziesz pozycje tabulacji oraz \n podziały wiersza (ENTER) w tekstach. Aby znaleźć lewy ukośnik, należy podać go dwukrotnie: \\ .
 
