@@ -22,9 +22,9 @@ lub:
 : '''/S''' Interpretuje przekazywane katalogi jako źródłowy/docelowy, zamiast lewy/prawy (do użycia z przełącznikiem /O). Na przykład, katalog określony dla parametru /R= będzie interpretowany jako docelowy.
 : '''/S=C''' &nbsp; Rozpoczyna "Porównywanie według zawartości" bez okna głównego TC, np. totalcmd.exe /S=C c:\plik1 d:\plik2
 : '''/S=F''' &nbsp; Otwiera okno dialogowe "Znajdź pliki" dialog bez okna głównego TC, np. totalcmd.exe /S=F "c:\ścieżka startowa"
-Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=F:S1Lnazwa
-S Sortuje wyniki według: 1=nazwy, 2=rozszerzenia, 3=rozmiaru, 4=daty/godziny. Ujemne wartości malejąco
-L<nowiki><</nowiki>x> Jako OSTATNI parametr: Ładuj szukanie z nazwą <nowiki><</noiki>x>, np. "/S=F:Lmax 1 dzień starszy"
+: &nbsp; Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=F:S1Lnazwa
+: &nbsp; '''S''' Sortuje wyniki według: 1=nazwy, 2=rozszerzenia, 3=rozmiaru, 4=daty/godziny. Ujemne wartości malejąco
+: &nbsp; '''L<nowiki><</nowiki>x>''' Jako OSTATNI parametr: Ładuj szukanie z nazwą <nowiki><</noiki>x>, np. "/S=F:Lmax 1 dzień starszy"
 : '''/S=L''' &nbsp; Uruchamia bezpośrednio przeglądarkę, przekazuje nazwę pliku do przeglądania (wymaga pełnej nazwy wraz ze ścieżką). Mogą zawierać zakładki w plikach html, np. c:\test\test.html#bookmark
 : &nbsp; Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=L:AT1C1250
 :: '''A''' &nbsp; Tekst ANSI/Windows
