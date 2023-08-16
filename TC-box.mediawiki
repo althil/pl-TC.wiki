@@ -1583,11 +1583,11 @@ Niektóre z powyższych wyjaśnień są z pliku pomocy dla tej biblioteki.
 
 ==Wbudowana wewnętrzna Przeglądarka pliku (F3)==
 
-Wbudowana przeglądarka plików umożliwia wyświetlanie plików prawie nieograniczonej wielkości (teraz do 2^63 bajtów) w formacie tekstowym, Unicode, HTML, binarnym lub szesnastkowym, obrazów (bmp, jpg, gif, png), plików multimedialnych, a teraz również plików RTF. W pamięci przechowywana jest tylko mała część pliku (z wyjątkiem obrazów), a ładowanie pozostałej zawartości odbywa się automatycznie przy przewijaniu tekstu.
+Wbudowana przeglądarka plików umożliwia wyświetlanie plików prawie nieograniczonej wielkości (teraz do 2^63 bajtów) w formacie tekstowym, Unicode, HTML, binarnym lub szesnastkowym, '''obrazów (bmp, jpg, gif, png), plików multimedialnych''', a teraz również plików '''RTF'''. W pamięci przechowywana jest tylko mała część pliku (z wyjątkiem obrazów), a ładowanie pozostałej zawartości odbywa się automatycznie przy przewijaniu tekstu.
 
-Uwaga: Wyświetlanie obrazów WMF w przeglądarce i widoku miniatur jest wyłączone ze względów bezpieczeństwa (błąd systemu zabezpieczeń Windows). Można je włączyć przy użyciu pliku wincmd.ini sekcja [Configuration] WmfAllowed=3
+'''Uwaga:''' Wyświetlanie obrazów WMF w przeglądarce i widoku miniatur jest wyłączone ze względów bezpieczeństwa (błąd systemu zabezpieczeń Windows). Można je włączyć przy użyciu pliku [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] sekcja [Configuration] WmfAllowed=3
 
-Po otwarciu przeglądarki z wieloma plikami, (zobacz Konfiguracja - Edycja / Widok), można przełączać się z jednego pliku do następnego/poprzedniego za pomocą klawiszy n (następny) oraz p (poprzedni plik). Alternatywnie można użyć Alt+Lewa strzałka lub Alt+Prawa strzałka do przełączania listy plików, lub kliknąć <nowiki><<</nowiki> oraz >> elementy paska menu...
+Po otwarciu przeglądarki z wieloma plikami, (zobacz [[Konfiguracja#konfiguracja - edycja/widok|Konfiguracja - Edycja / Widok]]), można przełączać się z jednego pliku do następnego/poprzedniego za pomocą klawiszy n (następny) oraz p (poprzedni plik). Alternatywnie można użyć Alt+Lewa strzałka lub Alt+Prawa strzałka do przełączania listy plików, lub kliknąć <nowiki><<</nowiki> oraz >> elementy paska menu...
 
 Za pomocą Ctrl+A można zaznaczyć cały tekst. Można użyć klawiszy kursora oraz  Home, End, PgUp lub PgDn lub SPACE (lub myszki), aby przewinąć tekst. Kursor tekstowy można włączyć/wyłączyć klawiszem F6. Za pomocą kursora tekstowego można zaznaczyć tekst klawiszami Shift+klawisze strzałki, oraz klawiszami Ctrl+C kopiuj do schowka. Ctrl+Strzałka Lewa/Prawa przeskok do poprzedniego/następnego wyrażenia. Kiedy kursor jest ukryty, klawisze te będą przewijać tekst w bok.
 
