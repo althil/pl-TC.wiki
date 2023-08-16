@@ -858,7 +858,7 @@ Total Commander obsługuje 5 typów zmiennych środowiskowych:
 : ImplicitAppShortcuts,
 : InternetCache,
 : Libraries,
-: : Links,
+: Links,
 : LocalAppData,
 : LocalAppDataLow,
 : LocalizedResourcesDir,
