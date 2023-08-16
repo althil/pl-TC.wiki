@@ -421,7 +421,7 @@ IgnoreListFile= Punkty do zwykłego pliku tekstowego (ścieżka+nazwa) zawieraj�
 c:\test\*.bak *.~* Ukryj te typy plików we wszystkich podkatalogach c:\tylko test
 \test\*.bak *.~* ukryj te typy plików w teście podkatalogu na wszystkich dyskach
 c:\test\"abc def.*" *.~* Nazwy zawierające spacje muszą być w ""
-  jeżeli zawierają jakiekolwiek symbole wieloznaczne (* lub ?)
+&nbsp;  jeżeli zawierają jakiekolwiek symbole wieloznaczne (* lub ?)
 IgnoreListFileEnabled=1 Określa, czy plik odwołuje się do IgnoreListFile= jest włączony, lub nie. Pozwala tymczasowo wyłączyć funkcję bez usuwania ścieżki pliku. Wewnętrzne polecenie cm_SwitchIgnoreList przełącza tą opcję włącza i wyłącza.
 IgnoreWheel=0 Ignoruj kółko Intellimouse.
 InactiveFocus=0 Ustawione na 1 lub wartości RGB (patrz opis poniżej BackColor), aby wyświetlić kursor również w panelu docelowego. Akceptuje w formie hex $BBGGRR.
@@ -867,7 +867,7 @@ ZipMagic=0 Pomiń wykrywanie ZipMagic podczas otwierania plików ZIP
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|idź do części 2]] (Wszystkie sekcje z wyjątkiem [Configuration])
 <br /><br />
 
-<a id="Ustawienia w pliku wincmd.ini - Część 2"></a>
+<a id="Ustawienia-w-pliku-wincmd.ini---Część-2"></a>
 ===Ustawienia w pliku wincmd.ini - Część 2===
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Powrót do części 1: [Configuration] ]]
@@ -1307,6 +1307,7 @@ name=1 Tylko w [FileSystemPlugins64]: Wtyczki według nazwy, które mają wersj�
 [[https://www.ghisler.ch/wiki/images/0/0f/Buttonbar_dialog.png]]
 
 
+<a id="Ustawienia-pliku-wcx_ftp.ini"></a>
 ==Ustawienia pliku wcx_ftp.ini==
 
 '''Proszę zwrócić uwagę:''' Plik ten jest używany do ustawień klienta FTP. Większość ustawień można zmienić również z okien dialogowych. Wszystkie inne ustawienia dla Total Commandera są przechowywane w pliku [TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
@@ -1391,7 +1392,7 @@ SpecialFlags=0 Suma następujących opcji:
 4096: Użyj polecenia MDTM do ustawienia zdalnego znacznika czasu
 8192: Użyj polecenia MFMT
 12288: Użyj SITE UTIME (suma 4096 i 8192)
- sslwarn=1 0: Wyłącz ostrzeżenia o nieprawidłowych certyfikatach SSL. TC nadal pokazuje czerwoną ikonę otwartej szafki
+&nbsp; sslwarn=1 0: Wyłącz ostrzeżenia o nieprawidłowych certyfikatach SSL. TC nadal pokazuje czerwoną ikonę otwartej szafki
 TransferMode=I Tryb przesyłania przy uruchamianiu Total Commandera
 A=Tekst
 I=Binarny
