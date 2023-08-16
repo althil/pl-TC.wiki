@@ -1587,23 +1587,59 @@ Wbudowana przeglądarka plików umożliwia wyświetlanie plików prawie nieogran
 
 '''Uwaga:''' Wyświetlanie obrazów WMF w przeglądarce i widoku miniatur jest wyłączone ze względów bezpieczeństwa (błąd systemu zabezpieczeń Windows). Można je włączyć przy użyciu pliku [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] sekcja [Configuration] WmfAllowed=3
 
-Po otwarciu przeglądarki z wieloma plikami, (zobacz [[Konfiguracja#konfiguracja - edycja/widok|Konfiguracja - Edycja / Widok]]), można przełączać się z jednego pliku do następnego/poprzedniego za pomocą klawiszy n (następny) oraz p (poprzedni plik). Alternatywnie można użyć Alt+Lewa strzałka lub Alt+Prawa strzałka do przełączania listy plików, lub kliknąć <nowiki><<</nowiki> oraz >> elementy paska menu...
+Po otwarciu przeglądarki z wieloma plikami, (zobacz [[Konfiguracja#konfiguracja - edycja/widok|Konfiguracja - Edycja / Widok]]), można przełączać się z jednego pliku do następnego/poprzedniego za pomocą klawiszy '''n''' (następny) oraz '''p''' (poprzedni plik). Alternatywnie można użyć '''Alt+Lewa strzałka''' lub '''Alt+Prawa strzałka''' do przełączania listy plików, lub kliknąć <nowiki><<</nowiki> oraz >> elementy paska menu...
 
-Za pomocą Ctrl+A można zaznaczyć cały tekst. Można użyć klawiszy kursora oraz  Home, End, PgUp lub PgDn lub SPACE (lub myszki), aby przewinąć tekst. Kursor tekstowy można włączyć/wyłączyć klawiszem F6. Za pomocą kursora tekstowego można zaznaczyć tekst klawiszami Shift+klawisze strzałki, oraz klawiszami Ctrl+C kopiuj do schowka. Ctrl+Strzałka Lewa/Prawa przeskok do poprzedniego/następnego wyrażenia. Kiedy kursor jest ukryty, klawisze te będą przewijać tekst w bok.
+Za pomocą '''Ctrl+A''' można zaznaczyć cały tekst. Można użyć klawiszy kursora oraz  '''Home''', '''End''', '''PgUp''' lub '''PgDn''' lub '''SPACE''' (lub myszki), aby przewinąć tekst. Kursor tekstowy można włączyć/wyłączyć klawiszem '''F6'''. Za pomocą kursora tekstowego można zaznaczyć tekst klawiszami '''Shift+klawisze strzałki''', oraz klawiszami '''Ctrl+C''' kopiuj do schowka. '''Ctrl+Strzałka Lewa/Prawa''' przeskok do poprzedniego/następnego wyrażenia. Kiedy kursor jest ukryty, klawisze te będą przewijać tekst w bok.
 
 
-Nowość: Obsługa ekranu dotykowego:
-1. Jeżeli nie wybierzesz żadnego tekstu, można przewijać tekst, przesuwając palcem po ekranie.
-2. Funkcja automatycznego przewijania jest aktywowana przez szybki pionowy ruch "przesunięcia". Można to zatrzymać, dotykając ponownie ekranu.
-3. Po zaznaczeniu tekstu (np. Dwukrotnym stuknięciem wyrażenia) tekst można zaznaczyć palcem. Usuń zaznaczenie, stukając za tekstem.
+'''Nowość:''' Obsługa ekranu dotykowego:
+# Jeżeli nie wybierzesz żadnego tekstu, można przewijać tekst, przesuwając palcem po ekranie.
+# Funkcja automatycznego przewijania jest aktywowana przez szybki pionowy ruch "przesunięcia". Można to zatrzymać, dotykając ponownie ekranu.
+# Po zaznaczeniu tekstu (np. Dwukrotnym stuknięciem wyrażenia) tekst można zaznaczyć palcem. Usuń zaznaczenie, stukając za tekstem.
 
-Gdy wyświetlasz tekst w formacie (UTF-16 lub UTF-8) lub zwykły tekst z kodowaniem arabskim lub hebrajskim, można przejść do tekstu wyrównanego do prawej, naciskając klawisz Ctrl+Right Shift. Przełącz do tekstu wyrównanego do lewej za pomocą Ctrl+Left Shift.
+Gdy wyświetlasz tekst w formacie (UTF-16 lub UTF-8) lub zwykły tekst z kodowaniem arabskim lub hebrajskim, można przejść do tekstu wyrównanego do prawej, naciskając klawisz '''Ctrl+Right Shift'''. Przełącz do tekstu wyrównanego do lewej za pomocą '''Ctrl+Left Shift'''.
 
-Podczas przeglądania plików multimedialnych lub słuchania dźwięku, Przeglądarka przełączy na końcu pliku automatycznie do następnego pliku (funkcja odtwarzania). Można otworzyć tyle przeglądanych plików, ile chcesz (ile Twoja pamięć może pomieścić). Wszystkie przeglądarki plików są zamykane przy zamykaniu Total Commandera. Naciśnij klawisz F2, aby odświeżyć zawartość pliku.
+Podczas przeglądania plików multimedialnych lub słuchania dźwięku, Przeglądarka przełączy na końcu pliku automatycznie do następnego pliku (funkcja odtwarzania). Można otworzyć tyle przeglądanych plików, ile chcesz (ile Twoja pamięć może pomieścić). Wszystkie przeglądarki plików są zamykane przy zamykaniu Total Commandera. Naciśnij klawisz '''F2''', aby odświeżyć zawartość pliku.
 
 Opis menu przeglądarki:
 
-Plik Edycja Opcje             Kodowanie             xxx %
+[[TC-box#przeglądarka: menu plik|Plik]] 	[[TC-box#przeglądarka: menu edycja:|Edycja]] 	[[TC-box#wbudowana przeglądarka: menu opcje:|Opcje]]<br />             [[TC-box#przeglądarka: menu kodowanie:|Kodowanie]]             [[TC-box#wbudowana przeglądarka: menu element xxx%:|xxx %]]
+<br />
+
+
+<a id="Przeglądarka:-Menu-plik"></a>
+===Przeglądarka: Menu plik===
+
+Otwórz: Pozwala załadować pojedynczy plik w Przeglądarce.
+Zapisz jako... Pozwala zapisać bieżący plik pod inną nazwą, co przydatne jest na przykład podczas oglądania pliku pobranego przez FTP lub otwartego z archiwum za pomocą F3.
+Następny plik: Jeżeli wiele plików jest ładowanych do Przeglądarki, można przełączyć do następnego pliku przy użyciu tego elementu menu. Można również nacisnąć przycisk n aby to zrobić.
+Poprzedni: Przełącza do poprzedniego pliku. Można również nacisnąć przycisk p, aby to zrobić.
+
+Drukuj... Drukuje wyświetlany tekst z pliku w trybie binarnym i szesnastkowym, w zależności od aktualnych ustawień wyświetlania. Co więcej, można drukować również obrazy. W trybie 'Zmniejsz bitmapy' obraz zostaje zmniejszony do wielkości dostępnego obszaru wydruku i zostaje powiększony, gdyby był mniejszy. W przeciwnym razie jest on drukowany w rozmiarze 1:1.
+W trybie tekstowym, binarnym lub szesnastkowym, można wydrukować cały plik, zaznaczony tekst lub określony zakres stron.
+
+Opcje drukowania... Otwiera okno dialogowe do ustawienia czcionki drukarki i obramowania.
+
+Przeładuj plik Przeładowuje aktualnie wyświetlany plik. Klawisz skrótu: F2
+
+Zamknij: Zamyka przeglądarkę. Klawisze: ESC lub q lub ALT+F4
+
+
+===Przeglądarka: Menu kodowanie:===
+
+Jak skonfigurować dla aktualnej czcionki
+Aktualnie wybrana czcionka w ASCII/ANSI/Zmienna określa używane opcje kodowania.
+ANSI (lokalna strona kodowa) (0)
+Ustawia kodowanie do lokalnej strony kodowej, np. Rosyjski na systemie, w którym rosyjski został skonfigurowany jako strona kodowa dla programów nie obsługujących kodu Unicode.
+ASCII/DOS (lokalna strona kodowa) (1)
+Podobnie jak ANSI, ale przy użyciu lokalnej strony kodowej OEM (DOS.
+MacOS (2) Użyj kodowania MacOS. Nie nadaje się to do pracy w Windows 9x/ME.
+Europa Wschodnia (1250)..
+Cyrylica KOI8-R (20866)
+Użyj określonej strony kodowej. Liczba w nawiasach to numer strony kodowej, jaka jest używana w systemie Windows.
+Inne (wprowadź ręcznie stronę kodową)
+Tutaj można albo podać tylko numer strony kodowej do użycia kodu tymczasowego, lub wprowadzić nazwę strony kodowej zdefiniowanej przez użytkownika, po której następuje numer strony kodowej w nawiasach klamrowych, aby dodać go do menu. Można znaleźć numery zainstalowanych stron kodowych, przechodząc do Panela sterowania - Opcje regionalne i językowe - Zaawansowane.
+Przykład: Cyrylica DOS (866)
 
 
 <a id="Przeglądarka:-Menu-edycja:"></a>
@@ -1618,6 +1654,35 @@ Plik Edycja Opcje             Kodowanie             xxx %
 \\ Pojedynczy ukośnik
 Nowość: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
 : '''Znajdź następne:''' &nbsp; Kontynuuje wyszukiwanie. Znalezione aktualnie ciągi są przechowywane zarówno w Total Commander jak i Przeglądarce dla przyszłych wyszukiwań. Klawisz: '''F5, F3''' lub '''SHIFT+F7'''. '''Ctrl+F3''' oraz '''Ctrl+F5''' odwraca kierunek szukania. '''Shift+F3''' oraz '''Shift+F5''' zawsze szukają do tyłu.
+
+
+===Wbudowana Przeglądarka: Menu element xxx%:===
+
+Ten element menu pokazuje aktualne położenie pliku w procentach. Położenie ostatniego wiersza jest wyświetlane na ekranie. Kliknięcie tego elementu menu pozwala bezpośrednio przejść do określonego położenia.
+
+
+===Wbudowana Przeglądarka: Menu Opcje:===
+
+1. Tylko tekst: Aktualnie załadowany plik jest interpretowany jako tekst. Znaki  #13 (powrót karetki) oraz #10 (wysunięcie wiersza) są interpretowane (łącznie lub każdy z nich), jak znak nowego wiersza. Wiersze ponad 80 znaków (może być zmienione) są podzielone na wiele wierszy.
+2. Binarny: Tutaj jest używana stała szerokość wiersza z 74 znakami (domyślnie). Jest to przydatne, aby spojrzeć na pliki wykonywalne lub inne plików nie-tekstowe.
+3. Hex: Pokazany jest następujący (z lewej do prawej): 32-bitowe przesunięcie (odległość w bajtach od początku pliku), 16 znaków w hex, te same 16 znaków jako zwykły tekst.
+4. Obraz Jeżeli to możliwe, plik jest wyświetlany jako obraz bitmapowy. W zależności od rozszerzenia pliku, plik jest ładowany jako bitmapa z wewnętrznej przeglądarki bmp, lub za pomocą Irfanview.
+5. Tekst HTML Spróbuj zinterpretować plik jako plik HTML: usuwa wszystkie znaczniki i wyświetla łącza. Łącza względne będą otwierać przeglądarkę z połączonego pliku, natomiast bezwzględne łącza ( z łącza http://) otwiera łącze w przeglądarce domyślnej. Kursor myszki zmieni się w strzałkę z małym "e" dla łączy zewnętrznych. Teraz obsługuje również UTF-8 oraz UTF-16 zakodowane HTML, jeżeli plik zawiera odpowiedni nagłówek META HTTP-EQUIV.
+6. Unicode Pokaż pliki Unicode. Unicode to format pliku, w którym każdy znak zajmuje 2 bajty. Ten format jest stosowany np. przez Windows NT polecenie Regedit lub Notatnik-NT.
+7. UTF8 Pokaż pliki UTF-8. UTF-8 jest specjalną formą Unicode, gdzie każdy znak może mieć od 1 do 4 bajtów. Format ten może być utworzony przez Notatnik-NT.
+ANSI (Windows): Ten zestaw znaków powinien być stosowane do wszystkich plików utworzonych w systemie Windows. Zestaw znaków ANSI może być wybrany klawiszem a.
+ASCII (DOS): Ten zestaw znaków jest przeznaczony dla tekstów DOS zawierających znaki graficzne DOS, takie jak linie, lub znaki specyficzne dla danego kraju (umlauty) może być aktywowana za pomocą klawisza s.
+Zmienna szerokość znaków:
+Zestaw znaków tekstu jest optymalny dla systemu Windows bez tabel lub innych uzasadnionych części tekstu. Klawisz: v.
+Zawijanie tekstu: Jeżeli jest zaznaczone, tekst jest zawijany po (maksymalnie) ilości liter określonych w oknie dialogowym konfiguracji. Tekst jest zawijany na granicy słów. Jeżeli jest zaznaczone, w granicach wyrażeń. Jeżeli zaznaczone, tekst jest zawijany po 1024 znakach dla tekstu oraz 512 dla Unicode (maksymalna możliwa długość wiersza).
+Pokaż kursor tekstowy Wyświetla kursor tekstowy, aby wybrać i skopiować tekst (bez edycji). Klawisz: F6
+Dopasuj obraz do okna
+Zmienia rozmiar bitmapy tak, że pasuje do okna przeglądarki. Prawidłowy współczynnik proporcji jest zachowany. Jeżeli drukujesz plik w tym trybie, zostanie on przeskalowany do wybranego obszaru wydruku (rozmiar papieru bez marginesów). Skrót: f. Nowość: Ta funkcja obecnie pracuje także dla wideo w Windows.
+Dopasuj do okna tylko większe obrazy
+Zmienia rozmiar bitmapy tylko wtedy, gdy jest większa niż w bieżącym oknie.
+WYpośrodkuj obrazy Obrazy są wyśrodkowane w przeglądarce zamiast pokazanych w lewym górnym rogu.
+Konfiguracja: Aktywuje okno dialogowe do konfiguracji przeglądarki.
+Zapisz położenie: Zapisuje aktualne położenie przeglądarki w pliku wincmd.ini.
 
 
 <!--[[https://github.com/althil/pl-TC/blob/main/doc/chm.png]]-->
