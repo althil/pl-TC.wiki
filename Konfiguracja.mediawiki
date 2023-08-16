@@ -587,7 +587,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 : &nbsp; Po zmianie pliku, Total Commander będzie również ponownie odczytywał całkowitą i wolną ilość miejsca w bieżącym dysku, pojawi się w nagłówku. Może być wolniejsze w niektórych sytuacjach.
 '''Nie odświeżaj tych napędów:'''
 : &nbsp; Pozwala określić dyski w których automatyczne odświeżanie jest wyłączone, np. powolne dyski sieciowe.
-<br /><br />
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
@@ -815,17 +815,17 @@ Ustaw nazwę pliku dziennika oraz opcje dziennika w dzienniku operacji na plikac
 
 '''Uwaga:''' Aby ustawić opcje rejestrowania FTP, przejdź do strony [[Konfiguracja#konfiguracja - ftp|Konfiguracja FTP]].
 
-Obracanie plików dziennika: Określa, czy/kiedy pliki dziennika powinny być zastąpione.
+: '''Obracanie plików dziennika:''' Określa, czy/kiedy pliki dziennika powinny być zastąpione.
 
-Nigdy (zawsze dziennik do takiego samego pliku dziennika)
-Wyłącza obrót pliku dziennika.
-Codziennie po północy
-Po pierwszym zapisie do pliku dziennika po północy, plik dziennika jest zmieniany z LogfileName.ext na LogfileName.Date.ext, oraz jest tworzony nowy plik dziennika .
-Kiedy plik dziennika staje się większy niż ___ kBajtów
-Jeżeli plik dziennika stanie się większy niż podany rozmiar, Total Commander zmienia jego nazwę na LogFileName.1.ext. Jeżeli inny plik o tej nazwie już istnieje, zmieniana jest nazwa z LogfileName.ext na LogFileName.2.ext, itp.
-Zachowaj maksymalnie ___ kopii plików dziennika
-Pozwala na ograniczenie ilości kopii plików dziennika do przechowania. Jeżeli zostanie osiągnięta określona ilość, najstarszy plik dziennika będzie usunięty.
-<br /><br />
+'''Nigdy (zawsze dziennik do takiego samego pliku dziennika)'''
+: &nbsp; Wyłącza obrót pliku dziennika.
+'''Codziennie po północy'''
+: &nbsp; Po pierwszym zapisie do pliku dziennika po północy, plik dziennika jest zmieniany z LogfileName.ext na LogfileName.Date.ext, oraz jest tworzony nowy plik dziennika .
+'''Kiedy plik dziennika staje się większy niż ___ kBajtów'''
+: &nbsp; Jeżeli plik dziennika stanie się większy niż podany rozmiar, Total Commander zmienia jego nazwę na LogFileName.1.ext. Jeżeli inny plik o tej nazwie już istnieje, zmieniana jest nazwa z LogfileName.ext na LogFileName.2.ext, itp.
+'''Zachowaj maksymalnie ___ kopii plików dziennika'''
+: &nbsp; Pozwala na ograniczenie ilości kopii plików dziennika do przechowania. Jeżeli zostanie osiągnięta określona ilość, najstarszy plik dziennika będzie usunięty.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
