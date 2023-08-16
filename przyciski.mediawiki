@@ -446,27 +446,27 @@ Przycisk 13 . Nowe połączenie FTP
 
 Z tego okna dialogowego można otworzyć nowe połączenie z serwerem FTP. Wybierz zapisane połączenie z menu rozwijanego kombi, lub utwórz nowe połączenie wpisując nazwę hosta lub adres URL.
 
-Połącz do: W tym polu należy wpisać nazwę serwera, np. ftp.microsoft.com, lub pełny adres URL, taki jak ftp://username:password@servername:portnumber/path. Wszystkie części adresu URL (z wyjątkiem nazwy serwera) można pominąć. Przykłady:
-ftp://ftp.cdrom.com/pub/simtelnet/win95/diskutl
-https://www.google.com
-myself@myserver.com:1021
-Jeżeli wpiszesz adres internetowy, taki jak http://www.someserver.com/somefile.htm, Total Commander będzie próbował pobrać plik za pomocą protokołu http.
+: '''Połącz do:''' &nbsp; W tym polu należy wpisać nazwę serwera, np. '''ftp.microsoft.com''', lub pełny adres URL, taki jak '''ftp://username:password@servername:portnumber/path'''. Wszystkie części adresu URL (z wyjątkiem nazwy serwera) można pominąć. Przykłady:
+: ftp://ftp.cdrom.com/pub/simtelnet/win95/diskutl
+:: https://www.google.com
+:: myself@myserver.com:1021
+: &nbsp; Jeżeli wpiszesz adres internetowy, taki jak http://www.someserver.com/somefile.htm, Total Commander będzie próbował pobrać plik za pomocą protokołu http.
 
-Połączenie anonimowe
-Jeżeli nie wprowadzono nazwy użytkownika w adresie URL, Total Commander zakłada, że chcesz użyć anonimowego jako nazwy użytkownika i adresu e-mail jako hasła. Jeżeli ta opcja nie jest zaznaczona, Total Commander poprosi podczas połączenia o podanie nazwy użytkownika i hasła.
-Ta opcja jest automatycznie odznaczona, jeżeli w wierszu połączenia jest znak @.
+'''Połączenie anonimowe'''
+: &nbsp; Jeżeli nie wprowadzono nazwy użytkownika w adresie URL, Total Commander zakłada, że chcesz użyć '''anonimowego''' jako nazwy użytkownika i adresu e-mail jako hasła. Jeżeli ta opcja '''nie jest''' zaznaczona, Total Commander poprosi podczas połączenia o podanie nazwy użytkownika i hasła.
+: &nbsp; Ta opcja jest automatycznie odznaczona, jeżeli w wierszu połączenia jest znak @.
 
-Użyj zapory (serwer proxy)
-Jeżeli łączysz się z Internetem za pośrednictwem sieci firmowej (lub Intranetu), może być konieczne, aby określić tutaj zaporę serwera. W tym celu, wybranie tej opcji otworzy inne okno dialogowe.
+'''Użyj zapory (serwer proxy)'''
+: &nbsp; Jeżeli łączysz się z Internetem za pośrednictwem sieci firmowej (lub Intranetu), może być konieczne, aby określić tutaj zaporę serwera. W tym celu, wybranie tej opcji otworzy inne [https://www.ghisler.ch/help/totalcmd/dialog_box__firewall_settings.htm okno dialogowe].
 
-OK Otwiera połączenie i dodaje adres URL / nazwę serwera na dole listy rozwijalnej. Nawet jeżeli wprowadzono hasło, za pomocą powyższego sposobu, hasło NIE będzie zapisane w tej liście.
+: '''OK''' &nbsp; &nbsp; Otwiera połączenie i dodaje adres URL / nazwę serwera na dole listy rozwijalnej. Nawet jeżeli wprowadzono hasło, za pomocą powyższego sposobu, hasło '''NIE''' będzie zapisane w tej liście.
 
-Anuluj Zamyka okno dialogowe bez otwierania połączenia.
-<br /><br />
+: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez otwierania połączenia.
+<br />
 
 
 SEPARATOR
-<br />
+<br /><br />
 
 
 ====cm_SearchFor====
