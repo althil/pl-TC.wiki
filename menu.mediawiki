@@ -1307,7 +1307,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp;  [[Konfiguracja#konfiguracja - ikony|Ikony]]<br />
 &nbsp;  Czcionka <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>  <br />
 &nbsp;  Kolor <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__colors.htm </nowiki></sup> <br />
-&nbsp;  <span title=Tabulator>Kolumny</span>  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__tabstops.htm </nowiki></sup> <br />
+&nbsp;  <!--<span title=Tabulator>Kolumny</span>  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__tabstops.htm </nowiki></sup>--><span title=Tabulator>[[Konfiguracja#konfiguracja - stała szerokość okien|Kolumny]]</span> <br />
 &nbsp;  <!--Folder-Zakładki<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__folder_tabs.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - zakładki folderów|Zakładki-Folderów]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]] <!--<sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__custom_columns.htm </nowiki></sup>--> <br />
 &nbsp;  [[Konfiguracja#konfiguracja - tryb widoku|Tryb widoku]] <br />
