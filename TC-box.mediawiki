@@ -373,10 +373,10 @@ CrcSeparateFolders=0 Okno dialogowe "Utwórz sumy kontrolne":
 : 3=<nowiki><</nowiki>cr><nowiki><</nowiki>lf>
 : 4=tak samo jak 2
 : 5=tak samo jak 3
-4&5 Wyświetl pola z nagłówkami kolumn (oddzielna zakładka),
-np. Nazwa:<nowiki><</nowiki>tab>Nazwa pliku<nowiki><</nowiki>cr>Rozmiar:<nowiki><</nowiki>zakładka>10k itp.
-HebrewListerFix=0 Jeżeli =1, użyj przy wyborze korekcji współrzędnych w przeglądarce angielskie teksty w hebrajskiej wersji systemu Windows (tylko wtedy, gdy nie jest używany Uniscribe).
-HideRemovableNoMedia=0  Kiedy !=0, dyski wymienne, takie jak czytniki kart USB nie będą wyświetlane, chyba że jest włożony nośnik. Należy pamiętać, że napędy CD-ROM i stacji dyskietek będą zawsze widoczna. Stosuje się do:
+: 4&5 Wyświetl pola z nagłówkami kolumn (oddzielna zakładka),
+: np. Nazwa:<nowiki><</nowiki>tab>Nazwa pliku<nowiki><</nowiki>cr>Rozmiar:<nowiki><</nowiki>zakładka>10k itp.
+: HebrewListerFix=0 Jeżeli =1, użyj przy wyborze korekcji współrzędnych w przeglądarce angielskie teksty w hebrajskiej wersji systemu Windows (tylko wtedy, gdy nie jest używany Uniscribe).
+: HideRemovableNoMedia=0  Kiedy !=0, dyski wymienne, takie jak czytniki kart USB nie będą wyświetlane, chyba że jest włożony nośnik. Należy pamiętać, że napędy CD-ROM i stacji dyskietek będą zawsze widoczna. Stosuje się do:
 : 1: Pasek przycisku napędu
 : 2: Rozwijana lista napędu
 : 4: Funkcja wyszukiwania - Napędy
