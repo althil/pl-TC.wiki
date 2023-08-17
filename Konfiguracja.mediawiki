@@ -1169,7 +1169,7 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 </div><br />
 
 
-<a id="Konfiguracja---Miniatury>'''Konfiguracja -''' '''''Miniatury'''''</a>                            [[Konfiguracja#Miniatury|Wstecz]]
+<a id="Konfiguracja---Miniatury>'''Konfiguracja -''' '''''Miniatury'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Miniatury|Wstecz]]
 
 Zmień ustawienia widoku miniatur.
 
