@@ -1507,7 +1507,7 @@ Odwrotny ukośnik \ rozpoczyna sekwencję Escape. Przykłady sekwencji escape: <
 : \xnn &nbsp; Znak z kodem szesnastkowym nn. Przykład: \x20 jest znakiem spacji. Tabela znaków charmap.exe (jeżeli jest  zainstalowana) pokazuje kod większości znaków specjalnych. Można korzystać z kalkulatora systemu Windows w trybie naukowym do konwertowania kodu dziesiętnego na szesnastkowy.
 : \x{nnnn}
 : &nbsp; Znak Unicode o kodzie szesnastkowym nn. Należy pamiętać, że Total Commander używa teraz znaków Unicode w nazwach plików, więc trzeba korzystać z tego zapisu dla znaków innych niż podstawowe angielskie.
-: \[ &nbsp; Lewy nawias kwadratowy. Ponieważ nawiasy kwadratowe są meta-znakami, należy je zapisywać przy wyszukiwaniu w ciągu docelowym jako \[.
+: \<nowiki>[</nowiki> &nbsp; Lewy nawias kwadratowy. Ponieważ nawiasy kwadratowe są meta-znakami, należy je zapisywać przy wyszukiwaniu w ciągu docelowym jako \[.
 : \\ &nbsp; Znajdź odwrotny ukośnik.
 : \. &nbsp; Znajdź kropki (sam znak "." wyszukuje dowolny znak, patrz poniżej).
 
