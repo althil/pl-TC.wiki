@@ -1319,7 +1319,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp;  [[Konfiguracja#konfiguracja - odśwież|Odświeżanie]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
 &nbsp;  <!--FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - ftp|FTP]]  <br />
-&nbsp;  Wtyczki  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__plugins.htm</nowiki></sup>  <br />
+&nbsp;  <!--Wtyczki  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__plugins.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - wtyczki|Wtyczki]]  <br />
 &nbsp;  Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>  <br />
 &nbsp;  [[Konfiguracja#konfiguracja - plik dziennika|Plik dziennika]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - lista ignorowanych|Lista ignorowanych]] <br />
