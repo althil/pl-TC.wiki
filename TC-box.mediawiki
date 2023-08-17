@@ -1341,10 +1341,10 @@ FtpOpenIn=0 Otwiera domyślnie połączenie FTP w: <br /><br />
 0: Aktywnym panelu <br /><br />
 1: Lewym panelu <br /><br />
 2: Prawym panelu <br /><br />
-3: Nieaktywnym (docelowym) panelu
-FtpShowHidden=0 1: Zaznacz opcję "Pokaż ukryte pliki FTP" przy uruchamianiu (1/0)
-GetModeFromLocalFile=0 1: Rozszerzenie pliku lokalnego określa, czy plik jest przesyłany w trybie automatycznym, binarnym lub tekstowym (domyślnie: rozszerzenie nazwy pliku zdalnego).
-Httptimeout=30 Oczekuje xx sekund na odpowiedź z serwera WWW dla pobierania przez HTTP
+3: Nieaktywnym (docelowym) panelu <br />
+FtpShowHidden=0 1: Zaznacz opcję "Pokaż ukryte pliki FTP" przy uruchamianiu (1/0) <br />
+GetModeFromLocalFile=0 1: Rozszerzenie pliku lokalnego określa, czy plik jest przesyłany w trybie automatycznym, binarnym lub tekstowym (domyślnie: rozszerzenie nazwy pliku zdalnego). <br />
+Httptimeout=30 Oczekuje xx sekund na odpowiedź z serwera WWW dla pobierania przez HTTP <br />
 KeepAliveTransfer=0 1: Wysyłanie komunikatów podtrzymania także podczas przesyłania. Wysłany jest tylko znak nowego wiersza poprzez połączenie sterujące, co zapobiega zamknięciu połączenia przez zaporę lub bramę. Ustawienie można określić także dla pojedynczego serwera (nie działa w BTM). Funkcja może mylić niektóre serwery FTP, lecz może być ostatnią deską ratunku w przypadku częstej utraty połączeń.
 KeepMasterPassword=0 Zezwala na zachowanie hasła głównego w pamięci, kiedy: <br /><br />
 1: program jest minimalizowany <br /><br />
