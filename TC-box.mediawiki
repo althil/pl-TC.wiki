@@ -160,7 +160,7 @@ AlwaysPackInBackground=0 1: zip w tle
 : -1: zawsze zgłaszaj błąd (tak jak Total Commander 8.x)
 : BreadcrumbDelayButton=250 Czas w milisekundach, kursor musi być na panelu ścieżki, aż przycisku pojawi się poniżej bieżącego katalogu (aby otworzyć listę podkatalogów). Podczas używania wartości ujemnych, lista rozwijana będzie udostępniana bezpośrednio (bez przycisku)
 : BreadcrumbDelayDir=250 Czas w milisekundach kursor musi znajdować się w otwartym podkatalogu, dopóki nie zostanie otwarty katalog normalny
-: BreadcrumbDelayFtp=500Jak powyżej, ale dla połączeń FTP
+: BreadcrumbDelayFtp=500 Jak powyżej, ale dla połączeń FTP
 : BreadcrumbDelayPlugin=500 Jak powyżej, ale dla wtyczek systemu plików
 : BreadcrumbDelayVirtual=500 Jak powyżej, ale dla wirtualnych folderów, takich jak pulpit
 : BreadCrumbMaxWidth=-1 Limit szerokość nawigacyjnej paska do danej ilości pikseli 
