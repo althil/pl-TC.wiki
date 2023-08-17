@@ -544,7 +544,7 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 </div><br />
 
 
-<a id="Konfiguracja - Operacje">'''Konfiguracja - Operacje'''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Operacje|Wstecz]]
+<a id="Konfiguracja---Operacje">'''Konfiguracja - Operacje'''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Operacje|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
@@ -612,6 +612,7 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 '''Kopiowanie komentarzy z plików'''
 : &nbsp; Kopiuje również wszelkie komentarze podczas kopiowania odpowiednich plików. Działa to również z podkatalogami. Jeżeli ta opcja jest zaznaczona, komentarze tych samych plików NIE będa skopiowane, jeżeli już istnieją w katalogu docelowym.
 : '''Odczytaj z obu''' &nbsp; Jeżeli ta opcja jest zaznaczona, a plik komentarzy preferowanego typu nie istnieje, Total Commander będzie również szukał pliku innego typu. Jest to przydatne, jeżeli np. descript.ion jest ustawiony jako preferowany typ, ale użytkownik otrzymuje pliki w formacie files.bbs. Gdy plik komentarza jest kopiowany w ten sposób, komentarz jest wtedy automatycznie konwertowany do preferowanego formatu i przechowywany w pliku komentarza preferowanego typu.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;"><a id="Edycja-Widok"></a>
