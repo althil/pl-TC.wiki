@@ -281,6 +281,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
+<a id="Kolumny---Formaty-danych"></a>
 === Kolumny / Formaty danych ===
 
 '''Pokaż rozszerzenia plików:'''
@@ -318,6 +319,45 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 * Przycisk domyślny
 
 </div><br />
+
+
+<a id="Konfiguracja - Stała szerokość okien">'''Konfiguracja -''' '''''Stała szerokość okien'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#kolumny / formaty danych|Wstecz]]<!-Tabulator-->
+
+Użyj tej strony, aby ustawić stałą szerokość dla dwóch okien plików.
+Możesz także wybrać, czy rozszerzenie powinno być dołączone bezpośrednio do nazwy pliku (oddzielone tylko kropką), lub czy powinno być także wyrównane. Można również zmienić stałą szerokość nagłówka zakładki bezpośrednio nad oknem pliku. Musisz wybrać 'Konfiguracja' - 'zapisz ustawienia', aby zachować aktualne położenie.
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+'''Pokaż rozszerzenia pliki:'''
+: '''bezpośrednio po nazwie pliku''' &nbsp; Rozszerzenie pliku jest dodawane do nazwy pliku, oddzielone tylko kropką (jak w Menedżerze plików systemu Windows)
+: '''wyrównane (w ZAKŁADCE)''' &nbsp; Wszystkie rozszerzenia są pokazane jako wyrównane w lewo.
+
+: '''Stała szerokość''' &nbsp; Możesz tutaj wybrać stałą szerokość dla '''rozszerzenia''', '''rozmiaru''', '''daty/godziny''' oraz '''atrybutów'''. Położenie rozszerzenia pliku może być zmieniona jedynie, gdy '''wyrównanie''' jest wybrane w powyższej sekcji. Możesz użyć pasków przewijania w polach edycyjnych w celu dostosowania położenia zakładki.
+
+'''Dostosuj zakładki do szerokości okna'''
+: &nbsp; Jeżeli jest zaznaczone, Total Commander zmieni szerokość nazw kolumn, jeżeli zmieniono rozmiar okna głównego. Zmiana rozmiaru nazw kolumn, rozmiar, data i atrybuty będzie wyrównana do prawej kolumny.
+'''Pokaż stulecie w dniu''' Pokazuje rok jako '1996' itd. Jeżeli nie jest zaznaczone, lata są pokazywane jako '96' (bez stulecia).
+'''Użyj formatu 12 godzinnego AM/PM'''
+: &nbsp; Pokazuje czas w formacie 12-godzinnym, a dla AM (przed południem) i p dla PM (po południu). W przeciwnym razie, używany jest format 24-godzinnny (tak jak w poprzednich wersjach Total Commandera).
+'''Pokaż w stopce ilość katalogów'''
+: &nbsp; Pokazuje całkowitą ilość oraz zaznaczone katalogi/foldery w stopce, np. 5 / 7 katalogów
+
+: '''Wyświetl rozmiar''' &nbsp; Określa jak rozmiar pliku jest pokazany w głównych listach plików. Możesz wybrać pomiędzy
+: bajty &nbsp; Rozmiar jest pokazany w bajtach, tak jak w poprzednich wersjach programu Total Commander (domyślnie)
+: kilobajty &nbsp; Rozmiar jest pokazany w kilobajtach. 1 kilobajt = 1024 bajty!
+: dynamicznie (x k/M/G) &nbsp; w zależności od rozmiaru pliku, jest on wyświetlany w bajtach, kilobajtach, MBajtach czy nawet GBajtach
+: dynamicznie (x.x k/M/G) &nbsp; tak samo jak powyżej, ale z jedną cyfrą po przecinku, aby uzyskać bardziej dokładny rozmiar
+: dynamicznie (x k/M) &nbsp; w zależności od rozmiaru pliku, jest on wyświetlany w bajtach, kilobajtach lub MBajtach
+: dynamicznie (x.x k/M) 
+: dynamicznie (x k/M/G/T) &nbsp; Rozmiar jest wyświetlany w bajtach, kBytes, MBytes, GBytes, TBytes
+: dynamicznie (x.x k/M/G/T) &nbsp; Tak samo jak powyżej, ale z jedną cyfrą po przecinku, aby uzyskać dokładniejszy rozmiar
+: dynamicznie (x.xx k/M/G) &nbsp; dwie cyfry po przecinku dziesiętnym w kBytes, MBytes, GBytes
+: dynamicznie (x.xx k/M/G/T) &nbsp; dwie cyfry po przecinku dziesiętnym w kBytes, MBytes, GBytes, TBytes
+
+: &nbsp; '''W stopce''' Takie same opcje jak wyświetlany rozmiar, ale w dwóch stopkach poniżej okien plików, pokazuje wszystkie oraz zaznaczone pliki. To wpływa również na wyświetlanie całkowitego oraz wolnego miejsca powyżej listy plików.
+
+: &nbsp; '''Domyślnie''' Ustawia stałą szerokość okien do wartości domyślnych, które pojawiają się, gdy Total Commander zostanie uruchomiony po raz pierwszy.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
