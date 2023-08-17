@@ -1313,7 +1313,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp;  [[Konfiguracja#konfiguracja - tryb widoku|Tryb widoku]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - tryb automatycznego przełączania|Automatyczne przełączanie trybu]] <br />
 &nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
-Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup> <br />
+<!--Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - operacje|Operacja]] <br />
 &nbsp;  <!--Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - edycja/widok|Edycja/Widok]] <br />
 &nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
 &nbsp;  [[Konfiguracja#konfiguracja - odśwież|Odświeżanie]] <br />
