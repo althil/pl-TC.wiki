@@ -1302,8 +1302,75 @@ ____<br />
 * Graj tylko w przypadku długich operacji: >(więcej niż) 10 s
 
 </div>
-&nbsp;
 
+
+<a id="Konfiguracja---Różne">'''Konfiguracja -''' '''''Różne'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#różne|Wstecz]]
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+'''Uzyskaj potwierdzenie przed'''
+: &nbsp; Użyj tych opcji, aby wybrać plik, dla którego działania Total Commander pokaże dialogi potwierdzeń. Więcej potwierdzeń oznacza większe bezpieczeństwo, ale również wolniejszą prędkość pracy. Musisz zdecydować, ile bezpieczeństwa potrzebujesz. Chyba że określono wybranie maksymalnego bezpieczeństwa.
+
+'''Usuwanie nie pustych katalogów'''
+: &nbsp; Jeżeli wybrano tą opcję, pojawi się pytanie, czy na pewno chcesz usunąć katalog ze wszystkimi zawartymi w nim plikami, dla każdego niepustego katalogu.
+: '''Nadpisywanie plików:''' &nbsp; Jeżeli wybrano tą opcję, pojawi się pytanie, czy chcesz zastąpić istniejące pliki podczas kopiowania/zmiany nazw plików.
+'''Nadpisywanie/usuwanie plików tylko do odczytu:'''
+: &nbsp; Podczas próby zmiany nazwy lub nadpisywania plików oznaczonych jako tylko do odczytu, pojawi się pytanie, po raz drugi czy na pewno chcesz usunąć/zastąpić plik. Jest to dodatkowe zabezpieczenie, aby zachować wartościowe dane. Normalnie, ta opcja nie powinna być wyłączana.
+'''Nadpisywanie/usuwanie plików ukrytych/systemowych:'''
+: &nbsp; Podczas próby zmiany nazwy lub nadpisywania plików oznaczonych jako ukryte lub systemowe, pojawi się pytanie, po raz drugi czy na pewno chcesz usunąć/zastąpić plik. Zapobiega to przypadkowemu usunięciu ważnych plików DOS, które system musi uruchomić, takie jak '''io.sys''' oraz '''msdos.sys'''.
+'''Przeciągnij & Upuść (kopiowanie plików za pomocą myszki)'''
+: &nbsp; Jeżeli wybrano tą opcję, pliki zostaną skopiowane bezpośrednio bez okna dialogowego z prośbą o podanie katalogu docelowego podczas kopiowania/przenoszenia plików za pomocą myszki.
+
+____
+
+'''Przedefiniowanie klawiszy (zmiana układu klawiatury)'''
+: &nbsp; Przypisywanie funkcji wewnętrznej niewykorzystanych lub już używanych klawiszy skrótu, lub zdefiniowanie aliasu w wierszu poleceń.
+
+: '''Klawisz skrótu:''' &nbsp; Definiowanie tutaj skrótu. Teraz obsługuje również klawisz Windows, jeżeli nie zostały przypisane do funkcji całego systemu (tak jak Win+E dla Eksploratora). Kliknij dwukrotnie na liście (aby ustawić skupienie, oprócz zamknięcia listy), a następnie naciśnij klawisz, który chcesz przypisać do prawego klawisza wyboru.
+: &nbsp; Najważniejsze kody zaczynające się OEM_ są w zależności od bieżącego układu klawiatury (Producent OEM=oryginalnego sprzętu). Na przykład, klucz kodu OEM_US[{ tworzony jest przez klawisz oznaczony "[{" na klawiaturze amerykańskiej.
+: &nbsp; Prosimy pamiętać, że niektóre klawisze jak Ctrl+Litera nie będą odwzorowane, gdy kursor znajduje się w wierszu poleceń.
+: &nbsp; Pokazuje listę aktualnie zdefiniowanych skrótów. Wybierz jeden z nich, aby go edytować. Aby usunąć skrót, wybierz go, a następnie proszę kliknąć na lupą i wybrać pierwszą opcję (predefiniowane polecenie).
+: '''Alias''' &nbsp; Wprowadź alias tutaj, "np.", aby uruchomić Notatnik za pomocą wiersza poleceń.
+: '''Polecenie:''' &nbsp; Przypisz wewnętrzne polecenie do klawisza skrótu/aliasu. Kliknij na przycisku lupy, aby otworzyć okno dialogowe" [Konfiguracja#okno dialogowe: wybór polecenia|Wybierz polecenie]". Do definiowania skrótu/aliasu, wybierz 'Domyślne polecenie (bez odwzorowania)'. '''Ostrzeżenie:''' Nie będzie wyświetlone, czy klawisz skrótu jest używany wewnętrznie przez Total Commander, czy nie. Powód: Total Commander używa bardziej efektywnego systemu wewnętrznego dla klawiszy skrótu.
+: &nbsp; Kliknij na przedefiniowanie klawisza skrótu/aliasu
+
+____
+
+: '''Dźwięki niestandardowe''' &nbsp; Umożliwia odtwarzanie plików WAV po zakończeniu niektórych operacji, np. pakowania, kopiowania itp.
+: '''Konfiguracja''' &nbsp; Otwiera część panelu sterowania, która pozwala zdefiniować własne dźwięki. Istnieje też osobna sekcja dla Total Commandera, zwykle na końcu listy.
+'''Odtwarzaj dźwięk tylko dla długich operacji'''
+: &nbsp; Jeżeli wybrano tą opcję, Total Commander będzie odgrywać wybrane dźwięki tylko wtedy, gdy odpowiednia operacja zajmie pewną minimalną ilość czasu. W ten sposób nie będzie zakłócane przez dźwięk kopiowanie każdego małego pliku, ale tylko wtedy, gdy operacja nie trwała dłużej niż np. długie pobieranie.
+: '''> xx s''' &nbsp; Tutaj można wpisać wymagany minimalny czas działania, w sekundach.
+
+
+<a id="Okno dialogowe: Wybór polecenia">'''Okno dialogowe: Wybór polecenia'''</a>
+
+To okno dialogowe pozwala wybrać polecenia wewnętrzne z pliku totalcmd.inc, i określić nowe polecenia przechowywane w usercmd.ini lub wcmd_lng.ini dla określonego języka.
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+: '''Kategoria:''' &nbsp; Kategoria polecenia. Wszystkie polecenia są wymienione w pierwszej kategorii "Wszystko"
+
+: '''Polecenie:''' &nbsp; Nazwa polecenia
+
+: '''Nr:''' &nbsp; Wartość numeryczna polecenia
+
+: '''Opis:''' &nbsp; Przetłumaczone opisy polecenia
+
+: '''Filtr:''' &nbsp; Pozwala wyświetlać tylko polecenia zawierające określony wyraz
+
+'''Tylko na stronach usercmd.ini oraz wcmd_lng.ini:'''
+
+: '''Nowość...''' &nbsp; Definiuje nowe rozszerzone polecenia em_xyz. Rozszerzone polecenie, może być użyte do wywołania programu z parametrami także z menu głównego, za pomocą klawisza skrótu.
+
+: '''Edycja...''' &nbsp; Zmienia istniejące polecenia zdefiniowane przez użytkownika.
+
+: '''Usuń''' &nbsp; Usuwa polecenia zdefiniowane przez użytkownika
+
+: '''Zmień nazwę/Kopiuj...''' &nbsp; Pozwala zmienić nazwę polecenia i utworzyć kopię polecenia pod inną nazwą
+
+
+&nbsp;
 
 ====[[TC-box|modyfikacje]]====
 
