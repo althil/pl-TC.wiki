@@ -706,7 +706,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 </div><br />
 
 
-<a id="Konfiguracja---Kopiuj-Usuń">'''Konfiguracja -''' '''''Kopiuj/Usuń'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Kopiuj/Usuń|Wstecz]]
+<a id="Konfiguracja---Kopiuj-Usuń">'''Konfiguracja -''' '''''Kopiuj/Usuń'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#kopiuj/usuń|Wstecz]]
 
 Umożliwia dostrojenie operacji kopiuj+usuń.
 
