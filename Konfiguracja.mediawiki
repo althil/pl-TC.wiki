@@ -247,7 +247,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
-<a id="Konfiguracja - Czcionka">'''Konfiguracja -''' '''''Czcionka'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Czcionka|Wstecz]]
+<a id="Konfiguracja---Czcionka">'''Konfiguracja -''' '''''Czcionka'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Czcionka|Wstecz]]
 
 Na tej stronie można wybrać czcionkę i rozmiar ikony dla Total Commandera. Wybrana czcionka może być normalna lub pogrubiona (domyślna). wybrana czcionka i jej rozmiar jest zapisywany osobno dla każdej rozdzielczości ekranu, co jest bardzo praktyczne podczas pracy z różnymi rozdzielczościami. Podczas zmiany czcionki, Total Commander automatycznie zmienia rozmiar, ale może osiągnąć tylko rozmiar ekranu (maksymalny). Można zmieniać szerokość kolumn w oknach plików, aby lepiej dopasować pliki do wybranego formatu.
 
