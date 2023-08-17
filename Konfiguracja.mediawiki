@@ -544,6 +544,76 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 </div><br />
 
 
+<a id="Konfiguracja - Operacje">'''Konfiguracja - Operacje'''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Operacje|Wstecz]]
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+'''Program główny'''
+'''Zezwalaj tylko na 1 kopię Total Commandera w tym samym czasie'''
+: &nbsp; Dzięki tej opcji Total Commander można uruchomić tylko raz. Jeżeli próbujesz uruchomić drugą kopię Total Commander (np. poprzez Zarządzanie programem/Menu start), zamiast tego jest włączona pierwsza kopia.
+'''Przenieść ikonę do zasobnika systemowego po zminimalizowaniu'''
+: &nbsp; Kiedy Total Commander jest zminimalizowany, ikona jest usuwany z normalnego paska zadań. Zamiast tego, ikona jest umieszczona w niewielkim obszarze systemowego paska zadań, obok zegara. Kliknięcie tej ikony powoduje powrót Total Commandera z powrotem na pierwszy plan.
+: &nbsp; '''Ważne:''' Możesz przełączyć się do Total Commandera za pomocą ALT+TAB, nawet jeżeli jest to pokazane w zasobniku systemowym (kiedy normalnie nie jest to możliwe). Jednak pod WinNT musisz nacisnąć ENTER po zwolnieniu klawisza ALT w celu przywrócenia Total Commandera.
+'''Zawsze idź do głównego napędu przy zmianie dysków'''
+: &nbsp; Jeżeli ta opcja nie jest zaznaczona, Total Commander przy zmianie dysków przejdzie do ostatnio używanego katalogu dysku. Jeżeli jest zaznaczona, Total Commander zawsze przechodzi do katalogu głównego.
+'''Otwieranie plików i katalogów za pomocą jednego kliknięcia'''
+: &nbsp; Pozwala na otwieranie plików i katalogów za pomocą jednego kliknięcia, a nie podwójnego kliknięcia. Tylko doświadczeni użytkownicy powinni używać tej opcji, ponieważ w przeciwnym razie pliki mogą być otwarte przez pomyłkę.
+'''Wybierz tylko nazwę podczas zmiany nazwy (a nie rozszerzenia)'''
+: &nbsp; Opcja ta określa, która część nazwy pliku jest wybierana po naciśnięciu Shift+F6. Jeżeli jest zaznaczona, tylko część nazwy bez rozszerzenia jest zaznaczona, w przeciwnym razie zostanie wybrana cała nazwa pliku. Naciśnij Shift+F6, aby wielokrotnie przełączać się między tymi dwoma wyborami.
+: '''Autouzupełnianie ścieżek''' &nbsp; Kiedy pełna ścieżka (za pomocą litery dysku lub nazwy serwera) jest wpisana, szukane są ścieżki zaczynające się od podanych liter, i oferowane są w polu listy rozwijalnej.
+'''Automatycznie dołącz proponowaną nazwę'''
+: &nbsp; Kiedy pełna ścieżka (za pomocą litery dysku lub nazwy serwera) jest wpisana, szukane są ścieżki zaczynające się od podanych liter, i oferuje pierwsze dopasowanie w polu edycyjnym. Następnie można przełączać się między dostępnymi ścieżkami za pomocą strzałek w górę/w dół, a następnie wybrać jedną za pomocą strzałki w prawo. Jeżeli opcja jest włączona, można również przełączyć się poprzez TAB i wybrać jedną za pomocą Ctrl+Spacja.
+
+'''Tryb wyboru myszką:''' Wybierz pomiędzy prawym i lewym klawiszem myszki, aby wybrać pliki:
+: '''Użyj prawego przycisku myszki''' &nbsp; Aby wybrać pliki, wystarczy przytrzymać prawy przycisk myszki i przeciągnąć kursor myszki na pliki, które chcesz wybrać.
+: '''Lewy przycisk myszki''' &nbsp; Myszka pracuje jako menedżer plików. Zobacz w instrukcji obsługi systemu Windows w celu wyjaśnienia, jak to działa.
+: '''Wybór gumki''' &nbsp; Jeśli ta opcja jest zaznaczona, kliknięcie ZA nazwą pliku i przeciągnięcie spowoduje wybranie plików: Prostokąt jest tworzony od klikniętego punktu do przeciągniętego punktu, tak jakby gumka została rozciągnięta na pliki. Aby przeciągnąć i upuścić pliki, musisz kliknąć ich nazwy, podobne do Eksploratora. Ta opcja jest dostępna tylko w trybie wyboru lewego przycisku myszy.
+'''Zaznacz, klikając na ikonę'''
+: &nbsp; Pojedyncze kliknięcie na ikonę wybiera plik, drugie kliknięcie usuwa zaznaczenie.
+: '''Tylko na ekranie dotykowym''' &nbsp; Tylko wybrane pliki, klikając na ich ikony, gdy wyboru dokonuje się za pomocą ekranu dotykowego, a nie myszką
+
+'''Wybór (z Num +)'''
+: '''Zaznacz tylko pliki''' &nbsp; Po naciśnięciu '''Num +''', '''CTRL+Num +''', lub '''Num *''', wybierane są tylko pliki a nie katalogi.
+: '''Wybierz również katalogi''' &nbsp; Katalogi mogą być również wybierane klawiszami '''Num''' (klawiatura numeryczna)
+
+'''Codzienne zapisywania korekcji NTFS'''
+'''Ignoruj 1 godzinne opóźnienie'''
+: &nbsp; Ta opcja pozwala Total Commanderowi zignorować tą 1 godzinną różnicę w znaczniku czasu w 'Synchronizacji katalogów' i innych funkcjach porównywania.
+: '''Przyczyna:''' W przypadku korzystania z Windows NT, 2000 lub XP, można korzystać z dwóch systemów plików, FAT32 lub NTFS. Podczas gdy FAT32 przechowuje '''lokalny''' czas w plikach, magazynu NTFS '''GMT''' ((Standardowy czas angielski) z tych plików. Podczas przechodzenia z czasu letniego (zapisywanie letniego) na czas zimowy (normalny), znaczniki czasu w lokalnych plikach FAT32 pozostają takie same, a pliki na dyskach NTFS będą miały czas zmieniony o 1 godzinę, ponieważ różnica strefy czasowej GMT zmienia się o jedną godzinę . Dlatego pliki FAT32 i NTFS dysków, które miały identyczne czasy przed zmianą czasu niespodziewanie będą różne. Dzięki tej funkcji, pliki mogą być wykrywane jako identyczne.
+
+'''Zapisz i zakończ'''
+: '''Katalogi''' &nbsp; Kiedy Total Commander jest zamykany, katalogi pokazywane w lewym i prawym będą zapisane. Ta opcja również zapisuje zakładki folderów, jeżeli są włączone.
+'''Panele (krótki/pełny/drzewo, itp.)'''
+: &nbsp; Kiedy Total Commander jest zamykany, typ wyświetlania w panelu lewym i prawym zostanie zapisany. Obejmuje to Krótkie / Pełne / drzewo, Wszystkie pliki / Programy / Niestandardowe oraz kolejność sortowania. Jeżeli ta opcja nie zostanie wybrana, to ustawienia, które zostały ostatnio zapisane są pobierane podczas uruchamiania Total Commandera (lub ustawienia domyślne, jeżeli nic nie było wcześniej zapisane.
+: '''Stare wiersze poleceń''' &nbsp; Kiedy Total Commander jest zamykany, wiersz poleceń w oknie rozwijalnym wiersza poleceń będzie zapisana w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+: '''Historia katalogu''' &nbsp; Pamięta historię odwiedzanych katalogów również między sesjami. Wirtualne foldery mogą być zapisywane tylko wtedy, gdy istnieje unikalny ciąg znaków w postaci ::{numer} do ich reprezentowania.
+
+'''Specyficzne Win95/NT'''
+'''Użyj długich nazw plików (zalecane)'''
+: &nbsp; Ta opcja została przeniesiona do strony [[Konfiguracja#konfiguracja - wyświetlanie|Wyświetl]].
+
+'''Oblicz przestrzeń zajmowaną przez podkatalogi'''
+'''Po wybraniu z paska spacji'''
+: &nbsp; Ta opcja powoduje, że Total Commander sumuje rozmiary wszystkich plików znajdujących się w katalogu, kiedy ten katalog jest wybierany za pomocą SPACJI. Ten rozmiar jest następnie pokazany (w trybie ''' "pełnym" ''') zamiast <DIR> po nazwie katalogu.
+'''Przed kopiowaniem/usuwaniem'''
+: &nbsp; Ta opcja powoduje, że Total Commander liczy rozmiar wszystkich plików/katalogów wybranych przed kopiowaniem tych plików. Pozwala to Total Commanderowi na wyświetlenie drugiego paska procentowego (całkowicie kompletny).
+: &nbsp; Ta opcja powoduje, że Total Commander zliczy rozmiar wszystkich plików/katalogów wybranych przed skopiowaniem tych plików. Dzięki temu Total Commander może pokazać drugi pasek procentowy (całkowicie ukończony).
+
+> 
+'''Plik komentarzy'''
+: '''Preferowany typ:''' &nbsp; Pozwala wybrać preferowany typ pliku komentarza, '''descript.ion''' lub '''files.bbs'''. Dawny format ma taką zaletę że pracuje bez zarzutu również z długimi nazwami plików, lecz obsługuje tylko łącza przerwy w o specyficznym rozszerzeniu dla Total Commandera (ale zatwierdzonym przez twórców 4dos). Ten ostatni pracuje tylko z krótkimi nazwami plików DOS, ale obsługuje wiele wierszy komentarzy Zaleca się korzystanie z formatu descript.ion, z wyjątkiem przypadku zarządzania BBS (Bulletin Board System), który używa files.bbs.
+: &nbsp; '''descript.ion:'''
+: &nbsp; '''Zwykły tekst''' Tryb zgodności generuje dowolne pliki komentarza Unicode
+: &nbsp; '''Unicode ???''' Zawsze generuje komentarze Unicode określonego typu: UTF16 Windows, Mac, UTF8.
+: &nbsp; '''Zwykły tekst+???''' Komentarze w zwykłym formacie tekstowym Unicode, tylko wtedy, gdy Nazwa/Komentarz enspr. Zawiera znaki.
+: &nbsp; '''files.bbs''' Komentarze są generowane w formacie zwykłego tekstu jako files.bbs.
+: '''Zestaw znaków DOS''' &nbsp; To ustawienie dotyczy tylko plików descript.ion. Jeżeli zaznaczone, Total Commander będzie używał zestawu znaków DOS podczas zapisywania znaków akcentowanych, w przeciwnym razie używa zestawu znaków systemu Windows. Powód: Format descript.ion został pierwotnie opracowany dla programu 4DOS, który używa zestawu znaków DOS. Niestety nowe programy, jak Acdsee ignorują ten standard i używają zestawu znaków systemu Windows. Dlatego zaleca się, aby również używać zestawu znaków systemu Windows, z wyjątkiem użycia 4dos lub samego 4nt.
+: &nbsp; Pliki files.bbs zawsze używają zestawu znaków DOS do przechowywania opisów.
+'''Kopiowanie komentarzy z plików'''
+: &nbsp; Kopiuje również wszelkie komentarze podczas kopiowania odpowiednich plików. Działa to również z podkatalogami. Jeżeli ta opcja jest zaznaczona, komentarze tych samych plików NIE będa skopiowane, jeżeli już istnieją w katalogu docelowym.
+: '''Odczytaj z obu''' &nbsp; Jeżeli ta opcja jest zaznaczona, a plik komentarzy preferowanego typu nie istnieje, Total Commander będzie również szukał pliku innego typu. Jest to przydatne, jeżeli np. descript.ion jest ustawiony jako preferowany typ, ale użytkownik otrzymuje pliki w formacie files.bbs. Gdy plik komentarza jest kopiowany w ten sposób, komentarz jest wtedy automatycznie konwertowany do preferowanego formatu i przechowywany w pliku komentarza preferowanego typu.
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;"><a id="Edycja-Widok"></a>
 
 === Edycja/Widok ===
