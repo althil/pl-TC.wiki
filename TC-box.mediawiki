@@ -1443,7 +1443,7 @@ httppass= Hasło (http) <br />
 1=Site1 <br />
 2=Site2 <br />
 
-'''[OldConnections]''' <br /> Lista połączeń utworzonych wcześniej w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/new_connection.htm Nowe połączenie] <br />
+'''[OldConnections]''' <br /> Lista połączeń utworzonych wcześniej w oknie dialogowym <!--[https://www.ghisler.ch/help/totalcmd/new_connection.htm Nowe połączenie]-->[[przyciski#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] <br />
 0=ftp://ftp.anysite.com/pub/subdir/ <br />
 1=user@ftp.anyprovider.com <br />
 
