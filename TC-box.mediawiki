@@ -1317,13 +1317,13 @@ CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję we
 
 '''[General]''' &nbsp; &nbsp; Ustawienia ogólne<br />
 AESVerify Używane w celu sprawdzenia, czy użytkownik wprowadził prawidłowe hasło główne AES do zarządzania hasłem.
-Allowhook=2 Ta opcja kontroluje wprowadzanie danych z klawiatury w oknie dialogowym hasła głównego:
-0: Nie dopuszcza do przejęcia klawiatury w ustawieniach, pokazuje ikonę ostrzeżenia
-1: Pozwala na ustawienie haczyka klawiatury, pokazuje ikonę, aby go wskazać
-2: Pozwala na ustawienie haczyka klawiatury, nie pokazuj ikony, aby go wskazać (domyślnie)
-Objaśnienie: Total Commander odczytuje naciśnięcia klawiszy za pomocą punktu zaczepienia całego systemu, a następnie czyści naciśnięcie klawisza, więc proste "keyloggery" nie mogą odczytać naciśnięcia klawiszy z zastosowaniem tej samej metody. Może to być wyłączone, ponieważ niektóre programy antywirusowe mogą nie tolerować zaczepienia systemu.
-Ascii=*.txt *.htm* Rozszerzenia plików, które powinny być uznawane jako pliki tekstowe
-AutoDisconnect=Określa, co się dzieje, gdy użytkownik próbuje połączyć się z innym serwerem w tym samym oknie, podczas gdy inne połączenie jest aktywne: <br /><br /> 
+Allowhook=2 Ta opcja kontroluje wprowadzanie danych z klawiatury w oknie dialogowym hasła głównego: <br />
+0: Nie dopuszcza do przejęcia klawiatury w ustawieniach, pokazuje ikonę ostrzeżenia <br />
+1: Pozwala na ustawienie haczyka klawiatury, pokazuje ikonę, aby go wskazać <br />
+2: Pozwala na ustawienie haczyka klawiatury, nie pokazuj ikony, aby go wskazać (domyślnie) <br />
+Objaśnienie: Total Commander odczytuje naciśnięcia klawiszy za pomocą punktu zaczepienia całego systemu, a następnie czyści naciśnięcie klawisza, więc proste "keyloggery" nie mogą odczytać naciśnięcia klawiszy z zastosowaniem tej samej metody. Może to być wyłączone, ponieważ niektóre programy antywirusowe mogą nie tolerować zaczepienia systemu. <br />
+Ascii=*.txt *.htm* Rozszerzenia plików, które powinny być uznawane jako pliki tekstowe <br />
+AutoDisconnect=O kreśla, co się dzieje, gdy użytkownik próbuje połączyć się z innym serwerem w tym samym oknie, podczas gdy inne połączenie jest aktywne: <br /><br /> 
 0: pyta użytkownika (domyślnie) <br /><br />
 1: rozłącza poprzednie <br /><br />
 2: utrzymuje poprzednie
