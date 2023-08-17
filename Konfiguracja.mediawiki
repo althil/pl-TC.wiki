@@ -103,7 +103,7 @@ Ta strona pozwala na włączanie i wyłączanie wybranych części okna główne
 </div><br />
 
 
-<a id="Konfiguracja - Wyświetlanie">'''Konfiguracja -''' '''''Wyświetlanie'''''</a>                            [[Konfiguracja#wyświetlanie|Wstecz]]
+<a id="Konfiguracja---Wyświetlanie">'''Konfiguracja -''' '''''Wyświetlanie'''''</a>                            [[Konfiguracja#wyświetlanie|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
