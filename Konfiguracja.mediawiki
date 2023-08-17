@@ -1,6 +1,6 @@
-<!--__NOEDITSECTION__
+<!--__NOEDITSECTION__-->
 
-<div align="center">'''Version 7.02a'''</div>-->
+<!--<div align="center">'''Version 7.02a'''</div>-->
 
 [[https://github.com/althil/pl-TC/blob/main/doc/ustawienia.png|450px|right]]
 
@@ -1169,6 +1169,54 @@ Lokalizacja bazy danych (pozostaw puste, aby wyłączyć buforowanie):
 </div><br />
 
 
+<a id="Konfiguracja---Miniatury>'''Konfiguracja -''' '''''Miniatury'''''</a>                            [[Konfiguracja#Miniatury|Wstecz]]
+
+Zmień ustawienia widoku miniatur.
+
+: '''Lokalizacja Bazy danych''' &nbsp; Lokalizacja bazy danych miniatur. Nie należy współdzielić tego z innymi użytkownikami w środowisku wielu użytkowników, ponieważ tylko jeden użytkownik może uzyskać dostęp do bazy danych w tym samym czasie. Lokalizacja domyślna:
+: &nbsp; Windows 9x/ME: Katalog Totalcmd
+: &nbsp; Windows NT/2000/XP: %$LOCAL_APPDATA%\GHISLER
+
+'''Kopiuj/usuń miniatury plików'''
+: &nbsp; Podczas kopiowania lub usuwania plików, Total Commander będzie aktualizował bazę danych miniatur, jeżeli kopiowany/usuwany plik jest skojarzony z miniaturą. Ponieważ odbywa się to w tle wątku, nie powinno to mieć zbytnio wpływu na wydajność.
+
+'''Pokaż niestandardowe pola poniżej miniaturki'''
+: &nbsp; Tutaj możesz zdefiniować dodatkowe wiersze tekstu poniżej nazwy pliku, na przykład rozmiar pliku. Jeżeli posiadasz cyfrowy aparat fotograficzny, należy zainstalować zawartość wtyczki EXIF, aby zobaczyć szczegóły, takie jak czas naświetlania.
+: &nbsp; Zobacz okno dialogowe do zmian [https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm kolumny niestandardowe] pod '''zawartością pola''' dla składni pól niestandardowych!
+
+: '''Rozmiar miniaturki''' &nbsp; Rozmiar miniatury w pikselach. Zalecana jest wielokrotność 16 pikseli ze względu na szybkość. Zalecane są dwa różne formaty obrazu:
+: &nbsp; 1. W większości przypadków, kwadratowy rozmiar obrazu 96x96 lub 128x128 to najlepszy wybór
+: &nbsp; 2. Jeżeli większość zdjęć to zdjęcia cyfrowe, o współczynniku proporcji 4:3 zalecane jest, np. 96x72 lub 128x96
+
+: '''Pola według typu''' &nbsp; Tutaj można określić, co jest wyświetlane w pliku informacji dla różnych typów plików. Na przykład, można pokazać dane EXIF plików JPEG za pomocą wtyczki EXIF, np. rozmiar lub czas naświetlania, a dla filmów użyty kodek. Aby to zrobić, najpierw trzeba określić maskę pliku do użycia, np. *.jpg *.jpeg, a następnie wybrać pola, które mają być widoczne. Możliwe jest wyświetlanie w wielu wierszach!
+
+: '''Ładowanie miniatur''' &nbsp; Konfigurowanie sposobu ładowania miniatur. Metody te są używane w takiej samej kolejności jak zostały wymienione w tej sekcji. Dla każdej metody, można określić typy plików, podobnie jak w funkcji wyszukiwania, z uwzględnianiem lub wykluczaniem. Wszystko po pionowej linii | będzie traktowane jako zasady wykluczenia. Przykład:
+: &nbsp; *.bmp *.gif *.jpg Bitmapy, Jpeg oraz obrazy Gif
+: &nbsp; *.* | *.htm *.html Wszystko z wyjątkiem plików html.
+
+'''Uzyskaj z Przeglądarki wtyczki dla'''
+: &nbsp; Metoda ta opiera się na specjalnych wtyczkach przeglądarki wspierających nową funkcję wyodrębniania miniatur. Być może trzeba zaktualizować istniejące wtyczki przeglądarki, aby skorzystać z tej funkcji.
+
+'''Użyj metody Eksploratora (OLE2) dla:'''
+: &nbsp; Metoda ta używa tych samych funkcji, co Eksplorator. Niestety funkcja ta nie nadaje się do pracy z wieloma dużymi obrazami w Windows 9x, więc można ją wyłączyć dla tych systemów.
+
+'''Uzyskaj z Irfan-/Xnview dla'''
+: &nbsp; Metoda ta może użyć zainstalowanego (i skonfigurowanego jako filtr w przeglądarce) Irfanview lub XnView do ładowania obrazów. Obraz jest ładowany w całości, przekazywany do Total Commander poprzez WM_COPYDATA, a następnie jest zmniejszany do rozmiaru miniatury.
+
+'''Miniatury dla pliku tekstowego'''
+: &nbsp; Spowoduje to wyświetlenie kilku pierwszych wierszy tekstu z określonych plików.
+
+'''Kompaktowa Baza danych miniatur'''
+: &nbsp; Pozwala na optymalizację bazy danych miniatur, oraz usuwanie już nie używanych miniatur. Zaleca się, używanie tej funkcji od czasu do czasu, aby zaoszczędzić miejsce na dysku i szybciej przeglądać miniatury.
+'''Usuń miniatury dla już nie istniejących plików'''
+: &nbsp; Spowoduje to usunięcie miniatur plików, które nie istnieją. NIE spowoduje to usunięcia miniatur, do których Total Commander nie może uzyskać dostępu do dysku, np. niedostępne dyski sieciowe lub CD. Dla tych dwóch celów istnieją oddzielne opcje.
+'''Usuń miniatury aktualnie niedostępnych CD'''
+: &nbsp; Spowoduje to usunięcie miniatur obrazów na CDROM.
+'''Usuń miniaturki niedostępnych dysków'''
+: &nbsp; Spowoduje to usunięcie miniatur plików na dyskach sieciowych lub pamięci USB.
+: '''Rozpocznij''' &nbsp; Rozpoczyna kompaktowanie oraz optymalizację bazy danych.
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Log ===
@@ -1384,7 +1432,7 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 
 <br />
 <a id="Konfiguracja---Paker-ZIP">'''Konfiguracja''' - '''''Paker-ZIP'''''</a>
-<!--<br />-->
+
 ;                            [[Konfiguracja#paker-zip|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
