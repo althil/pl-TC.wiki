@@ -544,7 +544,7 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 </div><br />
 
 
-<a id="Konfiguracja---Operacje">'''Konfiguracja - Operacje'''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Operacje|Wstecz]]
+<a id="Konfiguracja---Operacje">'''Konfiguracja -''' '''''Operacje'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Operacje|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
