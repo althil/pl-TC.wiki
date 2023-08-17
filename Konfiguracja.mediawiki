@@ -32,18 +32,19 @@ __TOC__
 * Styl Windows XP (menu + wszystkie paski)
 
 </div>
+<br />
 
 
-<a id="Konfiguracja: Układ">'''Konfiguracja: Układ'''</a>                            &nbsp; [[Konfiguracja#Ustawienia|Wstecz]]
+<a id="Konfiguracja:-Układ">'''Konfiguracja:''' '''''Układ'''''</a>                            &nbsp; &nbsp; &nbsp;[[Konfiguracja#Ustawienia|Wstecz]]
 
 Ta strona pozwala na włączanie i wyłączanie wybranych części okna głównego programu Total Commander.
 
-: '''Pole''' &nbsp; '''Opis'''
-'''Układ ekranu'''
+: '''Pole''' &nbsp; &nbsp; &nbsp; '''Opis'''
+'''Układ ekranu''' <br />
 =
-: '''Pokaż pasek przycisków''' &nbsp; Pokazuje pasek przycisków, który można skonfigurować w Konfiguracji - Zmień pasek przycisków 
+: '''Pokaż pasek przycisków''' &nbsp; Pokazuje pasek przycisków, który można skonfigurować w Konfiguracji - [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm Zmień pasek przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>
 '''Przycisk paska 2 (pionowy)'''
-: &nbsp; Pokazuje drugi, pionowy pasek przycisków, który można skonfigurować w oknie dialogowym Zmień pasek przycisków 
+: &nbsp; Pokazuje drugi, pionowy pasek przycisków, który można skonfigurować w oknie dialogowym  [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm Zmień pasek przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup> 
 : '''Pokaż przyciski napędów''' &nbsp; Pokazuje pasek z przyciskami dla wszystkich napędów
 '''Pokaż dwa paski przycisku napędu (o stałej szerokości, nad oknami plików)'''
 : &nbsp; Dla każdej listy plików, pokazano oddzielny pasek przycisków napędu. Oba mają taką samą szerokość i nie są dostosowane do szerokości listy plików.
@@ -100,6 +101,64 @@ Ta strona pozwala na włączanie i wyłączanie wybranych części okna główne
 * [https://www.ghisler.ch/wiki/index.php?title=Quickinfo#Quickinfos_by_filetype [+] Przycisk: Niestandardowe pola według typu pliku]
 
 </div><br />
+
+
+<a id="Konfiguracja - Wyświetlanie">'''Konfiguracja -''' '''''Wyświetlanie'''''</a>                            [[Konfiguracja#wyświetlanie|Wstecz]]
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+: '''Program główny''' &nbsp; Ta sekcja została przeniesiona na stronę Działania
+
+'''Wyświetl plik'''
+: '''Pokaż pliki ukryte''' &nbsp; Dawna opcja "Pokaż pliki ukryte/systemowe" została teraz podzielona na dwie oddzielne opcje:
+: &nbsp; Ta opcja pozwala na pokazanie /ukrytych plików i folderów, które mają atrybut "ukryty" plik.
+: '''Pokaż pliki systemowe''' &nbsp; Ta opcja pozwala pokazać/ukryte pliki i foldery, które mają atrybut plik "systemowy". Możesz włączyć tą drugą opcję, aby zobaczyć foldery systemowe.
+'''Użyj długich nazw plików (zalecane)'''
+: &nbsp; Z tego pola wyboru można wybrać, czy używane są długie nazwy plików. Ta opcja powinna być zaznaczona, jeżeli tylko pojawią się problemy (np. z dyskami sieciowymi). Ta opcja nie może być zmieniona, jeżeli przesyłanie w tle jest aktywne.
+'''Pokaż małymi literami stare nazwy plików 8.3 (jak w Eksploratorze)'''
+: &nbsp; Jeżeli ta opcja jest zaznaczona, wszystkie krótkie nazwy plików DOS są konwertowane z dużymi literami (jak zapisano na dysku) na wszystkie małe litery, z wyjątkiem pierwszej litery. Wygląda to dużo lepiej, ale może powodować problemy podczas uzyskiwania dostępu do dysków sieciowych UNIX. Jeżeli sieć nie jest używana opcja ta powinna być sprawdzana.
+'''Pokaż katalog macierzysty również w katalogu głównym dysku'''
+: &nbsp; Jeżeli zaznaczone, można przejść z katalogu głównego każdego dysku do "Mój komputer", lista wszystkich dysków.
+'''Pokaż nawiasy kwadratowe [] wokół katalogów'''
+: &nbsp; Jeżeli zaznaczone, Total Commander pokazuje wszystkie katalogi w postaci [directory], więc można je łatwo odróżnić od plików.
+'''Limit szerokości z widokiem na krótką kolumnę:'''
+: &nbsp; Zazwyczaj są to krótkie kolumny, w widoku zajmują tyle miejsca ile potrzeba, aby zobaczyć najdłuższą nazwę pliku, ograniczoną jedynie przez szerokość panela. Ta opcja pozwala na ograniczenie szerokości kolumn do zdefiniowanej przez użytkownika szerokości.
+: '''&Metoda sortowania:''' &nbsp; Określa, w jaki sposób listy plików są sortowane w Total Commanderze:
+'''Alfabetycznie, biorąc pod uwagę akcenty'''
+: &nbsp; Pliki są sortowane według alfabetu, za pomocą funkcji porównywania, dostarczonego przez system operacyjny w bieżącym języku. Uwzględniane są akcenty charakterystyczne dla języka.
+'''Ściśle według kodu znaku numerycznego'''
+: &nbsp; Pliki są klasyfikowane według kodu znaku numerycznego dużych liter. Ponieważ akcenty pochodzą z normalnego alfabetu, litery akcentowane będą sortowane na końcu.
+'''Sortowanie naturalne: według kodu znaków i numerów'''
+: &nbsp; Ta metoda sortowania sortuje według małych liter kodu znaków, a także przez numery, jeżeli zostaną znalezione. Na przykład plik5.txt jest sortowany przed plik10.txt, chociaż 1 występuje przed 5 lecz 10 jest większe od 5.
+'''Sortowanie naturalne: alfabetycznie i numerycznie'''
+: &nbsp; Jak powyżej, ale również uznaje akcenty i inne narodowe opcje sortowania. Wymaga Internet Eksploratora >=6.x zainstalowanego w systemie, ponieważ funkcja z IE6 są używane do sortowania.
+
+'''Drzewo'''
+'''Zawsze ładuj kompletne drzewo katalogu'''
+: &nbsp; Jeżeli ta opcja '''nie jest zaznaczona''', Total Commander będzie początkowo wyświetlał tylko katalogi w katalogu głównym drzewa. Jeżeli jest to zaznaczone, całe drzewo jest ładowane i wyświetlane jednocześnie (tak jak w poprzednich wersjach programu Total Commander). W tym przypadku, nie ma specjalnych ikon foldera pojawiającego się w drzewie i drzewo główne będzie główne dla bieżącego dysku.
+: &nbsp; Uwaga: Opcja ta nie ma wpływu na pokazane oddzielnie panele drzewa, tylko w drzewach pokazanych w jednej z dwóch głównych panelach plików.
+'''Drzewo: naciśnij ENTER, aby otworzyć katalog w innym oknie'''
+: &nbsp; Jeżeli katalogi są zaznaczone pod kursorem (w widoku drzewa) będą automatycznie otwierane w innym oknie.
+
+'''Sortowanie katalogów'''
+: '''Zawsze według nazwy''' &nbsp; Katalogi są zawsze sortowane według nazwy w kolejności rosnącej.
+: '''Podobnie jak pliki (również według czasu)''' &nbsp; Katalogi są sortowane w taki sam sposób jak pliki, a więc i chronologicznie w odwrotnej kolejności.
+
+'''Tekst pomocy'''
+'''Pokaż pomo c tekstową dla przycisków (podpowiedzi)'''
+: &nbsp; Jeżeli umieścisz kursor myszki nad przyciskiem na pasku przycisków na około pół sekundy, wyświetlane jest małe okienko z tekstem pomocy (tooltip). Można zmienić opóźnienie w [[TC-box#wincmd.ini|wincmd.ini]], element ToolTipDelay.
+'''Pokaż etykiety/ścieżki sieciowe dla dysków'''
+: &nbsp; Po otwarciu pola rozwijalnego napędu, etykiety woluminów/ścieżki napędów sieciowych są widoczne, kiedy ta opcja jest zaznaczona.
+'''Pokaż nazwę pliku w liście plików jako podpowiedzi jeżeli są obcinane'''
+: &nbsp; Jeżeli nazwa pliku na liście plików nie pasuje do dostępnego miejsca, Total Commander pokaże pełną nazwę w oknie podpowiedzi (tooltip), jeżeli wskażesz na nazwę za pomocą myszki przez około 1 sekundę. Po kliknięciu lub dwukrotnym kliknięcie nazwy, podpowiedź jest usuwana.
+'''Wskazówki w stylu Win32 z plikiem komentarzy (jeżeli dostępny)'''
+: &nbsp; Będzie pokazywał podpowiedź z dolnej prawej strony kursora myszki i wyświetlać dodatkowe pola, takie jak komentarze NTFS, MS Office osadzone komentarze z plików .bbs i descript.ion itp. jeżeli są dostępne. Wskazówki będą ukryte, gdy zostanie naciśnięty dowolny klawisz.
+'''Komentarze z descript.ion/pliki.bbs'''
+: &nbsp; Pokazuje komentarzy z pliku descript.ion oraz plików .bbs. Total Commander może tworzyć komentarze, Ctrl+Z, i pokazywać je poprzez Pokaż - Komentarze.
+'''Komentarze z Eksploratora (OLE2)'''
+: &nbsp; Pokaż komentarze, które mogą być tworzone za pomocą Alt+Enter (Właściwości) w Eksploratorze oraz w Total Commanderze. Są one przechowywane w dodatkowych strumieniach NTFS. Istnieją również programy takie jak Mp3ext pokazujące użyteczne informacje w takich plikach komentarzy.
+: '''Zdefiniowane przez użytkownika: [+]''' &nbsp; Pozwala na zdefiniowanie porad według typu pliku używając zawartości wtyczek, np. Wskazówki specjalne dla plików *.jpg i innych wskazówek dla plików *.mp3.
+
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
