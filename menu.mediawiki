@@ -1320,7 +1320,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp; [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - ftp|FTP]]  <br />
 &nbsp; [[Konfiguracja#konfiguracja - wtyczki|Wtyczki]] <br />
-&nbsp; Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup><br />
+&nbsp; <!--Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - miniatury|Miniatury]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - plik dziennika|Plik dziennika]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - lista ignorowanych|Lista ignorowanych]] <br />
 [[Konfiguracja#konfiguracja - paker|Paker]] <br />
