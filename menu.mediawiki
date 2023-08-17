@@ -1302,8 +1302,8 @@ To jest główne okno konfiguracji dla Total Commandera. Większość ustawień 
 
 Do wyboru są podstrony z nagłówkiem:
 <!-- -->
-Układ <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__layout.htm</nowiki></sup> <br />
-Wyświetl <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> <br />
+<!--Układ <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__layout.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja: układ|Układ]] <br />
+<!--Wyświetl <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|Wyświetl]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - ikony|Ikony]]<br />
 &nbsp;  Czcionka <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>  <br />
 &nbsp;  Kolor <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__colors.htm </nowiki></sup> <br />
