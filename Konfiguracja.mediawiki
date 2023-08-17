@@ -680,6 +680,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
+<a id="Kopiuj-Usuń"></a>
 === Kopiuj/Usuń ===
 
 '''Metoda kopiowania (tylko dla ekspertów)'''
@@ -703,6 +704,50 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 * F8/Del usuwa do kosza (Shift=bezpośrednio)
 
 </div><br />
+
+
+<a id="Konfiguracja---Kopiuj-Usuń">'''Konfiguracja -''' '''''Kopiuj/Usuń'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Kopiuj/Usuń|Wstecz]]
+
+Umożliwia dostrojenie operacji kopiuj+usuń.
+
+'''Metoda kopiowania (tylko dla ekspertów!)'''
+: &nbsp; Sekcja ta pozwala na zmianę metody kopiowania:
+
+'''Użyj standardowej metody kopiowania (zalecane)'''
+: &nbsp; Pozwól, aby Total Commander wybrał metodę kopiowania. Obecnie będzie używał wbudowanej domyślnej metody kopiowaniu poprzez ReadFile/WriteFile w Windows 9x/ME, oraz funkcji Windows CopyFileEx w Windows NT, 2000, XP, Vista, oraz 7.
+
+'''Użyj tylko metody domyślnej'''
+: &nbsp; Domyślnie wbudowana metoda kopiowania (poprzez ReadFile/WriteFile) jest stosunkowo powolna, ale również niezawodna. Zwiększenie bloku może przyspieszyć kopiowanie. Podczas kopiowania w ramach tego samego dysku, powinien być wybrany większy rozmiar bufora, niż w przypadku kopiowania pomiędzy dwoma dyskami, aby głowica odczytu/zapisu nie przeskakiwała cały czas pomiędzy plikiem źródłowym i docelowym.
+
+'''Użyj również trybu kopiowania dużych plików'''
+: &nbsp; Metoda kopiowaniu dużych plików jest przeznaczona do kopiowania bardzo dużych plików, takich jak filmy lub obrazy na CD-ROM. Pomija pamięć podręczną dysku systemu Windows. Działa bardzo dobrze z dyskami twardymi, lecz może znacznie spowolnić kopiowanie do specjalnych napędów (np. pamięci USB). Zalecane jest co najmniej 10240 k w ramach tego samego dysku, s 32 k pomiędzy dwoma dyskami. '''Ostrzeżenie:''' Niektóre sterowniki dysków napisane przez producentów dysków mogą zawierać błędy, które uniemożliwiają im pracę w tym trybie!
+
+'''Następujące litery dysków są na tym samym fizycznym dysku twardym (przykład: CDE,FGH ):'''
+: &nbsp; Jeżeli dysk twardy jest podzielony na wiele partycji, np. dysk C, D i E, kopiowanie pomiędzy tymi partycjami jest takie same jak w ramach dysku C. Dlatego Total Commander musi używać tej samej strategii kopiowania jak podczas kopiowania w obrębie dysku C. Dzięki tej opcji, można przekazać Total Commanderowi, które litery dysków są na tym samym dysku fizycznym (oddzielone przecinkami).
+: &nbsp; '''Przykład:''' Jeżeli posiadasz dwa dyski, jeden z literami C, D i E oraz jeden z F, G i H, konieczne jest określenie CDE,FGH w tym oknie dialogowym.
+
+'''Użyj trybu zgodności dla następujących napędów:'''
+: &nbsp; Tryb zgodności jest użyteczny dla specjalnych napędów, które powodują problemy w trybie domyślnym lub w trybie dużego pliku, np. Pamięci USB. Wpisz tutaj żądane litery dysków i/lub \ dla otoczenia sieciowego, lub * dla wszystkich napędów. Tryb ten nie jest dostępny w systemie Windows 9x/ME. Korzysta z funkcji systemu Windows CopyFileEx.
+: '''Pamięć USB''' &nbsp; Jeżeli jest zaznaczone, pamięci USB (które są sformatowane jako Super-floppy) są wykrywane automatycznie, a kopiowanie do i z nich odbywa się w trybie zgodności. Przyczyna: Kopiowanie z/do pamięci USB jest w inny sposób bardzo wolne w systemie Windows XP, ponieważ nie ma obsługi pamięci podręcznej dysku!
+
+'''Użyj kopiuj+wklej poprzez Eksploratora (tylko w przypadku problemów z kopiowaniem)'''
+: &nbsp; Ta metoda kopiowania powinna być używana tylko w przypadku wystąpienia problemów. Kopiuje pliki za pośrednictwem schowka, co oznacza, że są one kopiowane za pośrednictwem Eksploratora. Niektóre skanery antywirusowe mogą spowolnić normalne operacje na plikach w tak dużym stopniu, że tylko ta metoda może pomóc w kopiowaniu, ponieważ skanery zawierają specjalną obsługę tylko dla Eksploratora.
+: &nbsp; '''Ostrzeżenie:''' Za pomocą tej funkcji nie można kopiować komentarzy, ani nie można użyć rozszerzonych opcji zastępowania oraz zmiany nazwy, dostępnych w Total Commanderze.
+____
+
+'''Opcje ogólne Kopiuj+Usuń'''
+'''Kopiuj datę/godzinę z katalogów'''
+: &nbsp; Umożliwia skopiowanie 'ostatniej modyfikacji' znacznika czasu katalogu. Opcja ta dotyczy również rozpakowywanych katalogów z archiwów, jeżeli katalog został jednoznacznie zapakowany (nie tylko pliki ze ścieżek względnych).
+: &nbsp; '''Ostrzeżenie:''' Na dyskach sformatowanych w systemie plików NTFS, znacznik czasu katalogu może się zmienić, gdy zostały zmienione pliki w tym katalogu!
+'''Sprawdź po skopiowaniu (suma kontrolna MD5)'''
+: &nbsp; Odczytuje skopiowany plik ponownie po zakończeniu kopiowania i porównuje sumy kontrolne MD5 z oryginałem. Pamięć podręczną dysku będzie pominięta. Ponieważ funkcja ta jest powolna, powinna być używana tylko wtedy, gdy istnieją jakiekolwiek znane problemy z dyskami. To pole wyboru określa stan opcji podczas uruchamiania Total Commandera. Może być również zmieniona bezpośrednio w oknie dialogowym kopiowania F5.
+'''Użyj metody usuwania Eksploratora'''
+: &nbsp; Usuwa pliki za pośrednictwem Eksploratora. Jest szybszy, ale nie obsługuje komentarzy plików.
+'''F8/DEL usuwa do kosza (SHIFT=bezpośrednio)'''
+: &nbsp; Jeżeli ta opcja jest aktywowana, Total Commander usuwa pliki do kosza po naciśnięciu F8/DEL lub upuszcza plik na przycisk F8. Przy użyciu klawiszy SHIFT+F8, nadal można bezpośrednio usuwać pliki. Wyłączenie tej opcji powoduje bezpośrednie usuwanie plików. '''Ostrzeżenie:''' Obecnie nie istnieje '''żaden program do odzyskiwania''' zawarty w systemie Windows inny niż kosz!
+: &nbsp; '''Uwaga:''' Ta opcja nie jest dostępna, jeżeli jest zaznaczone '''Użyj metody Eksploratora do usuwania'''.
+<br />
+
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
