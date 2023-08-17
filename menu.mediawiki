@@ -1325,7 +1325,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp;  [[Konfiguracja#konfiguracja - lista ignorowanych|Lista ignorowanych]] <br />
 <!--Paker <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__packer.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - paker|Paker]] <br />
 &nbsp; <!--Paker ZIP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__zip_packer.htm</nowiki></sup> -->[[Konfiguracja#konfiguracja - paker-zip|Paker ZIP]] <br />
-Różne <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>
+<!--Różne <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__misc_.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - różne|Różne]]
 <!-- -->
 Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 
