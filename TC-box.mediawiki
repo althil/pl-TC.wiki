@@ -1330,8 +1330,8 @@ AutoDisconnect=O kreśla, co się dzieje, gdy użytkownik próbuje połączyć s
 AutoResume=30 Limit czasu w sekundach, aż Total Commander spróbuje przywrócić zawieszone połączenie i wznowi przesyłanie pliku. <br /> Ustawienie na -1 Wyłącza. <br />
 ConnectRetries=10Ilość ponawianych prób połączenia dla połączeń anonimowych <br />
 DecodePercent=01: Zdekoduj wartości %hex w nazwie użytkownika/haśle w adresach URL do postaci, np. %73 -> s <br />
-DataConnectTimeout=10Limit czasu połączenia dla przesyłania danych (wysyłanie/pobieranie): Czas na reakcję serwera, podczas żądania przesyłania, w sekundach. Maksymalna wartość: 300 sekund 
-E-Mail=xyz@server.com Adres e-mail używany jako hasło dla połączeń anonimowych <br />
+DataConnectTimeout=10Limit czasu połączenia dla przesyłania danych (wysyłanie/pobieranie): Czas na reakcję serwera, podczas żądania przesyłania, w sekundach. Maksymalna wartość: 300 sekund <br />
+E-Mail=<code>xyz@server.com</code> Adres e-mail używany jako hasło dla połączeń anonimowych <br />
 ForceHTTP11=0 0: Użyj protokołu HTTP 1.0 dla wszystkich przesyłań z wyjątkiem wznowionych pobrań <br /><br />
 1: Użyj protokołu HTTP 1.1 dla wszystkich przesyłań <br /><br />
 Minusem HTTP 1.1: Wiele serwerów wysyła wtedy strony dynamicznie (np. PHP) w trybie "pakietowym", bez zgłaszania całkowitego rozmiaru. Dlatego też nie jest dostępny pasek postępu. <br /><br />
