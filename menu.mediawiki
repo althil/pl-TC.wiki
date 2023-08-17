@@ -1315,7 +1315,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp;  Język <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__language.htm </nowiki></sup> <br />
 <!--Operacja <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - operacje|Operacja]] <br />
 &nbsp;  <!--Edycja/Widok <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__edit_view.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - edycja/widok|Edycja/Widok]] <br />
-&nbsp;  Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup> <br />
+&nbsp;  <!--Kopiuj/Usuń <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__copy_delete.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - kopiuj/usuń|Kopiuj/Usuń]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - odśwież|Odświeżanie]] <br />
 &nbsp;  [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
 &nbsp;  <!--FTP  <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__ftp.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - ftp|FTP]]  <br />
