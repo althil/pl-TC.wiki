@@ -631,6 +631,7 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 * Edytuj (przycisk)
 
 </div>
+<br />
 
 
 <a id="Konfiguracja---Język">'''Konfiguracja -''' '''''Język'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#język|Wstecz]]
