@@ -280,7 +280,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
-<a id="Konfiguracja - Kolory">'''Konfiguracja -''' '''''Kolory'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Kolory|Wstecz]]
+<a id="Konfiguracja---Kolory">'''Konfiguracja -''' '''''Kolory'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Kolory|Wstecz]]
 
 Dzięki tej stronie można kontrolować kolor tekstu, kolor tła i kolor kursora zaznaczenia w oknach plików. Można również wybrać, czy chcesz, aby wyświetlać kursor jako mały prostokąt lub jako wypełnione pole. Jednakże, nie można zmienić koloru przycisków oraz wierszy (ogólnie tylko z panelu sterowania), ponieważ używają standardu podanego przez Windows.
 
