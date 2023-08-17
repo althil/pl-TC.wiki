@@ -34,6 +34,40 @@ __TOC__
 </div>
 
 
+<a id="Konfiguracja: Układ">'''Konfiguracja: Układ'''</a>                            &nbsp; [[Konfiguracja#Ustawienia|Wstecz]]
+
+Ta strona pozwala na włączanie i wyłączanie wybranych części okna głównego programu Total Commander.
+
+: '''Pole''' &nbsp; '''Opis'''
+'''Układ ekranu'''
+=
+: '''Pokaż pasek przycisków''' &nbsp; Pokazuje pasek przycisków, który można skonfigurować w Konfiguracji - Zmień pasek przycisków 
+'''Przycisk paska 2 (pionowy)'''
+: &nbsp; Pokazuje drugi, pionowy pasek przycisków, który można skonfigurować w oknie dialogowym Zmień pasek przycisków 
+: '''Pokaż przyciski napędów''' &nbsp; Pokazuje pasek z przyciskami dla wszystkich napędów
+'''Pokaż dwa paski przycisku napędu (o stałej szerokości, nad oknami plików)'''
+: &nbsp; Dla każdej listy plików, pokazano oddzielny pasek przycisków napędu. Oba mają taką samą szerokość i nie są dostosowane do szerokości listy plików.
+: '''Płaskie ikony''' &nbsp; Użyj stylu płaskiego dla pasku przycisku napędu.
+: '''Pokaz rozwijalne pole''' &nbsp; napędu Pokazuje rozwijalne okno do wyboru napędu
+: '''Pokaż folder zakładek''' &nbsp; Pokazuje nagłówki tabulatorów dla katalogów. Domyślnie, nagłówki będą ukryte, jeżeli jest tylko jedna zakładka (konfigurowalne).
+: '''Pokaż aktualny katalog''' &nbsp; Nagłówek okna zawierającego bieżącą ścieżkę. Ten nagłówek wskazuje również aktywne okno
+'''Pokaż klikalne części ścieżki ('pasek breadcrumb')'''
+: &nbsp; Pokazuje mały trójkąt po lewej stronie ścieżki, i podkreśla części ścieżki po najechaniu myszką nad aktualny katalog. Pozwala przejść bezpośrednio do klikniętej ścieżki, po kliknięciu podkreślonego katalogu lub otwiera podmenu po kliknięciu na przycisk strzałki poniżej katalogu (konfigurowalne, zobacz następną opcję).
+'''Automatyczne otwieranie podczas poruszania myszką nad nim'''
+: &nbsp; Jeżeli jest ustawione, podmenu otwiera się bezpośrednio (ze standardowym opóźnieniem 250 ms) zamiast wyświetlać przycisk strzałki po najechaniu myszką nad ścieżkę.
+'''Pokaż przyciski dla listy historii i Ulubionych'''
+: &nbsp; Za aktualnym katalogiem, mogą być wyświetlane dwa przyciski, gwiazdki i trójkąta .Gwiazdka otwiera listę często używanych katalogów (Zakładki=ulubione).Trójkąt otwiera listę ostatnich odwiedzanych katalogów.
+: '''Pokaż nagłówek tabulacji''' &nbsp; Nagłówek tabulatorów pozwala przenieść tabulator w pełnym widoku, oraz ośrodek listy plików
+: '''Pokaż pasek stanu''' &nbsp; Pokazuje całkowitą liczbę plików, oraz ilość zaznaczonych plików oraz oblicza zajmowaną przestrzeń.
+: '''Pokaż wiersz poleceń''' &nbsp; Pokazuje wiersz poleceń, aby uruchomić programy DOS i Windows. Jeżeli wiersz poleceń jest ukryty będzie to natychmiast wyświetlone po wpisaniu litery z klawiatury.
+'''Pokaż przyciski klawiszy funkcyjnych'''
+: &nbsp; Funkcje klawiszy przycisków umożliwiają podgląd, edycję, kopiowanie, zmianę nazwy, przenoszenie i usuwanie plików, tworzenie katalogu oraz zamknięcie programu.
+
+: '''Płaski interfejs użytkownika''' &nbsp; Zobacz wszystkie elementy interfejsu użytkownika (za wyjątkiem paska przycisków i paska napędu, skonfigurowanego oddzielnie) w stylu płaskim. Jeżeli jest zaznaczone, Total Commander jest wyświetlany tak jak w poprzednich wersjach (wygląd 3d). Teraz również obsługiwane w systemie Windows XP!
+'''Motyw tła Windows XP (Menu+wszystkie paski)'''
+: &nbsp; Wyświetla tematy tła w głównym menu, paska przycisków, paska napędu i ftp w narzędziach systemu Windows XP. Może to być wyłączone w przypadku problemów z alternatywnymi tematami.
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 == Wyświetlanie ==
