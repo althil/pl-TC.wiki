@@ -247,6 +247,25 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
+<a id="Konfiguracja - Czcionka">'''Konfiguracja -''' '''''Czcionka'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Czcionka|Wstecz]]
+
+Na tej stronie można wybrać czcionkę i rozmiar ikony dla Total Commandera. Wybrana czcionka może być normalna lub pogrubiona (domyślna). wybrana czcionka i jej rozmiar jest zapisywany osobno dla każdej rozdzielczości ekranu, co jest bardzo praktyczne podczas pracy z różnymi rozdzielczościami. Podczas zmiany czcionki, Total Commander automatycznie zmienia rozmiar, ale może osiągnąć tylko rozmiar ekranu (maksymalny). Można zmieniać szerokość kolumn w oknach plików, aby lepiej dopasować pliki do wybranego formatu.
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+'''Skalowalne okno dialogowe (nie skaluje się głównego okna)'''
+: &nbsp; Powiększa/zmniejsza rozmiar okna dialogowe w Total Commanderze do określonej wartości w punktach na cal (dpi). Domyślną wartością jest skalowanie ustawione w panelu sterowania Windows. To skaluje również czcionki w oknach dialogowych. Czcionka listy plików i czcionka okna główngo NIE będzie skalowana.
+
+: '''Czcionla listy plików''' &nbsp; Wybierz czcionkę dla listy plików w Total Commanderze. Niektóre czcionki nie będą wyświetlane poprawnie, jak '''skrypt'''. Czcionka może być pogrubione lub normalna, kursywa nie jest obsługiwana.
+
+: '''Czcionka okna głównego''' &nbsp; Ustawia czcionkę okna głównego Total Commandera (nie zawiera okna plików).
+
+: '''Okno dialogowe czcionki''' &nbsp; Ustawia czcionkę dla okien dialogowych. '''Ostrzeżenie:''' Rozmiar okien dialogowych nie jest przystosowany do rozmiaru czcionki! Należy tylko wybrać czcionkę 8-10 punktową. Opcja ta jest realizowana w językach którym domyślna czcionk (MS Sans Serif, 8) nie zawiera prawidłowej strony kodowej, np. język japoński.
+
+: '''Zmiana czcionki''' &nbsp; Otwiera standardowe okno wyboru czcionki systemu Windows.
+<br />
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Kolory ===
