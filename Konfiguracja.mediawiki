@@ -1215,6 +1215,7 @@ Zmień ustawienia widoku miniatur.
 '''Usuń miniaturki niedostępnych dysków'''
 : &nbsp; Spowoduje to usunięcie miniatur plików na dyskach sieciowych lub pamięci USB.
 : '''Rozpocznij''' &nbsp; Rozpoczyna kompaktowanie oraz optymalizację bazy danych.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
