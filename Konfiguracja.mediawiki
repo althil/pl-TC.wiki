@@ -279,6 +279,63 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 
 </div><br />
 
+
+<a id="Konfiguracja - Kolory">'''Konfiguracja -''' '''''Kolory'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Kolory|Wstecz]]
+
+Dzięki tej stronie można kontrolować kolor tekstu, kolor tła i kolor kursora zaznaczenia w oknach plików. Można również wybrać, czy chcesz, aby wyświetlać kursor jako mały prostokąt lub jako wypełnione pole. Jednakże, nie można zmienić koloru przycisków oraz wierszy (ogólnie tylko z panelu sterowania), ponieważ używają standardu podanego przez Windows.
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+: '''Kolor czcionki:''' &nbsp; Użyj tej opcji, aby wybrać kolor tekstu dla okna głównego.
+
+: '''Tło:''' &nbsp; Wybierz kolor tła do wyboru. Tylko panele plików są przedstawione w tym kolorze. Kolor otaczającego tła okna określa się domyślnie przyciskiem Kolor.
+
+: '''Tło 2:''' &nbsp; Nowe: Zdefiniuj inny kolor dla wszystkich wierszy parzystych. Zaleca się określenie koloru, który różni się tylko nieznacznie od normalnego koloru tła.
+
+: '''Kolor zaznaczenia:''' &nbsp; Można tutaj wybrać kolor zaznaczenia plików. Unikaj wybierania tego samego kolor co kolor tekstu.
+
+: '''Kolor kursora:''' &nbsp; Użyj tego do wybrania koloru dla ramki zaznaczenia wokół aktualnego pliku. Domyślnie jest to przerywana odwrócona ramka (domyślnie dla systemu Windows).
+
+: '''Czcionka kursora:''' &nbsp; Pozwala na zmianę koloru tekstu wewnątrz paska kursora. Ta opcja jest dostępna tylko wtedy, gdy używany jest odwrócony kursor.
+
+: '''Inne''' &nbsp; Definiuje kolory dla Wyszukiwarki w celu porównywania według zawartości.
+: &nbsp; Dla wyszukiwarki można ustawić:
+: &nbsp; - Pierwszy plan i kolor tła dla zwykłego tekstu,
+: &nbsp; - Pierwszy plan i kolor tła dla wybranego tekstu,
+: &nbsp; - Kolor dla łączy HTML. (tylko dla trybu "tekstowego - HTML")
+: &nbsp; Dla porównywania według zawartości, można ustawić:
+: &nbsp; - Kolor tekstu dla różnic w trybie tekstowym,
+: &nbsp; - Kolor tekstu dla różnic w zaznaczonym tekście w trybie tekstowym,
+: &nbsp; - Kolor tekstu dla różnic w trybie binarnym,
+: &nbsp; - Kolor tekstu dla różnic w zaznaczonym tekście w trybie binarnym.
+: &nbsp; - Kolor tekstu dla tekstu, bez różnic
+: &nbsp; - Kolor tła dla tekstu bez różnic
+: &nbsp; - Kolor tła dla tekstu z różnicami
+: &nbsp; - Kolor tekstu dla zaznaczonego tekstu, bez różnic
+: &nbsp; - Kolor tła dla zaznaczonego tekstu, bez różnic
+: &nbsp; Na pasku tytułu w panelu plików, można ustawić:
+: &nbsp; - Kolor tekstu aktywnej strony
+: &nbsp; - Kolor tła aktywnej strony
+: &nbsp; - Kolor tekstu nieaktywnej strony
+: &nbsp; - Kolor tła nieaktywnej strony
+: &nbsp; Dla "Synchronizacji katalogów", można ustawić:
+: &nbsp; - Kolor tła wybranych wierszy
+
+'''Użyj motywu Windows dla kursora'''
+: &nbsp; Kursor jest rysowany z aktualnym motywem Windows zamiast koloru zdefiniowanego przez użytkownika.
+
+: '''Użyj odwróconego kursora:''' &nbsp; Jeżeli ta opcja jest zaznaczona kursor jest wyświetlany w postaci stałego paska koloru wybieranego pod "kursorem koloru" . W przeciwnym wypadku kursor jest wyświetlany jako prostokąt wokół aktywnego pliku.
+
+'''Użyj odwrotnego wyboru'''
+: &nbsp; Wybrane pliki są wyświetlane w postaci stałego paska koloru wybieranego pod "kolorem zaznaczenia". Nie mogą być uruchamiane w tym samym czasie co poprzednie opcje.
+
+'''Definiowanie kolorów według typu pliku'''
+: &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__define_colors_by_file_type.htm okno dialogowe] które pozwala na zdefiniowanie różnych kolorów dla różnych typów plików, np. jeden kolor dla archiwów ZIP a inny kolor dla plików systemowych.
+
+: '''Przykład''' &nbsp; To pokazuje przykładowy tekst z wybranym kolorem tekstu i tła.
+<br />
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 <a id="Kolumny---Formaty-danych"></a>
