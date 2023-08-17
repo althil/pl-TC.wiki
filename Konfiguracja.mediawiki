@@ -146,7 +146,7 @@ Ta strona pozwala na włączanie i wyłączanie wybranych części okna główne
 
 '''Tekst pomocy'''
 '''Pokaż pomo c tekstową dla przycisków (podpowiedzi)'''
-: &nbsp; Jeżeli umieścisz kursor myszki nad przyciskiem na pasku przycisków na około pół sekundy, wyświetlane jest małe okienko z tekstem pomocy (tooltip). Można zmienić opóźnienie w [[TC-box#wincmd.ini|wincmd.ini]], element ToolTipDelay.
+: &nbsp; Jeżeli umieścisz kursor myszki nad przyciskiem na pasku przycisków na około pół sekundy, wyświetlane jest małe okienko z tekstem pomocy (tooltip). Można zmienić opóźnienie w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]], element ToolTipDelay.
 '''Pokaż etykiety/ścieżki sieciowe dla dysków'''
 : &nbsp; Po otwarciu pola rozwijalnego napędu, etykiety woluminów/ścieżki napędów sieciowych są widoczne, kiedy ta opcja jest zaznaczona.
 '''Pokaż nazwę pliku w liście plików jako podpowiedzi jeżeli są obcinane'''
@@ -158,6 +158,7 @@ Ta strona pozwala na włączanie i wyłączanie wybranych części okna główne
 '''Komentarze z Eksploratora (OLE2)'''
 : &nbsp; Pokaż komentarze, które mogą być tworzone za pomocą Alt+Enter (Właściwości) w Eksploratorze oraz w Total Commanderze. Są one przechowywane w dodatkowych strumieniach NTFS. Istnieją również programy takie jak Mp3ext pokazujące użyteczne informacje w takich plikach komentarzy.
 : '''Zdefiniowane przez użytkownika: [+]''' &nbsp; Pozwala na zdefiniowanie porad według typu pliku używając zawartości wtyczek, np. Wskazówki specjalne dla plików *.jpg i innych wskazówek dla plików *.mp3.
+<br />
 
 
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
