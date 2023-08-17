@@ -945,6 +945,26 @@ w narzędziu wyszukiwania i zmiany nazwy.
 
 </div><br />
 
+
+<a id="Konfiguracja---Wtyczki">'''Konfiguracja -''' '''''Wtyczki'''''</a>                             &nbsp; &nbsp; &nbsp; [[Konfiguracja#Wtyczki|Wstecz]]
+
+Zmień ustawienia dla wszystkich obsługiwanych typów wtyczek.
+
+'''Pobierz nowe wtyczki z ghisler.com '''
+: &nbsp; Łączy ze stroną, z której można pobrać wtyczki, które zostały przez nas przetestowane.
+
+: '''Wtyczki pakera''' &nbsp; Pozwala na konfigurację wtyczek Pakera. Użycie: Pliki - Pakowanie.
+
+: '''Wtyczki systemu plików''' &nbsp; Pozwala na konfigurację wtyczek systemu plików. Pozwalają one na dostęp do systemu plików lub podobnych urządzeń lub systemów, np. PocketPC, partycja Linux lub zdalny serwer. Wtyczki systemu plików używane są przez Otoczenie sieciowe.
+
+: '''Wtyczki Przeglądarki''' &nbsp; Pozwala na konfigurację wtyczek Przeglądarki. Użycie: F3 w obsługiwanym pliku.
+
+: '''Wtyczki Zawartości''' &nbsp; Pozwala na konfigurację zawartości wtyczek. Użycie: Pokaż - niestandardowe kolumny, narzędzie wielokrotnej zmiany nazwy, funkcja wyszukiwania.
+
+: '''Wtyczki-FS''' &nbsp; Umożliwia instalację wtyczek systemu plików. Można je znaleźć na www.ghisler.com w sekcji Dodatki.
+<br />
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Miniatury ===
