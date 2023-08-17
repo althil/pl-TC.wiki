@@ -633,6 +633,23 @@ Pokazuje tryby, które mogą być zmieniane ręcznie poprzez menu lub automatycz
 </div>
 
 
+<a id="Konfiguracja---Język">'''Konfiguracja -''' '''''Język'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#język|Wstecz]]
+
+Użyj tej opcji, aby wybrać inny język dla przycisków okien dialogowych oraz komunikatów (błędów). Informacje dla języka angielskiego są przechowywane w samym pliku totalcmd.exe, dla wszystkich innych języków w plikach zewnętrznych .LNG oraz .MNU. Nazwy tych plików językowych zaczynają się WCMD_ (np. WCMD_FRA.LNG oraz WCMD_FRA.MNU dla języka francuskiego). Nieużywane pliki językowe mogą być usunięte w celu zaoszczędzenia miejsca.
+
+: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+: '''Zmiana języka''' &nbsp; Można wybrać język z listy. Odpowiedni plik menu jest wybierany automatycznie. Więcej języków (nie ujętych w normalnym pakiecie dystrybucyjnym) jest dostępne na stronie Dodatki na stronie www.ghisler.com .
+
+: '''Plik Menu główne''' &nbsp; Plik ten zawiera aktualne menu główne dla Total Commandera. Jeżeli plik nie zostanie określony, Total Commander korzysta z domyślnego menu wewnętrznego. Poniżej znajduje się opis pliku menu.
+
+: '''>>''' &nbsp; Otwiera okno dialogowe, aby przeglądać menu w innym pliku.
+
+: '''Edycja''' &nbsp; Ładuje określony plik menu do notatnika w celu edycji. Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd/main_menu_file_layout.htm opis układu menu Plik] jeżeli chcesz napisać własne menu.
+
+: '''Pobierz''' &nbsp; Otwiera domyślną przeglądarkę systemu z dodatkowej strony językowej
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 == Operacje ==
