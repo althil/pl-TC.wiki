@@ -340,6 +340,45 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
+<a id="Konfiguracja - Zakładki folderów">'''Konfiguracja -''' '''''Zakładki folderów'''''</a><!--Folder-Zakładki-->                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#zakładki folderów|Wstecz]]
+
+Ustawienia zakładek folderów powyżej paneli pliku:
+
+'''Pokaż również nagłówek zakładki, gdy istnieje tylko jedna zakładka'''
+: &nbsp; Bez tej opcji, Total Commander wyświetla tylko nagłówek zakładki, gdy istnieją co najmniej dwie zakładki. Jeżeli jest tylko jedna za kładka, nowe zakładki muszą być otwierane za pomocą Ctrl+T lub Ctrl+kursor w górę na pliku.
+
+'''Zakładki w wielu wierszach'''
+: &nbsp; Jeżeli aktywne zakładki nie mieszczą się w jednym wierszu, będą podzielone na wiele wierszy. W przeciwnym razie będą wyświetlone dwa małe przyciski , które umożliwiają przewijanie zakładki.
+
+'''Wszystkie zakładki tej samej szerokości'''
+: &nbsp; Pokazuje zakładki o stałej szerokości, podobnie jak w Mozilli.
+
+: '''Zakładki o ograniczonej długości:''' &nbsp; Ogranicza maksymalną długość tekstu wyświetlanego w zakładce do określonej liczby znaków.
+
+: '''Potwierdź zamknięcie wszystkich zakładek''' &nbsp; Zapyta przed zamknięciem wszystkich zakładek w menu prawego kliknięcia myszki.
+
+'''Zamknij zakładkę poprzez podwójne kliknięcie'''
+: &nbsp; Pozwala zamknąć zakładkę, przez dwukrotne kliknięcie na niej (dodatkowo do kliknięcie środkowym przyciskiem myszki).
+
+'''Ctrl+Up Otwiera zakładkę na pierwszym planie'''
+: &nbsp; Zazwyczaj Ctrl+Up otwiera nową zakładkę z katalogu pod kursorem, ale pozostaje w bieżącej zakładce. W ten sposób można szybko otworzyć wiele podkatalogów w oddzielnych zakładkach. Kiedy ta opcja jest wybrana, zakładka będzie natychmiast aktywowana.
+
+'''Otwieranie nowych zakładek w pobliżu bieżącej zakładki'''
+: &nbsp; Kiedy aktywne, nowe zakładki będą utworzone bezpośrednio po prawej stronie aktywnej zakładki. Jeżeli nie, nowe zakładki będą dołączane do końca zakładek.
+
+'''Pokaż zablokowane zakładki z gwiazdką *'''
+: &nbsp; Zablokowane zakładki (są to zakładki, które nie mogą być usunięte) są wyświetlane z * przed nimi. Można zablokować/odblokować zakładki poprzez kliknięcie prawego menu, a także zmieniać ich nazwy. Może to być używany do dostępu do często używanych katalogów.
+
+'''Aktywuj panel docelowy po kliknięciu na jedną z jego zakładek'''
+: &nbsp; Określa, co się dzieje po kliknięciu na zakładkę powyżej aktualnie nieaktywnego panelu pliku: Jeżeli zaznaczone, panel będzie aktywowany, w przeciwnym razie aktywny pozostanie inny panel.
+
+'''Zawsze pokazuj literę dysku w tytule Zakładki'''
+: &nbsp; Pokazuje literę napędu oddzieloną dwukropkiem przed aktualną nazwą foldera, np. C: Windows. Dla połączeń FTP, wyświetlany jest numer połączenia, np. 0:tmp. Dla rozłączonego połączenia (po ponownym uruchomieniu programu Total Commander), zamiast numeru wyświetlane jest #.
+
+: '''Pokazuje ikony na zakładkach''' &nbsp; Umożliwia wyświetlanie ikon na kartach dla określonych folderów. Przycisk >> pozwala wybrać, dla których typów folderów: Domyślnie wyświetla ikony dysków lokalnych, konfigurowane za pomocą właściwości folderu (desktop.ini), folderów wirtualnych, takich jak pulpit, wtyczki systemu plików, połączenia ftp i niestandardowe tryby widoku.
+<br />
+
+
 <div style="margin: 0; margin-top:10px; margin-right:10px; border: 1px solid #dfdfdf; padding: 0em 1em 1em 1em; background-color:#F8FAFA;">
 
 === Własne kolumny  ===
