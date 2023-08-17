@@ -340,7 +340,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
-<a id="Konfiguracja - Zakładki folderów">'''Konfiguracja -''' '''''Zakładki folderów'''''</a><!--Folder-Zakładki-->                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#zakładki folderów|Wstecz]]
+<a id="Konfiguracja---Zakładki-folderów">'''Konfiguracja -''' '''''Zakładki folderów'''''</a><!--Folder-Zakładki-->                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#zakładki folderów|Wstecz]]
 
 Ustawienia zakładek folderów powyżej paneli pliku:
 
