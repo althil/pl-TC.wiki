@@ -1363,22 +1363,22 @@ Uwaga: Ta opcja może być również ustawiony osobno dla każdego serwera.
 ModeZ= Włącza/wyłącza przesyłanie z kompresją:
 0 wyłączone
 1 Włączone dla Internetu (nie dla sieci lokalnej)
-2 włączone również dla sieci lokalnej (LAN)
-PortFrom= Port początkowy dla trybu portu (tryb aktywny)
-PortTo= Port końcowy dla trybu portu
+2 włączone również dla sieci lokalnej (LAN) <br />
+PortFrom= Port początkowy dla trybu portu (tryb aktywny) <br />
+PortTo= Port końcowy dla trybu portu <br />
 PortIP= Zewnętrzny adres IPv4 tego komputera. Tutaj można umieścić zarówno stały adres IP, nazwę DNS (np. DynDNS) lub adres URL z http:// na początku. W tym ostatnim przypadku, strona musi zwrócić adres IP w formie tekstowej.
 PortIPEnabled=0 Wyłącza powyższy adres IP wł/wył.
 PreferIPv6=-1 -1 preferuje IPv4, użyj wsock32.dll (domyślnie wszystkie inne używają wsock2_32.dll) <br /><br />
 0 preferuje IPv4 (normalne adresy Internetowe) <br /><br />
 1 preferuje IPv6 dla serwerów obsługujących oba IPv4 oraz IPv6 <br /><br />
 2 Spróbuj IPv4 i IPv6 w kolejności, w jakiej serwer nazw je zwraca <br /><br />
--2 Pv6 wyłączone całkowicie, spróbuj tylko pierwszego adresu IPv4
+-2 Pv6 wyłączone całkowicie, spróbuj tylko pierwszego adresu IPv4 <br />
 PreferOpenSSL=1 1: użyj OpenSSL DLL, jeżeli zainstalowano dla połączeń HTTPS i FTPS, poza funkcjami sChannel
 0: użyj funkcji kanałów (Windows Crypto API) dla bezpiecznych połączeń, jeżeli to możliwe <br /><br />
--1: użyj OpenSSL jeżeli jest zainstalowana, nie używaj Schannel w inny sposób
-PreventFEAT=0 1: Nie wysyłaj polecenia FEAT do serwerów (obsługiwane funkcje). Niektóre serwery proxy wydają się zawieszone, gdy te polecenie jest wysyłane.
+-1: użyj OpenSSL jeżeli jest zainstalowana, nie używaj Schannel w inny sposób <br />
+PreventFEAT=0 1: Nie wysyłaj polecenia FEAT do serwerów (obsługiwane funkcje). Niektóre serwery proxy wydają się zawieszone, gdy te polecenie jest wysyłane. <br />
 TcpKeepAlive=0 1: Użyj opcji podtrzymania połączenia TCP dla wszystkich połączeń: Przydatne dla niektórych zapór/routerów, jeżeli często przerywają połączenie.
-SaveNewConnection=1 Zapytaj, czy nowe połączenie utworzona za pomocą Ctrl+N powinno być zapisane po rozłączaniu
+SaveNewConnection=1 Zapytaj, czy nowe połączenie utworzona za pomocą Ctrl+N powinno być zapisane po rozłączaniu <br />
 SpecialFlags=0 Suma następujących opcji: <br /><br />
 1: wymuś bezwarunkowy SSL (brak klarownego tekstu połączenia) <br /><br />
 2: wymuś jawny SSL <br /><br />
@@ -1395,83 +1395,83 @@ SpecialFlags=0 Suma następujących opcji: <br /><br />
 4096: Użyj polecenia MDTM do ustawienia zdalnego znacznika czasu <br /><br />
 8192: Użyj polecenia MFMT <br /><br />
 12288: Użyj SITE UTIME (suma 4096 i 8192) <br /><br />
-&nbsp; sslwarn=1 0: Wyłącz ostrzeżenia o nieprawidłowych certyfikatach SSL. TC nadal pokazuje czerwoną ikonę otwartej szafki
+&nbsp; sslwarn=1 0: Wyłącz ostrzeżenia o nieprawidłowych certyfikatach SSL. TC nadal pokazuje czerwoną ikonę otwartej szafki <br />
 TransferMode=I Tryb przesyłania przy uruchamianiu Total Commandera <br /><br />
 A=Tekst <br /><br />
 I=Binarny <br /><br />
-X=Automatycznie
+X=Automatycznie <br />
 UploadBlockSize=1 Rozmiar buforu wysyłania. W szybkich sieciach, możesz spróbować większych rozmiarów, takich jak 1492, a nawet 8192 <br /><br />
-Nowość: Jeżeli ustawiono na 1, rozmiar bloku jest wybierany automatycznie po przesłaniu pierwszych 128 kB z pliku
+Nowość: Jeżeli ustawiono na 1, rozmiar bloku jest wybierany automatycznie po przesłaniu pierwszych 128 kB z pliku <br />
 UserAgent= Ustawianie agenta użytkownika dla połączeń HTTP. <br /><br />
-Domyślnie: "Mozilla/4.0 (zgodne; Totalcmd, Windows x)" x - aktualna wersja Windows
+Domyślnie: "Mozilla/4.0 (zgodne; Totalcmd, Windows x)" x - aktualna wersja Windows <br />
 VerifyCerts=1 Kontrola weryfikacji certyfikatów: <br /><br />
 1: zawsze włączona <br /><br />
 0 zawsze wyłączona, <br /><br />
 -1 tylko kiedy wincmd.pem istnieje <br /><br />
--2 like -1, ale nie używa magazynu Windows cert (tak jak TC 8.5x lub starszy)
-WaitDelay=5 Czas opóźnienia pomiędzy dwoma próbami połączenia (w sekundach)
+-2 like -1, ale nie używa magazynu Windows cert (tak jak TC 8.5x lub starszy) <br />
+WaitDelay=5 Czas opóźnienia pomiędzy dwoma próbami połączenia (w sekundach) <br />
 WarnWrongMode=1 1: Ostrzega, podczas wysyłania/pobierania plików binarnych w trybie tekstowym <br /><br />
-0: Brak ostrzeżenia (jak w Total Commander 3.5x)
-ZlibRatioBin=3 0..9: współczynnik kompresji biblioteki zip, dla wysyłania. 0=brak, 1=najszybsza, 9=najlepsza
+0: Brak ostrzeżenia (jak w Total Commander 3.5x) <br />
+ZlibRatioBin=3 0..9: współczynnik kompresji biblioteki zip, dla wysyłania. 0=brak, 1=najszybsza, 9=najlepsza <br />
 ZlibRatioTxt=3 0..9: tak samo jak zlibratiobin, ale dla plików tekstowych. Można tutaj ustawić wyższą wartość, ponieważ zazwyczaj kompresja plików tekstowych jest lepsza. Uwaga: Zapora Cisco PIX nie toleruje wartości 1 i przerywa przeysyłanie! <br />
 
 
-'''[CertAlias]''' <br /> Przechowuje aliasy serwerów, gdy użytkownik zdecyduje się zaufać serwerowi ftps (ftp przez ssl), klikając na ikonę otwartej szafki
+'''[CertAlias]''' <br /> Przechowuje aliasy serwerów, gdy użytkownik zdecyduje się zaufać serwerowi ftps (ftp przez ssl), klikając na ikonę otwartej szafki <br />
 server.com=hostcompany.com <br /> '''Przykład:'''
 Użytkownik łączy się z serwerem.com, ale certyfikat serwera należy do hostcompany.com <br />
 '''[default]''' <br /> pasvmode=0 1: Zawsze używaj trybu pasywnego dla nowych połączeń <br /><br />
-0: Zawsze używaj trybu aktywnego
-PreserveDates=0 Zarezerwuj datę/czas pobierania plików
-PreserveDatesUpload=0 Zachowaj datę/godzinę pliku w przesyłanych plikach (jeżeli serwer je obsługuje)
+0: Zawsze używaj trybu aktywnego <br />
+PreserveDates=0 Zarezerwuj datę/czas pobierania plików <br />
+PreserveDatesUpload=0 Zachowaj datę/godzinę pliku w przesyłanych plikach (jeżeli serwer je obsługuje) <br />
 LowercaseUpload=0 1: Konwertuj nazwy plików na małe litery podczas przesyłania <br /><br />
 0: Prześlij nazwy plików, takie jak na dysku <br />
 
-'''[firewall]''' <br /> Ustawienia zapory lub serwera proxy
-host=localhost:80 Nazwa i numer portu zapory
-password= Hasło (nie jest to konieczne dla wszystkich zapór)
-username= Nazwa użytkownika (nie jest wymagana w przypadku wszystkich zapór)
-Method=1 Metoda zapory (kolejność jak w oknie dialogowym zapory)
+'''[firewall]''' <br /> Ustawienia zapory lub serwera proxy <br />
+host=localhost:80 Nazwa i numer portu zapory <br />
+password= Hasło (nie jest to konieczne dla wszystkich zapór) <br />
+username= Nazwa użytkownika (nie jest wymagana w przypadku wszystkich zapór) <br />
+Method=1 Metoda zapory (kolejność jak w oknie dialogowym zapory) <br />
 default=1 1: Zawsze używaj zapory dla nowych połączeń <br /><br />
 0: Nie używaj zapory dla nowych połączeń <br /><br />
 Ta opcja jest zmieniana automatycznie przy każdym zapisaniu połączenia.
 httphost= Te 3 opcje dotyczą przesyłania http <br /><br />
-Nazwa i numer portu zapory
-httpuser= Nazwa użytkownika (http)
+Nazwa i numer portu zapory <br />
+httpuser= Nazwa użytkownika (http) <br />
 httppass= Hasło (http) <br />
 
-'''[connections]''' <br /> Lista skonfigurowanych połączeń wyświetlanych w [[przyciski#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] połączenia
-1=Site1
+'''[connections]''' <br /> Lista skonfigurowanych połączeń wyświetlanych w [[przyciski#okno dialogowe: połączenie z serwerem ftp|Oknie dialogowym]] połączenia <br />
+1=Site1 <br />
 2=Site2 <br />
 
-'''[OldConnections]''' <br /> Lista połączeń utworzonych wcześniej w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/new_connection.htm Nowe połączenie]
-0=ftp://ftp.anysite.com/pub/subdir/
+'''[OldConnections]''' <br /> Lista połączeń utworzonych wcześniej w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/new_connection.htm Nowe połączenie] <br />
+0=ftp://ftp.anysite.com/pub/subdir/ <br />
 1=user@ftp.anyprovider.com <br />
 
-'''[Site1]''' <br /> Szczegóły połączenia jednego z połączeń według [połączenia]
-anonymous=1 1: Połączenie anonimowe 0: Połączenie z hasłem
-directory=/pub/subdir Katalog w serwerze, który jest ustawiany po połączeniu
-localdir=c:\local Katalog w lokalnym komputerze, który jest ustawiany po połączeniu
+'''[Site1]''' <br /> Szczegóły połączenia jednego z połączeń według [połączenia] <br />
+anonymous=1 1: Połączenie anonimowe 0: Połączenie z hasłem <br />
+directory=/pub/subdir Katalog w serwerze, który jest ustawiany po połączeniu <br />
+localdir=c:\local Katalog w lokalnym komputerze, który jest ustawiany po połączeniu <br />
 Encoding=-1 Kodowanie nazw plików: -1=automatyczne wykrywanie, w przeciwnym razie strona kodowa będzie używać MultiByteToWideChar <br /><br />
-0=domyślnie ANSI, 1=diyślnie ASCII, 65001=UTF-8 itp.
-firewall=1 1: Używaj serwera skonfigurowanego w sekcji [Firewall] jako zapory/proxy
-host=ftp.site1.com:2121 Nazwa serwera, w razie konieczności portu (oddzielone dwukropkiem)
-password=00000000000000  Hasło, ukryte (zakodowane, NIE szyfrowane, jest to niemożliwe z zasady!)
-acct=00000000000000 Hasło do konta, należy ustawić ręcznie poprzez kopiowanie z wiersza hasła
+0=domyślnie ANSI, 1=diyślnie ASCII, 65001=UTF-8 itp. <br />
+firewall=1 1: Używaj serwera skonfigurowanego w sekcji [Firewall] jako zapory/proxy <br />
+host=ftp.site1.com:2121 Nazwa serwera, w razie konieczności portu (oddzielone dwukropkiem) <br />
+password=00000000000000  Hasło, ukryte (zakodowane, NIE szyfrowane, jest to niemożliwe z zasady!) <br />
+acct=00000000000000 Hasło do konta, należy ustawić ręcznie poprzez kopiowanie z wiersza hasła <br />
 pasvmode=0 0: Użycie trybu aktywnego (polecenie PORT) <br /><br />
-1: Użycie trybu pasywnego (polecenie PASV) - użyteczne dla niektórych zapór sieciowych
-username=test Nazwa użytkownika dla serwera
-hosttype= Zdefiniowany przez użytkownika typ hosta (nazwa)
-InitCommands= Polecenia wysyłane do serwera tylko po zalogowaniu
-keepalive= Podtrzymanie powtarzania czasu w sekundach, a następnie polecenie utrzymywania aktywności, np. 90,NOOP
+1: Użycie trybu pasywnego (polecenie PASV) - użyteczne dla niektórych zapór sieciowych <br />
+username=test Nazwa użytkownika dla serwera <br />
+hosttype= Zdefiniowany przez użytkownika typ hosta (nazwa) <br />
+InitCommands= Polecenia wysyłane do serwera tylko po zalogowaniu <br />
+keepalive= Podtrzymanie powtarzania czasu w sekundach, a następnie polecenie utrzymywania aktywności, np. 90,NOOP <br />
 MLSD=-1 -1: Użyj MLSD jeżeli serwer raportuje, aby go wspierać, w przeciwnym razie LISTA <br /><br />
 0: Użyj polecenia LISTA dla przeglądania katalogu <br /><br />
-1: Użyj polecenia MLSD dla przeglądania katalogu 
+1: Użyj polecenia MLSD dla przeglądania katalogu <br />
 CacheDirs=1 0: Ponowne odczytanie katalogu każdorazowo po odwiedzeniu katalogu
 1: Zachowuje zawartość odwiedzanych katalogów w pamięci podręcznej
 SpecialFlags=0 Zobacz sekcję [Ogólne]. Opcje sieciowe mają pierwszeństwo <br />
 
-'''[ServerType1]''' <br /> Zdefiniowany przez użytkownika typ serwera
-Template1= Definiowanie serwera, zobacz [[przyciski#definiowanie typu serwera|Definiowanie typu serwera]]
+'''[ServerType1]''' <br /> Zdefiniowany przez użytkownika typ serwera <br />
+Template1= Definiowanie serwera, zobacz [[przyciski#definiowanie typu serwera|Definiowanie typu serwera]] <br />
 Template2= <br />
 
 '''[TimeZone]''' <br />
