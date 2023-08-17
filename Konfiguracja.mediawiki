@@ -321,7 +321,7 @@ Z tej strony można wybrać rozmiar ikon dla Total Commandera. Wybrany rozmiar i
 </div><br />
 
 
-<a id="Konfiguracja - Stała szerokość okien">'''Konfiguracja -''' '''''Stała szerokość okien'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#kolumny / formaty danych|Wstecz]]<!-Tabulator-->
+<a id="Konfiguracja---Stała szerokość-okien">'''Konfiguracja -''' '''''Stała szerokość okien'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#kolumny / formaty danych|Wstecz]]<!-Tabulator-->
 
 Użyj tej strony, aby ustawić stałą szerokość dla dwóch okien plików.
 Możesz także wybrać, czy rozszerzenie powinno być dołączone bezpośrednio do nazwy pliku (oddzielone tylko kropką), lub czy powinno być także wyrównane. Można również zmienić stałą szerokość nagłówka zakładki bezpośrednio nad oknem pliku. Musisz wybrać 'Konfiguracja' - 'zapisz ustawienia', aby zachować aktualne położenie.
