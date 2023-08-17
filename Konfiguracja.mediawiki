@@ -107,7 +107,7 @@ Ta strona pozwala na włączanie i wyłączanie wybranych części okna główne
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
-: '''Program główny''' &nbsp; Ta sekcja została przeniesiona na stronę Działania
+: '''Program główny''' &nbsp; Ta sekcja została przeniesiona na stronę [[Konfiguracja#konfiguracja - operacje|Operacje]]
 
 '''Wyświetl plik'''
 : '''Pokaż pliki ukryte''' &nbsp; Dawna opcja "Pokaż pliki ukryte/systemowe" została teraz podzielona na dwie oddzielne opcje:
