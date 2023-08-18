@@ -1050,7 +1050,61 @@ Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę 
 ======Konfiguruj własne kolumny======
 
 Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__custom_columns.htm Kolumny niestandardowe]-->[[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
-<br />
+<br /><br />
+
+
+<a id="Okno dialogowe: Kolumny niestandardowe">'''Okno dialogowe:''' '''''Kolumny niestandardowe'''''</a>
+
+Tutaj można zdefiniować zawartość kolumn, w niestandardowym widoku kolumn.
+
+:: '''Widok konfiguracji Nr:''' Istnieje 29 możliwych widoków niestandardowych kolumn. To pole pokazuje aktualnie zmodyfikowany widok.
+
+:: '''Nazwa''' &nbsp; Nazwa wybranego widoku, jak pokazano w menu. Jeżeli pozostawisz je puste, konfiguracja nie pojawi się w menu, ale nadal może być uzyskana za pomocą przycisku lub skrótu za pomocą jednego z wewnętrznych poleceń cm_SrcCustomView1, cm_SrcCustomView2 itp.
+
+:: '''Nagłówek''' &nbsp; Nazwa kolumny w nagłówku sortowania nad oknem pliku.
+
+:: '''Szerokość''' &nbsp; Szerokość kolumny, w jednostkach dialogowych (w zależności od trybu dużej lub małej czcionki).
+
+:: '''Wyrównanie''' &nbsp; Zarówno wyrównanie do lewej, np. dla pól tekstowych lub wyrównanie do prawej, np. dla pól numerycznych, takich jak rozmiar.
+
+:: '''Zawartość pola''' &nbsp; Zawartość pola. Pole może zawierać wiele wartości, jak i zwykły tekst. Aby dodać wartość pola, kliknij przycisk [+] i wybierz wartość. Można zainstalować dodatkową zawartość wtyczek z naszej strony internetowej w celu uzyskania więcej szczegółów pliku, np. ID znaczników mp3, informacje EXIF zdjęć cyfrowych itp.
+:: &nbsp; &nbsp; Składnia jest następująca (podobna jest w narzędziu wielokrotnej zmiany nazwy):
+:: '''[=pluginname.fieldname.unit]'''
+:: &nbsp; &nbsp; Wstaw pole o nazwie "nazwa pola" z zawartością wtyczki o nazwie "nazwa_wtyczki". Może być opcjonalnie "jednostka" (jeżeli jest obsługiwana przez te pole), lub formatowanie pola podobnie jak YMD dla pól daty, zobacz poniższe uwagi. Możesz użyć przycisku [+] , aby wstawić pola wtyczki.
+:: '''[=pluginname.fieldname.unit:4-7]'''
+:: &nbsp; &nbsp; Tak samo jak powyżej, ale dla częściowych ciągów (tutaj: litery 4-7).
+'''[="prefix"pluginname.fieldname.unit"suffix"]'''
+:: &nbsp; &nbsp; Ciągi prefiksu i/lub sufiksu będą wyświetlane tylko wtedy, gdy istnieje pole "Nazwa_pola" i ma prawidłową wartość we wtyczce Nazwa_wtyczki. Na przykład, można użyć tego, aby pokazać jednostkę, jeżeli pole jest obecne, a nic się nie pokaże, jeżeli pole nie jest obecne.
+
+:: '''[+]''' &nbsp; Umożliwia proste dodawanie pól wtyczki.
+
+:: '''Up/Strzałka w dół''' &nbsp; Pozwala na ręczne sortowanie kolumn. Umieść kursor w kolumnie, którą chcesz przenieść, a pojawią się dwa małe przyciski strzałek. Teraz kliknij kilkukrotnie przycisk strzałki w górę lub w dół, aby przesunąć kolumnę.
+
+:: '''Dodawanie kolumny''' &nbsp; Ten przycisk będzie dodawać na końcu nową kolumnę.
+
+'''Usuwanie wybranej kolumny'''
+:: &nbsp; &nbsp; Usuwa kolumnę, w której znajduje się kursor.
+
+'''Dostosowanie karty do szerokości okna'''
+:: &nbsp; Zmienia szerokość kolumny nazwa po zmianie rozmiaru okna głównego, tak samo jak w [[Konfiguracja#konfiguracja - stała szerokość okien|konfiguracja - tabulator]] dla pełnego widoku.
+
+:: '''Poziomy pasek przewijania''' &nbsp; Włącza/wyłącza poziomy pasek przewijania w przypadku, gdy wyświetlane pola wymagają więcej niż dostępna szerokość panela.
+
+'''Przełącza do tego poglądu przy użyciu tej wtyczki'''
+:: &nbsp; &nbsp; (Pojawia się tylko podczas edycji wtyczki kolumn niestandardoweych). Pozwala na automatyczne przełączenie do okreśonych kolumn niestandardowych, wyświetlanych po wprowadzeniu wtyczki systemu plików.
+
+'''Notes:'''
+Pola data, godzina i data/godzina mogą używać następujących formatowanych pół zamiast jednostek:
+: '''Y''' &nbsp; 4 cyfry roku
+: '''y''' &nbsp; 2 cyfry roku
+: '''M''' &nbsp; 2 cyfry miesiąca
+: '''D''' &nbsp; 2 cyfry dnia
+: '''h''' &nbsp; 2 cyfry godziny (format 24 godzinny)
+: '''m''' &nbsp; 2 cyfry minut
+: '''s''' &nbsp; 2 cyfry sekund
+: '''a''' &nbsp; 2 cyfry godziny (format 12 godzinny dla am/pm)
+: '''P''' &nbsp; 2 litery "am" lub "pm", w zależności od pory dnia
+: '''p''' &nbsp; 1 litera "a" lub "p", w zależności od pory dnia
 
 
 ======Konfiguruj tryby widoków======
