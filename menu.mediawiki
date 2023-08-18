@@ -1059,7 +1059,7 @@ Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprze
 <br />
 
 
-<a id="Tryb widoku">
+<a id="Tryb widoku"></a>
 ;Konfiguracja - Tryb widoku                            <!--Wstecz-->
 
 Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
