@@ -269,7 +269,7 @@ Przycisk 11 . Rozpakowanie (wszystko)
 <br /><br />
 
 
-<a id="Okno-dialogowe:-Wypakuj">Okno dialogowe: Wypakuj</a>
+<a id="Okno-dialogowe:-Wypakuj">'''Okno dialogowe: Wypakuj'''</a>
 
 Z tego okna można wybrać ustawienia dla rozpakowywania plików. Te pliki są rozpakowywane przez jeden z zewnętrznych dekompresorów '''PKunZIP''', '''ARJ''', '''LHA''', '''RAR''', '''UC2''' lub '''ACE'''. Istnieją dekompresory wewnętrzne dla '''ZIP''', '''ARJ''', '''LZH''', '''RAR''', '''ACE''', '''TAR''', '''GZ''' oraz '''CAB''' plików, które również obsługują długie nazwy plików.
 
