@@ -1053,7 +1053,7 @@ Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik mo�
 <br /><br />
 
 
-<a id="Okno dialogowe: Kolumny niestandardowe">'''Okno dialogowe:''' '''''Kolumny niestandardowe'''''</a>
+<a id="Okno-dialogowe:-Kolumny-niestandardowe">'''Okno dialogowe:''' '''''Kolumny niestandardowe'''''</a>
 
 Tutaj można zdefiniować zawartość kolumn, w niestandardowym widoku kolumn.
 
