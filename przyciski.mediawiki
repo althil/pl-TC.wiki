@@ -948,5 +948,9 @@ SEPARATOR
 Przycisk 18 . Uruchamia Notatnik.
 <br /><br /> &nbsp;
 
+<!--
+<br /><br /> &nbsp;
+-->
+
 ----
 Strony [https://www.ghisler.ch/wiki/index.php?title=Buttonbar  wersji angielskiej]
