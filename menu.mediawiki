@@ -1029,7 +1029,7 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 
 '''Plik zawierający listę nazw krótkich, długich oraz komentarzy'''
 
-Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
+Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja]-->[[Konfiguracja#konfiguracja - operacje|Operacja]].
 <br /><br />
 
 
@@ -1037,32 +1037,32 @@ Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją
 
 Plik zawierający listę nazw krótkich, długich oraz komentarzy
 
-Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę utworzenia oraz ich atrybuty. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
+Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę utworzenia oraz ich atrybuty. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja]-->[[Konfiguracja#konfiguracja - operacje|Konfiguracja - Operacja]].
 <br /><br />
 
 
 =====Komentarze=====
 
-'''Komentarze''' Wyświetla komentarze do plików z plików descript.ion lub plików.bbsdescript.ion lub plików files.bbs. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja].
+'''Komentarze''' Wyświetla komentarze do plików z plików descript.ion lub plików.bbsdescript.ion lub plików files.bbs. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja]-->[[Konfiguracja#konfiguracja - operacje|Konfiguracja - Operacja]].
 <br />
 
 
 ======Konfiguruj własne kolumny======
 
-Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__custom_columns.htm Kolumny niestandardowe]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
+Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__custom_columns.htm Kolumny niestandardowe]-->[[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
 <br />
 
 
 ======Konfiguruj tryby widoków======
 
-Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprzez Konfiguracja - Ustawienia - [menu#tryb widoku|Tryb widoku]. Pozwala na wybranie niestandardowego koloru tła i nagłówka, panela zakładki oraz ikony nagłówka a także trybu kolumn i kolejności sortowania.
+Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprzez Konfiguracja - Ustawienia - [[menu#tryb widoku|Tryb widoku]]. Pozwala na wybranie niestandardowego koloru tła i nagłówka, panela zakładki oraz ikony nagłówka a także trybu kolumn i kolejności sortowania.
 <br />
 
 
 <a id="Tryb widoku">
 ;Konfiguracja - Tryb widoku                            <!--Wstecz-->
 
-Określa jeden lub więcej trybów widoku. <domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
+Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
 
 ::: '''Tryby widoku:''' &nbsp; Tryby widoku określone przez użytkownika. Użyj prawego przycisku w celu dodania nowego trybu, usunięcia istniejącego trybu lub zmiany nazwy trybu.
 
@@ -1105,7 +1105,7 @@ Określa jeden lub więcej trybów widoku. <domyślny> jest trybem standardowym,
 
 Opcja '''Drzewo''' pokazuje drzewo katalogu. Domyślnie Total Commander teraz odczytuje tylko najlepsze katalogi z poziomu drzewa, podobnie jak Eksplorator Windows. Następnie można rozwinąć/zwinąć gałęzie drzewa za pomocą przycisków +/- z klawiatury numerycznej, lub klikając na znak +/- po lewej stronie ikony folderu.
 
-Jeżeli wolisz stare drzewo Total Commandera, możne je skonfigurować w [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__display.htm konfiguracja - opcje - wyświetl] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup> (Zawsze ładuj kompletne drzewo katalogu). W tym przypadku drzewo pokazuje wszystkie katalogi i podkatalogi bieżącego dysku. Po odczytaniu struktury katalogów, drzewo jest zapisywane w pliku '''treeinfo.wc''' w katalogu głównym dysku. Tylko ten plik jest zmieniany podczas dodawania i usuwania katalogów. Jest to o wiele szybsze niż ponowne skanowanie całego drzewa za każdym razem.
+Jeżeli wolisz stare drzewo Total Commandera, możne je skonfigurować w <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__display.htm konfiguracja - opcje - wyświetl] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|konfiguracja - opcje - wyświetl]] (Zawsze ładuj kompletne drzewo katalogu). W tym przypadku drzewo pokazuje wszystkie katalogi i podkatalogi bieżącego dysku. Po odczytaniu struktury katalogów, drzewo jest zapisywane w pliku '''treeinfo.wc''' w katalogu głównym dysku. Tylko ten plik jest zmieniany podczas dodawania i usuwania katalogów. Jest to o wiele szybsze niż ponowne skanowanie całego drzewa za każdym razem.
 Jeżeli wybierzesz drzewo '''w lewym panelu''', drzewo dla '''prawego napędu''' jest wyświetlane (napęd jest pokazany w prawym katalogu).
 
 Jeśli dodano lub usunięto katalogi z zewnętrznego programu, należy przeskanować drzewo, naciskając '''F2''' lub '''CTRL+R''' w przypadku korzystania z pełnego rozwiniętego drzewa.
