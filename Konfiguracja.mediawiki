@@ -1182,7 +1182,7 @@ Zmień ustawienia widoku miniatur.
 
 '''Pokaż niestandardowe pola poniżej miniaturki'''
 : &nbsp; Tutaj możesz zdefiniować dodatkowe wiersze tekstu poniżej nazwy pliku, na przykład rozmiar pliku. Jeżeli posiadasz cyfrowy aparat fotograficzny, należy zainstalować zawartość wtyczki EXIF, aby zobaczyć szczegóły, takie jak czas naświetlania.
-: &nbsp; Zobacz okno dialogowe do zmian [https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm kolumny niestandardowe] pod '''zawartością pola''' dla składni pól niestandardowych!
+: &nbsp; Zobacz okno dialogowe do zmian <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm kolumny niestandardowe]-->[[menu#okno dialogowe: kolumny niestandardowe|kolumny niestandardowe]] pod '''zawartością pola''' dla składni pól niestandardowych!
 
 : '''Rozmiar miniaturki''' &nbsp; Rozmiar miniatury w pikselach. Zalecana jest wielokrotność 16 pikseli ze względu na szybkość. Zalecane są dwa różne formaty obrazu:
 : &nbsp; 1. W większości przypadków, kwadratowy rozmiar obrazu 96x96 lub 128x128 to najlepszy wybór
