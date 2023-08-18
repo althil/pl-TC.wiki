@@ -1322,7 +1322,7 @@ Zobacz
 
 =====Edytuj bezpośrednio pliki konfiguracyjne=====
 
-Otwiera pliki <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] oraz <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini]-->[[TC-box#Ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
+Otwiera pliki <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ini_file_settings.htm wincmd.ini]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]] oraz <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/wcx_ftp_ini_settings.htm wcx_ftp.ini]-->[[TC-box#ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]] do bezpośredniej edycji. Pozwala to na zmianę ustawień specjalnych, niedostępnych w dialogach konfiguracyjnych. W większości przypadków konieczne jest zamknięcie i ponowne otworzenie Total Commandera, w celu aktywacji ustawień.
 <br /><br />
 
 
