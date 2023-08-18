@@ -521,13 +521,13 @@ Tutaj możesz zdefiniować kolumny w niestandardowym widoku kolumn.
 '''Niestandardowa konfiguracja kolumn:'''
 : &nbsp; Widok listy wszystkich skonfigurowanych kolumn niestandardowych. Maksymalnie 29 widoków, które mogą być konfigurowane. Można je po prostu sortować poprzez przeciągnij & upuść.
 
-: '''Nowe''' &nbsp; Tworzy nowy widok kolumn niestandardowych, i otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup> aby je edytować.
+: '''Nowe''' &nbsp; Tworzy nowy widok kolumn niestandardowych, i otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup>-->[[menu#okno dialogowe: kolumny niestandardowe|okno dialogowe]] aby je edytować.
 
-: '''Edycja''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup> do edycji aktualnie wybranego widoku kolumn niestandardowych.
+: '''Edycja''' &nbsp; Otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup>-->[[menu#okno dialogowe: kolumny niestandardowe|okno dialogowe]] do edycji aktualnie wybranego widoku kolumn niestandardowych.
 
 : '''Usuń''' &nbsp; Usuwa widok aktualnie wybranych niestandardowych kolumn. Zmiany zostaną zapisane dopiero po kliknięciu na "Zastosuj" lub "OK".
 
-: '''Kopiuj''' &nbsp; Tworzy kopię aktualnie wybranych kolumn niestandardowych, i otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup> aby je edytować.
+: '''Kopiuj''' &nbsp; Tworzy kopię aktualnie wybranych kolumn niestandardowych, i otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__custom_columns.htm</nowiki></sup>-->[[menu#okno dialogowe: kolumny niestandardowe|okno dialogowe]] aby je edytować.
 <br />
 
 
