@@ -1305,7 +1305,7 @@ Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 Pozwala zmienić przyciski bezpośrednio pod menu głównym. 
 
 Zobacz
-[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>.
+<!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Konfiguracja - Zmiana paska przycisków]].
 <br /><br />
 
 
@@ -1316,7 +1316,7 @@ Zobacz
 Pozwala zmienić przyciski dodatkowe w pionie między panelami.
 
 Zobacz
-[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>.
+<!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Konfiguracja - Zmiana paska przycisków]].
 <br /><br />
 
 
@@ -1428,6 +1428,164 @@ Okienko `About` z ogólnymi informacjami o programie
 
 
 === [[Przyciski]] ===
+
+<br />
+
+<a id="Okno-dialogowe:-Konfiguracja---Zmiana-paska-przycisków">'''Okno dialogowe: Konfiguracja - Zmiana paska przycisków'''</a>
+<!--===Okno dialogowe: Konfiguracja - Zmiana paska przycisków===-->
+
+'''Wskazówka:''' Przeciągając plik na pasek przycisków z '''wciśniętym klawiszem SHIFT''' można łatwo dodawać przyciski do paska przycisków. Naciskając '''prawy''' przycisk myszki na pasku przycisków, można otworzyć menu lokalne, które umożliwia zmianę lub usunięcie przycisku pod kursorem myszki. Okno dialogowe '''Zmień przycisk''' ma dokładnie taką samą strukturę jak dolna część okna dialogowego '''Zmień pasek przycisków'''.
+
+:: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+:: '''Pasek przycisku:'''  Za tym identyfikatorem wyświetlana jest nazwa pliku faktycznego paska przycisków. Obok nazwy pliku, można wybrać inny pasek przycisków za pomocą przycisku >>. Nie można zmienić nazwy paska, jeżeli znajdujesz się w pasku '''podrzędnym'''. Można tylko zmienić nazwę paska domyślnego (ładowanego przy uruchamianiu).
+:: &nbsp; &nbsp; Poniżej tego identyfikatora można zobaczyć rzeczywisty pasek przycisków w formie raw (tylko ikony).
+:: &nbsp; &nbsp; '''Wskazówka:''' Można użyć klawiszy '''Shift+klawisze strzałki''' do przeniesienia lub przeciągnięcia przycisków za pomocą myszki!
+
+:: '''Rozmiar:''' &nbsp; &nbsp; Tutaj można wybrać rozmiar przycisków na pasku przycisków. Rozmiar 32 odpowiada normalnej wielkości ikon.
+
+:: '''Styl-XP''' &nbsp; &nbsp; Używa bieżącego motywu do opracowania przycisków (Windows XP lub nowszy)
+
+:: '''Płaskie ikony''' &nbsp; &nbsp; Jeżeli jest zaznaczone ikony są wyświetlane bez efektu 3d. Teraz obsługiwane są przyciski paska narzędzi stylu XP.
+
+:: '''Małe ikony''' &nbsp; &nbsp; Jeżeli jest zaznaczone, ikony są pokazane w rozmiarze 16x16, w przeciwnym razie zostaną przeskalowane do podanej wielkości.
+
+:: '''Dodaj...''' &nbsp; &nbsp; Dodaje nowy wpis na pasku przycisków bezpośrednio za aktualną pozycją.
+
+:: '''Usuń''' &nbsp; &nbsp; Usuwa aktualnie wybraną ikonę.
+
+____
+
+:: '''Polecenie:''' &nbsp; &nbsp; Jest wiele możliwych poleceń, które mogą być umieszczone w tym polu:
+:: '''1.''' Można określić program do uruchomienia, włącznie z jego ścieżką wyszukiwania. Można również tutaj określić parametry stałe. '''''Ważne:''''' Należy podać rozszerzenia .com oraz .bat, ponieważ domyślnie tylko Windows znajduje .exe! Za pomocą "Zmień >>" oraz "Wstaw nazwę pliku" można wyszukać żądany program. Umieścić gwiazdkę '*' przed nazwą, aby uruchomić go z uprawnieniami administratora.
+:: &nbsp; '''Ostrzeżenie:''' Programy uruchamiane jako administratora zawsze rozpoczynają się z katalogu programu jako ścieżka początkowa oraz zmienne środowiskowe (takie jak %COMMANDER_PATH%) NIE są dziedziczone z Total Commandera, tylko te z systemu. Jak również nie pracują bezpośrednio z plikami .bat oraz .cmd. Proszę umieścić cmd.exe /c przed nim.
+:: '''2.''' Można również tutaj umieścić jedno lub więcej poleceń z menu wewnętrznego Total Commander oddzielone przecinkami. Wystarczy kliknąć na przycisk z lupką i wybrać polecenie w oknie dialogowym "[[menu#okno dialogowe: wybór polecenia|Wybierz polecenie]]".
+:: &nbsp; Przykłady dla wielu poleceń: cm_SelectAll,cm_Copy
+:: &nbsp; Można otworzyć folder wirtualny za pomocą jednego z następujących poleceń:
+:: &nbsp; Można otworzyć folder wirtualny za pomocą jednego z następujących poleceń:
+:: &nbsp; cm_OpenDesktop, cm_OpenDrives, cm_OpenControls, cm_OpenFonts, cm_OpenNetwork, cm_OpenPrinters, cm_OpenRecycled
+:: '''3.''' Można utworzyć przycisk do zmiany katalogów, poprzez określenie '''cd nazwa katalogu''' jako polecenie. Można nawet wybrać, które pliki pokazać, np. przy użyciu polecenia '''cd katalog\*.txt'''
+:: &nbsp; Z parametrem "/użytkownik:" (wszystko małymi literami!) można określić użytkownika do użycia dla połączenia do udziału zdalnego. Jeżeli nie podano nazwy użytkownika, użytkownik zostanie poproszony o podanie nazwy użytkownika i hasła.
+:: &nbsp; '''Przykład:''' cd \\serwer\udział /użytkownik:nazwa użytkownika
+:: '''4.''' Można również otworzyć połączenie ftp, używając także cd ftp://ftp.nazwa_serwera.com
+lub: '''FTPOPEN nazwa_sesja''', gdzie nazwa_sesja jest nazwą skonfigurowaną w [https://www.ghisler.ch/help/totalcmd/dialog_box__connect.htm oknie dialogowym połączenia FTP].
+lub: '''FTPOPEN nazwa_sesja|/podkatalog''', podłącza się do sesji (w preferowanym panelu plików), jeżeli nie jest jeszcze podłączonej, i przechodzi do określonego podkatalogu
+lub '''FTPOPEN nazwa_sesja|*/podkatalog''', tak samo, ale zawsze w aktywnym panelu, np. dla Ctrl+D.
+:: '''5.''' Za pomocą polecenia '''zipfromlist''', można utworzyć plik zip z listy plików. Pole polecenia musi zawierać nazwę pliku zip, a pole parametrów nazwę pliku listy. Plik listy pliku musi zawierać listę plików, które mają być zapakowane, jeden plik na wiersz Obecnie obsługuje następujące parametry umieszczone przed nazwą pliku zip: -m przenieś, -o nadpisz bez pytania, -0 .. -9 współczynnik kompresji, -c0 szyfrowanie (zip20), -c1 AES128, -c2 AES192, -c3 AES256, -c0pass .. -c3pass szyfrowanie z podanego hasła
+:: '''6.''' Jako dalsze możliwości, można wstawić przycisk do '''przełącza do innego paska przycisków'''. W tym celu należy, kliknąć przycisk '''Dodaj podrzędny >>'''. W wyświetlonym oknie dialogowym można wybrać istniejący pasek, jako pasek podrzędny lub wprowadzić nazwę dla nowego paska. Następnie pojawi się kolejny pasek, który pozwala na zmianę paska podrzędnego. Można dokonać odwołania cyklicznego (pasek 1 pasek 2 pasek rozmowy 3), ale należy unikać edytowania paska, dla którego zostało już otwarte okno!
+:: &nbsp; '''Uwaga:''' Jeżeli chcesz mieć inny pasek na tej pozycji, trzeba usunąć nazwę pliku starego paska przed naciśnięciem przycisku '''Dodaj pdpasek>>'''.
+:: '''7. appendtabs tabfile.tab''' dołącza [https://www.ghisler.ch/help/totalcmd/folder_tabs.htm zakładki foldera] przechowywane w pliku tabfile.tab do bieżącego nagłówka zakładki. Teraz używa okna dialogowego "otwórz plik", kiedy nie jest podany parametr.
+Aby dołączyć zakładki po lewej/prawej stronie, dołącz znak '''L''' lub '''R''' odpowiednie polecenie.
+:: '''8. opentabs tabfile.tab''' tak samo, ale zastępuje bieżącą zakładkę tymi nowymi zakładkami.
+Aby otworzyć zakładki po lewej/prawej stronie, dołącz znak L lub R odpowiednie polecenie.
+:: '''9. SYNCOPEN saved_sync_name''' otwiera synchronizację katalogów za pomocą zapisanych opcji. Jeżeli parametr zaczyna się znakiem równości "=", porównanie rozpocznie się natychmiast. Jeżeli znak równości jest jedynym parametrem, rozpocznie się porównanie aktualnych katalogów z ostatnio używanymi opcjami.
+:: &nbsp; '''10. LOADSEARCH saved_search_name''' otwiera funkcję wyszukiwania za pomocą zapisanego wyszukiwania.
+:: &nbsp; '''11. OPENBAR saved_bar''' ładuje istniejący pasek przycisków, np. domyślny.bar.
+:: &nbsp; '''12. MULTIRENAME saved_rename_settings''' Otwiera narzędzie wielokrotnej zmiany nazwy z określonymi ustawieniami
+:: &nbsp; '''13. OPENCUSTOMVIEW custom_columns_view_title''' Przełącza do widoku pierwszej niestandardowej kolumny o podanej nazwie. W nazwie rozróżniana jest wielkość liter. Aby ustawić widok na określonej stronie, dołącz jeden z przyrostków '''L, R, S, T''' lub '''B''' polecenia (lewy/prawy/źródło/cel/oba), np. '''OPENCUSTOMVIEWL my_view''' do przełączenia widoku w lewym panelu.
+:: &nbsp; '''14. Typy pliku SELECTFILES''' oznacza pliki danego typu np. SELECTFILES *.txt *.doc
+Obsługiwane modyfikatory: '''D'''=tylko foldery, '''B'''=oba, '''U'''=odznacz, '''L'''=lewa strona, '''R'''=prawa strona, '''T'''=panel docelowy, '''S'''=Odwraca nawet pliki lub pliki+foldery kiedy jest wybierany Shift i zostanie naciśnięty podczas wykonywania
+:: '''15.''' Wartość -2 oraz brak ikony wywołuje ręczny podział wiersza w pasku przycisków
+:: &nbsp; '''16. SAVETABS, SAVETABSL, SAVETABSR, SAVETABS2, SAVETABS2L, SAVETABS2R:''' zapisuje zakładki do określonego pliku. Pierwsze trzy zapisać tylko jedną stronę (aktywny, lewy, prawy), drugi 3 zapisać obie strony (aktywny pierwszy, lewy pierwszy, prawy pierwszy).
+
+:: '''Rozpocznij ze ścieżki:''' &nbsp; Określa ścieżkę do ustawienia przed rozpoczęciem programu. Jeżeli żaden nie jest podana, wtedy jest ustawiona ścieżka okna źródłowego.
+:: &nbsp; &nbsp; '''''Ważne:''''' Jeżeli poleceniem (podanym w oknie polecenia) jest '''cd drive:\katalog''', to ścieżka podana w tym polu edycyjnym jest ustawiona w innym oknie! Pozwala to na ustawienie równocześnie obu ścieżek (źródłowej i docelowej.
+
+:: '''Parametry:''' &nbsp; &nbsp; Tutaj można określić parametry wiersza polecenia. Parametry stałe '''muszą''' być określona bezpośrednio po nazwie pliku, ponieważ w przeciwnym razie, w Przeciągnij&Upuść, tylko nazwa pliku będzie podana do programu.
+Parametry specjalne:
+:: &nbsp; '''''?''''' jako <u>pierwszy</u> parametr powoduje wyświetlenie '''Okna dialogowego''' przed rozpoczęciem programu, zawierającego następujące parametry. Można zmieniać parametry przed rozpoczęciem programu. Można nawet uniemożliwić wykonanie programu.
+:: &nbsp; '''''%P''''' powoduje umieszczenie ścieżki źródłowej w wierszu poleceń łącznie z ukośnikiem (\) na końcu.
+:: &nbsp; '''''%N''''' umieszcza nazwę pliku pod kursorem w wierszu poleceń. 
+:: &nbsp; '''''%T''''' wstawia bieżącą ścieżkę docelową. Szczególnie użyteczne dla kompresorów.
+:: &nbsp; '''''%M''''' umieszcza aktualną nazwę pliku w katalogu docelowym w wierszu poleceń.
+:: &nbsp; '''''%O''''' umieszcza aktualną nazwę pliku '''bez rozszerzenia''' w wierszu poleceń. 
+:: &nbsp; '''''%E''''' umieszcza aktualne '''rozszerzenie''' (bez kropki) w wierszu poleceń.
+:: &nbsp; '''''%S''''' wstawia nazwy wszystkich wybranych plików w wierszu poleceń. Nazwy zawierające spacje będą ograniczone podwójnym cudzysłowem. Proszę zwrócić uwagę na maksymalną długość wiersza poleceń z 32767 znakami.
+:: &nbsp; '''''%S10''''' wstawia nazwy pierwszych 10 wybranych plików (maksymalnie) w wierszu poleceń. Pozwala na ograniczenie liczby nazw pliku przekazanych do programu. Można użyć innej ilości.
+:: &nbsp; '''''%P%S''''' wstawia nazwy wszystkich wybranych plików w wierszu poleceń, z pełną ścieżką. Nazwy zawierające spacje będą ograniczone podwójnym cudzysłowem. NIE należy umieszczać samodzielnie w cudzysłowie %P%S!
+:: &nbsp; '''''%R''''' podobnie jak %S, ale z wybranymi nazwami dla panela docelowego
+:: &nbsp; '''''%C1''''' Podobnie jak w przypadku pierwszego parametru "Porównaj według zawartości": Pierwszy zaznaczony plik lub plik pod kursorem
+:: &nbsp; '''''%C2''''' Podobnie jak w przypadku drugiego parametru "Porównaj według zawartości": Drugi wybrany plik lub pierwszy wybrany w panelu docelowym lub plik o takiej samej nazwie w panelu docelowym
+:: &nbsp; '''''%C3..%C9''''' Zaznaczone pliki Nr. 3 .. 9 w panelu źródłowym, pustym, jeżeli nie wystarczy miejsca w zaznaczonym
+:: &nbsp; '''''%c1..%c9''''' Tak jak %C1..%C9, ale z nazwą ścieżek 8,3
+:: &nbsp; '''Uwaga:''' %N i %M wstawia długą nazwę, natomiast %n i %m wstawia nazwę aliasu DOS (8.3). %P i %T wstawia długą nazwę ścieżki, oraz %p i %t wstawia krótką nazwę ścieżki. (tak samo dla %o, %e i %s)
+:: &nbsp; Umieszczając %P, %p, %T o\lub %t bezpośrednio przed %S lub %s, nazwę ścieżki z wstawioną nazwą pliku dla każdego pliku. Przykład: %P%S wstawia długą ścieżkę i nazwę pliku dla wszystkich wybranych plików.
+:: &nbsp; '''''%%''''' wstawia znak procentu.
+:: &nbsp; '''''%L, %l, %F, %f, %D, %d, %WL, %WF, %UL, %UF''''' tworzy listę plików w katalogu TEMP, z nazwami wybranych plików i katalogów, oraz dołącza nazwę pliku listy do wiersza poleceń. Lista zostanie usunięta automatycznie po zamknięciu wywołanego programu. Tylko jedna lista na polecenie jest obsługiwana. Może być utworzone 10 list typów plików:
+:: &nbsp; '''''%L''''' &nbsp; Długie nazwy plików włącznie z pełną ścieżką, np. c:\Program Files\Długa nazwa.exe
+:: &nbsp; '''''%l''''' &nbsp; (mała litera L) Krótkie nazwy plików włącznie z pełną ścieżką, np. C:\PROGRA~1\LONGNA~1.EXE
+:: &nbsp; '''''%F''''' &nbsp; Długie nazwy plików bez ścieżki, np.. Długa nazwa.exe
+:: &nbsp; '''''%f''''' Krótkie nazwy pliku bez ścieżki, np. LONGNA~1.EXE
+:: &nbsp; '''''%D''''' Krótkie nazwy pliku włącznie z pełną ścieżką, ale wykorzystujące zestaw znaków DOS dla akcentów.
+:: &nbsp; '''''%d''''' Krótkie nazwy pliku bez ścieżki, ale przy użyciu zestawu znaków DOS dla akcentów.
+:: &nbsp; """""%UL, %UF''''' Podobnie jak %L i %F, ale z listy pliku UTF-8 Unicode (ze znacznikiem kolejności bajtów)
+:: &nbsp; '''''%WL, %WF''''' &nbsp; Podobnie jak %L i %F, ale z listy pliku UTF-16 Unicode (ze znacznikiem kolejności bajtów)
+:: &nbsp; '''''%v''''' &nbsp; Wstawia nazwę pliku w przypadku wirtualnego systemu plików podobnie jak wtyczki "wirtualnego panela", kiedy %N wkleja nazwę pliku (w rzeczywistym systemie plików), do których punkty wejścia do
+:: &nbsp; '''''%V''''' &nbsp; Podobnie jak %v, ale włącznie z pełną ścieżką (zawierającą nazwę wtyczki)
+:: &nbsp; '''''%X''''' &nbsp; Interpretuje po tym parametrze następujące parametry jako lewy/prawo, a nie źródłowy/docelowy:
+:: &nbsp; &nbsp; %P, %p (lewa ścieżka), %T, %t (prawa ścieżka), %N, %n (lewa nazwa), %M, %m (prawa nazwa),
+:: &nbsp; &nbsp; %S, %s (lewy wybór), %R, %r (prawy wybór)
+:: &nbsp; &nbsp; '''Przykład:''' %X%P %T  przesyła dla lewego i prawego ścieżkę np. zewnętrzne narzędzie synchronizacji
+:: &nbsp; '''''%x''''' &nbsp; Interpretuje następujące parametry po tym parametrze, ponownie jako źródło/cel
+:: &nbsp; &nbsp; '''Przykład:''' %X%P %x%P przesyła lewą i prawą ścieżkę źródłową do wywoływanego programu
+:: &nbsp; '''''%Z''''' &nbsp; gdziekolwiek w parametrach: Pozwala przekazać archiwa jako ścieżki do programów dla %P lub %T gdy wewnątrz archiwum
+:: &nbsp; &nbsp; '''Przykład:''' %Z%P przekazuje nazwę archiwum do zewnętrznego narzędzia, gdy TC pokazuje zawartość archiwum
+:: &nbsp; '''Tylko przy definiowaniu''' '''''aliasu poleceń:'''''
+:: &nbsp; '''''%A''''' Wstawia resztę wprowadzonego wiersza poleceń
+:: &nbsp; '''''%A1..%<br />A9''''' &nbsp; Wstawia pierwszy z dziewiątego parametru.
+:: &nbsp; Przykład: Alias punktów op do polecenia: totalcmd.exe Parametr: /L=%A1 /R=%A2
+:: &nbsp; -> Wiersz poleceń: np. c:\katalog1 d:\katalog2 utworzy polecenie: totalcmd.exe /L=c:\katalog1 /R=d:\katalog2
+
+:: '''Uruchom zminimalizowane:''' Program zostanie uruchomiony w postaci ikony
+
+:: '''Pokaż jako menu:''' &nbsp; Tylko dla plików .bar: Pokaż powiązane przyciski pliku bar, jako menu kontekstowe zamiast przełączania do nowego paska. Użyj klawisza Shift do użycia innej opcji, np. pokaż pasek jak menu jeżeli ta opcja nie jest zaznaczona.
+
+:: '''Uruchom zmaksymalizowany:''' Program zostanie uruchomiony w trybie pełnoekranowym
+
+:: '''Plik ikony:''' &nbsp; Plik, który zawiera ikonę dla paska przycisków. Dla programów w systemie Windows, można określić nazwę samego pliku exe (np. notepad.exe). Dla poleceń wewnętrznych istnieją pewne ikony dostępne w '''wcmicons.dll'''. (Przy okazji: Z powodu wewnętrznego błędu systemu Windows, można stracić kilka bajtów przy każdej zmianie pliku ikony. Jednak po opuszczeniu Total Commandera, te bajty są zwalniane. Ten sam problem pojawia się np. w menedżerze programów!)
+:: &nbsp; The default icon for an extension .ext (e.g. for Windows store apps) can be specified in the form @anyname.ext
+<!--:: &nbsp; (By the way: Because of an internal Windows bug, you loose some bytes at every change of icon file. But after leaving Total Commander, these bytes are released. The same problem appears e.g. in program manager!)--->
+:: &nbsp; Domyślna ikona rozszerzenia .ext (np. dla aplikacji ze sklepu Windows) może być określona w postaci @anyname.ext
+:: &nbsp; (Przy okazji: Z powodu wewnętrznego błędu systemu Windows tracisz kilka bajtów przy każdej zmianie pliku ikony. Ale po opuszczeniu Total Commandera te bajty są zwalniane. Ten sam problem pojawia się np. w menedżerze programów!)
+
+:: '''Ikona:''' &nbsp; Na tej liście, są pokazane wszystkie ikony zawarte w określonym '''pliku ikon'''. Przed listą ikon wyświetlany jest numer wybranej ikony. Wystarczy kliknąć na ikonę, aby ją wybrać na pasku przycisków.
+
+:: '''Podpowiedź:''' &nbsp; Zawartość małego okienka, które jest widoczne, gdy kursor myszki znajduje się nad przyciskiem przez dłużej niż jedną sekundę.
+
+:: '''OK''' &nbsp; &nbsp; Zapisuje zmiany wprowadzone w określonym pliku paska przycisków.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania.
+
+:: '''Pomoc''' &nbsp; Otwiera z tej strony Pomoc systemu Windows.
+<br />
+
+
+<a id="Okno dialogowe:-Wybór-polecenia">'''Okno dialogowe: Wybór polecenia'''</a>
+
+To okno dialogowe pozwala wybrać polecenia wewnętrzne z pliku totalcmd.inc, i określić nowe polecenia przechowywane w usercmd.ini lub wcmd_lng.ini dla określonego języka.
+
+:: '''Pole''' &nbsp; &nbsp; '''Opis'''
+
+:: '''Kategoria:''' &nbsp; Kategoria polecenia. Wszystkie polecenia są wymienione w pierwszej kategorii "Wszystko"
+
+:: '''Polecenie:''' &nbsp; Nazwa polecenia
+
+:: '''Nr: Wartość''' &nbsp; numeryczna polecenia
+
+:: '''Opis:''' &nbsp; Przetłumaczone opisy polecenia
+
+:: '''Filtr:''' &nbsp; Pozwala wyświetlać tylko polecenia zawierające określony wyraz
+
+'''Tylko na stronach usercmd.ini oraz wcmd_lng.ini:'''
+
+:: '''Nowość...''' D&nbsp; efiniuje nowe rozszerzone polecenia em_xyz. Rozszerzone polecenie, może być użyte do wywołania programu z parametrami także z menu głównego, za pomocą klawisza skrótu.
+
+:: '''Edycja...''' &nbsp; Zmienia istniejące polecenia zdefiniowane przez użytkownika.
+
+:: '''Usuń''' &nbsp; Usuwa polecenia zdefiniowane przez użytkownika
+
+:: '''Zmień nazwę/Kopiuj...''' &nbsp; Pozwala zmienić nazwę polecenia i utworzyć kopię polecenia pod inną nazwą
+
 
 <br />&nbsp;
 <!--<code>-->www.ghisler.ch/wiki/index.php?title=Menu<!--</tt>-->
