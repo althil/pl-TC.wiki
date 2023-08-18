@@ -42,9 +42,9 @@ Ta strona pozwala na włączanie i wyłączanie wybranych części okna główne
 : '''Pole''' &nbsp; &nbsp; &nbsp; '''Opis'''
 '''Układ ekranu''' <br />
 =
-: '''Pokaż pasek przycisków''' &nbsp; Pokazuje pasek przycisków, który można skonfigurować w Konfiguracji - <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm Zmień pasek przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[manu#okno dialogowe: konfiguracja - zmiana paska przycisków|Zmień pasek przycisków]]
+: '''Pokaż pasek przycisków''' &nbsp; Pokazuje pasek przycisków, który można skonfigurować w Konfiguracji - <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm Zmień pasek przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Zmień pasek przycisków]]
 '''Przycisk paska 2 (pionowy)'''
-: &nbsp; Pokazuje drugi, pionowy pasek przycisków, który można skonfigurować w oknie dialogowym  <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm Zmień pasek przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[manu#okno dialogowe: konfiguracja - zmiana paska przycisków|Zmień pasek przycisków]] 
+: &nbsp; Pokazuje drugi, pionowy pasek przycisków, który można skonfigurować w oknie dialogowym  <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm Zmień pasek przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Zmień pasek przycisków]] 
 : '''Pokaż przyciski napędów''' &nbsp; Pokazuje pasek z przyciskami dla wszystkich napędów
 '''Pokaż dwa paski przycisku napędu (o stałej szerokości, nad oknami plików)'''
 : &nbsp; Dla każdej listy plików, pokazano oddzielny pasek przycisków napędu. Oba mają taką samą szerokość i nie są dostosowane do szerokości listy plików.
