@@ -1055,50 +1055,8 @@ Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik mo�
 
 ======Konfiguruj tryby widoków======
 
-Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprzez Konfiguracja - Ustawienia - [[menu#tryb widoku|Tryb widoku]]. Pozwala na wybranie niestandardowego koloru tła i nagłówka, panela zakładki oraz ikony nagłówka a także trybu kolumn i kolejności sortowania.
-<br />
-
-
-<a id="Tryb-widoku"></a>
-;Konfiguracja - Tryb widoku                            <!--Wstecz-->
-
-Określa jeden lub więcej trybów widoku. <nowiki><</nowiki>domyślny> jest trybem standardowym, który jest ustawiony, gdy nie obowiązuje żadna z reguł w "Trybie automatycznego przełączania".
-
-::: '''Tryby widoku:''' &nbsp; Tryby widoku określone przez użytkownika. Użyj prawego przycisku w celu dodania nowego trybu, usunięcia istniejącego trybu lub zmiany nazwy trybu.
-
-::: '''Dodaj...''' &nbsp; Dodaje nowy tryb. Wprowadź odpowiednią nazwę dla widoku, np. "Zdjęcia" lub "Czerwony".
-
-::: '''Usuń...''' &nbsp; Usuwa zaznaczony tryb z listy.
-
-::: '''Zmień nazwę...''' &nbsp; Pozwala na zmianę nazwy trybu zaznaczonego na liście.
-
-::: '''Strzałki''' &nbsp; Zmienia kolejność trybów widoku.
-
-'''Szczegóły wybranego trybu:'''
-
-::: '''Widok kolumn:''' &nbsp; Pożądane kolumny można zobaczyć, jako "Pełne" lub "Krótkie". Jeżeli zdefiniowano własne kolumny w "Kolumnach niestandardowych" będą one oferowane tutaj.
-
-::: '''Kolejność sortowania:''' &nbsp; Określa kolejności sortowania, np. według nazwy pliku.
-
-::: '''Odwrócona:''' &nbsp; Malejąca kolejność sortowania, np. najnowsze i największe pliki jako pierwsze.
-
-'''Dodatkowe kolejności sortowania'''
-::: &nbsp; Pozwala na sortowanie według dodatkowych kolumn, np. najpierw według rozszerzenia, następnie według rozmiaru
-
-::: '''Kolor zakładki i ikony:''' &nbsp; Jeżeli pracujesz z zakładkami folderu (Ctrl+T), można zdefiniować tutaj kolor i ikony.
-
-::: '''Priority:''' &nbsp; Gives the view mode icon priority over icons loaded by other methods, e.g. from desktop.ini, or drive icon for root directory.
-
-::: '''Tło:''' &nbsp; Ustaw kolor tła w panelu plików. Na przykład, jest to przydatne do określenia innego koloru tła dla połączeń FTP lub wtyczek. Pozwala to natychmiast zobaczyć, kiedy panel pliku pokazuje taką lokalizację. Zaleca się wybranie koloru, który nieznacznie różni się od domyślnego koloru tła, np. bardzo jasnoniebieski podczas korzystania z białego tła.
-
-::: '''Tło 2:''' &nbsp; Kolor tła panela plików dla wierszy nieparzystych.
-
-::: '''Automatyczne uruchamianie poleceń:''' &nbsp; Polecenia do uruchomienia, gdy zmienia się tryb widoku. Obsługuje polecenia wewnętrzne cm_x oraz polecenia zdefiniowane przez użytkownika em_x.
-::: &nbsp; Umieścić * przed poleceniami w celu uruchomienia ich w każdym zmienionym katalogu oraz w tym trybie widoku. Bez *, polecenia są wykonywane tylko przy przełączaniu z innego trybu wyświetlania do tego widoku.
-::: &nbsp; Aby uruchomić polecenia, gdy jest tryb widoku, umieścić je za | (pionowa linia).
-'''przykład:''' cm_100percent|cm_50percent
-:::Rozwija aktywny panel do pełnej szerokości okna podczas aktywowania specyficznego trybu wioku (np. widok miniaturel) i powraca do widoku 50:50 po opuszczeniu tego trybu widoku.
-<br />
+Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprzez Konfiguracja - Ustawienia - [[Konfiguracja#konfiguracja - tryb-widoku|Tryb widoku]]. Pozwala na wybranie niestandardowego koloru tła i nagłówka, panela zakładki oraz ikony nagłówka a także trybu kolumn i kolejności sortowania.
+<br /><br />
 
 
 =====Drzewo=====
