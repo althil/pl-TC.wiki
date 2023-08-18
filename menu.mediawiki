@@ -1103,7 +1103,7 @@ Widok z dwoma drzewami
 
 =====Widok miniatur=====
 
-Widok miniatur pokazuje podgląd zdjęć dla różnych typów plików. Wielkość zdjęć podglądu można skonfigurować za pomocą [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__thumbnails.htm Konfiguracja - Miniatury] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm </nowiki></sup> , jak również kilka innych opcji. Oprócz miniatury i nazwy pliku, można wyświetlić pola zdefiniowane przez użytkownika, takie jak rozmiar pliku, lub (za pomocą wtyczki) cyfrowe informacja kamery jak czas ekspozycji.
+Widok miniatur pokazuje podgląd zdjęć dla różnych typów plików. Wielkość zdjęć podglądu można skonfigurować za pomocą <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__thumbnails.htm Konfiguracja - Miniatury] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - miniatury|Konfiguracja - Miniatury]] , jak również kilka innych opcji. Oprócz miniatury i nazwy pliku, można wyświetlić pola zdefiniowane przez użytkownika, takie jak rozmiar pliku, lub (za pomocą wtyczki) cyfrowe informacja kamery jak czas ekspozycji.
 
 Miniatury obecnie działają w trybie normalnego pliku, ale nie archiwa lub połączenia ftp. Niektóre wtyczki systemu plików mogą również obsługiwać teraz miniatury.
 <br /><br />
