@@ -1560,7 +1560,7 @@ Parametry specjalne:
 <br />
 
 
-<a id="Okno dialogowe:-Wybór-polecenia">'''Okno dialogowe: Wybór polecenia'''</a>
+<a id="Okno-dialogowe:-Wybór-polecenia">'''Okno dialogowe: Wybór polecenia'''</a>
 
 To okno dialogowe pozwala wybrać polecenia wewnętrzne z pliku totalcmd.inc, i określić nowe polecenia przechowywane w usercmd.ini lub wcmd_lng.ini dla określonego języka.
 
