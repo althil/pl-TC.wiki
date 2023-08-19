@@ -594,6 +594,7 @@ Zobacz również: [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box_
 <br /><br />
 
 
+<a id="Znajdź-pliki"></a>
 =====Szukaj=====
 
 Wyszukuje pliki i katalogi określone przez użytkownika. Może być również używane do wyszukiwania zawartości pliku. <br /> 
