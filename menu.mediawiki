@@ -187,7 +187,7 @@ Oba pliki są dobierane w następujący sposób:
 : - Jeżeli tylko jeden plik jest zaznaczony, a nie jest zaznaczony plik w oknie docelowym, to będzie porównywany plik w innym oknie, o tej samej nazwie (jeżeli istnieje)
 : - Jeżeli nie zostanie zaznaczony żaden plik, porównywany jest plik pod kursorem z plikiem w innym oknie, o tej samej nazwie
 
-Zobacz również: Okno dialogowe - [https://www.ghisler.ch/help/totalcmd/dialog_box__compare_by_content.htm Porównaj według zawartości]
+Zobacz również: Okno dialogowe - <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__compare_by_content.htm Porównaj według zawartości]-->[[przyciski#okno dialogowe: porównaj według zawartości|Porównaj według zawartości]]
 <br /><br />
 
 
