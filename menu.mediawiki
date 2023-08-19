@@ -2,26 +2,16 @@
 
 <!--[[https://www.ghisler.ch/wikide/images/b/be/MENU.png]]-->
 
-Menu główne programu Total Commander jest opisane w zwykłym pliku tekstowym. Plik ten zwykle znajduje się w podfolderze Language katalogu programu. 
+Menu główne programu Total Commander jest opisane w zwykłym pliku tekstowym. Plik ten zwykle znajduje się w podfolderze ''Language'' katalogu programu. 
 
-<!--
-Nazwy dostarczonych plików menu są uporządkowane zgodnie z następującą konwencją:
-
- WCMD_XXX.MNU 
-
-gdzie "XXX" odpowiada skrótowi odpowiedniego języka.
-
- WCMD_ENG.MNU   English
- WCMD_POL.MNU   Polskie
--->
-Polski plik menu nazywa się 
+Polski plik menu nazywa się :
 
  WCMD_POL.MNU
 
 Przed edycją, by [[menu#układ menu pliku:|zmienić menu]] należy zrobić kopie .
-<!--
-'''W przypadku plików językowych konieczne jest, aby były one skonstruowane zgodnie ze schematem WCMD_XXX.LNG, w przeciwnym razie Total Commander nie rozpozna ich jako plików językowych.'''
+Drugim przyciskiem myszy można użyć inne [[menu#menu kontekstowe|menu kontekstowe]] .
 
+<!--
 [[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
 -->
 
@@ -1548,6 +1538,34 @@ Wszystkie identyfikatory zaczynają się od liter '''cm_''' (abbr. dla polecenia
 
 Tylko identyfikatory, które są w '''totalcmd.inc''' mogą być używane! Można również bezpośrednio podać liczby podane w totalcmd.inc. Jednakże plik totalcmd.inc '''musi być obecny''' w środowisku wykonawczym, jeżeli chcesz korzystać z menu zewnętrznego.
 <br /><br />
+
+
+<a id="Menu lokalne">'''Menu lokalne'''</a>
+
+Total Commander oferuje menu lokalne (menu kontekstowe) dla kilku elementów interfejsu. Wszystkie te menu można otworzyć poprzez kliknięcie prawym przyciskiem myszki:
+: - W oknach plików można dotrzeć również do menu lokalnego również, naciskając klawisze '''SHIFT+F10'''. Jeżeli prawy przycisk myszki służy do wyboru plików, można dotrzeć do menu klikając prawym przyciskiem i przytrzymując go nieco dłużej (około 1 sekundę).
+: Dzięki poleceniu ''Kopiuj'' i ''Wytnij'' wybrane pliki mogą być kopiowane/przenoszone przez schowek. Możesz po prostu wybrać polecenie Wklej w menu kontekstowym ścieżki docelowej.
+: - W 64-bitowym systemie Windows, dodatkowe podmenu ''' "X64" ''' jest pokazane dla plików i katalogów. To menu pozwala na wykorzystanie 64-bitowego rozszerzenia powłoki z 32-bitowego Total Commandera. W wersji 64-bitowej, podmenu "X32" pozwala na wykorzystanie 32-bitowego rozszerzenia powłoki. Można [[menu#konfiguracja rozszerzenia powłoki menu kontekstowego|skonfigurować]], które rozszerzenie powłoki powinno być wyświetlane w przypadku problemów z niektórymi rozszerzeniami lub przyspieszyć ładowanie podmenu X64/X32.
+: Klient FTP, posiada również menu lokalne, które pozwala dodać określone pliki do listy w celu późniejszego pobrania.
+: - Zawiera również pasek przycisków menu lokalnego do edytowania lub usuwania pojedynczych przycisków.
+: - Możesz uzyskać Menu lokalne dla bieżącej ścieżki i katalogu, klikając prawym przyciskiem myszki na ścieżce i nazwie przycisku oraz liście dysków/przycisku dysku. Przycisk F8 posiada menu lokalne dla '''Kosza'''.
+<br />
+
+
+<a id="Konfiguracja-rozszerzenia-powłoki-menu-kontekstowego">'''Konfiguracja rozszerzenia powłoki menu kontekstowego'''</a>
+
+W tym oknie dialogowym można określić, które 64-bitowe rozszerzenia menu kontekstowego należy wykazać. Im mniej rozszerzeń jest pokazywane, tym szybciej będzie załadowane 64-bitowe menu. Jeżeli nie można jeszcze otworzyć 64-bitowego menu z powodu błędu w jednym z rozszerzeń powłoki, można przytrzymać wciśnięty klawisz SHIFT podczas otwierania 64-bitowego menu. W ten sposób będzie wyświetlany tylko w menu element "Konfiguracja", które pozwala wyłączyć rozszerzenia powłoki, które mogą być przyczyną problemu.
+
+'''Dostępne menu kontekstowe rozszerzenia powłoki:'''
+:: &nbsp; &nbsp; Lista dostępnych rozszerzeń menu kontekstowego, które nie zostały wykluczone
+:: '''Wyklucz''' &nbsp; Przenosi wybrane rozszerzenia menu kontekstowego listy z górnej do dolnej listy. Powoduje to wyłączenie ich z menu kontekstowego.
+:: '''Uwzględnij''' &nbsp; Przenosi wybrane rozszerzenia menu kontekstowego listy z dolnej do górnej listy. Powoduje to dołączenie ich do menu kontekstowego.
+'''Wyłączenie tych rozszerzeń w menu:'''
+:: &nbsp; &nbsp; Rozszerzenia menu kontekstowego wymienione tutaj nie będzie wyświetlany w menu X64.
+:: '''OK''' &nbsp; &nbsp; Zapisuje ustawienia
+:: '''Anuluj''' &nbsp; Ignoruje zmiany
+:: '''Pomoc''' &nbsp; Pokazuje tą stronę pomocy
+<br />
 
 
 <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
