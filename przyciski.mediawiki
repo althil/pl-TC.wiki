@@ -1196,7 +1196,7 @@ W systemach Windows 2000 i nowszych, można również zapytać, czy chcesz skopi
 <br /><br />
 
 
-<a id="F6:-Zmień-nazwę-/-Przenieś">'''''F6: Zmień nazwę / Przenieś'''''</a>
+<a id="F6:-Zmień-nazwę---Przenieś">'''''F6: Zmień nazwę / Przenieś'''''</a>
 
 Polecenie to pozwala na zmianę nazwy plików i katalogów całego [[przyciski#katalog źródłowy|katalogu źródłowego]] i może być stosowane, aby przenieść je do różnych katalogów lub nawet różnych napędów. Można także przenieść pliki w archiwach (spakuj & usuń).
 
