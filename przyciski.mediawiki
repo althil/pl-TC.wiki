@@ -1102,6 +1102,108 @@ Jeżeli utworzysz wiele plików równocześnie (z nową cechą "<1-10>[C]"), Not
 :::: <nowiki><</nowiki>1-3>[Y]-[M]-[D] todo notes [C].txt 2017-09-22 todo notes 1.txt,  2017-09-22 todo notes 2.txt, 2017-09-22 todo notes 3.txt
 
 
+<a id="F5:-Kopiuj">'''''F5: Kopiuj'''''</a>
+
+Tym poleceniem kopiujemy pliki i '''całe katalogi''' z [[przyciski#katalog źródłowy|katalogu źródłowego]] do innego katalogu.
+
+[[przyciski#zaznaczanie plików|Zaznacz]] pliki, które chcesz skopiować, i naciśnij '''F5'''.
+
+Aby skopiować plik w tym samym katalogu (pod inną nazwą), naciśnij '''SHIFT+F5'''. Aby skopiować wiele plików w ten sposób, można wybrać opcję '''Zmień nazwę każdego pliku oddzielnie''', Następnie zostaniesz poproszony o podanie nowej nazwy dla każdego pliku oddzielnie.
+
+Można również tworzyć skróty (pliki LNK) za pomocą '''CTRL+SHIFT+F5'''.
+
+'''Dialog kopiuj'''
+
+Otworzy się okno dialogowe, w którym można wpisać [[przyciski#katalog docelowy|ścieżkę docelową]] oraz maskę pliku. Domyślnie ścieżka w oknie docelowym jest przedstawiana razem z *.* jako maska pliku. Można użyć dowolnego typu właściwej nazwy pliku, w tym wyrażeń wieloznacznych, jako nazwy pliku docelowego. Jeżeli nie określisz żadnej ścieżki docelowej, pliki będą skopiowane do katalogu źródłowego. Naciśnij '''F5''' po raz drugi, aby wybrać tylko nazwę pliku bez ścieżki. '''Ctrl+Home''' umieszcza kursor bezpośrednio przed nazwą pliku (za ostatnim "\").
+
+W polu poniżej '''Tylko pliki tego typu''', można określić, że jedynie określone pliki powinny być skopiowane. Przykład: Można kopiować tylko pliki z rozszerzeniem *.txt (ma zastosowanie również do plików w podkatalogach!). Przycisk "+" pozwala na [[przyciski#znajdź pliki: ogólne|zdefiniować filtry wyszukiwania]], które oferują więcej opcji, które pliki powinny być skopiowane, np. według rozmiaru, daty/godziny, lub poprzez zawartość wtyczek Teraz można skopiować odpowiednie pliki. Na przykład, jeżeli chcesz, aby skopiować wszystkie pliki z obrazami RAW (.cr2), ale tylko wtedy, gdy istnieje plik jpg w tym samym katalogu. Można to zrobić za pomocą następującego wyboru ciągu znaków: *.jpg>*.cr2 . Uwaga: Filtr kopiowania będzie stosowany tylko dla wybranych plików oraz plików w wybranych folderach.
+
+Za pomocą przycisku oznaczonego [[przyciski#okno dialogowe: drzewo katalogu|Drzewo]] można wybrać katalog docelowy z drzewa katalogów. Jeżeli chcesz wybrać katalog z innego dysku, można określić napęd (włączając :) w oknie dialogowym przed wybraniem przycisku Drzewo.
+
+Z przyciskiem '''F2 Kolejka''', wybrane pliki będą dodane do ostatnio otwartego menedżera przesyłania w tle. Jest to przydatne do kopiowania wielu dużych plików jeden po drugim, co jest bardziej skuteczne niż wielu równolegle w tle.
+
+Można również dołączyć plik do innego pliku: Upewnij się, że potwierdzenie zastępowania nie jest wyłączone, a następnie po prostu skopiuj plik do pliku do którego chcesz go dołączyć. Total Commander pokaże okno potwierdzenia zastępowania, w którym można kliknąć przycisk "Dołącz".
+
+Pole wyboru '''Kopiuj uprawnienia NTFS''' umożliwia kopiowanie uprawnień określonych w systemie plików NTFS, takich jak, uprawnienia do odczytu i zapisu oraz właściciela pliku. Teraz również kopiowanie inspekcji, jeżeli jest do niej dostęp.
+
+Z opcją '''Weryfikacja''' włączona, Total Commander odczytuje skopiowany plik ponownie po zakończeniu kopiowania i porównuje swoje sumy kontrolne MD5 z oryginałem. Pamięć podręczną na dysku będzie pominięta.
+
+('''v>=9.12'''): Przy kopiowaniu plików z widoku gałęzi (Ctrl+B), teraz istnieje opcja '''Zachowaj ścieżki względne'''. Pozwala to na kopiowanie plików z pełną ścieżką względem aktualnego katalogu. W ten sposób struktura katalogów może być zachowana.
+
+Przycisk '''Opcje''' pozwalają ustawić opcje kopiowania nienadzorowanego: Domyślnie Total Commander pyta przed nadpisaniem plików. Przycisk ten umożliwia ustawienie domyślne na "Zastąp wszystko", "Pomiń wszystkie" lub "Zastąp wszystkie starsze". Pozwala również na ignorowanie atrybutów tylko do odczytu, ukrytych oraz systemowych podczas nadpisywania lub przenoszenia plików. Opcje rozszerzenia mogą być przypięte do pozostałych otwartych.
+
+Po wybraniu niektórych katalogów i/lub łączy w panelu '''docelowym''' będzie opcja kopiowania do wszystkich tych lokalizacji. Dokonuje się tego za pośrednictwem menedżera przesyłania w tle. Jeżeli wybierzesz normalne pliki w panelu docelowym, np. po Wyszukiwaniu - Wprowadzone do przeglądarki, Total Commander będzie kopiować do katalogów, w których znajdują się wybrane pliki.
+
+W polu "tylko pliki tego typu", można określić, które pliki skopiować, również w podkatalogach.
+'''Przykłady:'''
+*.txt *.doc &nbsp; spowoduje skopiowanie tylko plików tekstowych i doc
+*.* | *.bak *.old &nbsp; kopiuje wszystko z wyjątkiem bak i starych plików
+*.* | jakiś katalog1\ jakiś katalog2\ &nbsp; nie będzie kopiować plików w podkatalogach o nazwach jakiś katalog1 oraz jakiś katalog2
+
+'''Pakowanie i wypakowywanie'''
+
+Jeżeli katalog źródłowy pokazuje zawartość archiwum, wyświetlane jest [[przyciski#okno dialogowe: wypakuj|okno dialogowe do rozpakowania plików]]. Teraz można również rozpakować pliki bezpośrednio z archiwum na serwerze FTP! Pliki będą najpierw rozpakowane do katalogu tymczasowego, a następnie przesłane do zdalnego serwera. Działanie odwrotne (z FTP do archiwum) nie jest obsługiwane. Niebezpieczeństwo jest zbyt duże, że po długim pobieraniu, operacja pakowania się nie powiedzie, a pobrane pliki będą utracone.
+
+Alternatywnie jeżeli katalog docelowy pokazuje zawartość archiwum (oraz katalog źródłowy pokazuje normalny katalog), jest pokazany w [[przyciski#okno dialogowe: pakowanie|oknie dialogowym pakowania plików]].
+
+Jeżeli chcesz utworzyć nowe archiwum i spakować wybrane pliki do niego, po prostu naciśnij '''ALT+F5'''. Otworzy się okno dialogowe do pakowania plików. Za pomocą ALT+SHIFT+F5 pliki będą usunięte po zapakowaniu. ('''v>=9.12'''): Teraz można również pakować pliki bezpośrednio z jednego archiwum do drugiego!
+
+Jeżeli chcesz, aby rozpakować archiwum pod kursorem (lub wybrane archiwa), naciśnij '''ALT+F9'''. Po uprzednim podaniu katalogu docelowego (i ewentualnie maski pliku), wszystkie pliki z archiwum będą rozpakowane.
+
+'''Okno dialogowe postępu kopiowania'''
+
+Jeżeli jest dostępne okno dialogowe postępu kopiowania, pokazuje, ilość kopii i całkowitą ilość kopiowanych plików oraz całkowitą ilość bajtów. Klikając na te liczby, można przełączyć do pozostałej ilości plików/bajtów (pokazanych ze znakiem minus).
+Pakowanie/rozpakowywanie (pakerami ZIP, TAR, RAR i niektórymi zewnętrznymi wtyczkami) oraz operacje kopiowania mogą być przeniesione do '''tła''' przez naciśnięcie przycisku 'tło' '''dw trakcie operacji kopiowania'''. Pozwala to na obsługę innych zadań w Total Commanderze podczas operacji. Pełne nazwy są wyświetlane po najechaniu myszką nad wyświetlane nazwy.
+Teraz też jest możliwość przeniesienia operacji w tle z powrotem na pierwszy plan, jeżeli żadne inne okno nie jest otwarte w Total Commanderze.
+Być może trzeba będzie nacisnąć klawisz F2 lub Ctrl+R, aby odświeżyć katalog po zakończeniu operacji w tle. Inaczej zmodyfikowane pliki nie będą mogły być pokazane.
+
+'''Okno dialogowe nadpisywania'''
+
+[[przyciski#okno dialogowe: nadpisz|To okno dialogowe]] pojawi się, gdy plik już istnieje w katalogu docelowym. Można wybrać, czy chcesz zastąpić lub pominąć ten plik, aby zastąpić tylko starsze pliki, albo zastąpić lub pominąć wszystkie istniejące pliki.
+
+Przycisk '''Więcej opcji >>''' otwiera menu kontekstowe, które oferuje więcej poleceń: Porównywanie według zawartości, zmiana nazwy docelowej i opcja automatycznej zmiany nazw: W przypadku kolizji nazwy, albo nazwy kopiowanego pliku lub nazwy pliku docelowego nazwa jest zmieniana automatycznie w celu zachowania zarówno starego jak i nowego pliku. Ponadto, można zastąpić wszystkie pliki, które są starsze lub w tym samym wieku, lub skopiować wszystkie mniejsze lub wszystkie większe pliki.
+
+W normalnej funkcji kopiuj/przenieś, okno nadpisywania może opcjonalnie wyświetlać miniaturki plików źródłowych i docelowych oraz niestandardowe pola z zawartością wtyczek. Jest to szczególnie przydatne przy kopiowaniu zdjęć. Miniaturki/ikony obsługuje normalne menu kontekstowe prawego kliknięcia myszką.
+
+Okno dialogowe nadpisywania obsługuje kilka skrótów klawiszowych:
+- Alt+Podkreślona litera dla przycisków
+- F3 do wyświetlienia pliku górnego (docelowy)
+- Shift+F3 aby wyświetlić plik dolny (źródłowy)
+- Alt+F3/Alt+Shift+F3 aby zobaczyć plik bez wtyczek
+- Ctrl+F3 porównanie dwóch plików według zawartości
+- Ctrl+Shift+F3 aby użyć wewnętrznego narzędzia porównywania, jeżeli narzędzie zewnętrzne zostało zdefiniowane za pomocą wincmd.ini
+
+
+W systemach Windows 2000 i nowszych, można również zapytać, czy chcesz skopiować plik "Jako administrator". Zostanie uruchomiony mały program, tcmadmin.exe, który następnie wykonuje żądaną operację z uprawnieniami innego użytkownika (lub udzielonych uprawnień w Vista, gdy jest już zalogowany jako administrator). Program kończy się po określonym czasie zdefiniowanym przez użytkownika a określonym przez AdminTimeout w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]]. W tym okresie nie będzie można ponownie prosić o podanie hasła administratora. Tcmadmin nie będzie również mógł zakończyć, gdy jest aktywny, np. przy kopiowaniu plików jako administrator w tle wątku.
+
+
+<a id="F6:-Zmień-nazwę-/-Przenieś">'''''F6: Zmień nazwę / Przenieś'''''</a>
+
+Polecenie to pozwala na zmianę nazwy plików i katalogów całego [[przyciski#katalog źródłowy|katalogu źródłowego]] i może być stosowane, aby przenieść je do różnych katalogów lub nawet różnych napędów. Można także przenieść pliki w archiwach (spakuj & usuń).
+
+[[przyciski#zaznaczanie plików|zaznacz]] pliki i/lub katalogi, których nazwę chcesz zmienić lub przenieść, a następnie naciśnij zamiast tego '''F6'''. Jeżeli chcesz tylko zmienić nazwę pliku na ustaloną, naciśnij SHIFT+F6 Otworzy się ustalone okno edycji wokół pliku którego nazwa ma być zmieniona. Naciskając '''Shift+F6''' ponownie wybierz tylko nazwę pliku, bez rozszerzenia. '''Ważne:''' Musisz nacisnąć '''ENTER''' aby potwierdzić, że chcesz zmienić nazwę pliku. Kliknięcie na zewnątrz ustalonego okna edycji działanie będzie anulowane. Jeżeli nie podoba się ustalona nazwa okna po kliknięciu dwa razy tego samego pliku, należy dodać ciąg '''InplaceRename=0''' do sekcji '''[Configuration]''' w wincmd.ini. Przy zmianie nazwy pliku ZIP do pliku EXE, Total Commander zapyta, czy chcesz utworzyć samorozpakowujące archiwum ZIP. Jeżeli wybierzesz 'tak', to plik EXE zostanie przekształcony.
+
+'''F6''' otwiera okno dialogowe, w którym można wpisać [[przyciski#katalog docelowy|ścieżkę docelową]] oraz maskę pliku. Jako domyślna ścieżka jest pokazana w oknie docelowym. Jeżeli nie określono katalogu docelowego, katalog źródłowy przyjmuje się, tzn. można zmienić nazwy plików. Jeżeli nie określono maski pliku, nazwa pliku nie będzie zmieniona. Dodatkowo, można wybrać katalog docelowy z drzewa katalogów, naciskając przycisk [[przycisk#okno dialogowe: drzewo katalogu|drzewo]] Zobacz również [[przyciski#f5: kopiuj|kopiuj (F5)]].
+
+'''SHIFT+F6''' po wybraniu wielu plików otwiera się okno dialogowe, które pozwala określić symbole wieloznaczne (* oraz ?) do zmiany nazwy wielu plików. ('''v>=9.12'''): Można wybrać opcję '''Zmiany nazwy każdego pliku oddzielnie''', następnie będziesz poproszony o podanie nowej nazwy dla każdego pliku oddzielnie.
+
+('''v>=9.12'''): Po użyciu '''SHIFT+F6''' za pomocą jednego pliku można teraz naciskać strzałki w górę/w dół, aby przejść do poprzedniego/następnego pliku. Jeżeli nazwa została zmieniona, nazwa pliku zostanie zmieniona.
+
+Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta jest niedostępna. Wyjątek: Można zmienić nazwę pojedynczych plików/katalogów za pomocą Shift+F6 wewnątrz archiwum ZIP.
+
+Aby zmienić nazwę dużej ilości plików według ustalonego schematu, można użyć nowego oddzielnego [[przyciski#narzędzie wielokrotnej zmiany nazwy|Narzędzia wielokrotnej zmiany nazwy]] '''(Ctrl+M)'''.
+
+
+<a id="Katalog-źródłowy">'''Katalog źródłowy'''</a>
+
+Dwa okna dialogowe listy w Total Commanderze, każde wyświetla zawartość katalogu. Jedno otoczone ramką posiada '''katalog źródłowy'''. To okno listy reaguje na dane z klawiatury, tak jak klawisz kursora lub klawisz ENTER.
+
+
+<a id="Katalog docelowy">'''Katalog docelowy'''</a>
+
+Jest to katalog, do którego są kopiowane/przenoszone pliki. Katalog zostanie utworzony automatycznie, jeżeli jeszcze nie istnieje .. lub \ jest również akceptowany w katalogu docelowym i odnosi się do katalogu '''źródłowego'''. Jeżeli nie jest określony cel, przyjmuje się katalog źródłowy.
+
+
 <!--
 <br /><br /> &nbsp;
 -->
