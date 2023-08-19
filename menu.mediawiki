@@ -421,8 +421,29 @@ Pozwala ustawić lub zmienić komentarz pliku zapisany w pliku o nazwie descript
 
 Uwaga: Komentarze pracują tylko z normalnymi plikami, a nie z plikami w archiwach (ZIP itp.), na serwerach FTP, lub wtyczkach.
 
-Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box___edit_comment.htm Okno dialogowe - Edycja komentarza], Aby zobaczyć więcej szczegółów!
+Zobacz <!--[https://www.ghisler.ch/help/totalcmd/dialog_box___edit_comment.htm Okno dialogowe - Edycja komentarza]-->[[menu#okno dialogowe - edytuj komentarz|Okno dialogowe - Edycja komentarza]], Aby zobaczyć więcej szczegółów!
 <br /><br />
+
+
+<a id="Okno-dialogowe---Edytuj-komentarz">'''Okno dialogowe - Edytuj komentarz'''</a>
+
+To okno dialogowe pozwala na ustawianie i/lub zmianę komentarza dla pliku. Możesz to osiągnąć albo przez menu Pliki, lub za pomocą Ctrl+Z.
+
+:: '''Edycja komentarza dla''' &nbsp; Pokazuje nazwę pliku, dla którego można ustawić komentarz.
+
+:: '''<nowiki><</nowiki>Pole edycyjne>''' &nbsp; Tutaj można wprowadzić komentarz. Podczas korzystania z descript.ion, długość komentarza jest ograniczona do (nowość) 4095 znaków. Należy pamiętać, że niektóre narzędzia nie obsługują komentarzy dłuższych niż 511 znaków. Pojawi się sygnał ostrzeżenia, a ilość znaków będzie wytłuszczona, gdy długość komentarza przekroczy 511 znaków.
+:: &nbsp; &nbsp; Komentarz może mieć wiele wierszy, teraz również podczas korzystania z plików descript.ion. Komentarz zostanie automatycznie zmieniony na właściwy format. Preferowany komentarz formatu można ustawić w [[Konfiguracja#konfiguracja - działanie|Konfiguracja - Działania]]. Jeżeli tylko zostanie znaleziony plik komentarza nie preferowanego typu, komentarz w tym pliku zostanie zmieniony.
+<!--'''Nowość w TC9:'''  Support for Unicode comments using UTF-16 or UTF-8 format. By default, comments will be stored as plain text (ANSI) unless the file name and/or comment contains Unicode characters from a different code page.-->
+'''(v>=TC9):'''  Obsługa komentarzy Unicode w formacie UTF-16 lub UTF-8. Domyślnie komentarze będą przechowywane jako zwykły tekst (ANSI), chyba że nazwa pliku i/lub komentarz zawiera znaki Unicode z innej strony kodowej
+
+:: '''Użyj czcionki OEM (DOS)''' &nbsp; Wyświetl komentarz używając czcionki DOS (np. Terminal). Jest to przydatne dla komentarzy w plikach files.bbs, które są zapisywane przy użyciu zestawu znaków DOS. Rzeczy takie jak linie lub inne techniki ASCII mogą być wyświetlany tylko przy użyciu czcionki systemu DOS.
+
+:: '''F2 OK''' &nbsp; Kliknij ten przycisk lub naciśnij klawisz F2, aby zapisać komentarz.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe i ignoruje zmiany. Skrót: '''ESC'''
+
+:: '''Pomoc''' &nbsp; Otwiera okno dialogowe pomocy.
+<br />
 
 
 ======Drukuj Listę plików======
