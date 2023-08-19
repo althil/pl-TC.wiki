@@ -1328,6 +1328,49 @@ Jeżeli katalog źródłowy pokazuje zawartość archiwum, odpowiadający paker 
 operację usuwania można przenieść do '''tła''' poprzez naciśnięcie przycisku 'tło' '''podczas operacji usuwania'''.
 
 Gdy usuwanie nie powiedzie się w Windows XP/2000/NT/Vista/7, będziesz zapytany czy chcesz usunąć plik/katalog "Jako Administrator". Zobacz [[przyciski#f5: kopiuj|F5: Kopiuj]] aby uzyskać szczegółowe informacje na temat tej opcji.
+<br /><br />
+
+
+<a id="Przeciągnij & Upuść">'''Przeciągnij & Upuść'''</a>
+
+Zaznacz niektóre pliki, kliknij na nich lewym przyciskiem myszki i przytrzymaj go. Przesuń kursor myszki do drugiego okna pliku lub innej aplikacji, która obsługuje Przeciągnij & Upuść. Wskaźnik myszy zmieni swój kształt w trakcie tego procesu:
+
+Przekreślony okrąg oznacza, że aplikacja nad którą znajduje się wskaźnik nie akceptuje przeciągania i upuszczania, lub przeciągane pliki mają złe rozszerzenie.
+
+Strzałka z trzech małych kwadratów dołączonych do niego oznacza, że aplikacja jest gotowa zaakceptować pliki. Jeżeli teraz zwolnisz lewy przycisk myszki pliki zostaną zaakceptowane przez aplikację.
+
+&nbsp; Jeżeli wskaźnik myszki znajduje się nad podkatalogiem lub archiwum (w oknie Total Commandera), pojawi się ramka wokół niego. Oznacza to, że wybrane pliki zostaną przeniesione/skopiowane tam po zwolnieniu lewego przycisku myszki. Jeżeli cały katalog docelowy jest pełen wpisów, można wykonać przeciąganie do katalogu docelowego, po zwolnieniu nieco plików powyżej lub poniżej katalogu docelowego.
+
+Przyciski '''Podgląd (F3), Edycja (F4)''' oraz '''Usuń (F8)''' mogą być również celem dla działań Przeciągnij & Upuść. Zainicjowane działania są takie same, jak gdyby po bezpośrednim naciśnięciu przycisku(ów).
+
+Można również upuszczać pliki na '''pasek przycisków'''. Po przeciągnięciu pliku na ikonę, zostanie uruchomiony odpowiedni program z tego pliku (lub pierwszego zaznaczonego pliku). Po przeciągnięciu pliku na puste miejsce na pasku, lub jeżeli trzymasz wciśnięty klawisz '''SHIFT''' podczas upuszczania, plik zostanie '''wstawiony''' do paska w tym miejscu.
+
+Jeżeli ustawiono Total Commandera w trybie wyboru lewym przyciskiem myszki, można użyć prawego przycisku myszki również do przeciągania i upuszczania. W tym przypadku, można uzyskać dostęp do menu podczas usuwania plików, które pozwala na wybór pomiędzy kopiowaniem, przenoszeniem, oraz tworzeniem skrótu. Aby użyć metody przeciągnij i upuść w trybie wyboru prawym przyciskiem, należy przytrzymać klawisz Shift '''przed''' rozpoczęciem przeciągania.
+
+'''Przykłady dla Przeciągnij & Upuść:'''
+
+: - Przeciąganie zaznaczonych plików z katalogu głównego do katalogu docelowego. Spowoduje to skopiowanie plików po potwierdzeniu przez użytkownika.
+
+: - Przeciąganie plików do podkatalogu i kopiowanie ich tam. Można również upuścić je na listę rozwijalną dysku, przyciski dysku, a nawet pasek aktualnego katalogu (na pojedyncze części nazwy, lub otwartych podkatalogów po najechaniu na nie wskaźnikiem myszki).
+
+: - Przytrzymanie wciśniętego klawisza '''ALT''' lub '''SHIFT''' powoduje '''przeniesienie''' plików zamiast ich kopiowania. Zostanie to pokazane znakiem minus (-) na kursorze przeciągania. 
+('''''v>=9.12'''''): Aby przenieść pliki, można przed zwolnieniem lewego przycisku myszki nacisnąć prawy przycisk, a następnie zwolnić lewy!
+
+: - Przytrzymanie wciśniętych klawiszy '''CTRL''' i '''SHIFT''' powoduje '''utworzenie skrótów''' do plików zamiast ich kopiowania. Zostanie to pokazane znakiem strzałki na kursorze przeciągania.
+
+: - Przeciągnij pliki do archiwum, aby '''dodać''' je do tego archiwum.
+
+: - Podczas przeciągania plików do osobnego panela drzewa, można nacisnąć spację, aby rozwinąć/zwinąć gałąź drzewa podczas przeciągania. Total Commander automatycznie rozwija gałąź, jeżeli pozostaje przez chwilę na nie rozwiniętym katalogu. Kursor myszki sygnalizuje to miganiem.
+
+: - Można przeciągnąć pojedynczy plik do drukarki w folderze drukarek, aby go wydrukować. Jeżeli plik jest skojarzony z programem do drukowania, to program zostanie załadowany i plik zostanie wydrukowany. Folder drukarek można otworzyć za pomocą menu Start systemu Windows (Ustawienia - Drukarki).
+
+: - Niektóre inne programy takie jak Paint, Write, Cardfile i kilka shareware obsługują również Przeciągnij & Upuść. Wystarczy po prostu spróbować. (Ostrożnie z koszem, będzie usuwać pliki!)
+
+: - Możesz przeciągnąć plik do paska zadań w systemie Windows, ale nie można upuścić go tam. Zamiast przeciągania plików do paska zadań, sprowadź skojarzony program do przodu, dzięki czemu można upuścić tu pliki.
+
+: - Można upuścić pliki na pulpit, a nawet do folderów Eksploratora. Aby utworzyć łącze, przytrzymaj Ctrl+Shift.
+
+: - Przeciągnij plik do wiersza poleceń, aby dodać do niego jego krótką nazwę (DOS). Aby dodać długą nazwę, należy zamiast tego nacisnąć Ctrl+Enter. Przytrzymanie wciśniętego klawisza Shift dodaje nazwę z pełną ścieżką.
 <br />
 
 
