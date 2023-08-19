@@ -138,7 +138,7 @@ skrótem dla tej funkcji jest '''ALT+SHIFT+F9'''.
 <br /><br />
 
 
-
+<a id="Porównaj-według-zawartości"></a><!--Porównaj-według-zawartości-->
 =====Porównaj wg zawartości=====
 
 Porównuje zawartość dwóch plików. Różnice są podświetlone w podwójnej liście.
