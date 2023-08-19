@@ -1066,10 +1066,10 @@ Przycisk 18 . Uruchamia Notatnik. TC może używać to w trybie [[przyciski#f4: 
 Klawiszem '''ALT''', można przełączać się pomiędzy zewnętrzną i wewnętrzną przeglądarką oraz za pomocą '''SHIFT''' pomiędzy jednym a wieloma plikami (tylko w wewnętrznej przeglądarce). Za pomocą '''ALT+SHIFT+F3''', przeglądarka uruchamiana jest bez ładowania żadnych wtyczek lub widoku multimedialnego.
 
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, pliki zostaną rozpakowane automatycznie do przeglądania. Pliki są rozpakowywane do katalogu określonego przez zmienną środowiskową '''temp'''. Można ustawić go poprzez '''Panel sterowania''', na przykład '''c:\temp'''. Jeżeli katalog ten nie istnieje, używany jest katalog programu Total Commandera. Podkatalog \ _tc jest zostaje utworzony, w którym przechowywane są wszystkie pliki tymczasowe. Kiedy Total Commander zostaje zamknięty, ten katalog jest usuwany (pod warunkiem, że jest pusty).
-<br />
+<br /><br />
 
 
-<a id="F4:-Edycja">'''F4: Edycja'''</a>
+<a id="F4:-Edycja">'''''F4: Edycja'''''</a>
 
 Umieść pasek kursora (mały prostokąt) nad plikiem, który chcesz edytować i naciśnij '''F4'''. Zostanie uruchomiony edytor wybrany w oknie dialogowym konfiguracji, i załaduje wybrany plik. Jako domyślny, w Windows uruchomi '''notatnik'''. Jest ograniczony do '''plików tekstowych''' o ograniczonej wielkości. Jeżeli chcesz edytować pliki różnych typów, wystarczy dwukrotnie kliknąć na plik i nacisnąć '''ENTER'''. Zostanie uruchomiony program skojarzony z plikiem. Można skojarzyć rozszerzenia plików danych z programami za pomocą '''Pliki - Skojarz z'''.
 
