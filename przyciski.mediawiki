@@ -1331,7 +1331,7 @@ Gdy usuwanie nie powiedzie się w Windows XP/2000/NT/Vista/7, będziesz zapytany
 <br /><br />
 
 
-<a id="Przeciągnij---Upuść">'''Przeciągnij & Upuść'''</a>
+<a id="Przeciągnij-i-Upuść">'''Przeciągnij & Upuść'''</a>
 
 Zaznacz niektóre pliki, kliknij na nich lewym przyciskiem myszki i przytrzymaj go. Przesuń kursor myszki do drugiego okna pliku lub innej aplikacji, która obsługuje Przeciągnij & Upuść. Wskaźnik myszy zmieni swój kształt w trakcie tego procesu:
 
