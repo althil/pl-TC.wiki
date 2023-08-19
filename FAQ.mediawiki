@@ -2,18 +2,18 @@
 
 ;P - Jakie można streścić najważniejsze cechy programu Total Commander i co można z nich uzyskać ?
 
-:O - Total Commander oprócz tego , że w pełni zastępuje Explorator (przeciąganie i upuszczanie), upraszcza w łatwy sposób:
-* Zmienianie nazw wielu plikom naraz , usuwanie całych drzew struktury katalogów, rozszerzone kopiowanie 
-* Okna z kartami (zakładkami) umożliwiają zarządzanie wieloma różnymi folderami jednocześnie.
-* Zarządzanie archiwami. Archiwa są traktowane jak podfoldery. Możesz bezpośrednio kopiować pliki do i z archiwów.
+:O - Total Commander oprócz tego , że w pełni zastępuje Explorator ([[przyciski#przeciągnij i upuść|przeciąganie i upuszczanie]]), upraszcza w łatwy sposób:
+* Zmienianie nazw wielu plikom naraz , usuwanie całych drzew struktury katalogów, rozszerzone [[przyciski#f5: kopiuj|kopiowanie]] 
+* Okna z kartami ([[menu#zakładki foldera|zakładkami]]) umożliwiają zarządzanie wieloma różnymi folderami jednocześnie.
+* Zarządzanie archiwami. [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Archiwa]] są traktowane jak podfoldery. Możesz bezpośrednio kopiować pliki do i z archiwów.
 * Wbudowany klient FTP. Plikami zdalnymi i podfolderami zdalnymi można zarządzać w taki sam sposób, jak plikami  lokalnymi. W tym możliwość pobrania listy plików.
-* Szybki dostęp do ulubionych programów i dokumentów za pomocą menu użytkownika, paska przycisków, menu podręcznego lub aliasów zdefiniowanych przez użytkownika wpisanych w wierszu poleceń programu Total Commander.
-* Wbudowana przeglądarka plików do przejrzenia i zawartości. Zintegrowana umożliwia od razu przeglądanie tekstu, Unicode, HTML, grafiki bitmapowej, multimediów i plików RTF. Umożliwia przeglądanie plików o niemal dowolnym rozmiarze (do 2^63 bajtów).
-* Ulepszona funkcja wyszukiwania z wyszukiwaniem pełnotekstowym w dowolnych plikach na wielu dyskach.
-* Narzędzie do porównywania dwóch plików. Zawiera funkcje do zarządzania różnicami i ręcznej edycji plików.
-* Wiersz poleceń do wykonywania poleceń wpisywanych przez użytkownika.
-* Bardzo wysoce konfigurowalny. Tak więc Total Commander można dostosować do własnych potrzeb (w tym wizualnie).
-* Rozszerzalna funkcjonalność dzięki wtyczkom i dodatkom. Wiele rozszerzeń jest dostępnych do wielu różnych celów.
+* Szybki dostęp do ulubionych programów i dokumentów za pomocą menu użytkownika, paska przycisków, [[menu#menu lokalne|menu podręcznego]] lub aliasów zdefiniowanych przez użytkownika wpisanych w wierszu poleceń programu Total Commander.
+* [[TC-box#wbudowana wewnętrzna przeglądarka pliku (F3)|Wbudowana przeglądarka plików]] do przejrzenia i zawartości. Zintegrowana umożliwia od razu przeglądanie tekstu, Unicode, HTML, grafiki bitmapowej, multimediów i plików RTF. Umożliwia przeglądanie plików o niemal dowolnym rozmiarze (do 2^63 bajtów).
+* Ulepszona funkcja wyszukiwania z [[menu#znajdź pliki|wyszukiwaniem pełnotekstowym]] w dowolnych plikach na wielu dyskach.
+* Narzędzie do [[menu#porównaj według zawartości|porównywania]] dwóch plików. Zawiera funkcje do zarządzania różnicami i ręcznej edycji plików.
+* [[TC-box#parametry wiersza poleceń|Wiersz poleceń]] do wykonywania poleceń wpisywanych przez użytkownika.
+* Bardzo wysoce [[Konfiguracja|konfigurowalny]]. Tak więc Total Commander można dostosować do własnych potrzeb (w tym wizualnie).
+* Rozszerzalna funkcjonalność dzięki [[Pluginy|wtyczkom]] i dodatkom. Wiele rozszerzeń jest dostępnych do wielu różnych celów.
 
 <br>
 
