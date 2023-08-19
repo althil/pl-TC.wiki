@@ -8,8 +8,8 @@ Polski plik menu nazywa się :
 
  WCMD_POL.MNU
 
-Przed edycją, by [[menu#układ menu pliku:|zmienić menu]] należy zrobić kopie .
-Drugim przyciskiem myszy można użyć inne [[menu#menu kontekstowe|menu kontekstowe]] .
+Przed edycją, by [[menu#układ menu pliku:|zmienić menu]] należy zrobić kopie . <br />
+Inne menu pojawia się przy użyciu drugiego przycisku - [[menu#menu lokalne|menu kontekstowe]] .
 
 <!--
 [[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
