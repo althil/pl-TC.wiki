@@ -1079,7 +1079,7 @@ Jeżeli używasz edytora wielu dokumentów i został on już uruchomiony po naci
 <br /><br />
 
 
-<a id="SHIFT+F4:-Nowy-plik-tekstowy">'''''SHIFT+F4: Nowy plik tekstowy'''''</a>
+<a id="SHIFT-F4:-Nowy-plik-tekstowy">'''''SHIFT+F4: Nowy plik tekstowy'''''</a>
 
 Po naciśnięciu '''Shift+F4''', zostaniesz poproszony o podanie nazwy nowego pliku tekstowego. TNastępnie ten nowy plik zostanie utworzony, a edytor wybrany w oknie konfiguracji zostanie otwarty raem z nim. Domyślnie będzie uruchomiony notatnik '''Windows'''. Będzie działać tylko z plikami tekstowymi. Jeżeli chcesz utworzyć pliki różnych typów, mona kliknąć prawym przyciskiem myszki na tło panelu plików lub aktualną ścieżkę i wybrać typ pliku z podmenu '''Nowy'''.
 
