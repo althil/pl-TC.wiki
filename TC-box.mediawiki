@@ -1581,6 +1581,7 @@ Total Commander korzysta z bezpłatnej biblioteki Delphi TRegExpr napisanej prze
 Niektóre z powyższych wyjaśnień są z pliku pomocy dla tej biblioteki.
 
 
+<a id="Wbudowana-wewnętrzna-Przeglądarka-pliku-(F3)"></a>
 ==Wbudowana wewnętrzna Przeglądarka pliku (F3)==
 
 Wbudowana przeglądarka plików umożliwia wyświetlanie plików prawie nieograniczonej wielkości (teraz do 2^63 bajtów) w formacie tekstowym, Unicode, HTML, binarnym lub szesnastkowym, '''obrazów (bmp, jpg, gif, png), plików multimedialnych''', a teraz również plików '''RTF'''. W pamięci przechowywana jest tylko mała część pliku (z wyjątkiem obrazów), a ładowanie pozostałej zawartości odbywa się automatycznie przy przewijaniu tekstu.
