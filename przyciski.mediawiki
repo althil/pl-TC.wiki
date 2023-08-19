@@ -990,7 +990,7 @@ Powyższe symbole pojawiają się również na liście porównywanych plików, p
 :: &nbsp; &nbsp; Przekreślone kółko jest wyświetlane dla plików, które są wykluczone z synchronizacji, np. dla plików, które różnią się tylko wielkością liter jak aa.txt i AA.txt.
 
 :: '''duplikaty''' &nbsp; &nbsp; Pokazuje pliki istniejące po obu stronach.
-:: ''single''' &nbsp; &nbsp; Pokazuje pliki, które istnieją tylko po jednej stronie.
+:: '''single''' &nbsp; &nbsp; Pokazuje pliki, które istnieją tylko po jednej stronie.
 
 '''Przesunięcie czasowe FTP dt=..h'''
 :: &nbsp; &nbsp; Ta opcja jest wyświetlana tylko podczas porównywania katalogu lokalnego z katalogiem w sieci.
