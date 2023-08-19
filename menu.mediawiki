@@ -1477,7 +1477,45 @@ Sprawdzenie w tle dostępnych nowych wersji
 =====O Total Commanderze=====
 
 Okienko `About` z ogólnymi informacjami o programie 
-<br />
+<br /><br />
+
+<a id="Układ menu pliku:" title="Zmiana menu głównego">'''Układ menu pliku:'''</a>
+
+Plik menu jest zwykłym plikiem tekstowym, który opisuje menu główne. Jeżeli chcesz zmienić menu główne strony, należy zapisać go pod inną nazwą, '''w innym wypadku zostanie zastąpiony następną aktualizacją!!'''
+
+: - &nbsp; Każde podmenu zaczyna się poleceniem '''POPUP''', a następnie tytułem podmenu w '''podwójnym cudzysłowie''' (''' " '''). Menu podręczne może mieć same podmenu. W tytule, litera przed & będzie podkreślona i można na nią przełączyć za pomocą '''ALT+Litera'''. Przykład menu kontekstowego:
+ POPUP "&Pliki"
+
+:: - &nbsp; Element menu jest zdefiniowany w następujący sposób: Po poleceniu '''MENUITEM''' następuje tekst elementu w '''podwójnym cudzysłowie''', a następnie '''przecinek''', a na końcu identyfikator polecenia menu. Listę wszystkich identyfikatorów można znaleźć w '''totalcmd.inc'''. Total Commander korzysta z tego pliku do tłumaczenia identyfikatorów na liczby. Należy otworzyć ten plik notatnikiem i wydrukować jeżeli planujesz zmienić menu główne. W tekście element menu, znaki \'''t''' będą konwertowane do tabulatora. Przykład dla elementu menu:
+: &nbsp; '''MENUITEM "&Spakuj...\tALT+F5", cm_PackFiles'''
+
+: - &nbsp; Dzięki poleceniu '''MENUITEM SEPARATOR''' można dodać poziomą linię.
+
+: - &nbsp; Każdy POPUP menu kontekstowego kończy polecenie '''END_POPUP'''. Przykład:
+ POPUP "&Pliki" 
+   MENUITEM "&Zmiana atrybutów...", cm_SetAttrib
+   MENUITEM "&Spakuj...\tALT+F5", cm_PackFiles
+   MENUITEM SEPARATOR
+   POPUP "&Więcej poleceń"
+     MENUITEM "&Skojarzenie...", cm_associate
+     MENUITEM "&Oblicz zajmowaną przestrzeń...", cm_GetFileSpace
+   END_POPUP
+END_POPUP
+
+'''Polecenia specjalne:'''
+
+: - &nbsp; Dzięki poleceniu '''STARTMENU''' można wstawić menu '''Starter''' w aktualnej pozycji w '''pasku menu głównego'''.
+
+: - &nbsp; Dzięki poleceniu '''HELP_BREAK''' można wstawić przerwę w menu głównym. Po tej przerwie, wszystkie menu będą prawidłowo dostosowane. '''Uwaga:''' STARTMENU nie można wykonać bezpośrednio po HELP_BREAK!
+
+'''Identyfikatory:'''
+
+Wszystkie identyfikatory zaczynają się od liter '''cm_''' (abbr. dla polecenia). Identyfikatory, które rozpoczynają się '''cm_src''' oddziaływają na katalog źródłowy. Identyfikatory z '''cm_left''' oddziaływują na lewe '''cm_right''' oddziaływują na prawe okno katalogu.
+
+Tylko identyfikatory, które są w '''totalcmd.inc''' mogą być używane! Można również bezpośrednio podać liczby podane w totalcmd.inc. Jednakże plik totalcmd.inc '''musi być obecny''' w środowisku wykonawczym, jeżeli chcesz korzystać z menu zewnętrznego.
+<br /><br />
+
+
 <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 
 
