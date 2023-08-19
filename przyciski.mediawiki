@@ -1019,7 +1019,7 @@ Powyższe symbole pojawiają się również na liście porównywanych plików, p
 <br />
 
 
-<a id="Okno dialogowe: Synchronizacja">'''Okno dialogowe: Synchronizacja'''</a>
+<a id="Okno-dialogowe:-Synchronizacja">'''Okno dialogowe: Synchronizacja'''</a>
 
 Tutaj można rozpocząć aktualnie operację synchronizacji. Można określić katalog docelowy odpowiednio dla plików w oknie po lewej i prawej stronie. Jeżeli wstawisz ciąg ''' 'zip:' ''' przed ścieżką, pliki będą spakowane do podanego archiwum ZIP. Aktualnie nie ma innych obsługiwanych kompresorów.
 
