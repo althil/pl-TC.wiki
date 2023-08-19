@@ -857,6 +857,7 @@ Pokazuje udziały administracyjne jak C$ na komputerze zdalnym. Normalnie trzeba
 <br /><br />
 
 
+<a id="FTP"></a>
 =====FTP Połączenia=====
 
 Total Commander zawiera wbudowanego klienta FTP. Klient ten umożliwia jednoczesny dostęp poprzez Internet lub intranet do '''maksymalnie 10 serwerów FTP'''. Obsługiwane jest nie tylko pobieranie i wysyłanie plików, lecz także bezpośrednie przesyłanie plików pomiędzy zdalnymi serwerami. Funkcje plików klienta FTP działają dokładnie w taki sam sposób, jak funkcje Total Commandera tj. '''kopiuj''' (F5), '''zmień nazwę''' (SHIFT+F6), '''usuń''' (F8), '''utwórz katalog''' (F7), oraz '''kopiuj do tego samego katalogu''' (Shift+F5). '''F5 - F2''' kopiowanie plików w tle bez wpływu na opcję "tło". W tym przypadku, pliki zostaną dodane do ostatniego otwartego menedżera przesyłania w tle.
