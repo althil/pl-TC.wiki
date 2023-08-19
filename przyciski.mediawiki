@@ -1308,7 +1308,7 @@ Jeżeli tworzenie katalogu zakończy się niepowodzeniem w Windows XP / 2000 / N
 ::: <nowiki><</nowiki>Kopiu z [N] Kopiuj z nazwy  (z "nazwy" nazwy pliku/folderu pod kursorem)
 
 ::: '''Przykłady dla tworzenia wielu folderów: Wynik'''
-::: <nowiki><1-10>[C] 1, 2 ... 10
+::: <nowiki><</nowiki>1-10>[C] 1, 2 ... 10
 ::: <nowiki><</nowiki>1-250>Projekt Nr [C:3] Projekt Nr 001, Projekt Nr 002 ... Projekt Nr 250
 ::: <nowiki><</nowiki>5-8>Przykład [C] foldera Przykład 5 foldera, Przykład 6 foldera .. Przykład 8 foldera
 ::: <nowiki><</nowiki>1-30>[Y]-[M]-[C:2] zdjęcia 2017-09-01 zdjęcia,  2017-09-02 zdjęcia, 2017-09-30 zdjęcia
