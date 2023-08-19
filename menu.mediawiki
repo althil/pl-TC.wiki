@@ -1733,7 +1733,7 @@ To okno dialogowe pozwala wybrać polecenia wewnętrzne z pliku totalcmd.inc, i 
 <br />
 
 
-<a id="Zakładki foldera" title="zakładki folderów>'''Zakładki foldera'''</a>
+<a id="Zakładki-foldera" title="zakładki folderów>'''Zakładki foldera'''</a>
 
 Zakładki umożliwiają szybkie przełączanie się pomiędzy wieloma katalogami, oddzielnie w lewym i prawym panelu. Ustawienia takie jak kolejność sortowania, widok/pełne szczegóły, oraz wybór są zachowane.
 
