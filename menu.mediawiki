@@ -686,7 +686,7 @@ Wyświetlone menu preferowanego katalogu zawiera listę poprzednio dodanych kata
 <br />
 
 
-<a id="Okno dialogowe: Zmiana menu katalogu">'''Okno dialogowe: Zmiana menu katalogu'''</a>
+<a id="Okno-dialogowe:-Zmiana-menu-katalogu">'''Okno dialogowe: Zmiana menu katalogu'''</a>
 
 Menu jest wywoływane z katalogu '''CTRL+D''', lub dwukrotne kliknięcie na obecnym nagłówku ścieżki.
 Aby przenieść elementy menu do innego wiersza, umieścić pasek kursora na żądanej pozycji, naciśnij i przytrzymaj klawisz SHIFT i przenieść go w górę i w dół za pomocą klawiszy strzałek. Możesz również przeciągać elementy za pomocą myszki.
