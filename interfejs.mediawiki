@@ -9,7 +9,7 @@
 ; <span title=pytanie>P</span>: Czy można cofnąć usunięcie plików po usunięciu ?
 : <span title=oznajmienie>O</span>: Wykonaj poniższe czynności lub wypróbuj [https://www.ghisler.com/images/tutorial_delete.gif animowany tutorial]
 
-: Aby cofnąć usunięcie, kliknij prawym przyciskiem myszy przycisk [[przyciski#f8: usuń|'''Usuń''']] (na dole TC)
+: Aby cofnąć usunięcie, kliknij prawym przyciskiem myszy przycisk '''[[przyciski#f8: usuń|Usuń]]''' (na dole TC)
 : Wybierz '''Otwórz''' (dla otwarcia kosza)
 : Wybierz pliki, które chcesz przywrócić 
 : Kliknij je prawym przyciskiem myszy
