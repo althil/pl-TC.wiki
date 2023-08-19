@@ -1055,7 +1055,7 @@ SEPARATOR
 
 ====notepad====
 
-Przycisk 18 . Uruchamia Notatnik. TC może używać to w trybie [[przyciski#f4: edycja|Edycja]] do otwarcia [[przyciski#f3: lista zawartości pliku|zawartości pliku]] , podobnie jak po wciśnięciu klawisza '''Podgląd''' ''Lister'' .
+Przycisk 18 . Uruchamia Notatnik. TC może używać to w trybie [[przyciski#f4: edycja|Edycja]] do otwarcia [[przyciski#f3: lista zawartości pliku|zawartości pliku]], [[przyciski#shift+f4: nowy plik tekstowy|nowo utworzonego]], podobnie jak po wciśnięciu klawisza '''Podgląd''' ''Lister'' .
 <br /><br />
 
 
@@ -1076,6 +1076,30 @@ Umieść pasek kursora (mały prostokąt) nad plikiem, który chcesz edytować i
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, plik pod kursorem jest rozpakowywany do pliku tymczasowego i załadowany do (wcześniej) wybranego edytora. Jeżeli zmienisz plik, a następnie zamkniesz okno edytora, Total Commander zapyta, czy chcesz ponownie zapakować plik do archiwum. Jeżeli wybierzesz '''tak''', Archiwum będzie zaktualizowane a plik tymczasowy usunięty. Jeżeli wybierzesz '''nie''', plik tymczasowy zostanie skasowany a archiwum pozostanie niezmienione.
 
 Jeżeli używasz edytora wielu dokumentów i został on już uruchomiony po naciśnięciu F4 w archiwum, wtedy Total Commander nie będzie powiadamiany podczas zamykania edytora. Dlatego też Total Commander pokazuje okno dialogowe, z niewielką nazwą edytowanego pliku, w którym można potwierdzić zakończenie edycji tego pliku. Po kliknięciu na Zamknij, Total Commander będzie postępować w sposób opisany powyżej.
+<br /><br />
+
+
+<a id="SHIFT+F4:-Nowy-plik-tekstowy">'''''SHIFT+F4: Nowy plik tekstowy'''''</a>
+
+Po naciśnięciu '''Shift+F4''', zostaniesz poproszony o podanie nazwy nowego pliku tekstowego. TNastępnie ten nowy plik zostanie utworzony, a edytor wybrany w oknie konfiguracji zostanie otwarty raem z nim. Domyślnie będzie uruchomiony notatnik '''Windows'''. Będzie działać tylko z plikami tekstowymi. Jeżeli chcesz utworzyć pliki różnych typów, mona kliknąć prawym przyciskiem myszki na tło panelu plików lub aktualną ścieżkę i wybrać typ pliku z podmenu '''Nowy'''.
+
+('''v>=9.12'''): Można teraz tworzyć nowe pliki w archiwach, na serwerach FTP i wtyczkach systemu plików za pomocą Shift+F4. Spowoduje to utworzenie pustego pliku w folderze TEMP i otwarcie go w edytorze. Po zapisaniu pliku będziesz zapytany, czy chcesz go spakować do archiwum, czy przesłać na serwer.
+
+Jeżeli nazwa zaczyna się od znaku '<nowiki><</nowiki>', takie same symbole zastępcze, co w [[przyciski#okno dialogowe - narzędzie wielokrotnej zmiany nazwy|narzędziu wielokrotnej zmiany nazwy]] mogą być użyte. Można wybrać niektóre z nich za pomocą przycisku [+] w pobliżu pola edycji.
+
+Domyślnie dla wszystkich symboli zastępczych dla daty i czasu będzie używany czas otwarcia okna dialogowego. Zobacz modyfikatory [T1], [T2] i [T3] dla narzędzia wielokrotnej zmiany nazwy.
+
+Jeżeli utworzysz wiele plików równocześnie (z nową cechą "<1-10>[C]"), Notepad.exe nie będzie uruchomiony.
+
+:::: '''Przykłady elementów zastępczych: Wynik'''
+:::: <nowiki><</nowiki>[Y]-[M]-[D] todo notes.txt 2017-09-22 todo notes.txt
+<nowiki><</nowiki>Kopiuj z [N] Kopiuj z nazwy  (z "nazwy" nazwy pliku/foldera pod kursorem)
+
+:::: '''Przykłady tworzenia wielu plików: Wynik'''
+:::: <nowiki><</nowiki>1-10>[C].txt 1.txt, 2.txt ... 10.txt
+:::: <nowiki><</nowiki>1-250>ToDo Nr [C:3].txt ToDo Nr 001.txt, ToDo Nr 002.txt ... ToDo Nr 250.txt
+:::: <nowiki><</nowiki>5-8>Przykład [C] tekstu file.txt Przykład 5 tekstu file.txt, Przykład 6 tekstu file.txt .. Przykład 8 tekstu file.txt
+:::: <nowiki><</nowiki>1-3>[Y]-[M]-[D] todo notes [C].txt 2017-09-22 todo notes 1.txt,  2017-09-22 todo notes 2.txt, 2017-09-22 todo notes 3.txt
 
 
 <!--
