@@ -9,7 +9,7 @@ Polski plik menu nazywa się :
  WCMD_POL.MNU
 
 Przed edycją, by [[menu#układ menu pliku:|zmienić menu]] należy zrobić kopie . <br />
-Inne menu pojawia się przy użyciu drugiego przycisku - [[menu#menu lokalne|menu kontekstowe]] .
+Inne menu pojawia się przy użyciu drugiego przycisku myszy - [[menu#menu lokalne|menu kontekstowe]] .
 
 <!--
 [[https://www.ghisler.ch/wikide/images/1/10/NORIGHT.PNG]]
@@ -1540,7 +1540,7 @@ Tylko identyfikatory, które są w '''totalcmd.inc''' mogą być używane! Możn
 <br /><br />
 
 
-<a id="Menu lokalne">'''Menu lokalne'''</a>
+<a id="Menu-lokalne">'''Menu lokalne'''</a>
 
 Total Commander oferuje menu lokalne (menu kontekstowe) dla kilku elementów interfejsu. Wszystkie te menu można otworzyć poprzez kliknięcie prawym przyciskiem myszki:
 : - W oknach plików można dotrzeć również do menu lokalnego również, naciskając klawisze '''SHIFT+F10'''. Jeżeli prawy przycisk myszki służy do wyboru plików, można dotrzeć do menu klikając prawym przyciskiem i przytrzymując go nieco dłużej (około 1 sekundę).
