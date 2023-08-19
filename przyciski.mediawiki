@@ -1061,6 +1061,117 @@ Zobacz również: Okno dialogowe [[przyciski#okno dialogowe: synchronizacja kata
 <br />
 
 
+<a id="Okno dialogowe: Porównaj według zawartości">'''Okno dialogowe: Porównaj według zawartości'''</a>
+
+Z tego okna dialogowego można porównać ze sobą dwa pliki tekstowe lub binarne. Aby to zrobić, wykonaj następujące czynności:
+# Zaznacz dwa pliki, które chcesz porównać w Total Commanderze
+# Zaznacz pliki - Porównaj według zawartości
+# Za pomocą "Następna różnica", można przejść do następnej wykrytej różnicy pomiędzy dwoma plikami
+
+Po otwarciu okna dialogowego, Total Commander będzie wykonywał automatycznie krok 3 dla dwóch pierwszych zaznaczonych plików w aktywnym panelu plików. Zawsze można też wybrać dwa inne pliki dla nowego porównania i wciśnięciu przycisku Porównaj.
+
+:: '''Porównaj''' &nbsp; Rozpoczyna porównywanie dwóch zaznaczonych plików. Jeżeli dwa pliki są identyczne, to będzie wyświetlone tylko okno dialogowe. W przeciwnym wypadku różnice będą widoczne w dwóch oknach tekstowych. Pliki binarne będą wyświetlane w trybie szesnastkowym, a pliki tekstowe w trybie tekstowym. Pliki do 2 MB będą ładowane w całości do pamięci, aby oryginały pozostały edytowalne. Większe pliki będą odwzorowywane tylko w pamięci, tzn. zostaną zablokowane w trakcie porównywania.
+
+:: '''Następna różnica''' &nbsp; Przechodzi do następnej znalezionej różnicy. Ciągły blok różnych wierszy będzie traktowany jako JEDNA różnica.
+
+:: '''Poprzednia różnica''' &nbsp; Przechodzi do poprzedniej różnicy (do tyłu). Ta funkcja jest odwrotna do poprzedniej funkcji.
+
+:: '''Czcionka Wybiera''' &nbsp; czcionkę dla dwóch okien listy.
+
+:: &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
+
+:: &nbsp; Kontynuuje wyszukiwanie
+
+:: &nbsp; Pokazuje dwa okna nad sobą
+
+:: &nbsp; Otwiera okno dialogowe w celu zapisania zmienionego pliku(ów).
+
+:: '''Tryb edycji''' &nbsp; Umożliwia bezpośrednie edytowanie plików. Obsługiwane są pliki tekstowe oraz unicode. Oba pliki są automatycznie synchronizowane. Nowo dodane i zmienione linie otrzymują numer 0, a pozostałe linie zachowują swoją oryginalną numerację. Przy zamykaniu lub wykonywaniu ponownego porównywania, wyświetlane jest pytanie o zapisanie zmienionych plików. Przy zapisywaniu, typ końca wiersza (Windows, Unix, Mac) jest określony przez większość końców wiersza oryginalnego pliku, np. jeśli oryginalny plik zawierał końce wiersza Windows i tylko kilka końców wiersza Unix, zapisany plik zawiera tylko końce wiersza Windows. Przejście do trybu edycji umożliwia klawisz F6.
+
+'''Pokaż tylko różnice, z dodatkowymi liniami:'''
+:: &nbsp; &nbsp; Pokaż tylko linie, które różnią się między dwoma plikami lub zostały zmienione przez wewnętrzny edytor. Funkcja pozwala pokazać dodatkowe linie powyżej i poniżej różnicy, aby zrozumieć kontekst. To pole wyboru jest ukryte w trybie edycji. Możliwe jest tymczasowe opuszczenie trybu edycji, aby przełączyć tę opcję.
+
+:: '''Kopiuj ->''' &nbsp; Kopiuje wybrany tekst z lewego do prawego panela (lub z górnego do dolnego panela), zastępując odpowiadające wiersze w drugim panelu. Opcja jest przydatna w połączeniu z przyciskami "Następna różnica" i "Poprzednia różnica". Jeśli nie wybrano tekstu, kopiowany jest cały wiersz.
+
+:: '''Kopiuj <nowiki><</nowiki>-''' &nbsp; Jak powyżej, ale w przeciwnym kierunku.
+
+:: '''Cofnij''' &nbsp; Cofa ostatnią zmianę. Nie można cofnąć wszystkich zmian, powracając do oryginalnego stanu obu plików. Przed cofnięciem zmiany, kursor jest zawsze umieszczany w pozycji, w której znajdował się po ostatniej zmianie. Klawisze skrótu: CTRL+Z oraz ALT+BACK: CTRL+Z lub ALT+BACK.
+
+:: '''Wielkość liter''' &nbsp; Jeżeli to pole jest zaznaczone, dwa teksty różniące się tylko wielkością liter (wielkie/małe) są traktowane jako różne. Opcja jest przydatna przy porównywaniu kodów źródłowych w języku C. Jeżeli pole nie jest zaznaczone, teksty różniące się tylko wielkością znaków są traktowane jako identyczne. Takie ustawienie można wykorzystać porównując np. kody źródłowe w języku Pascal lub Basic.
+:: &nbsp; &nbsp; Jeżeli odznaczone, teksty, które różnią się tylko w przypadku, są uznawane za równe. Powinno to być wykorzystane na przykład w kodzie źródłowym Pascal i Basic.
+:: &nbsp; &nbsp; '''Funkcja ta nie ma wpływu na porównanie w plikach binarnych.'''
+:: '''Binarny''' &nbsp; Porównuje w trybie binarnym, tj. stała szerokość wiersza, wyświetlanie szesnastkowe.
+:: '''ANSI<->ANSI''' &nbsp; Pozwala na [[przyciski#okno dialogowe: wybór kodowania|wybór typu kodowania tekstu]], np. z jednej strony UTF-8, a z drugiej typ ANSI, jeżeli tekst nie został wykryty automatycznie.
+'''Ignoruj powtarzające się odstępy'''
+:: &nbsp; &nbsp; Jeżeli to pole jest zaznaczone, wiele sąsiadujących spacji jest traktowane jako jedna spacja, a spacje na końcu wiersza są całkowicie ignorowane. '''Przykład:''' "test1   test2   " oraz "test1 test2" są traktowane jako identyczne wiersze.
+'''Pomiń powtarzające się wiersze'''
+:: &nbsp; &nbsp; Przy wyszukiwaniu nowych zgodnych wierszy po napotkaniu różnicy, ignoruje wiersze występujące bardzo często w porównywanych plikach, np. instrukcje begin/end w kodzie źródłowym. Daje to o wiele lepsze wyniki, gdy całe akapity zostały dodane lub usunięte.
+:: '''8/16/24/32 <span title="bajtów">Bytes</span>''' &nbsp; Wyświetlane tylko w trybie binarnym: Ustaw liczbę bajtów w wierszu.
+
+:: '''Menu prawego kliknięcia''' &nbsp; Menu kontekstowe prawego kliknięcia zawiera następujące wpisy:
+'''Kopiuj zaznaczone do schowka'''
+:: &nbsp; &nbsp; Kopiuje zaznaczony tekst do schowka
+:: '''Wklej tutaj''' &nbsp; Wkleja tekst ze schowka. Opcja dostępna tylko w trybie edycji.
+'''Ponowne porównywanie od tego miejsca'''
+:: &nbsp; &nbsp; Jeżeli funkcja porównywania utraci synchronizację plików, np. z powodu przeniesienia dużych akapitów, można zsynchronizować dwa wiersze ręczni. Przed wybraniem tej funkcji, należy wybrać po jednym wierszu w obu panelach. Gdy wybrany plik był raz zmodyfikowany, cofnięcie będzie możliwe tylko do tego punktu.
+:: '''Zamiana paneli''' &nbsp; Zamienia zawartość lewego i prawego panela
+
+Okno dialogowe można zamknąć za pomocą '''ESC''', '''ALT+F4''' lub przycisku Zamknij na pasku tytułu. Nawet w przeglądarce, wielokrotnie porównywane dialogi mogą pozostać otwarte, a Total Commander może być nadal używany!
+
+'''Ważna uwaga:''' Podczas porównywanie w trybie tekstowym, wiele miejsc kolejnych znaków odstępu lub tabulatorów jest traktowane tak, jakby były jedną spacją, np. "a     b" jest takie same jak "a b". Jeżeli nie chcesz, proszę wyłączyć powyższą opcję "Ignoruj powtarzające się spacje".
+
+'''Następujące skróty pracują w tym oknie:'''
+:: Ctrl+C, Ctrl+Insert &nbsp; Kopiuje zaznaczony tekst
+:: Ctrl+F &nbsp; Wyszukiwanie
+:: Ctrl+U &nbsp; Zamiana paneli
+:: Shift+F10,  Klawisz menu  Pokazuje menu kontekstowe
+:: Alt+Up/Strzałka w dół &nbsp; Przechodzi do poprzedniej/następnej różnicy
+:: ESC &nbsp; Zamyka okno dialogowe
+:: F7 &nbsp; Wyszukiwanie
+:: F3 &nbsp; Kontynuuje wyszukiwanie
+:: Ctrl+F3 &nbsp; Zmienia kierunek wyszukiwania
+:: Shift+F3 &nbsp; Wyszukiwanie do tyłu (następne wyszukiwanie do przodu F3)
+:: F6 &nbsp; Włącza/Wyłącza tryb edycji
+
+'''Tylko w trybie edycji:'''
+:: Ctrl+V, Shift+Insert &nbsp; Wkleja tekst ze schowka
+:: Ctrl+S &nbsp; Pokaż okno dialogowe zapisu
+:: Ctrl+Z &nbsp; Cofnij
+:: Ctrl+Lewa/Prawa strzałka  Przesuwa kursor na podstawie wyrażeń
+:: Alt+Backspace &nbsp; Cofa zmiany
+:: Alt+Lewa/Prawa strzałka  Kopiuje zaznaczony tekst do lewego/prawego panela
+:: Delete &nbsp; Usuwa zaznaczenie/tekst na prawo od kursora
+:: Backspace &nbsp; Usuwa zaznaczenie/tekst na lewo od kursora
+:: Double click &nbsp; Zaznacz wyrażenie pod kursorem
+:: Triple click &nbsp; Zaznacz cały wiersz
+
+'''W trybie tylko do odczytu:'''
+:: Wstaw/Spacja &nbsp; Zaznacza wiersz
+:: Lewa/Prawa strzałka &nbsp; Przewija o 1 znak
+:: Alt+Lewa/Prawa strzałka &nbsp; Przewija o 30 znaków
+<!--<br />-->
+
+
+<a id="Okno-dialogowe:-Wybór-kodowania">'''Okno dialogowe: Wybór kodowania'''</a>
+
+Z tego okna można wybrać kodowanie lewego i prawego pliku, odpowiednio, np. gdy nie wykryto automatycznie. Działa to tylko tak długo, dopóki plik nie zostanie jeszcze zmodyfikowany.
+
+:: '''ANSI (zwykły tekst)''' &nbsp; Pliki zawierające zwykły tekst. Wybrana czcionka określa kodowanie tekstu.
+
+:: '''Unicode (UTF-16)''' &nbsp; Ta opcja jest dla pliku Unicode w formacie UTF-16. Format ten wykorzystuje 2 bajty na znak, rzadziej 4 bajty. Normalnie pliki UTF-16 rozpoczynają się tzw. znacznikiem kolejności bajtów (BOM), która pozwala na automatyczne wykrywanie UTF-16. BOM jest FF FE (szesnastkowy).
+
+:: '''Unicode (MacOS)''' &nbsp; MacOS używa innego kodowania Unicode UTF-16, gdzie nieparzyste i parzyste bajty są zamienione. Możesz przełączyć się do tego kodowania tutaj jeżeli brakuje BOM. BOM jest FE FF (szesnastkowy).
+
+:: '''UTF-8''' &nbsp; Również kodowanie Unicode, lecz które używa pomiędzy 1 lub 4 znaki na bajt. Cyfry 0-9 oraz małe i duże znaki łacińskie (bez ogonków) używają tylko jednego bajtu. UTF-8 może być zwykle wykrywany przez BOM na początku. BOM dla UTF-8 jest EF BB BF (szesnastkowy). Pliki HTML, XML i CSS zakodowane w UTF-8 są wykrywane automatycznie przez prawy nagłówek.
+
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zamyka okno dialogowe i przełącza do wybranego kodowania.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez wprowadzania zmian.
+
+:: '''Pomoc''' &nbsp; Otwiera to okno pomocy
+<!--<br />-->
+
+
 ====cm_CopyFullNamesToClip====
 
 Przycisk 17 . Kopiuje nazwy z pełną ścieżką dostępu
