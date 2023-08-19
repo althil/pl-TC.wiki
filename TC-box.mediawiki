@@ -1656,7 +1656,7 @@ Opis menu przeglądarki:
 : \t Tabulator
 : \n Nowy wiersz
 : \\ Pojedynczy ukośnik
-: &nbsp; &nbsp; <span title="v>=9.12">Nowość</span>: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
+: &nbsp; &nbsp; <span title="v9.12 i nowsza">Nowość</span>: teraz obsługuje [[TC-box#wyrażenia regularne|wyrażenia regularne]]!
 : '''Znajdź następne:''' &nbsp; Kontynuuje wyszukiwanie. Znalezione aktualnie ciągi są przechowywane zarówno w Total Commander jak i Przeglądarce dla przyszłych wyszukiwań. Klawisz: '''F5, F3''' lub '''SHIFT+F7'''. '''Ctrl+F3''' oraz '''Ctrl+F5''' odwraca kierunek szukania. '''Shift+F3''' oraz '''Shift+F5''' zawsze szukają do tyłu.
 <br />
 
