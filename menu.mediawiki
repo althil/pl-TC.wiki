@@ -949,7 +949,7 @@ Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chces
 ::: &nbsp; &nbsp; Pozwala na kopiowanie wybranych plików w tle (dysk->dysk)
 '''Dodaj wybrane elementy do przeniesienia'''
 ::: &nbsp; &nbsp; Pozwala na przenoszenie wybranych plików w tle (dysk->dysk)
-'''Edytuj plik listy''' &nbsp; Jeżeli używano polecenia "<!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ftp.htm pobierz z listy FTP]-->[[przyciski#ftp|pobierz z listy FTP]]", menedżer przesyłania w tle odczytuje listę plików, które mają być przesłane z pliku listy. Za pomocą tego polecenia można dodać kolejne operacje do pliku listy. Jeżeli dodasz je na końcu pliku, menedżer przesyłania w tle doda je automatycznie do kolejki. Lista musi być zapisane albo jako ANSI (zwykły tekst) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM).
+'''Edytuj plik listy''' &nbsp; Jeżeli używano polecenia "<!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/ftp.htm pobierz z listy FTP]-->[[menu#ftp|pobierz z listy FTP]]", menedżer przesyłania w tle odczytuje listę plików, które mają być przesłane z pliku listy. Za pomocą tego polecenia można dodać kolejne operacje do pliku listy. Jeżeli dodasz je na końcu pliku, menedżer przesyłania w tle doda je automatycznie do kolejki. Lista musi być zapisane albo jako ANSI (zwykły tekst) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM).
 
 Przycisk ma dwa cele:
 # Gdy wybrany jest pierwszy element z listy, Total Commander oferuje przerwanie aktualnego przesyłania i kontynuowanie następnego.
