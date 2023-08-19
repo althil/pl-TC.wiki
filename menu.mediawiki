@@ -775,7 +775,7 @@ Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są ta
 
 Otwiera okno dialogowe, z drzewa bieżącego napędu. Wybierz katalog (naciskając OK lub dwukrotnie kliknij na nim), aby zmienić wybrany katalog w oknie źródłowym.
 
-Zobacz również: [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__directory_tree.htm Okno dialogowe Drzewa]
+Zobacz również: <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__directory_tree.htm Okno dialogowe Drzewa]-->[[przyciski#okno dialogowe: drzewo katalogu|Okno dialogowe Drzewa]]
 <br /><br />
 
 
