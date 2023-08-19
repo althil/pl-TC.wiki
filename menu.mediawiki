@@ -1393,7 +1393,7 @@ Pokazuje dwa okna plików nad sobą, a nie obok siebie.
 
 =====Nowa zakładka folderu=====
 
-Pokazuje nową [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/folder_tabs.htm zakładkę katalogu] w aktywnym panelu.
+Pokazuje nową <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/folder_tabs.htm zakładkę katalogu]-->[[menu#zakładki foldera|zakładkę katalogu]] w aktywnym panelu.
 [[https://www.ghisler.ch/help/image/tota0023.gif]]
 <br />
 
