@@ -1630,7 +1630,7 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 
 Można umieścić swoje ulubione aplikacje w tym menu. Uruchom je automatycznie z pliku pod kursorem. 
 
-Zobacz również Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__change_start_menu.htm " Zmiana Menu Start"]
+Zobacz również Okno dialogowe <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__change_start_menu.htm " Zmiana Menu Start"]-->[[menu#okno dialogowe: zmiana menu start|" Zmiana Menu Start"]]
 <br /><br />
 
 =====Edytuj menu główne programu=====
@@ -1752,6 +1752,77 @@ W tym oknie dialogowym można określić, które 64-bitowe rozszerzenia menu kon
 :: '''OK''' &nbsp; &nbsp; Zapisuje ustawienia
 :: '''Anuluj''' &nbsp; Ignoruje zmiany
 :: '''Pomoc''' &nbsp; Pokazuje tą stronę pomocy
+<br />
+
+
+<a id=:Okno-dialogowe:-Zmiana-menu-start">'''Okno dialogowe: Zmiana menu start'''</a>
+
+Aby przenieść elementy menu do innego wiersza, umieść pasek kursora na żądanym wpisie, przytrzymaj klawisz SHIFT i przenieść go w górę i w dół za pomocą klawiszy strzałek. Można również przeciągnąć elementy za pomocą myszki.
+
+:: '''Pole''' &nbsp; &nbsp; '''Znaczenie'''
+
+:: '''Menu Start:''' &nbsp; Pokazuje istniejące wpisy w menu start. Jeżeli wybierzesz wpis, wiersz poleceń oraz parametry należące do niego są pokazywane.
+
+:: '''Dodawanie elementu...''' &nbsp; Tworzy nowy wpis w menu start. Po raz pierwszy prosi o tytuł menu. A '''&''' Znak powoduje podkreślenie za nim litery. Wprowadź pojedynczy myślnik '-' w celu utworzenia linii oddzielającej.
+
+:: '''Dodawanie podmenu...''' &nbsp; Tworzy nowe podmenu. Prosi najpierw o tytuł dla menu. Podmenu jest wyświetlane z myślnikiem przed nazwą. Koniec podmenu jest pokazany z dwoma myślnikami.
+
+:: '''Usuwanie elementu''' &nbsp; Usuwa wybrany wpis w menu. Wybierz Anuluj, aby anulować wszystkie zmiany.
+
+:: '''Zmień Tytuł...''' &nbsp; Zmienia tytuł wpisu w menu.
+
+:: '''Polecenie:''' &nbsp; W tym oknie można określić program do uruchomienia łącznie ze ścieżką wyszukiwania. Można tutaj także określić parametry stałe. '''''Ważne:''''' Należy podać rozszerzenia '''.com''' oraz '''.bat''', ponieważ domyślnie Windows wyszukuje tylko '''.exe'''!
+:: &nbsp; &nbsp; Można również wybrać jedno z wewnętrznych poleceń Total Commandera, klikając na przycisk lupy. Otworzy się okno dialogowe "[[menu#okno dialogowe: wybór polecenia|Wyboru polecenia]]". Zobacz [[przyciski#okno dialogowe: konfiguracja - zmiana paska przycisków|'zmień pasek przycisków']] dla wszystkich możliwych poleceń (za wyjątkiem zmiany paska podrzędnego).
+
+:: '''>>''' &nbsp; Otwiera okno dialogowe, aby wyszukać żądaną nazwę pliku.
+
+:: '''Uruchom ścieżkę:''' &nbsp; Określa ścieżkę do ustawienia przed uruchomieniem programu. Jeżeli ścieżka nie jest podana, wtedy ścieżka jest ustawiana oknie źródłowym.
+:: &nbsp; &nbsp; '''''Ważne:''''' Jeżeli poleceniem (podanym w oknie poleceń) jest napęd cd:\katalog, wtedy ścieżka podana w tym polu edycyjnym jest ustawiana w innym oknie! Pozwala to na jednoczesne ustawienie obu ścieżek (źródłowej i docelowej).
+
+:: '''Klawisz skrótu:''' &nbsp; Tutaj możesz wybrać klawisz skrótu dla polecenia.
+
+:: '''uruchom zminimalizowane:'''  Program będzie uruchomiony w postaci ikony.
+
+:: '''zmaksymalizowane:'''  Program będzie uruchomiony w zmaksymalizowanym oknie.
+
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje wprowadzone zmiany do plik [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania.
+
+:: '''Pomoc''' &nbsp; Otwiera Pomoc systemu Windows z tej strony.
+
+:: '''Parametery:''' Ustawienia pliku wincmd.ini (Część 1) Tutaj możesz określić parametry wiersza poleceń.
+:: &nbsp; &nbsp; '''Parametry specjalne:'''
+:: &nbsp; '''''?'''''  jako <u>pierwszy</u> parametr wywołuje Okno dialogowe do wyświetlenia przed uruchomieniem programu, następujących parametrów. Można zmieniać parametry przed uruchomieniem programu. Można nawet zapobiec wykonaniu programu.
+:: &nbsp; '''''%P  powoduje, że ścieżka źródłowa będzie umieszczona w wierszu poleceń łącznie z lewym ukośnikiem (\) na  końcu.
+:: &nbsp; '''''%N'''''  umieszcza nazwę pliku pod kursorem w wierszu poleceń. 
+:: &nbsp; '''''%T'''''  wstawia bieżącą ścieżkę docelową. Szczególnie użyteczne dla pakerów.
+:: &nbsp; '''''%M'''''  umieszcza aktualną nazwę pliku w katalogu docelowym w wierszu poleceń.
+:: &nbsp; '''''%O'''''  umieszcza aktualną nazwę pliku '''bez rozszerzenia''' w wierszu poleceń. 
+:: &nbsp; '''''%E'''''  umieszcza aktualne '''rozszerzenie''' (bez wywoływania okresu) w wierszu poleceń.
+:: &nbsp; '''''%S'''''  wstawia nazwy wszystkich wybranych plików w wierszu poleceń. Nazwy zawierające spacje będą otoczone podwójnym cudzysłowem. Proszę zwrócić uwagę na maksymalną długość wiersza poleceń z 32767 znakami.
+:: &nbsp; '''''%S10'''''  wstawia nazwy pierwszych 10 wybranych plików (maksymalnie) w wierszu poleceń. Pozwala na ograniczenie ilości nazw plików, przekazywanych do programu. Można użyć dowolnej ilości.
+:: &nbsp; '''''%R'''''  jak %S, ale z wybranymi nazwami z panela docelowego
+:: &nbsp; '''Uwagi:'''  %N oraz %M wstawia długą nazwę, kiedy %n oraz %m wstawia nazwę aliasu DOS (8.3). %P oraz %T wstawia długą nazwę ścieżki, oraz %p i %t krótką nazwę ścieżki. (takie same dla %o, %e i %s)
+:: &nbsp; Umieszczając %P, %p, %T lub %t bezpośrednio przed %S lub %s, nazwę ścieżki łącznie z nazwą pliku dla każdego pliku. Przykład: %P%S wstawia długą nazwę pliku i ścieżkę dla wszystkich wybranych plików.
+:: &nbsp; '''''%%''''' wstawia znak procentu (tylko jeden!).
+:: &nbsp; '''''%L, %l, %F, %f, %D, %d, %WL, %WF, %UL, %UF'''''  tworzy plik listy w katalogu TEMP z nazwami wybranych plików i katalogów, i dołącza nazwę pliku listy do wiersza poleceń. Lista jest usuwana automatycznie, kiedy wywołany program kończy pracę. Tylko jedna lista na polecenie jest obsługiwane. Można utworzyć 10 list typów plików:
+:: &nbsp; '''''%L'''''  Długie nazwy plików łącznie z pełną ścieżką, np.. c:\Program Files\Długa nazwa.exe
+:: &nbsp; '''''%l'''''  (mała litera L) Krótkie nazwy plików łącznie z pełną ścieżkę, np. C:\PROGRA~1\LONGNA~1.EXE
+:: &nbsp; '''''%F'''''  Długie nazwy plików bez ścieżki, np. Długa nazwa.exe
+:: &nbsp; '''''%f'''''  Krótkie nazwy plików bez ścieżki, np. LONGNA~1.EXE
+:: &nbsp; '''''%D'''''  Krótkie nazwy plików łącznie z pełną ścieżką, ale przy użyciu zestawu znaków DOS dla akcentów.
+:: &nbsp; '''''%d'''''  Krótkie nazwy plików bez ścieżki, ale przy użyciu zestawu znaków DOS dla akcentów.
+:: &nbsp; '''''%UL, %UF'''''  tak jak %L i %F, ale z listy pliku Unicode UTF-8 (ze znacznikiem kolejności bajtów)
+:: &nbsp; '''''%WL, %WF'''''  tak jak %L i %F, ale z listy pliku Unicode UTF-16 (ze znacznikiem kolejności bajtów)
+:: &nbsp; '''''%X'''''  Interpretuje po tym parametrze następujące parametry jako lewy/prawy, a nie źródłowy/docelowy:
+:: &nbsp; '''''%P, %p'''''  (ścieżka lewego), %T, %t (ścieżka prawego), %N, %n (nazwa lewego), %M, %m (nazwa prawego),
+:: &nbsp; '''''%S, %s'''''  (wybrany lewy), %R, %r (wybrany prawy)
+:: &nbsp; &nbsp; '''Przykład:''' %X%P %T  wysyła ścieżkę dla lewego i prawego panela np. zewnętrzne narzędzie synchronizacji
+:: &nbsp; '''''%x''''' &nbsp; Interpretuje poniższe parametry po tym parametrze ponownie jako źródłowe/docelowe
+:: &nbsp; &nbsp; '''Przykład:''' %X%P %x%P wysyła ścieżkę dla lewego panela do wywoływanego programu
+:: &nbsp; '''''%Z''''' &nbsp; gdziekolwiek w parametrach: Zezwala przekazać archiwa jako ścieżki do programów dla %P lub %T gdy są wewnątrz archiwum
+:: &nbsp; &nbsp; '''Przykład:''' %Z%P przekazuje nazwę archiwum do zewnętrznego narzędzia, kiedy TC pokazuje zawartość archiwum
 <br />
 
 
