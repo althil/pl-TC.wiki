@@ -1331,7 +1331,7 @@ Gdy usuwanie nie powiedzie się w Windows XP/2000/NT/Vista/7, będziesz zapytany
 <br /><br />
 
 
-<a id="Przeciągnij & Upuść">'''Przeciągnij & Upuść'''</a>
+<a id="Przeciągnij-&-Upuść">'''Przeciągnij & Upuść'''</a>
 
 Zaznacz niektóre pliki, kliknij na nich lewym przyciskiem myszki i przytrzymaj go. Przesuń kursor myszki do drugiego okna pliku lub innej aplikacji, która obsługuje Przeciągnij & Upuść. Wskaźnik myszy zmieni swój kształt w trakcie tego procesu:
 
@@ -1354,7 +1354,7 @@ Jeżeli ustawiono Total Commandera w trybie wyboru lewym przyciskiem myszki, mo�
 : - Przeciąganie plików do podkatalogu i kopiowanie ich tam. Można również upuścić je na listę rozwijalną dysku, przyciski dysku, a nawet pasek aktualnego katalogu (na pojedyncze części nazwy, lub otwartych podkatalogów po najechaniu na nie wskaźnikiem myszki).
 
 : - Przytrzymanie wciśniętego klawisza '''ALT''' lub '''SHIFT''' powoduje '''przeniesienie''' plików zamiast ich kopiowania. Zostanie to pokazane znakiem minus (-) na kursorze przeciągania. 
-('''''v>=9.12'''''): Aby przenieść pliki, można przed zwolnieniem lewego przycisku myszki nacisnąć prawy przycisk, a następnie zwolnić lewy!
+: ('''''v>=9.12'''''): Aby przenieść pliki, można przed zwolnieniem lewego przycisku myszki nacisnąć prawy przycisk, a następnie zwolnić lewy!
 
 : - Przytrzymanie wciśniętych klawiszy '''CTRL''' i '''SHIFT''' powoduje '''utworzenie skrótów''' do plików zamiast ich kopiowania. Zostanie to pokazane znakiem strzałki na kursorze przeciągania.
 
