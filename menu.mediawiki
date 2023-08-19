@@ -672,7 +672,7 @@ Prosimy również przeczytać stronę [https://www.ghisler.ch/help/totalcmd.htm#
 <br /><br />
 
 
-<a id="Katalog listy ulubionej"></a>
+<a id="Katalog-listy-ulubionej"></a>
 =====Ulubione katalogi=====
 
 Katalog preferowany pozwala na szybkie przełączanie się pomiędzy wieloma katalogami. Katalog preferowany można otworzyć na trzy sposoby:
