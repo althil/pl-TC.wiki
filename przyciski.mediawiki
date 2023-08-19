@@ -1287,26 +1287,26 @@ To okno dialogowe jest wyświetlane, gdy plik już istnieje w katalogu docelowym
 - Alt+F3/Alt+Shift+F3 aby wyświetlić plik bez wtyczki <br />
 - Ctrl+F3 porównanie dwóch plików według zawartości <br />
 - Ctrl+Shift+F3 aby używać wewnętrznego narzędzia porównywania, jeżeli narzędzie zewnętrzne zostało zdefiniowane w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]]
-<br />
+<br /><br />
 
 
 <a id="F7:-Utwórz-katalog">'''''F7: Utwórz katalog'''''</a>
- 
+
 Polecenie to tworzy nowy podkatalog w [[przyciski#katalog źródłowy|katalogu źródłowym]]. Po naciśnięciu '''F7''', wystarczy wpisać żądaną nazwę katalogu. Jeżeli kursor stoi na innym katalogu, nazwa tego katalogu jest przeznaczona do utworzenia nowego katalogu (do utworzenia wielu katalogów o podobnych nazwach). Teraz można również utworzyć kilka podkatalogów w jednej operacji. Wystarczy oddzielić podkatalogi odwrotnym ukośnikiem, np. katalog1\katalog2\katalog3. Ponadto, można utworzyć wiele podkatalogów w tym samym (lub innych) katalogu. Składnią do użycia jest:
 katalog1|katalog2|katalog3  lub  c:\katalog1|c:\katalog2|c:\katalog3
- 
+
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, ta funkcja jest niedostępna, z wyjątkiem archiwów Zip.
- 
+
 ('''v>=9.12'''): Jeżeli nazwa nazwy zaczyna się od znaku '<', tych samych symboli zastępczych, co w [[przyciski#okno dialogowe - narzędzie wielokrotnej zmiany nazwy|narzędziu wielokrotnej zminy nazwy]] może być użyte. Możnaz wybrać niektóre z nich za pomocą przycisku [+] w pobliżu pola edycji.
- 
+
 Domyślnie, wszystkie symbole zastępcze dla daty i czasu będą wykorzystywać czas otwarcia okna dialogowego. Zobacz modyfikatory [T1], [T2] i [T3] dla narzędzia z wielokrotnej zmiany nazwy.
- 
+
 Jeżeli tworzenie katalogu zakończy się niepowodzeniem w Windows XP / 2000 / NT / Vista / 7, pojawi się pytanie, czy chcesz utworzyć katalog "Jako administrator Administrator". Zobacz [[przyciski#f5: kopiuj|F5: Kopiuj]] szczegóły dotyczące tej funkcji.
- 
+
 ::: '''Przykłady symboli zastępczych: Wynik'''
 ::: <nowiki><</nowiki>[Y]-[M]-[D] pobieranie 2017-09-22 pobieranie
 ::: <nowiki><</nowiki>Kopiu z [N] Kopiuj z nazwy  (z "nazwy" nazwy pliku/folderu pod kursorem)
- 
+
 ::: '''Przykłady dla tworzenia wielu folderów: Wynik'''
 ::: <nowiki><1-10>[C] 1, 2 ... 10
 ::: <nowiki><</nowiki>1-250>Projekt Nr [C:3] Projekt Nr 001, Projekt Nr 002 ... Projekt Nr 250
