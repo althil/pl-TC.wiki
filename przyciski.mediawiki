@@ -1055,8 +1055,28 @@ SEPARATOR
 
 ====notepad====
 
-Przycisk 18 . Uruchamia Notatnik.
-<br /><br /> &nbsp;
+Przycisk 18 . Uruchamia Notatnik. TC może używać to w trybie [[przyciski#f4: edycja|Edycja]] do otwarcia [[przyciski#f3: lista zawartości pliku|zawartości pliku]] , podobnie jak po wciśnięciu klawisza '''Podgląd''' ''Lister'' .
+<br /><br />
+
+
+<a id="F3:-Lista-zawartości-pliku">'''''F3: Lista zawartości pliku'''''</a>
+
+[[przyciski#zaznaczanie plików|Wybierz]] pliki z listy i naciśnij klawisz '''F3'''. [[TC-box#wbudowana wewnętrzna przeglądarka pliku (f3)|Wbudowana przeglądarka pliku]] (nazwana lister), pokazuje wtedy wybrane pliki lub plik pod kursorem (zgodnie z konfiguracją). Przytrzymując klawisz SHIFT i naciskając '''F3''', można wybrać alternatywną metodę (np. przeglądanie wybranych plików, gdy domyślnie plik jest pod kursorem). W '''przeglądarce''', można przełączać się z pliku do pliku (podczas oglądania wielu plików), po naciśnięciu przycisku '''n''', '''ESC''' zamyka '''przeglądarkę''' i powraca do Total Commandera. Można również skonfigurować program Total Commander, aby wyświetlał pliki z wybranej zewnętrznej przeglądarki.
+
+Klawiszem '''ALT''', można przełączać się pomiędzy zewnętrzną i wewnętrzną przeglądarką oraz za pomocą '''SHIFT''' pomiędzy jednym a wieloma plikami (tylko w wewnętrznej przeglądarce). Za pomocą '''ALT+SHIFT+F3''', przeglądarka uruchamiana jest bez ładowania żadnych wtyczek lub widoku multimedialnego.
+
+Jeżeli katalog źródłowy pokazuje zawartość archiwum, pliki zostaną rozpakowane automatycznie do przeglądania. Pliki są rozpakowywane do katalogu określonego przez zmienną środowiskową '''temp'''. Można ustawić go poprzez '''Panel sterowania''', na przykład '''c:\temp'''. Jeżeli katalog ten nie istnieje, używany jest katalog programu Total Commandera. Podkatalog \ _tc jest zostaje utworzony, w którym przechowywane są wszystkie pliki tymczasowe. Kiedy Total Commander zostaje zamknięty, ten katalog jest usuwany (pod warunkiem, że jest pusty).
+<br />
+
+
+<a id="F4:-Edycja">'''F4: Edycja'''</a>
+
+Umieść pasek kursora (mały prostokąt) nad plikiem, który chcesz edytować i naciśnij '''F4'''. Zostanie uruchomiony edytor wybrany w oknie dialogowym konfiguracji, i załaduje wybrany plik. Jako domyślny, w Windows uruchomi '''notatnik'''. Jest ograniczony do '''plików tekstowych''' o ograniczonej wielkości. Jeżeli chcesz edytować pliki różnych typów, wystarczy dwukrotnie kliknąć na plik i nacisnąć '''ENTER'''. Zostanie uruchomiony program skojarzony z plikiem. Można skojarzyć rozszerzenia plików danych z programami za pomocą '''Pliki - Skojarz z'''.
+
+Jeżeli katalog źródłowy pokazuje zawartość archiwum, plik pod kursorem jest rozpakowywany do pliku tymczasowego i załadowany do (wcześniej) wybranego edytora. Jeżeli zmienisz plik, a następnie zamkniesz okno edytora, Total Commander zapyta, czy chcesz ponownie zapakować plik do archiwum. Jeżeli wybierzesz '''tak''', Archiwum będzie zaktualizowane a plik tymczasowy usunięty. Jeżeli wybierzesz '''nie''', plik tymczasowy zostanie skasowany a archiwum pozostanie niezmienione.
+
+Jeżeli używasz edytora wielu dokumentów i został on już uruchomiony po naciśnięciu F4 w archiwum, wtedy Total Commander nie będzie powiadamiany podczas zamykania edytora. Dlatego też Total Commander pokazuje okno dialogowe, z niewielką nazwą edytowanego pliku, w którym można potwierdzić zakończenie edycji tego pliku. Po kliknięciu na Zamknij, Total Commander będzie postępować w sposób opisany powyżej.
+
 
 <!--
 <br /><br /> &nbsp;
