@@ -717,6 +717,7 @@ Użyj tej opcji, aby wybrać inny język dla przycisków okien dialogowych oraz 
 </div><br />
 
 
+<a id="Konfiguracja---Działanie"></a><!--Konfiguracja - Działanie-->
 <a id="Konfiguracja---Operacje">'''Konfiguracja -''' '''''Operacje'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#Operacje|Wstecz]]
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
