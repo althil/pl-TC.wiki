@@ -191,6 +191,7 @@ Zobacz również: Okno dialogowe - <!--[https://www.ghisler.ch/help/totalcmd/dia
 <br /><br />
 
 
+<a id="Skojarz-z..."></a><!--Skojarz z...-->
 =====Skojarz=====
 
 Ta opcja menu otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm okno dialogowe]-->[[menu#okno dialogowe: skojarzenie|okno dialogowe]] gdzie można skojarzyć pliki danych z programami.
@@ -332,7 +333,7 @@ If multiple files with different types are selected, internal associations will 
 | &nbsp; || '''Dodaj...''' &nbsp; &nbsp; Utworzy nowy wpis w liście. Program najpierw poprosił o typ pliku. Następnie można zmienić 
 skojarzenia domyślnego czasownika (otwarte), ikony oraz zdefiniować dodatkowe czasowniki.
 |-
-| &nbsp; || '''Edycja...''' &nbsp; &nbsp; Edytuj wybrany filtr. Doprowadzi to bezpośrednio do [https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm szczegółów skojarzenia].
+| &nbsp; || '''Edycja...''' &nbsp; &nbsp; Edytuj wybrany filtr. Doprowadzi to bezpośrednio do <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm szczegółów skojarzenia]-->[[menu#okno dialogowe: edycja typu pliku (skojarzenia wewnętrzne)|szczegółów skojarzenia]].
 |-
 | &nbsp; || '''Usuń''' &nbsp; &nbsp; &nbsp; &nbsp; Usuwa wpis z listy.
 |-
@@ -342,6 +343,41 @@ skojarzenia domyślnego czasownika (otwarte), ikony oraz zdefiniować dodatkowe 
 |-
 | &nbsp; || '''Anuluj''' &nbsp; &nbsp; &nbsp; Zamyka okno dialogowe bez zapisywania zmian.
 |}
+<br />
+
+
+<a id="Okno-dialogowe:-Edycja-typu-pliku-(skojarzenia-wewnętrzne)">'''Okno dialogowe: Edycja typu pliku (skojarzenia wewnętrzne)'''</a>
+
+Z tego okna można zdefiniować lub zmodyfikować istniejący typ pliku, np. dodawać nowe akcje (czasowniki), zmodyfikować lub usunąć istniejące akcje. Skojarzenia wewnętrzne działają tylko w Total Commander. Użyj [[menu#skojarz z...|Pliki - Skojarz z]] aby zmienić skojarzenia.
+
+:: '''Zmień ikonę''' &nbsp; Definiuje ikonę pokazywaną w Total Commanderze po lewej stronie skojarzonego pliku.
+
+:: '''Nazwa typu''' &nbsp; Typ skojarzenia, np. *.txt dla plików tekstowych, lub zapisane wyszukiwania bardziej skomplikowanych definicji. Możesz użyć przycisku >>, aby to zmienić.
+
+::'''Opis typu''' &nbsp; nie używane do skojarzeń wewnętrznych
+
+:: '''Działania''' &nbsp; Tutaj możesz zdefiniować nowe działania plików, lub zmodyfikować istniejące akcje. Domyślną akcją jest pojedyncze uruchomienie po naciśnięciu ENTER na skojarzonym pliku. 'Otwórz' jest zawsze domyślną akcją dla skojarzeń wewnętrznych.
+
+:: '''Otwórz''' &nbsp; Program używa działania ''' 'otwórz' '''. Jest to zawsze domyślny czasownik (używany po naciśnięciu ENTER) dla skojarzeń wewnętrznych. Należy umieścić %1 lub "%1" (lub %2) za nazwą programu, w ten sposób plik jest przekazywany jako parametr. Różnica pomiędzy %1 i %2 pojawia się tylko wtedy, jeżeli klikniemy prawym przyciskiem myszki na wiele plików. Wybierając polecenie wewnętrzne %1 zostaną otwarte wszystkie wybrane pliki w oddzielnych edytorach, podczas gdy %2 przekaże je wszystkie do tego samego programu. Oczywiście będzie to działać tylko, kiedy edytor może zaakceptować wiele plików jako parametry.
+:: &nbsp; &nbsp; Istnieją pewne specjalne polecenia wewnętrzne zdefiniowane dla skojarzeń:
+:: &nbsp; * &nbsp; Pojedyncza gwiazdka wywołuje menu kontekstowe z innymi czasownikami, które będą wyświetlone po naciśnięciu klawisza Enter
+:: &nbsp; ** &nbsp; Podwójna gwiazdka otwiera plik z domyślnym skojarzeniem systemowym
+:: &nbsp; *verb &nbsp; Gwiazdka po której występuje czasownik, otwiera plik z określonym czasownikiem systemowym (np. otwórz)
+:: &nbsp; **ext &nbsp; Aby wyświetlić zawartość pliku użyj wtyczki pakera zdefiniowanej dla rozszerzenia "ext"
+
+:: '''<nowiki><</nowiki>Listbox>''' &nbsp; Pole listy zawiera wszystkie inne zdefiniowane działania (czasowniki) dla tego typu pliku. Można je modyfikować za pomocą przycisków poniżej listy.
+
+:: '''(v>=9.12)...''' &nbsp; Tworzy nową akcję dla danego typu pliku. Ustawienia mogą być określone w [[menu#okno dialogowe: edycja działanie|oknie dialogowym]].
+
+:: '''Edycja...''' &nbsp; Pozwala zmodyfikować ustawienia dla działań (czasownik) w [[menu#okno dialogowe: edycja działanie|oknie dialogowym]].
+
+:: '''Usuń''' &nbsp; Usuwa wybraną akcję.
+
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje bieżące ustawienia i zamyka okno. Zmienione działania są zapisywane już po zamknięciu okna dialogowego dla tego działania.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania zmian wprowadzonych '''w tym oknie dialogowym'''.
+
+:: '''Pomoc''' &nbsp; Uruchamia Pomoc dla tej strony.
 <br />
 
 
