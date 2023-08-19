@@ -101,6 +101,44 @@ Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,'
 <br /><br />
 
 
+<a id="Okno-dialogowe:-Zmiana-atrybutów">'''Okno dialogowe: Zmiana atrybutów'''</a>
+
+Użyj tego okna dialogowego, aby zmienić atrybuty wybranych plików, jak również datę i czas pliku. '''Ostrzeżenie:''' Pliki ukryte i systemowe są pokazywane tylko wtedy, gdy wybrana jest odpowiednia opcja w '''Konfiguracja - Opcje'''.
+
+'''Przeszukiwanie podkatalogów'''
+:: &nbsp; &nbsp; Jeżeli katalogi są zaznaczone oraz wybrano tą opcję, atrybuty plików w tych podkatalogach będą również zmienione. W przeciwnym wypadku, tylko atrybuty samych katalogów zostaną zmienione.
+
+:: '''Archiwalny (a)''' &nbsp; Tutaj można zmienić stan bitu archiwum. Bit archiwum jest automatycznie ustawiany za każdym razem, podczas zmiany pliku.
+:: '''Tylko do odczytu (r)'''  Poprzez ustawienie bitu tylko do odczytu, można zapobiec przypadkowemu usunięciu ważnych plików. Total Commander może usunąć pliki z tym bitem, ale zostaniesz wcześniej poproszony o potwierdzenie.
+:: '''Ukryty (h)''' &nbsp; Oznacza plik jako ukryty. Ukryte pliki nie są wyświetlane w wykazie '''katalogów'''. Total Commander może być skonfigurowany tak, aby pokazywać pliki ukryte. (Zobacz [[Konfiguracja#konfiguracja - wyświetlanie |Konfiguracja]])
+:: '''Systemowy (s)''' &nbsp; Oznacza plik jako systemowy. Pliki '''IO.SYS''' oraz '''MSDOS.SYS''' w katalogu głównym dysku startowego są plikami systemowymi. Pliki systemowe nie mogą być przenoszone podczas optymalizacji, takiej jak '''defragmentacja'''.
+
+:: '''Szary''' &nbsp; Pozostawia atrybut niezmieniony.
+:: '''Zaznaczone''' &nbsp; Ustawia atrybut dla wszystkich zaznaczonych plików.
+:: '''Niezaznaczone''' &nbsp; Usuwa atrybut z zaznaczonych plików.
+
+:: '''Zmiana daty/godziny''' Wybierz tę opcję, aby zmienić datę i godzinę plików.
+:: '''Data''' &nbsp; Tutaj można wprowadzić żądaną datę. Musi być pokazywana w formacie literowym!
+:: '''Godzina''' &nbsp; Tutaj można wprowadzić żądaną godzinę. Można opuścić sekundy (będą one ustawione na 0)
+:: '''Aktualna''' &nbsp; Wstawia aktualną datę i godzinę.
+
+'''Zmiana atrybutów wtyczki:'''
+:: '''Wtyczka''' &nbsp;  Wybierz wtyczkę, której atrybuty chcesz zmienić.
+:: '''Właściwości''' &nbsp; Wybierz właściwości do zmiany. Będą wymienione tylko właściwości, które mogą być zmieniane.
+:: '''Wartość''' &nbsp; Wprowadź nową wartość dla tej właściwości
+:: '''+''' &nbsp; Wartości właściwości mogą być odczytywane z innej wtyczki, np. ustawienie komentarza do krótkiej nazwy.
+
+'''F2 Ładuj/zapisz ustawienia'''
+:: &nbsp; &nbsp; Pozwala załadować lub zapisać ustawienia sekcji "zmiana atrybutów wtyczki".
+
+'''Załaduj z pliku pod kursorem'''
+:: &nbsp; &nbsp; Ładuje atrybuty pliku pod kursorem w ostatnim aktywnym panelu pliku. Standardowe atrybuty (Archiwalny, Tylko do odczytu, Ukryty, Systemowy) są ładowane tylko wtedy, gdy nie są wybrane opcje wtyczki.
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Ustawia/Czyści wybrane atrybuty
+:: '''Anuluj''' &nbsp; Powraca do Total Commandera bez dokonywania jakichkolwiek zmian.
+:: '''Pomoc''' &nbsp; Uruchamia Pomoc systemu Windows z tej strony.
+<br />
+
+
 =====Spakuj=====
 
 Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[przyciski#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i kliknięciem wskazać Spakuj... z menu Pliki.
