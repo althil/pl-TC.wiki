@@ -2,14 +2,14 @@
 [[https://github.com/althil/pl-TC/blob/main/doc/TC11.png]]
 
 ; <span title=pytanie>P</span>: Jak utworzyć nowy katalog ?
-: <span title=oznajmienie>O</span>: Operacje na plikach i katalogach nie różnią się zbytnio od czynności w Eksploratorze Windows. Tak samo działa metoda "przeciągania i upuszczania" (z potwierdzeniem klik '''OK''' albo '''Enter'''). Obiekty można zaznaczać przytrzymując klawisz ['''Insert'''] lub prawym przyciskiem myszy. Do utworzenia katalogu wystarczy znaleźć konkretne miejsce w jednym panelu, gdzie umieścić nowy katalog , wcisnąć '''F7''' i podać nazwę dla katalogu . Innym sposobem jest posługiwanie się tzw. klawiszami funkcyjnymi na dole okna programu T.C. , klikając jeden z wybranych . 
+: <span title=oznajmienie>O</span>: Operacje na plikach i katalogach nie różnią się zbytnio od czynności w Eksploratorze Windows. Tak samo działa metoda "przeciągania i upuszczania" (z potwierdzeniem klik '''OK''' albo '''Enter'''). Obiekty można zaznaczać przytrzymując klawisz ['''Insert'''] lub prawym przyciskiem myszy. Do [[przyciski#f7: utwórz katalog|utworzenia katalogu]] wystarczy znaleźć konkretne miejsce w jednym panelu, gdzie umieścić nowy katalog , wcisnąć '''F7''' i podać nazwę dla katalogu . Innym sposobem jest posługiwanie się tzw. klawiszami funkcyjnymi na dole okna programu T.C. , klikając jeden z wybranych . 
 <br />
 
 
 ; <span title=pytanie>P</span>: Czy można cofnąć usunięcie plików po usunięciu ?
 : <span title=oznajmienie>O</span>: Wykonaj poniższe czynności lub wypróbuj [https://www.ghisler.com/images/tutorial_delete.gif animowany tutorial]
 
-: Aby cofnąć usunięcie, kliknij prawym przyciskiem myszy przycisk '''Usuń''' (na dole TC)
+: Aby cofnąć usunięcie, kliknij prawym przyciskiem myszy przycisk [[przyciski#f8: usuń|'''Usuń''']] (na dole TC)
 : Wybierz '''Otwórz''' (dla otwarcia kosza)
 : Wybierz pliki, które chcesz przywrócić 
 : Kliknij je prawym przyciskiem myszy
