@@ -193,12 +193,103 @@ Zobacz również: Okno dialogowe - <!--[https://www.ghisler.ch/help/totalcmd/dia
 
 =====Skojarz=====
 
-Ta opcja menu otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm okno dialogowe] gdzie można skojarzyć pliki danych z programami.
+Ta opcja menu otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm okno dialogowe]-->[[menu#okno dialogowe: skojarzenie|okno dialogowe]] gdzie można skojarzyć pliki danych z programami.
 
 Skojarzenie umożliwia uruchomienie odpowiedniego edytora dla pliku, po prostu klikając dwukrotnie na pliku, skojarzenie nie ogranicza się do Total Commandera, ale działa również w menedżerze plików i menedżerze programu.
 
 Jeżeli wybrano odpowiednie opcje w oknie dialogowym konfiguracji, ikona skojarzonego programu pokaże się po lewej stronie nazwy pliku.
 <br /><br />
+
+
+<a id="Okno-dialogowe:-Skojarzenie">'''Okno dialogowe: Skojarzenie'''</a>
+
+Umożliwia skojarzenie niektórych rozszerzeń plików (na przykład: '''.txt''') z programami.
+
+'''Wszystkie pliki z rozszerzeniem (z zakończeniem):'''
+:: Wprowadź rozszerzenie pliku bez poprzedzającej gwiazdki (*). nie ma znaczenia, czy wpiszesz kropkę przed rozszerzeniem, jeżeli już istnieje, będzie pokazane w polu poniżej.
+
+:: '''Skojarzenie z:''' &nbsp; Tutaj można WPROWADZIĆ nazwę programu, który chcesz skojarzyć z rozszerzeniem podanym powyżej. W Windows 3.1 możesz wybrać z listy predefiniowanych plików, które prezentowane są na liście poniżej. Jeżeli program nie pojawi się na liście, można WPROWADZIĆ nazwę programu ręcznie (łącznie ze ścieżką dostępu), lub poszukać programu przy użyciu przycisku '''przeglądaj'''.
+
+:: ('''v>=9.12''') &nbsp; &nbsp;Uruchamia kolejne okno do przeglądania programów (*.exe), aby utworzyć nowe skojarzenie. Jeżeli żądany program ma inne rozszerzenie (na przykład '''.com'''), można wpisać w oknie dialogowym '''*.com''' i nacisnąć klawisz '''ENTER''', będą pokazane wszystkie pliki z rozszerzeniem '''.com''' w bieżącym katalogu.
+
+:: '''Edcja typu''' &nbsp; Umożliwia edycję wybranego typu programu w oddzielnym [[menu#okno dialogowe: edycja typu pliku|oknie dialogowym]]. Tutaj można zdefiniować dodatkowe czasowniki poza domyślnym czasownikiem ''' 'open' ''', w celu rozszerzenie menu kontekstowego dla typu pliku.
+
+'''Zamień z: ImageViewer.dll'''
+:: &nbsp; &nbsp; Ta opcja jest widoczna tylko dla zagrożonych typów plików, takich jak jpg: Jeżeli zaznaczone, podwójne kliknięcie pliku jpg otwiera program Image Viewer zamiast aplikacji Photo. Powód: aplikacja nie pozwala przełączanie zdjjęcia do następnego/poprzedniego obrazu po załadowaniu innych programów innych niż Eksplorator. Niestety, nasz raport o błędzie do firmy Microsoft został zignorowany.
+
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje wszystkie zmiany w '''rejestrze systemu Windows''' oraz w pliku '''win.ini''', lub w '''wincmd.ini''' dla podglądu skojarzeń.
+
+:: '''Anuluj''' &nbsp; Ignoruje wszystkie zmiany i powraca do Total Commandera.
+
+:: '''Pomoc''' &nbsp; Uruchamia z tej strony Pomoc systemu Windows.
+<br />
+
+
+<a id="Okno-dialogowe:-Edycja-typu-pliku">'''Okno dialogowe: Edycja typu pliku'''</a>
+
+Z tego okna dialogowego, można zmodyfikować istniejący typ pliku, np. dodawać nowe akcje (czasowniki), zmodyfikować lub usunąć istniejące działania.
+
+:: '''Zmień ikonę''' &nbsp; Definiowanie ikony pokazanej w Total Commanderze i Eksploratorze z lewej strony skojarzonego pliku.
+
+:: '''Nazwa typu''' &nbsp; Nazwa typu pliku, jak zdefiniowano w rejestrze. Nie może być zmieniona w tym oknie dialogowym.
+
+:: '''Typ opisu''' &nbsp; Opis typu pliku, jak pokazano użytkownikowi np. w oknie dialogowym 'Otwórz za pomocą'.
+
+:: '''Działania''' &nbsp; Tutaj można zdefiniować nowe działania pliku, lub zmodyfikować istniejące akcje. Domyślnym działaniem jest jedno uruchomienie, gdy użytkownik naciśnie klawisz ENTER w skojarzonym pliku. Zazwyczaj ''' 'otwórz' ''' jest działaniem domyślnym.
+
+:: '''Otwórz''' &nbsp; Użyty program dla działania ''' 'otwórz' '''. Jeżeli 'otwarty' jest pogrubiony, jest domyślnym działaniem. Jeżeli DDE nie jest zaznaczone, należy umieścić %1 lub "%1" po nazwie programu, więc plik jest przekazany jako parametr.
+
+:: '''DDE''' &nbsp; Jeżeli jest zaznaczone, system Windows użyje protokołu DDE, aby otworzyć skojarzony plik z aplikacją. Ma to tę zaletę, że wiele dokumentów może być otwarte jednym programem, na przykład Word. Warunkiem jest to, że program ten obsługuje DDE. Po sprawdzeniu tej opcji, zostaje otwarte [[menu#okno dialogowe: edycja działanie|okno dialogowe]], które pozwala skonfigurować opcje DDE dla tego działania.
+
+:: '''<nowiki><</nowiki>Listbox>''' &nbsp; Pole listy zawiera wszystkie inne czynności (czasowniki) zdefiniowane dla tego typu pliku. Można je modyfikować za pomocą przycisków poniżej listy.
+
+:: '''Nowy...''' &nbsp; Tworzy nową akcję dla danego typu pliku . Ustawienia mogą być zdefiniowane w [[menu#okno dialogowe: edycja działanie|oknie dialogowym]].
+
+:: '''Edycja...''' &nbsp; Pozwala zmodyfikować ustawienia dla działania (czasownik) w [[menu#okno dialogowe: edycja działanie|oknie dialogowym]].
+
+:: '''Usuń''' &nbsp; Usuwa wybraną akcję.
+
+:: '''Ustaw jako domyślne''' &nbsp; Definiuje wybraną akcję jako akcję domyślną, która jest wykonywana po dwukrotnym kliknięciu na plik tego typu (lub naciśnięcie klawisza ENTER).
+
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje bieżące ustawienia i zamyka okno dialogowe. Zmienione działania są zapisywane już po zamknięciu okna dialogowego dla tego działania.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania wprowadzonych zmian w tym oknie dialogowym.
+
+:: '''Pomoc''' &nbsp; Uruchamia Pomoc dla tej strony.
+<br />
+
+
+<a id="Okno-dialogowe:-Edycja-działanie">'''Okno dialogowe: Edycja działanie'''</a>
+
+Tutaj można zdefiniować lub zmodyfikować działanie (czasownik) danego typu pliku.
+
+:: '''Działanie (czasownik)''' &nbsp; Nazwa działania, np. 'otwórz' lub 'drukuj'.
+
+:: '''Opis działania''' &nbsp; Tekst wyświetlany w menu kontekstowym (prawy przycisk menu) dla tego działania. W systemach innych niż angielski, zawiera to przetłumaczony tekst czasownika. Nie używane dla skojarzeń wewnętrznych.
+
+:: '''Polecenie''' &nbsp; Polecenie wykonywane po wybraniu tej akcji w menu kontekstowym. Przekazuje skojarzony plik do uruchomionego programu, wymagane użycie parametru wiersza poleceń (%1 lub "%1"), lub użycie DDE.
+
+Następujące opcje DDE są dostępne tylko dla skojarzonego systemu, a nie skojarzeń wewnętrznych:
+
+:: '''Użyj DDE''' &nbsp; Okna powinny używać DDE do przekazywania nazwę pliku do rozpoczętego programu. Pozwala to otworzyć wiele plików z pojedynczego programu, np. WinWord.
+
+:: '''Wiadomość DDE''' &nbsp; Polecenie DDE wysyłane do programu w celu otwarcia pliku. Polecenie jest zazwyczaj przekazywane w nawiasach prostokątnych. '''Przykład:''' [FileOpen("%1")]
+
+:: '''Aplikacja DDE''' &nbsp; Nazwa aplikacji używanej dla połączenia DDE, np. WinWord.
+
+'''Wiadomość DDE gdy aplikacja nie jest uruchomiona'''
+:: &nbsp; &nbsp; Niektóre aplikacje używają innego komunikatu, gdy program nie jest uruchomiony, niż w przypadku kiedy jest wysyłane polecenie.
+:: &nbsp; &nbsp; '''Przykład:''' Jeżeli wybierzesz "Drukuj" dla plików Excel, polecenie 'nie uruchamiaj' będzie [open("%1")][print()][quit()], powodowało zamknięcie programu Excel po wydrukowaniu.
+:: &nbsp; &nbsp; Jeżeli Excel jest już uruchomiony, poleceniem [open("%1")][print()][close()], które zamyka tylko drukowany dokument a pozostawia otwarty Excel.
+
+:: '''Temat DDE''' &nbsp;Temat dla połączenia DDE. Dla większości aplikacji, jest to ustawione na 'System'.
+
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zapisuje bieżące ustawienia tego czasownika do rejestru, i zamyka okno.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania wprowadzonych zmian.
+
+:: '''Pomoc''' &nbsp; Uruchamia Pomoc dla tej strony.
+<br />
 
 
 =====Wewnętrzne skojarzenia Total Commandera=====
