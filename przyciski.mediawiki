@@ -1093,7 +1093,7 @@ Jeżeli utworzysz wiele plików równocześnie (z nową cechą "<1-10>[C]"), Not
 
 :::: '''Przykłady elementów zastępczych: Wynik'''
 :::: <nowiki><</nowiki>[Y]-[M]-[D] todo notes.txt 2017-09-22 todo notes.txt
-<nowiki><</nowiki>Kopiuj z [N] Kopiuj z nazwy  (z "nazwy" nazwy pliku/foldera pod kursorem)
+:::: <nowiki><</nowiki>Kopiuj z [N] Kopiuj z nazwy  (z "nazwy" nazwy pliku/foldera pod kursorem)
 
 :::: '''Przykłady tworzenia wielu plików: Wynik'''
 :::: <nowiki><</nowiki>1-10>[C].txt 1.txt, 2.txt ... 10.txt
