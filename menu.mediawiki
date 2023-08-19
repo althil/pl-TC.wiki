@@ -672,6 +672,7 @@ Prosimy również przeczytać stronę [https://www.ghisler.ch/help/totalcmd.htm#
 <br /><br />
 
 
+<a id="Katalog listy ulubionej"></a>
 =====Ulubione katalogi=====
 
 Katalog preferowany pozwala na szybkie przełączanie się pomiędzy wieloma katalogami. Katalog preferowany można otworzyć na trzy sposoby:
@@ -681,7 +682,39 @@ Katalog preferowany pozwala na szybkie przełączanie się pomiędzy wieloma kat
 
 Wyświetlone menu preferowanego katalogu zawiera listę poprzednio dodanych katalogów, plus dwa dodatkowe polecenia:
 : - '''Dodaj/usuń aktualny katalog''': Ta opcja pozwala na dodanie aktualnie wyświetlanego katalogu do listy, lub odpowiednio go usunąć.
-: - '''Konfiguracja''': Otwiera okno konfiguracji, które pozwala na sortowanie wpisów w menu oraz które pozwala modyfikować, dodawać lub usuwać wpisy. [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/change_directory_menu.htm Okno dialogowe], zbudowane jest w stylu okna dialogowego do zmiany menu start.
+: - '''Konfiguracja''': Otwiera okno konfiguracji, które pozwala na sortowanie wpisów w menu oraz które pozwala modyfikować, dodawać lub usuwać wpisy. <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/change_directory_menu.htm Okno dialogowe]-->[[menu#okno dialogowe: zmiana menu katalogu|Okno dialogowe]], zbudowane jest w stylu okna dialogowego do zmiany menu start.
+<br />
+
+
+<a id="Okno dialogowe: Zmiana menu katalogu">'''Okno dialogowe: Zmiana menu katalogu'''</a>
+
+Menu jest wywoływane z katalogu '''CTRL+D''', lub dwukrotne kliknięcie na obecnym nagłówku ścieżki.
+Aby przenieść elementy menu do innego wiersza, umieścić pasek kursora na żądanej pozycji, naciśnij i przytrzymaj klawisz SHIFT i przenieść go w górę i w dół za pomocą klawiszy strzałek. Możesz również przeciągać elementy za pomocą myszki.
+
+:: '''Pole''' &nbsp; &nbsp; '''Znaczenie'''
+
+:: '''<u>M</u>enu katalogu:''' Pokazuje istniejące wpisy menu katalogu. Jeżeli wybierzesz wpis, wiersz poleceń i parametry należące do niego będa wyświetlone.
+
+:: '''Dodaj element...''' &nbsp; Tworzy nowy wpis w menu katalogów. Prosi najpierw o podanie tytułu menu. & Znak powoduje, że tą literę należy podkreślić. Wprowadź pojedynczy myślnik "-" aby utworzyć linię separatora.
+
+:: <u>'''Dodaj element...'''</u> &nbsp; Tworzy nowe podmenu. Prosi najpierw o podanie tytułu menu. Podmenu jest wyświetlane z myślnikiem przed nazwą. Koniec podmenu jest pokazany z dwoma kreskami.
+
+:: <u>'''Usuń element'''</u> &nbsp; Usuwa wybrany wpis w menu. Wybierz ANULUJ, aby anulować wszystkie zmiany.
+
+:: '''Zmień Tytuł...''' &nbsp; Zmienia tytuł wpisu w menu.
+
+:: '''Pole<u>c</u>enie:''' &nbsp; To okno zawiera polecenie do zmiany katalogu źródłowego. Wygląda to tak:
+:: &nbsp; &nbsp; Napęd cd:\Katalog
+:: &nbsp; &nbsp; (v>=5.51): Można również wybrać jedno z wewnętrznych poleceń Total Commandera z okna rozwijalnego, np. cm_OpenDesktop, aby przełączyć się do pulpitu.
+
+:: '''Ścieżka docelowa:''' &nbsp; Wówczas ścieżka podana w tym polu edycyjnym jest ustawiona w oknie '''docelowym''' Pozwala to na ustawienie obu ścieżek (źródłowj i docelowej) w tym samym czasie. Można albo podać tylko ścieżkę, lub polecenia
+Napęd cd:\Katalog docelowy
+
+:: '''OK''' &nbsp; &nbsp; Zapisuje zmiany wprowadzone w pliku [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania.
+
+:: '''Pomoc''' &nbsp; Otwiera z tej strony Pomoc systemu Windows.
 <br />
 
 
@@ -1679,6 +1712,58 @@ To okno dialogowe pozwala wybrać polecenia wewnętrzne z pliku totalcmd.inc, i 
 :: '''Usuń''' &nbsp; Usuwa polecenia zdefiniowane przez użytkownika
 
 :: '''Zmień nazwę/Kopiuj...''' &nbsp; Pozwala zmienić nazwę polecenia i utworzyć kopię polecenia pod inną nazwą
+<br />
+
+
+<a id="Zakładki foldera" title="zakładki folderów>'''Zakładki foldera'''</a>
+
+Zakładki umożliwiają szybkie przełączanie się pomiędzy wieloma katalogami, oddzielnie w lewym i prawym panelu. Ustawienia takie jak kolejność sortowania, widok/pełne szczegóły, oraz wybór są zachowane.
+
+'''Otwieranie nowej zakładki'''
+
+Nową zakładkę można otworzyć na wiele sposobów:
+: - '''Ctrl+T''' otwiera nową zakładkę z bieżącym katalogiem.
+: - '''Ctrl+strzałka w górę''' otwiera folder lub archiwum pod kursorem na nowej karcie.
+: - '''Shift +Wybór napędu''' otwiera wybrany napęd w nowej zakładce.
+: - '''Shift''' naciśnięcie podczas korzystania z funkcji "Katalog preferowanej listy" (Ctrl+D) także otwiera <!--[https://www.ghisler.ch/help/totalcmd/directory_hotlist.htm katalog w nowej zakładce]-->[[menu#katalog listy ulubionej|katalog w nowej zakładce]].
+: - W zakładce menu prawego kliknięcia przyciskiem myszki, można zduplikować zakładkę, lub skopiować ją do przeciwległego panela pliku.
+: - '''Podwójne kliknięcie''' lub '''Kliknięcie środkowym''' na wolnej przestrzeni w nagłówku zakładki otwiera nową zakładkę.
+: - Przeciągnij wiele folderów za pomocą myszki na puste miejsce w nagłówku zakładki. Gdy pojawi się kursor myszki z małą strzałką w symbolu pliku, foldery będą dodawane jako dodatkowe zakładki! W ten sposób można również kopiować lub przenosić do tych zakładek.
+
+'''Przełącza pomiędzy zakładkami'''
+
+Aby przełączać się pomiędzy zakładkami, należy kliknąć myszką nagłówek zakładki lub nacisnąć klawisze Ctrl+Tab. Klawisze Ctrl+Shift+Tab, przełączają do poprzedniej zakładki.
+
+'''Ikony na zakładkach'''
+
+Total Commander może teraz pokazywać specyficzne ikony katalogu na zakładkach foldera. można to skonfigurować poprzez Konfiguracja - Opcje - Folder zakładek. Domyślnie wyświetla ikony dla dysków lokalnych skonfigurowanych za pomocą właściwości folderów (desktop.ini), folderów wirtualnych, takich jak pulpit, wtyczek systemu plików, połączeń FTP i niestandardowych trybów wyświetlania.
+
+'''Menu kontekstowe zakładek'''
+
+Kliknięcie prawym przyciskiem myszy zakładki wyświetla menu kontekstowe, zawierające następujące opcje:
+: - Dubluj te zakładki Tworzy nową zakładkę w tym samym katalogu co bieżąca zakładka.
+: - Zmień nazwę/zablokuj zakładkę Pozwala zmienić nazwę bieżącej zakładki i zablokować ją w razie potrzeby.
+: - Zablokowana, ale zmiany katalogów są dozwolone Zablokuj zakładkę. Powraca do zapisanych katalogów podczas przełączania do innej zakładki oraz wstecz lub po kliknię przycisku głównego. Użyteczne np. przy zapisywaniu projektu głównego.
+: - Kopiuj zakładkę do innego panela Tworzy nową zakładkę w innym panelu w bieżącym katalogu.
+: - Zapisz zakładki do pliku Zapisuje lokalizację zakładek, nazwy itp. bieżącego panela do pliku.
+: - Zapisz zakładki z obu stron do pliku To samo polecenie, ale dla obu paneli.
+: - Załaduj zakładki z pliku, zachowaj aktualne Ładuje zakładki (zapisane wcześniej) i dołącza do istniejących zakładek.
+: - Załaduj zakładki z pliku, zastąp zakładki Ładuje zakładki, ale zastępuje wszystkie bieżące w zapisanych zakładkach.
+: - Zamknij tą zakładkę Zamyka zakładkę na której kliknięto prawym przyciskiem myszki.
+: - Zamknij wszystkie zakładki Zamyka wszystkie zakładki oprócz zablokowanych zakładek. Aktualny katalog będzie zachowany.
+: - Zamknij zdublowane zakładki Zamyka wszystkie zakładki wskazujące na identyczne katalogi. Tylko jedna zakładka dla każdego katalogu jest przechowywana.
+
+'''Inne działania'''
+
+Następujące operacje są również obsługiwane:
+: - Zamknij zakładkę: '''Ctrl+W''', Kliknięcie środkowym przyciskiem myszki (lub kółkiem) na zakładce, podwójne kliknięcie, Ctrl+kliknięcie, kliknięcie prawym przyciskiem myszki menu
+: - Ponownie zmień kolejność zakładek: Po prostu przeciągnij&upuść na żądane położenie, nawet w drugim panelu.
+: - Zapisz zakładki do pliku lub załaduj z pliku: poprzez kliknięcie prawym przyciskiem myszki menu. Przydatne np. do koncentrowania się na projektach roboczych.
+'''appendtabs tabfile.tab''' na [[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|pasek przycisku]] dołącza zakładki zapisane w tabfile.tab.
+'''opentabs tabfile.tab''' na pasku przycisków zastępuje bieżące zakładki, zakładkami zapisanymi w tabfile.tab.
+'''Uwaga:''' Aby zmienić zakładki obu okien, trzeba połączyć dwa pliki zakładki ręcznie, a następnie zmień nazwę jednej sekcji z [activetabs] na [inactivetabs].
+: - Zmień nazwę i/lub zablokuj zakładki (poprzez kliknięcie prawego menu): Umożliwia tworzenie trwałych zakładek, które nie mogą być łatwo usunięte, np. jak dla często używanych katalogów. Przy próbie zmiany katalogu w takiej zakładce, nowa zakładka będzie utworzona automatycznie!
+: - Zachowanie zakładek folderów można skonfigurować za pomocą głównego [[Konfiguracja#konfiguracja - folder-zakładki|okna konfiguracji]]
 
 
 <br />&nbsp;
