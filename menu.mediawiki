@@ -1630,7 +1630,7 @@ Aby otworzyć zakładki po lewej/prawej stronie, dołącz znak L lub R odpowiedn
 :: &nbsp; '''12. MULTIRENAME saved_rename_settings''' Otwiera narzędzie wielokrotnej zmiany nazwy z określonymi ustawieniami
 :: &nbsp; '''13. OPENCUSTOMVIEW custom_columns_view_title''' Przełącza do widoku pierwszej niestandardowej kolumny o podanej nazwie. W nazwie rozróżniana jest wielkość liter. Aby ustawić widok na określonej stronie, dołącz jeden z przyrostków '''L, R, S, T''' lub '''B''' polecenia (lewy/prawy/źródło/cel/oba), np. '''OPENCUSTOMVIEWL my_view''' do przełączenia widoku w lewym panelu.
 :: &nbsp; '''14. Typy pliku SELECTFILES''' oznacza pliki danego typu np. SELECTFILES *.txt *.doc
-Obsługiwane modyfikatory: '''D'''=tylko foldery, '''B'''=oba, '''U'''=odznacz, '''L'''=lewa strona, '''R'''=prawa strona, '''T'''=panel docelowy, '''S'''=Odwraca nawet pliki lub pliki+foldery kiedy jest wybierany Shift i zostanie naciśnięty podczas wykonywania
+:: &nbsp; Obsługiwane modyfikatory: '''D'''=tylko foldery, '''B'''=oba, '''U'''=odznacz, '''L'''=lewa strona, '''R'''=prawa strona, '''T'''=panel docelowy, '''S'''=Odwraca nawet pliki lub pliki+foldery kiedy jest wybierany Shift i zostanie naciśnięty podczas wykonywania
 :: '''15.''' Wartość -2 oraz brak ikony wywołuje ręczny podział wiersza w pasku przycisków
 :: &nbsp; '''16. SAVETABS, SAVETABSL, SAVETABSR, SAVETABS2, SAVETABS2L, SAVETABS2R:''' zapisuje zakładki do określonego pliku. Pierwsze trzy zapisać tylko jedną stronę (aktywny, lewy, prawy), drugi 3 zapisać obie strony (aktywny pierwszy, lewy pierwszy, prawy pierwszy).
 
