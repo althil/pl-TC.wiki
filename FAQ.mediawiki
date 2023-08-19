@@ -6,7 +6,7 @@
 * Zmienianie nazw wielu plikom naraz , usuwanie całych drzew struktury katalogów, rozszerzone [[przyciski#f5: kopiuj|kopiowanie]] 
 * Okna z kartami ([[menu#zakładki foldera|zakładkami]]) umożliwiają zarządzanie wieloma różnymi folderami jednocześnie.
 * Zarządzanie archiwami. [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)|Archiwa]] są traktowane jak podfoldery. Możesz bezpośrednio kopiować pliki do i z archiwów.
-* Wbudowany klient FTP. Plikami zdalnymi i podfolderami zdalnymi można zarządzać w taki sam sposób, jak plikami  lokalnymi. W tym możliwość pobrania listy plików.
+* Wbudowany klient [[menu#FTP|FTP]]. Plikami zdalnymi i podfolderami zdalnymi można zarządzać w taki sam sposób, jak plikami  lokalnymi. W tym możliwość pobrania listy plików.
 * Szybki dostęp do ulubionych programów i dokumentów za pomocą menu użytkownika, paska przycisków, [[menu#menu lokalne|menu podręcznego]] lub aliasów zdefiniowanych przez użytkownika wpisanych w wierszu poleceń programu Total Commander.
 * [[TC-box#wbudowana wewnętrzna przeglądarka pliku (F3)|Wbudowana przeglądarka plików]] do przejrzenia i zawartości. Zintegrowana umożliwia od razu przeglądanie tekstu, Unicode, HTML, grafiki bitmapowej, multimediów i plików RTF. Umożliwia przeglądanie plików o niemal dowolnym rozmiarze (do 2^63 bajtów).
 * Ulepszona funkcja wyszukiwania z [[menu#znajdź pliki|wyszukiwaniem pełnotekstowym]] w dowolnych plikach na wielu dyskach.
