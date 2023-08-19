@@ -695,7 +695,7 @@ Aby przenieść elementy menu do innego wiersza, umieścić pasek kursora na ż�
 
 :: '''<u>M</u>enu katalogu:''' Pokazuje istniejące wpisy menu katalogu. Jeżeli wybierzesz wpis, wiersz poleceń i parametry należące do niego będa wyświetlone.
 
-:: '''Dodaj element...''' &nbsp; Tworzy nowy wpis w menu katalogów. Prosi najpierw o podanie tytułu menu. & Znak powoduje, że tą literę należy podkreślić. Wprowadź pojedynczy myślnik "-" aby utworzyć linię separatora.
+:: '''Dodaj element...''' &nbsp; Tworzy nowy wpis w menu katalogów. Prosi najpierw o podanie tytułu menu. '''&''' Znak powoduje, że tą literę należy podkreślić. Wprowadź pojedynczy myślnik "-" aby utworzyć linię separatora.
 
 :: <u>'''Dodaj element...'''</u> &nbsp; Tworzy nowe podmenu. Prosi najpierw o podanie tytułu menu. Podmenu jest wyświetlane z myślnikiem przed nazwą. Koniec podmenu jest pokazany z dwoma kreskami.
 
