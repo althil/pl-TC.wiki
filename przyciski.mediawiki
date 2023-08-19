@@ -1220,13 +1220,13 @@ Dwa okna dialogowe listy w Total Commanderze, każde wyświetla zawartość kata
 <br /><br />
 
 
-<a id="Katalog docelowy">'''Katalog docelowy'''</a>
+<a id="Katalog-docelowy">'''Katalog docelowy'''</a>
 
 Jest to katalog, do którego są kopiowane/przenoszone pliki. Katalog zostanie utworzony automatycznie, jeżeli jeszcze nie istnieje .. lub \ jest również akceptowany w katalogu docelowym i odnosi się do katalogu '''źródłowego'''. Jeżeli nie jest określony cel, przyjmuje się katalog źródłowy.
 <br /><br />
 
 
-<a id="Maska pliku">'''Maska pliku'''</a>
+<a id="Maska-pliku">'''Maska pliku'''</a>
 
 Określa, jak pliki zostaną zmienione podczas kopiowana. Na przykład, można określić '''*.nowy''', do zmiany rozszerzenia wszystkich kopiowanych plików na '''nowy'''. Jeżeli nie podano to przypisaną maską jest, *.*, co oznacza, że plik zachowuje oryginalną nazwę.
 <br /><br />
