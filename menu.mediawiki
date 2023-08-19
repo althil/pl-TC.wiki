@@ -95,7 +95,7 @@ To polecenie działa również na plikach w podkatalogach, jeżeli wybrano odpow
 
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest dostępna.
 
-Zobacz [https://www.ghisler.ch/help/totalcmd/dialog_box__change_attributes.htm okno dialogowe '''Zmiana atrybutów''']
+Zobacz <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__change_attributes.htm okno dialogowe '''Zmiana atrybutów''']-->[[menu#okno dialogowe: zmiana atrybutów|okno dialogowe <b>Zmiana atrybutów</b>]]
 
 Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [https://www.ghisler.ch/help/totalcmd/dialog_box__change_unix_attributes.htm okno dialogowe '''Zmień atrybuty UNIX'''].
 <br /><br />
