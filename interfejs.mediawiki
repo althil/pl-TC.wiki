@@ -18,7 +18,7 @@
 
 
 ; <span title=pytanie>P</span>: Co zorbić by wyświetlić szybki podgląd zawartości pliku ?
-: <span title=oznajmienie>O</span>: Należy w jednym panelu zaznaczyć plik do przeglądu , w drugim panelu włączy się podgląd lub wyłączy po wciśnięciu '''Ctrl+Q''' (albo kombinacje klawiszy można zmienić w konfiguracji - ustawienia - różne : na np.F10 - dla polecenia 'cm_SrcQuickView'). 
+: <span title=oznajmienie>O</span>: Należy w jednym panelu zaznaczyć plik do przeglądu , w drugim panelu włączy się <span title=szybki>podgląd</span> lub wyłączy po wciśnięciu '''Ctrl+Q''' (albo kombinacje klawiszy można zmienić w konfiguracji - ustawienia - różne : na np.F10 - dla polecenia '[[menu#szybki podgląd|cm_SrcQuickView]]'). 
 
 : W przypadku obrazów można dopasować większe do okna/panelu klawiszem '''L'''
 <br />&nbsp;
