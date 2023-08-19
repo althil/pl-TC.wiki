@@ -1315,7 +1315,7 @@ Jeżeli tworzenie katalogu zakończy się niepowodzeniem w Windows XP / 2000 / N
 <br />
 
 
-<a id="F8: Usuń">'''''F8: Usuń'''''</a>
+<a id="F8:-Usuń">'''''F8: Usuń'''''</a>
 
 Zaznacz plik i/lub katalog, który chcesz usunąć i naciśnij '''F8''' lub '''DEL'''.
 
