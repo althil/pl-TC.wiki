@@ -1755,7 +1755,7 @@ W tym oknie dialogowym można określić, które 64-bitowe rozszerzenia menu kon
 <br />
 
 
-<a id=:Okno-dialogowe:-Zmiana-menu-start">'''Okno dialogowe: Zmiana menu start'''</a>
+<a id="Okno-dialogowe:-Zmiana-menu-start">'''Okno dialogowe: Zmiana menu start'''</a>
 
 Aby przenieść elementy menu do innego wiersza, umieść pasek kursora na żądanym wpisie, przytrzymaj klawisz SHIFT i przenieść go w górę i w dół za pomocą klawiszy strzałek. Można również przeciągnąć elementy za pomocą myszki.
 
