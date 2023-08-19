@@ -82,6 +82,23 @@ Przycisk 5 . Przełącz pomiędzy opcjami panelu drzewa poleceń
 <br /><br />
 
 
+<a id="Okno-dialogowe:-Drzewo-katalogu">'''Okno dialogowe: Drzewo katalogu'''</a>
+
+Z tego okna dialogowego można wybrać ścieżkę docelową do której chcesz skopiować, przenieść, spakować lub rozpakować wybrane pliki.
+
+'''Pole listy drzewa katalogu'''
+:: &nbsp; &nbsp; Zawiera drzewo katalogu na dysku docelowym. Możesz wybrać katalog docelowy za pomocą klawiszy kursora. Naciskając ENTER, dwukrotnie kliknij żądany katalog lub naciśnij '''Przycisk OK''', można przenieść ścieżkę do wywołanego okna dialogowego. Naciśnij F2, aby ponownie przeskanować drzewo.
+
+:: '''Szybkie szukanie''' &nbsp; Jeżeli jest aktywne okno z drzewem katalogu, można wpisać kilka pierwszych liter żądanego katalogu. Są one następnie pokazywane w tym polu. Kursor zostanie automatycznie ustawiony na następnym katalogu zaczynającym się od tych liter. Obsługuje symbole wieloznaczne * oraz ? tak jak w normalnym szybkim wyszukiwaniu. Naciśnij '''CTRL+ENTER''' lub '''CTRL+Down''' aby przesunąć kursor do następnego dopasowania, lub '''CTRL+Up''', aby przejść do poprzedniego dopasowania.
+
+:: '''Drukuj...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print.htm okno dialogowe] drukowania w drzewie katalogu.
+
+:: '''OK''' &nbsp; &nbsp; Zamyka okno i kopiuje wybraną ścieżkę do pola edycji.
+
+:: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zmiany oryginalnej ścieżki.
+<br />
+
+
 SEPARATOR
 
 
@@ -1100,6 +1117,7 @@ Jeżeli utworzysz wiele plików równocześnie (z nową cechą "<1-10>[C]"), Not
 :::: <nowiki><</nowiki>1-250>ToDo Nr [C:3].txt ToDo Nr 001.txt, ToDo Nr 002.txt ... ToDo Nr 250.txt
 :::: <nowiki><</nowiki>5-8>Przykład [C] tekstu file.txt Przykład 5 tekstu file.txt, Przykład 6 tekstu file.txt .. Przykład 8 tekstu file.txt
 :::: <nowiki><</nowiki>1-3>[Y]-[M]-[D] todo notes [C].txt 2017-09-22 todo notes 1.txt,  2017-09-22 todo notes 2.txt, 2017-09-22 todo notes 3.txt
+<br />
 
 
 <a id="F5:-Kopiuj">'''''F5: Kopiuj'''''</a>
@@ -1175,7 +1193,7 @@ Okno dialogowe nadpisywania obsługuje kilka skrótów klawiszowych:
 
 
 W systemach Windows 2000 i nowszych, można również zapytać, czy chcesz skopiować plik "Jako administrator". Zostanie uruchomiony mały program, tcmadmin.exe, który następnie wykonuje żądaną operację z uprawnieniami innego użytkownika (lub udzielonych uprawnień w Vista, gdy jest już zalogowany jako administrator). Program kończy się po określonym czasie zdefiniowanym przez użytkownika a określonym przez AdminTimeout w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]]. W tym okresie nie będzie można ponownie prosić o podanie hasła administratora. Tcmadmin nie będzie również mógł zakończyć, gdy jest aktywny, np. przy kopiowaniu plików jako administrator w tle wątku.
-
+<br />
 
 <a id="F6:-Zmień-nazwę-/-Przenieś">'''''F6: Zmień nazwę / Przenieś'''''</a>
 
@@ -1192,11 +1210,13 @@ Polecenie to pozwala na zmianę nazwy plików i katalogów całego [[przyciski#k
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta jest niedostępna. Wyjątek: Można zmienić nazwę pojedynczych plików/katalogów za pomocą Shift+F6 wewnątrz archiwum ZIP.
 
 Aby zmienić nazwę dużej ilości plików według ustalonego schematu, można użyć nowego oddzielnego [[przyciski#narzędzie wielokrotnej zmiany nazwy|Narzędzia wielokrotnej zmiany nazwy]] '''(Ctrl+M)'''.
+<br />
 
 
 <a id="Katalog-źródłowy">'''Katalog źródłowy'''</a>
 
 Dwa okna dialogowe listy w Total Commanderze, każde wyświetla zawartość katalogu. Jedno otoczone ramką posiada '''katalog źródłowy'''. To okno listy reaguje na dane z klawiatury, tak jak klawisz kursora lub klawisz ENTER.
+<br />
 
 
 <a id="Katalog docelowy">'''Katalog docelowy'''</a>
