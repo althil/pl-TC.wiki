@@ -1664,7 +1664,7 @@ Parametry specjalne:
 :: &nbsp; '''''%f''''' Krótkie nazwy pliku bez ścieżki, np. LONGNA~1.EXE
 :: &nbsp; '''''%D''''' Krótkie nazwy pliku włącznie z pełną ścieżką, ale wykorzystujące zestaw znaków DOS dla akcentów.
 :: &nbsp; '''''%d''''' Krótkie nazwy pliku bez ścieżki, ale przy użyciu zestawu znaków DOS dla akcentów.
-:: &nbsp; """""%UL, %UF''''' Podobnie jak %L i %F, ale z listy pliku UTF-8 Unicode (ze znacznikiem kolejności bajtów)
+:: &nbsp; '''''%UL, %UF''''' Podobnie jak %L i %F, ale z listy pliku UTF-8 Unicode (ze znacznikiem kolejności bajtów)
 :: &nbsp; '''''%WL, %WF''''' &nbsp; Podobnie jak %L i %F, ale z listy pliku UTF-16 Unicode (ze znacznikiem kolejności bajtów)
 :: &nbsp; '''''%v''''' &nbsp; Wstawia nazwę pliku w przypadku wirtualnego systemu plików podobnie jak wtyczki "wirtualnego panela", kiedy %N wkleja nazwę pliku (w rzeczywistym systemie plików), do których punkty wejścia do
 :: &nbsp; '''''%V''''' &nbsp; Podobnie jak %v, ale włącznie z pełną ścieżką (zawierającą nazwę wtyczki)
