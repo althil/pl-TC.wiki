@@ -18,7 +18,7 @@ Polski plik menu nazywa się
 
  WCMD_POL.MNU
 
-Przed edycją, by zmienić swoje menu należy zrobić kopie .
+Przed edycją, by [[menu#układ menu pliku:|zmienić menu]] należy zrobić kopie .
 <!--
 '''W przypadku plików językowych konieczne jest, aby były one skonstruowane zgodnie ze schematem WCMD_XXX.LNG, w przeciwnym razie Total Commander nie rozpozna ich jako plików językowych.'''
 
@@ -1479,7 +1479,8 @@ Sprawdzenie w tle dostępnych nowych wersji
 Okienko `About` z ogólnymi informacjami o programie 
 <br /><br />
 
-<a id="Układ menu pliku:" title="Zmiana menu głównego">'''Układ menu pliku:'''</a>
+
+<a id="Układ-menu-pliku:" title="Zmiana menu głównego">'''Układ menu pliku:'''</a>
 
 Plik menu jest zwykłym plikiem tekstowym, który opisuje menu główne. Jeżeli chcesz zmienić menu główne strony, należy zapisać go pod inną nazwą, '''w innym wypadku zostanie zastąpiony następną aktualizacją!!'''
 
