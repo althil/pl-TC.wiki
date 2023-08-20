@@ -1108,79 +1108,80 @@ Pokazuje udziały administracyjne jak C$ na komputerze zdalnym. Normalnie trzeba
 
 Total Commander zawiera wbudowanego klienta FTP. Klient ten umożliwia jednoczesny dostęp poprzez Internet lub intranet do '''maksymalnie 10 serwerów FTP'''. Obsługiwane jest nie tylko pobieranie i wysyłanie plików, lecz także bezpośrednie przesyłanie plików pomiędzy zdalnymi serwerami. Funkcje plików klienta FTP działają dokładnie w taki sam sposób, jak funkcje Total Commandera tj. '''kopiuj''' (F5), '''zmień nazwę''' (SHIFT+F6), '''usuń''' (F8), '''utwórz katalog''' (F7), oraz '''kopiuj do tego samego katalogu''' (Shift+F5). '''F5 - F2''' kopiowanie plików w tle bez wpływu na opcję "tło". W tym przypadku, pliki zostaną dodane do ostatniego otwartego menedżera przesyłania w tle.
 
-'''Wskazówka:''' Total Commander obsługuje tylko najważniejsze typy serwerów, takie jak Unix, Windows NT, VMS i PC/TCP, a częściowo OS9 i AS-400. W przypadku braku po połączeniu wyświetlonej listy katalogu, ten typ serwera prawdopodobnie nie jest obsługiwany. W tym przypadku należy użyć zewnętrznego klienta FTP, np. WS_FTP lub CuteFTP. Można również spróbować zdefiniować niestandardowy typ serwera w Połącz FTP - Nowe połączenie (Wybierając 'typ serwera' - 'Zdefiniuj nowy typ').
+'''Wskazówka:''' Total Commander obsługuje tylko najważniejsze typy serwerów, takie jak Unix, Windows NT, VMS i PC/TCP, a częściowo OS9 i AS-400. W przypadku braku po połączeniu wyświetlonej listy katalogu, ten typ serwera prawdopodobnie nie jest obsługiwany. W tym przypadku należy użyć zewnętrznego klienta FTP, np. WS_FTP lub CuteFTP. Można również spróbować zdefiniować niestandardowy typ serwera w [[przyciski#okno dialogowe: szczegóły połączenia|Połącz FTP - Nowe połączenie]] (Wybierając 'typ serwera' - 'Zdefiniuj nowy typ').
 
-('''v>=9.12''') Obsługiwane są adresy internetowe IPv6, np. w postaci [1234:56:789A:BC::DE]:21 (z 21 portami), oraz poprzez rozpoznawanie nazwy. Opcję tą należy włączyć w pliku wcx_ftp.ini (PreferIPv6= opcja).
+('''v>=9.12''') Obsługiwane są adresy internetowe IPv6, np. w postaci [1234:56:789A:BC::DE]:21 (z 21 portami), oraz poprzez rozpoznawanie nazwy. Opcję tą należy włączyć w pliku [[TC-box#ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]] (PreferIPv6= opcja).
 
-: '''Połącz z FTP''' &nbsp; Otwiera okno dialogowe z zapisanych połączeń. Można otworzyć połączenie, klikając na nim podwójnie prawym przyciskiem myszki klawisz skrótu: '''CTRL+F'''
+:: '''Połącz z FTP''' &nbsp; Otwiera [[przyciski#okno dialogowe: połączenie z serwerem FTP|okno dialogowe]] z zapisanych połączeń. Można otworzyć połączenie, klikając na nim podwójnie prawym przyciskiem myszki klawisz skrótu: '''CTRL+F''' 
+<!--...-->
 
-: &nbsp; Po rozłączeniu, będziesz miał możliwość zapisania bieżącego połączenia, dzięki czemu można uzyskać do niego dostęp za pośrednictwem "FTP Connect" następnym razem, kiedy będziesz chciał się zalogować na tej stronie.
-: &nbsp; Po wprowadzeniu adresu internetowego, takiego jak <code>http://www.someserver.com/somefile.htm</code>, Total Commander będzie próbował pobrać plik z http protokół używany dla sieci Web.
-('''v>=9.12''') Aby użyć protokołu FTP przez SSL/TLS, wprowadź adres URL w następujący sposób: ftps://ftp.nazwa_serwera.com
-: &nbsp; Uwagi: Należy zainstalować openssl dlls z www.openssl.org. Certyfikaty dla dostawców certyfikatów takich jak VeriSign lub bezpośrednio dla serwerów, mogą być przechowywane w wincmd.pem w tym samym katalogu co plik wincmd.ini.
-<!-- -->
+:: &nbsp; &nbsp; Po rozłączeniu, będziesz miał możliwość zapisania bieżącego połączenia, dzięki czemu można uzyskać do niego dostęp za pośrednictwem "FTP Connect" następnym razem, kiedy będziesz chciał się zalogować na tej stronie.
+:: &nbsp; &nbsp; Po wprowadzeniu adresu internetowego, takiego jak <code>http://www.someserver.com/somefile.htm</code>, Total Commander będzie próbował pobrać plik z '''http''' protokół używany dla sieci Web.
+:: &nbsp; &nbsp; ('''v>=9.12''') Aby użyć protokołu FTP przez SSL/TLS, wprowadź adres URL w następujący sposób: ftps://ftp.nazwa_serwera.com
+:: &nbsp; &nbsp; Uwagi: Należy zainstalować openssl dlls z www.openssl.org. Certyfikaty dla dostawców certyfikatów takich jak VeriSign lub bezpośrednio dla serwerów, mogą być przechowywane w wincmd.pem w tym samym katalogu co plik [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
+<!--...-->
 
 : ----
 
 '''W jaki sposób
 - Wznowić przerwane pobieranie?'''
-: &nbsp; Aby wznowić pobieranie częściowo pobranego pliku, należy wybrać plik na serwerze, a następnie nacisnąć F5 (częściowo pobrany plik jest pokazany w drugim oknie). Po tym oknie dialogowym pobierania normalnego, zostanie pokazane okno dialogowe, które oferuje wznawianie pobierania (lub zastąpienie częściowego pliku). Total Commander najpierw pobierze kilka ostatnich bajtów częściowego pliku, aby sprawdzić, czy plik nie zmienił się w tym czasie, a następnie pobierze resztę pliku. Niestety nie wszystkie serwery FTP obsługują tą funkcję.
+:: &nbsp; &nbsp; Aby wznowić pobieranie częściowo pobranego pliku, należy wybrać plik na serwerze, a następnie nacisnąć F5 (częściowo pobrany plik jest pokazany w drugim oknie). Po tym oknie dialogowym pobierania normalnego, zostanie pokazane okno dialogowe, które oferuje wznawianie pobierania (lub zastąpienie częściowego pliku). Total Commander najpierw pobierze kilka ostatnich bajtów częściowego pliku, aby sprawdzić, czy plik nie zmienił się w tym czasie, a następnie pobierze resztę pliku. Niestety nie wszystkie serwery FTP obsługują tą funkcję.
 '''- Wznowić przerwane wysyłanie?'''
-: &nbsp; Jest to obsługiwane tylko dla trybu 'binarnego' (lub trybu automatycznego podczas przesyłania pliku binarnego). Wybierz plik na swoim dysku twardym, i następnie naciśnij F5 (częściowo przesłany plik jest pokazany w drugim oknie). W przypadku wznawiania wysyłania, nie wszystkie serwery obsługują tą funkcję. '''Ostrzeżenie:''' Nie ma żadnej gwarancji, że wysyłany plik będzie prawidłowy, więc należy to dokładnie sprawdzić na serwerze po przesłaniu. W niektórych wersjach serwera WarFTPd, wznawianie wydaje się działać, lecz przesłany plik jest bezużyteczny!
+:: &nbsp; &nbsp; Jest to obsługiwane tylko dla trybu 'binarnego' (lub trybu automatycznego podczas przesyłania pliku binarnego). Wybierz plik na swoim dysku twardym, i następnie naciśnij F5 (częściowo przesłany plik jest pokazany w drugim oknie). W przypadku wznawiania wysyłania, nie wszystkie serwery obsługują tą funkcję. '''Ostrzeżenie:''' Nie ma żadnej gwarancji, że wysyłany plik będzie prawidłowy, więc należy to dokładnie sprawdzić na serwerze po przesłaniu. W niektórych wersjach serwera WarFTPd, wznawianie wydaje się działać, lecz przesłany plik jest bezużyteczny!
 '''- Skopiować pliki z jednego serwera FTP na inny serwer?'''
-: &nbsp; Po prostu podłącz z dwoma serwerami, tak aby było widać listy plików w dwóch oknach. Następnie wybierz plik(i) do skopiowania i naciśnij klawisz F5. Należy pamiętać, że zdalne kopiowanie NIE jest obsługiwane zdalnie przez wszystkie serwery, i może również nie powieść się przez zaporę. Lewy serwer będzie otrzymywał polecenie PORT, prawy polecenie PASV. Dlatego, jeżeli jeden serwer jest w sieci prywatnej lub za zaporą, a drugi serwer jest publiczny, prywatny serwer umieść w LEWYM oknie.
+:: &nbsp; &nbsp; Po prostu podłącz z dwoma serwerami, tak aby było widać listy plików w dwóch oknach. Następnie wybierz plik(i) do skopiowania i naciśnij klawisz F5. Należy pamiętać, że zdalne kopiowanie NIE jest obsługiwane zdalnie przez wszystkie serwery, i może również nie powieść się przez zaporę. Lewy serwer będzie otrzymywał polecenie PORT, prawy polecenie PASV. Dlatego, jeżeli jeden serwer jest w sieci prywatnej lub za zaporą, a drugi serwer jest publiczny, prywatny serwer umieść w LEWYM oknie.
 '''- Wysyłać polecenia bezpośrednio do serwera FTP?'''
-: &nbsp; Wystarczy wpisać polecenie w wierszu poleceń Total Commandera, a następnie nacisnąć ENTER. Upewnij się czy aktywne okno pliku pokazuje aktualne połączenie FTP! Następujące polecenia są przechwytywane przez Total Commandera, i wykonywane bezpośrednio: GET, PUT, RETR, STOR. Można używać polecenia HELP, aby uzyskać listę obsługiwanych poleceń.
+:: &nbsp; &nbsp; Wystarczy wpisać polecenie w wierszu poleceń Total Commandera, a następnie nacisnąć ENTER. Upewnij się czy aktywne okno pliku pokazuje aktualne połączenie FTP! Następujące polecenia są przechwytywane przez Total Commandera, i wykonywane bezpośrednio: GET, PUT, RETR, STOR. Można używać polecenia HELP, aby uzyskać listę obsługiwanych poleceń.
 '''- Odświeżyć listę katalogu?'''
-: &nbsp; Ponieważ Total Commander zachowuje wszystkie listy pobranych w jednej sesji katalogów w pamięci podręcznej, należy wymusić ponowny odczyt katalogu, naciskając klawisz '''F2''' or '''CTRL+R''', aby zobaczyć rzeczywistą zawartość serwera. Może to być konieczne, jeżeli inny użytkownik lub wątek przesłał w tle plik do serwera, w trakcie trybu online.
+:: &nbsp; &nbsp; Ponieważ Total Commander zachowuje wszystkie listy pobranych w jednej sesji katalogów w pamięci podręcznej, należy wymusić ponowny odczyt katalogu, naciskając klawisz '''F2''' or '''CTRL+R''', aby zobaczyć rzeczywistą zawartość serwera. Może to być konieczne, jeżeli inny użytkownik lub wątek przesłał w tle plik do serwera, w trakcie trybu online.
 '''- Przesyłać pliki i kontynuować pracę z Total Commanderem?'''
-: &nbsp; Można zaznaczyć opcję w w tle w odpowiednim oknie dialogowym 'Pobierz' lub 'prześlij'. Następnie otwiera się nowe okno dla każdego przesyłanego pliku.
+:: &nbsp; &nbsp; Można zaznaczyć opcję w w tle w odpowiednim oknie dialogowym 'Pobierz' lub 'prześlij'. Następnie otwiera się nowe okno dla każdego przesyłanego pliku.
 : &nbsp; '''Ważne:''' Nowe połączenie musi być ustanowione na serwerze FTP dla każdego przesyłania w tlee. To połączenie nie może być ustanowione w niektórych przypadkach, np. jeżeli zostanie osiągnięta maksymalna ilość użytkowników. W tym przypadku można pobrać plik w pierwszym planie, i uruchomić Total Commandera po raz drugi.
 '''- Określić tryb przesyłania dla przesyłanych plików?'''
-: &nbsp; Można określić tryb przesyłania FTP na pasku narzędzi, który pojawia się po nawiązaniu połączenia. Tryb ten może być ustawiony na binarny, tekstowy i automatyczny. Skrót CTRL+SHIFT+M. W trybie automatycznym, rzeczywisty tryb przesyłania jest określany przez skojarzenie pliku. '''Proszę zauważyć:''' Nie można ustawić trybu przesyłania podczas łączenia przez HTTP proxy - sam serwer proxy określa tryb za pomocą typów MIME.
+:: &nbsp; &nbsp; Można określić tryb przesyłania FTP na pasku narzędzi, który pojawia się po nawiązaniu połączenia. Tryb ten może być ustawiony na binarny, tekstowy i automatyczny. Skrót CTRL+SHIFT+M. W trybie automatycznym, rzeczywisty tryb przesyłania jest określany przez skojarzenie pliku. '''Proszę zauważyć:''' Nie można ustawić trybu przesyłania podczas łączenia przez HTTP proxy - sam serwer proxy określa tryb za pomocą typów MIME.
 '''- Połączenie z serwerem przy użyciu OTP bezpiecznego uwierzytelniania FTP (MD4, MD5 lub SHA1)?'''
-: &nbsp; Należy wprowadzić hasło tekstowe, a program Total Commander automatycznie wyśle poprawną odpowiedź.
+:: &nbsp; &nbsp; Należy wprowadzić hasło tekstowe, a program Total Commander automatycznie wyśle poprawną odpowiedź.
 <br />
 
 
 =====FTP Nowe połączenie=====
 
-: &nbsp; W tym <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/new_connection.htm oknie dialogowym]-->[[przyciski#okno dialogowe: nowe połączenie (ftp)|oknie dialogowym]] możesz wprowadzić nazwę serwera, na przykład ftp.microsoft.com, lub adres URL, np. ftp://ftp.microsoft.com/windows/
+:: &nbsp; W tym [[przyciski#okno dialogowe: nowe połączenie (ftp)|oknie dialogowym]] możesz wprowadzić nazwę serwera, na przykład ftp.microsoft.com, lub adres URL, np. ftp://ftp.microsoft.com/windows/
 Klawisz skrótu: '''CTRL + N'''
-Po rozłączeniu będziesz mieć możliwość zapisania bieżącego połączenia, abyś mógł uzyskać do niego dostęp za pośrednictwem "FTP Connect" przy następnym logowaniu do tej witryny.
-Nowość: Jeśli wprowadzisz adres internetowy, na przykład <code>http://www.someserver.com/somefile.htm</code>, program Total Commander spróbuje pobrać plik z protokołem http używanym w WEB.
+:: &nbsp; &nbsp; Po rozłączeniu będziesz mieć możliwość zapisania bieżącego połączenia, abyś mógł uzyskać do niego dostęp za pośrednictwem "FTP Connect" przy następnym logowaniu do tej witryny.
+:: &nbsp; &nbsp; '''(v>=9.12):''' Jeśli wprowadzisz adres internetowy, na przykład <code>http://www.someserver.com/somefile.htm</code>, program Total Commander spróbuje pobrać plik z protokołem http używanym w WEB.
 <br /><br />
 
 
 =====FTP Rozłącz=====
 
-: <!--'''Rozłącz FTP'''---> &nbsp; Rozłącza aktualne połączenie. Klawisz skrótu: '''CTRL+SHIFT+F'''
+:: <!--'''Rozłącz FTP'''---> &nbsp; Rozłącza aktualne połączenie. Klawisz skrótu: '''CTRL+SHIFT+F'''
 <br />
 
 
 =====FTP Pokaż ukryte pliki=====
 
-: <!--'''Pokaż ukryte pliki FTP'''--> &nbsp; Total Commander użyje  polecenia "LIST -la" do zwrócenia listy plików. BSpowodujeędzie to       lista ukrytych plików w systemach Unix, które rozpoczynają się od kropki.
+:: <!--'''Pokaż ukryte pliki FTP'''--> &nbsp; Total Commander użyje  polecenia "LIST -la" do zwrócenia listy plików. Będzie to       lista ukrytych plików w systemach Unix, które rozpoczynają się od kropki.
 <br />
 
 
 =====FTP Ściągnij wg listy=====
 
 <!---'''FTP pobierz z listy'''--->
-: &nbsp; Pobierze wszystkie pliki z utworzonej przez użytkowników listy plików w podanym katalogu. Lista plików musi zawierać listę adresów URL do plików lub podkatalogów (takich jak <code>ftp://ftp.serwer.com/podkatalog/plik.zip</code>). Może także zawierać względną lub bezwzględną nazwę docelową, rozdzieloną przez strzałkę (<code>ftp://ftp.serwer.com/podkatalog/plik.zip -> c:\lokalny\plik.zip</code>). Można dodać plik do listy pobierania klikając prawym przyciskiem myszki na nim podczas połączenia FTP, a następnie wybierając w 'dodaj do listy pobierania'. Funkcja ta umożliwia również pobieranie z serwerów internetowych (<code>http://www.serwer.com</code>). Lista musi być zapisane albo jako zwykły tekst (ANSI) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM). Po wprowadzeniu tylko nazwy listy bez ścieżki, będzie przeszukiwany bieżący katalog.
+:: &nbsp; Pobierze wszystkie pliki z utworzonej przez użytkowników listy plików w podanym katalogu. Lista plików musi zawierać listę adresów URL do plików lub podkatalogów (takich jak <code>ftp://ftp.serwer.com/podkatalog/plik.zip</code>). Może także zawierać względną lub bezwzględną nazwę docelową, rozdzieloną przez strzałkę (<code>ftp://ftp.serwer.com/podkatalog/plik.zip -> c:\lokalny\plik.zip</code>). Można dodać plik do listy pobierania klikając prawym przyciskiem myszki na nim podczas połączenia FTP, a następnie wybierając w 'dodaj do listy pobierania'. Funkcja ta umożliwia również pobieranie z serwerów internetowych (<code>http://www.serwer.com</code>). Lista musi być zapisane albo jako zwykły tekst (ANSI) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM). Po wprowadzeniu tylko nazwy listy bez ścieżki, będzie przeszukiwany bieżący katalog.
 <!--
-:FTP Pobierz z listy &nbsp; Pobiera wszystkie pliki z pliku listy
+: FTP Pobierz z listy &nbsp; Pobiera wszystkie pliki z pliku listy
 utworzonego przez użytkownika do danego katalogu. Plik listy musi zawierać listę adresów URL do plików lub podkatalogów (np. ftp://ftp.server.com/subdir/file.zip). Może również zawierać względną lub bezwzględną nazwę docelową, oddzieloną strzałką (ftp://ftp.server.com/subdir/file.zip -> c:\local\file.zip ). Możesz dodać plik do listy pobierania, klikając go prawym przyciskiem myszy podczas połączenia FTP i wybierając "dodaj do listy pobierania". Funkcja ta pozwala również na pobieranie z serwerów WEB (http//www.server.com).
 -->
-: <code>ftp://ftp.serwer.com/podkatalog/plik.zip</code> pobierz plik do ścieżki podstawowej
-: <code>ftp://ftp.serwer.com/podkatalog/plik.zip -> c:\obiekt\plik.zip</code> pobierz plik do niestandardowego miejsca docelowego
+:: <code>ftp://ftp.serwer.com/podkatalog/plik.zip</code> pobierz plik do ścieżki podstawowej
+:: <code>ftp://ftp.serwer.com/podkatalog/plik.zip -> c:\obiekt\plik.zip</code> pobierz plik do niestandardowego miejsca docelowego
 
-: wstaw:<code>c:\źródło\plik.zip -> ftp://ftp.serwer.com/podkatalog/plik.zip</code> &nbsp; prześlij plik
-: kopiuj:<code>c:\źródło\plik.zip -> c:\docelowy\plik.zip</code> &nbsp; kopiuj plik
-: <code>c:\źródło\plik.zip -> c:\docelowy\plik.zip</code> &nbsp; kopiuj plik
-: przenieś:<code>c:\źródło\plik.zip -> c:\docelowy\plik.zip</code> &nbsp; przenieś plik
-: uśpij: 1000 uśpij przez określoną liczbę milisekund
-: &nbsp; &nbsp; wyślij dodatkowe nagłówki takie jak odnośnik
+:: wstaw:<code>c:\źródło\plik.zip -> ftp://ftp.serwer.com/podkatalog/plik.zip</code> &nbsp; prześlij plik
+:: kopiuj:<code>c:\źródło\plik.zip -> c:\docelowy\plik.zip</code> &nbsp; kopiuj plik
+:: <code>c:\źródło\plik.zip -> c:\docelowy\plik.zip</code> &nbsp; kopiuj plik
+:: przenieś:<code>c:\źródło\plik.zip -> c:\docelowy\plik.zip</code> &nbsp; przenieś plik
+:: uśpij: 1000 uśpij przez określoną liczbę milisekund
+:: &nbsp; &nbsp; wyślij dodatkowe nagłówki takie jak odnośnik
 copyflags: x ustaw nadpisywanie flag (zobacz opcje nadpisywania w oknie dialogowym F5)
 <br /><br />
 
