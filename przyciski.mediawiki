@@ -1301,7 +1301,7 @@ Funkcja synchronizacji ustawia definicję daty/godziny pliku '''lokalnego''', ab
 '''Rozwiązanie:''' Kiedy Total Commander wykryje dwa pliki z takim samym znacznikiem czasu, ale różnej wielkości, liczy znak końca wiersza lokalnych plików i określa rozmiar pliku tekstowego w stylu Uniks. Jeżeli rozmiary pasują, pojawi się symbol funkcji Synchronizacji 
 
 Aby uzyskać więcej informacji, zobacz [[przyciski#dialog box: synchronize directories|Synchronizacja katalogów]] okno dialogowe.
-<br />
+<br /><br />
 
 
 ====cm_CopyFullNamesToClip====
