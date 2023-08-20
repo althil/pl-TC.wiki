@@ -877,7 +877,7 @@ Funkcja ta jest również przydatna do porównywania CD-R (utworzonych za pomoc�
 '''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [[menu#mlsd|Synchronizacja katalogów przez FTP i MLSD]].
 
 Zobacz także
-- Okno dialogowe [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__synchronize_dirs.htm Synchronizacja katalogów]
+- Okno dialogowe <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__synchronize_dirs.htm Synchronizacja katalogów]-->[[przyciski#okno dialogowe: synchronizacja katalogów|Synchronizacja katalogów]]
 <br /><br />
 
 <a id="MLSD"></a>
