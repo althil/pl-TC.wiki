@@ -121,11 +121,11 @@ Wszystkie parametry całkowite w funkcjach wtyczki pozostają 32-bitowe (np. w C
 Jeśli masz program Visual Studio Professional 2005 lub nowszy, kompilator 64-bitowy jest już dołączony. Jeśli używasz bezpłatnej wersji Express lub programu Visual Studio 2003, oprócz programu Visual Studio Express '''potrzeba zainstalować zestaw Windows Software Development Kit (SDK).'''
 
 Oto jak dodać obsługę wersji 64-bitowej do istniejącej wtyczki:
-#	Sprawdź paski narzędzi w programie Visual Studio: dostępne są pola kombi dla typu kompilacji (debugowanie lub wydanie) oraz takie, które pokazuje „Win32”.
-#	Otwórz ten, który pokazuje „Win32” i kliknij „Menedżer konfiguracji”.
+#	Sprawdź paski narzędzi w programie Visual Studio: dostępne są pola kombi dla typu kompilacji (debugowanie lub wydanie) oraz takie, które pokazuje "Win32"..
+#	Otwórz ten, który pokazuje "Win32". i kliknij <span title='Configuration manager'>"Menedżer konfiguracji"</span>.
 #	Kliknij  "New" na liście Active Solution Platform (po prawej stronie). Zostanie wyświetlone nowe okno dialogowe „Nowa platforma rozwiązań”.
 #	W górnym polu wybierz "x64"
-#	W dolnym polu „kopiuj z” wybierz "Win32"
+#	W dolnym polu  "kopiuj z",  wybierz "Win32"
 #	Upewnij się, że pole wyboru <span title="Utwórz nową platformę projektu">"New Solution Platform"</span> jest zaznaczone
 #	Kliknij OK 
 ##: Zobacz też: http://msdn.microsoft.com/en-us/library/9yb4317s.aspx
