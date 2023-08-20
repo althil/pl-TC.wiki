@@ -202,7 +202,7 @@ Jaki jest najłatwiejszy sposób obsługi Unicode w istniejącej wtyczce? <br />
  }
 
 Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na Unicode i zapisze go w <tt>inSomeString1W</tt>. Ta zmienna nie może być wskaźnikiem, ponieważ <tt>awfilenamecopy</tt> używa "countof", aby uzyskać docelową długość.
-<br />
+<br /><br />
 
 
 * www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_guide
