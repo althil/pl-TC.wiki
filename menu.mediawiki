@@ -874,10 +874,11 @@ Dzięki temu poleceniu, można porównać dwa katalogi ze wszystkimi podkataloga
 
 Funkcja ta jest również przydatna do porównywania CD-R (utworzonych za pomocą programu do nagrywania płyt CD) z oryginałami. Aby to zrobić, należy zaznaczyć opcję "według zawartości".
 
-'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP] oraz [[menu#mlsd|Synchronizacja katalogów przez FTP i MLSD]].
+'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP]-->[[przyciski#synchronizacja katalogów i serwerów ftp|Synchronizacja katalogów i serwerów FTP]]
+ oraz [[menu#mlsd|Synchronizacja katalogów przez FTP i MLSD]].
 
 Zobacz także
-- Okno dialogowe <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__synchronize_dirs.htm Synchronizacja katalogów]-->[[przyciski#okno dialogowe: synchronizacja katalogów|Synchronizacja katalogów]]
+- Okno dialogowe [[przyciski#okno dialogowe: synchronizacja katalogów|Synchronizacja katalogów]]
 <br /><br />
 
 <a id="MLSD"></a>
@@ -903,9 +904,9 @@ Powinieneś być świadomy, że mogą występować pewne problemy z MLSD:
 
 Dlatego wiele plików, które zostały wymienione w równoznacznym TC 7.50a lub starszych mogą teraz być wymienione jako nowsze lub starsze. Jeżeli jesteś pewien, że pliki źródłowe oraz docelowe są takie same, można skopiować zdalnie tylko znaczniki czasu do lokalnych plików.
 
-'''2.''' Niektóre starsze serwery zgłaszają symboliczne łącza jako pliki lub katalogi, zamiast zgłaszać je jako łącza jako zwykła LISTA. Synchronizacja katalogów ignoruje łącza, aby uniknąć pętli w nieokreślonym czasie, co jest niemożliwe, jeżeli nie można wykryć łączy. Jeżeli masz dostęp do takiego serwera i używasz symbolicznych łączy w katalogu, który chcesz synchronizować, należy '''wyłączyć polecenie MLSD''' za pomocą Ctrl+F - [https://www.ghisler.ch/help/totalcmd/dialog_box__connection_details.htm Edycja Połączenie]: Trzeba wyłączyć opcję '''Używając MLSD dla listy katalogów'''.
+'''2.''' Niektóre starsze serwery zgłaszają symboliczne łącza jako pliki lub katalogi, zamiast zgłaszać je jako łącza jako zwykła LISTA. Synchronizacja katalogów ignoruje łącza, aby uniknąć pętli w nieokreślonym czasie, co jest niemożliwe, jeżeli nie można wykryć łączy. Jeżeli masz dostęp do takiego serwera i używasz symbolicznych łączy w katalogu, który chcesz synchronizować, należy '''wyłączyć polecenie MLSD''' za pomocą Ctrl+F - <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__connection_details.htm Edycja Połączenie]-->[[przyciski#okno dialogowe: szczegóły połączenia|Edycja Połączenie]]: Trzeba wyłączyć opcję '''Używając MLSD dla listy katalogów'''.
 
-Prosimy również przeczytać stronę [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów ftp]!
+Prosimy również przeczytać stronę <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów ftp]-->[[przyciski#synchronizacja katalogów i serwerów ftp|Synchronizacja katalogów i serwerów ftp]]!
 <br /><br />
 
 
