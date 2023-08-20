@@ -959,18 +959,18 @@ inna niż 0 &nbsp; Użytkownik nacisnął przycisk Anuluj/Przerwij
 
 
 == Pliki Lng dla wtyczek treści ==
- 
+
 Tłumaczenie wtyczek treści jest dość proste: wystarczy utworzyć plik tekstowy o takiej samej nazwie jak wtyczka treści, ale z rozszerzeniem lng. Przykład: contentplug.wdx -> contentplug.lng.
- 
+
 Te tłumaczenia będą wyświetlane użytkownikowi końcowemu we wszystkich oknach dialogowych Total Commander, ale ciągi angielskie będą przechowywane w wincmd.ini (np. dla zapisanych wyszukiwań, niestandardowych kolumn lub w narzędziu do zmiany nazw). Dlatego bardzo ważne jest, aby używać języka angielskiego dla głównej wtyczki treści!
- 
+
 Ten plik lng zawiera oddzielną sekcję dla każdego języka, o tej samej nazwie, co część językowa głównych plików tłumaczeń Total Commander. Przykład wcmd_deu.lng -> sekcja [deu] dla języka niemieckiego (nazywana po niemiecku „Deutsch”).
- 
+
 W tych sekcjach każdy ciąg jest tłumaczony w następujący sposób:
 oryginał = przetłumaczony
- 
+
 Przykład:
- 
+
 [deu]
 kbytes=kbytes
 name=Name
@@ -995,7 +995,7 @@ file type=Dateityp
 file=Datei
 folder=Ordner
 reparse point=symbolischer Link
- 
+
 [fra]
 name=Nom
 size=Taille
