@@ -572,7 +572,7 @@ Z tego okna dialogowego można otworzyć nowe połączenie z serwerem FTP. Wybie
 : &nbsp; Ta opcja jest automatycznie odznaczona, jeżeli w wierszu połączenia jest znak @.
 
 '''Użyj zapory (serwer proxy)'''
-: &nbsp; Jeżeli łączysz się z Internetem za pośrednictwem sieci firmowej (lub Intranetu), może być konieczne, aby określić tutaj zaporę serwera. W tym celu, wybranie tej opcji otworzy inne [https://www.ghisler.ch/help/totalcmd/dialog_box__firewall_settings.htm okno dialogowe].
+: &nbsp; Jeżeli łączysz się z Internetem za pośrednictwem sieci firmowej (lub Intranetu), może być konieczne, aby określić tutaj zaporę serwera. W tym celu, wybranie tej opcji otworzy inne <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__firewall_settings.htm okno dialogowe]-->[[przyciski#okno dialogowe: ustawienia zapory|okno dialogowe]].
 
 : '''OK''' &nbsp; &nbsp; Otwiera połączenie i dodaje adres URL / nazwę serwera na dole listy rozwijalnej. Nawet jeżeli wprowadzono hasło, za pomocą powyższego sposobu, hasło '''NIE''' będzie zapisane w tej liście.
 
