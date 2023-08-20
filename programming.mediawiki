@@ -10,7 +10,7 @@ Ten plik pomocy dotyczy pisania wtyczek pakujących dla menedżera plików Total
 
 WCX (WCX64) to nic innego jak (64)32-bitowa biblioteka DLL systemu Windows, której nazwa została zmieniona na ''*.WCX'', która obsługuje listę określonych funkcji. Total Commander ładuje tę bibliotekę dynamicznie w czasie wykonywania za pomocą <tt>LoadLibrary()</tt> i ładuje wszystkie dostępne funkcje za pomocą <code>GetProcAddress()</code>. Oznacza to, że nie wszystkie opisane tutaj funkcje muszą być zaimplementowane (patrz poniżej). Wszystkie funkcje używają konwencji wywoływania '' STDCALL '' bez zniekształcania nazw C++ (patrz poniżej), dokładnie tak, jak w większości standardowych bibliotek systemowych w Windows.
 
-'''Minimalne funkcje potrzebne do wtyczki tylko do odczytu to:'''
+=== Minimalne funkcje potrzebne do wtyczki tylko do odczytu to: ===
 
 '''[https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive]''' - mówi wtyczce, które archiwum powinna otworzyć w celu wyświetlenia lub przeczytania.
 
@@ -24,7 +24,11 @@ WCX (WCX64) to nic innego jak (64)32-bitowa biblioteka DLL systemu Windows, któ
 
 '''[https://www.ghisler.ch/wiki/index.php?title=SetProcessDataProc SetProcessDataProc]''' - Ustaw funkcję wywołania zwrotnego, aby przekazać opinię i zezwolić na przerwanie operacji pakowania lub rozpakowywania.
 
+
+=== Funckje opcjonalne ===
+
 '''Wszystkie poniższe funkcje są opcjonalne.''' Jeśli chcesz je wspierać, musisz również zaimplementować [https://www.ghisler.ch/wiki/index.php?title=GetPackerCaps GetPackerCaps], aby poinformować Total Commander, które funkcje są obsługiwane. Jeśli [https://www.ghisler.ch/wiki/index.php?title=GetPackerCaps GetPackerCaps] nie jest dostępny, Total Commander zakłada, że wtyczka obsługuje tylko rozpakowywanie. Nawet z wtyczką tylko do odczytu możesz chcieć zaimplementować <tt>GetPackerCaps</tt> i zwrócić <tt>PK_CAPS_SEARCHTEXT</tt>, aby umożliwić Total Commanderowi wyszukiwanie tekstu w archiwach tego typu.
+
 
 '''Pierwsza grupa pozwala tworzyć lub modyfikować istniejące archiwa:'''
 
@@ -47,6 +51,8 @@ Jest to używane przez Total Commander do tworzenia plików TAR.Plugin w jednym 
 Następująca funkcja mówi wtyczce, aby sprawdziła, czy może obsłużyć określony nieznany plik, czy nie:
 
 '''[https://www.ghisler.ch/wiki/index.php?title=CanYouHandleThisFile CanYouHandleThisFile]''' pozwala wtyczce na obsługę plików, które mogą mieć inne rozszerzenie, np. samorozpakowujące się archiwa.
+
+=== Sekwencje wywołań ===
 
 '''Jak Total Commander wywołuje funkcje ekstrakcji:'''
 
@@ -73,7 +79,7 @@ Oto prosta deklaracja pseudokodu, w jaki sposób Total Commander wywołuje funkc
  until error returned 
  CloseArchive()
 
-'''Ważna uwaga dla programistów C i C++ z Visual C++:'''
+=== Ważna uwaga dla programistów C i C++ z Visual C++: ===
 
 Jeśli używasz __stdcall, linker tworzy nazwy plików, takie jak "_ReadHeader@8"
 
