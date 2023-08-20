@@ -841,7 +841,7 @@ nextblockdata &nbsp; Liczba bajtów porównanych od ostatniego wywołania PROGRE
 inna niż 0 &nbsp; Użytkownik nacisnął przycisk Anuluj/Przerwij
 
 
-=== Pliki Lng dla wtyczek treści ===
+== Pliki Lng dla wtyczek treści ==
  
 Tłumaczenie wtyczek treści jest dość proste: wystarczy utworzyć plik tekstowy o takiej samej nazwie jak wtyczka treści, ale z rozszerzeniem lng. Przykład: contentplug.wdx -> contentplug.lng.
  
