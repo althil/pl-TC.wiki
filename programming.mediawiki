@@ -344,7 +344,7 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 ...
 
 
-===Nagłówek dla C(++)===
+==Nagłówek dla C(++)==
 
  
  /* Contents of file wcxhead.h */
