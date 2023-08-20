@@ -845,7 +845,7 @@ W tym oknie dialogowym wyświetlane są dane komputera. Istnieje jedna strona sp
 <br />
 
 
-<a id="Informacje systemowe: Sieć">'''Informacje systemowe: Sieć'''</a>
+<a id="Informacje-systemowe:-Sieć">'''Informacje systemowe: Sieć'''</a>
 
 [[menu#informacje systemowe: sprzęt|Sprzęt]] | [[menu#informacje systemowe: oprogramowanie|Program]] | Sieć &nbsp; (Kliknij na przycisk)
 
