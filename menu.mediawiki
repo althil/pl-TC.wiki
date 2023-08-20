@@ -807,7 +807,7 @@ Otwiera <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_sysinfo.htm O
 <!--7 -->
 <a id="Informacje-systemowe:-Sprzęt">'''Informacje systemowe: Sprzęt'''</a>
 
-Sprzęt | [[menu#informacje systemowe: oprogramowanie|Program]] | [[menu#informacje systemowe: sieć|Sieć]] (Kliknij na przycisk)
+Sprzęt | [[menu#informacje systemowe: oprogramowanie|Program]] | [[menu#informacje systemowe: sieć|Sieć]] &nbsp; (Kliknij na przycisk)
 
 '''''Sprzęt'''''
 
@@ -821,12 +821,12 @@ W tym oknie dialogowym wyświetlane są dane komputera. Istnieje jedna strona sp
 :: '''Aktualna drukarka''' &nbsp; Drukarka wybrana jako domyślna.
 :: '''Porty COM/LPT''' &nbsp; Ilość portów szeregowych i równoległych. Porty szeregowe są używane do podłączenia myszki i modemów, porty równoległe głównie dla drukarek.
 :: '''Zainstalowana RAM''' &nbsp; Główna pamięć komputera. Pierwsza liczba to ilość dostępnej pamięci DOS, Druga liczba to ilość pamięci rozszerzonej, która może być dostępna dla systemu Windows.
-<!--<br />-->
+<br />
 
 
 <a id="Informacje-systemowe:-Oprogramowanie">'''Informacje systemowe: Oprogramowanie'''</a>
 
-[[menu#informacje systemowe: sprzęt|Sprzęt]] | Program | [[menu#informacje systemowe: sieć|Sieć]] (Kliknij na przycisk)
+[[menu#informacje systemowe: sprzęt|Sprzęt]] | Program | [[menu#informacje systemowe: sieć|Sieć]] &nbsp; (Kliknij na przycisk)
 
 '''''Oprogramowanie'''''
 
@@ -842,12 +842,12 @@ W tym oknie dialogowym wyświetlane są dane komputera. Istnieje jedna strona sp
 :: '''Czas od uruchomienia Windows''' &nbsp; Czas, który upłynął od ostatniego uruchomienia systemu Windows. Niestety, licznik przewija do 0 co około 50 dni.
 :: '''Katalog tymczasowy''' &nbsp; Określa katalog, w którym programy umieszczają swoje pliki tymczasowe. Jeżeli nic nie jest tutaj pokazane, dodaj następujący wiersz do '''autoexec.bat:'''
 :: &nbsp; &nbsp; '''set temp=c:\temp'''. Następnie należy utworzyć ten katalog '''temp'''. Można również wybrać inny katalog, ale '''nie''' powinno się używać istniejącego katalogu, takiego jak c:\dos.
-<!--<br />-->
+<br />
 
 
 <a id="Informacje systemowe: Sieć">'''Informacje systemowe: Sieć'''</a>
 
-[[menu#informacje systemowe: sprzęt|Sprzęt]] | [[menu#informacje systemowe: oprogramowanie|Program]] | Sieć (Kliknij na przycisk)
+[[menu#informacje systemowe: sprzęt|Sprzęt]] | [[menu#informacje systemowe: oprogramowanie|Program]] | Sieć &nbsp; (Kliknij na przycisk)
 
 '''''Sieć'''''
 
@@ -865,7 +865,7 @@ Dane na temat zainstalowanej sieci są pokazane w tym oknie dialogowym. Jeżeli 
 :: '''Połączenie nr.''' &nbsp; Numer połączenia sieciowego
 :: '''Sieć nr.''' &nbsp; Numer sieci
 :: '''Adres stacji''' &nbsp; Adres komputera lokalnego
-<!--<br />-->
+<br />
 
 
 =====Synchronizuj katalogi=====
