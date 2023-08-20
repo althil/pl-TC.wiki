@@ -800,8 +800,72 @@ Umożliwia ustawienie i zmianę etykiety woluminu napędu pokazanego w oknie źr
 
 =====Informacje o systemie=====
 
-Otwiera [https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_sysinfo.htm Okno dialogowe] z różnorodnymi informacjami o systemie na dysku twardym i oprogramowaniu.
+Otwiera <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_sysinfo.htm Okno dialogowe]-->[[menu#informacje systemowe: sprzęt|Okno dialogowe]] z różnorodnymi informacjami o systemie na dysku twardym i oprogramowaniu.
 <br /><br />
+
+
+<!--7 -->
+<a id="Informacje-systemowe:-Sprzęt">'''Informacje systemowe: Sprzęt'''</a>
+
+Sprzęt | [[menu#informacje systemowe: oprogramowanie|Program]] | [[menu#informacje systemowe: sieć|Sieć]] (Kliknij na przycisk)
+
+'''''Sprzęt'''''
+
+W tym oknie dialogowym wyświetlane są dane komputera. Istnieje jedna strona sprzętu, jedna dla oprogramowania i trzecia dla sieci. Niektóre z tych elementów będą wyświetlać przypadkowe znaki, ponieważ NT nie udostępnia już wywołań BIOS!
+
+:: '''Typ CPU''' &nbsp; Typ mikroprocesora.
+:: '''Wersja BIOS''' &nbsp; Data aktualizacji systemu BIOS (używanego podczas dostępu do dysków i ekranu). Na niektórych komputerach, ta informacja nie może być pobrana.
+:: '''Koprocesor matematyczny''' &nbsp; Koprocesor obsługuje procesor główny w obliczeniach numerycznych, głównie w arkuszach kalkulacyjnych takich jak Excel.
+:: '''Sterownik ekranu''' &nbsp; Wyświetla aktualny sterownik ekranu. Może to być sterownik specyficzny dla płyty (tj. ATI ULTRA) lub ogólnego przeznaczenia (VGA lub Super VGA).
+:: '''Rozdzielczość wyświetlania''' &nbsp; Wyświetla szerokość i wysokość ekranu w pikselach, a następnie ilość możliwych kolorów.
+:: '''Aktualna drukarka''' &nbsp; Drukarka wybrana jako domyślna.
+:: '''Porty COM/LPT''' &nbsp; Ilość portów szeregowych i równoległych. Porty szeregowe są używane do podłączenia myszki i modemów, porty równoległe głównie dla drukarek.
+:: '''Zainstalowana RAM''' &nbsp; Główna pamięć komputera. Pierwsza liczba to ilość dostępnej pamięci DOS, Druga liczba to ilość pamięci rozszerzonej, która może być dostępna dla systemu Windows.
+<!--<br />-->
+
+
+<a id="Informacje-systemowe:-Oprogramowanie">'''Informacje systemowe: Oprogramowanie'''</a>
+
+[[menu#informacje systemowe: sprzęt|Sprzęt]] | Program | [[menu#informacje systemowe: sieć|Sieć]] (Kliknij na przycisk)
+
+'''''Oprogramowanie'''''
+
+:: '''Wersja DOS Wersja''' &nbsp; systemu operacyjnego.
+:: '''Wersja Windows''' &nbsp; Wersja Microsoft Windows.
+:: '''Tryb Windows''' &nbsp; Tryb, w którym system Windows działa w tym momencie. Istnieją trzy różne tryby:
+:: &nbsp; &nbsp; - REALNY (tylko 3.0): wychodzi z trybu daty, pobranej z systemu Windows 2.0
+:: &nbsp; &nbsp; - STANDARDOWY: Tryb do 80286, a dla 80386 z niewielkim RAM
+:: &nbsp; &nbsp; - ROZSZERZONY: Tryb rozszerzony, możliwy tylko przy 80386sx i powyżej
+:: '''Plik wymiany''' &nbsp; Rozmiar pamięci wirtualnej symulowanej na dysku twardym (tylko tryb rozszerzony). Może to być '''stałe''' lub '''tymczasowe'''. W tym ostatnim przypadku, pokazano maksymalny dozwolony rozmiar.
+:: '''Wolna pamięć''' &nbsp; Wolna pamięć, włącznie z pamięcią symulowaną na dysku (plik wymiany). W nowszych wersjach systemu Windows, ta wartość jest bez znaczenia, ponieważ zawsze jest równa całkowitej ilości pamięci. Dlatego Total Commander pokazuje ilość nieprzydzielonej pamięci oraz wartość procentową, która pokazuje "obciążenie pamięci". Jeżeli wartość ta zbliża się do 0 warto pomyśleć o zakupie dodatkowej pamięci.
+:: '''Wolne zasoby''' &nbsp; Wolne zasoby systemowe w %. Jeżeli wartość ta jest zbyt niska, nie można uruchomić dodatkowych programów. Pokazana wartość, zazwyczaj nazywana jest "wolne zasoby", to minimalne wolne GDI (Graficzne) i UŻYTKOWNIKA (okno zarządzania) zasobami, pokazane w nawiasach. Wartość nie jest dostępna w systemie Windows NT, ale nie jest to problemem.
+:: '''Czas od uruchomienia Windows''' &nbsp; Czas, który upłynął od ostatniego uruchomienia systemu Windows. Niestety, licznik przewija do 0 co około 50 dni.
+:: '''Katalog tymczasowy''' &nbsp; Określa katalog, w którym programy umieszczają swoje pliki tymczasowe. Jeżeli nic nie jest tutaj pokazane, dodaj następujący wiersz do '''autoexec.bat:'''
+:: &nbsp; &nbsp; '''set temp=c:\temp'''. Następnie należy utworzyć ten katalog '''temp'''. Można również wybrać inny katalog, ale '''nie''' powinno się używać istniejącego katalogu, takiego jak c:\dos.
+<!--<br />-->
+
+
+<a id="Informacje systemowe: Sieć">'''Informacje systemowe: Sieć'''</a>
+
+[[menu#informacje systemowe: sprzęt|Sprzęt]] | [[menu#informacje systemowe: oprogramowanie|Program]] | Sieć (Kliknij na przycisk)
+
+'''''Sieć'''''
+
+Dane na temat zainstalowanej sieci są pokazane w tym oknie dialogowym. Jeżeli sieć nie jest bezpośrednio obsługiwana przez system Windows, "Brak zainstalowanej sieci" zostanie pokazana (np. sieć TCP/IP). Okno to jeszcze nie działa w systemie Windows NT.
+
+'''Sieć Podstawowa/Pomocnicza'''
+:: &nbsp; &nbsp; Sieć(ci) zainstalowane w tym systemie
+'''Microsoft Network lub kompatybilny'''
+:: '''Nazwa użytkownika''' &nbsp; Ustawienia te są obecne jedynie w przypadku zainstalowania MS Network
+'''Nazwa komputera'''
+'''Grupa robocza'''
+'''Komentarz'''
+
+:: '''Sieć Novell''' &nbsp; Jeżeli jest zainstalowana sieć Novell, są pokazane tutaj pewne dodatkowe dane, jeżeli zostanie znaleziony plik '''nwnetapi.dll'''.
+:: '''Połączenie nr.''' &nbsp; Numer połączenia sieciowego
+:: '''Sieć nr.''' &nbsp; Numer sieci
+:: '''Adres stacji''' &nbsp; Adres komputera lokalnego
+<!--<br />-->
 
 
 =====Synchronizuj katalogi=====
