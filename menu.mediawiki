@@ -1112,7 +1112,7 @@ Total Commander zawiera wbudowanego klienta FTP. Klient ten umożliwia jednoczes
 
 ('''v>=9.12''') Obsługiwane są adresy internetowe IPv6, np. w postaci [1234:56:789A:BC::DE]:21 (z 21 portami), oraz poprzez rozpoznawanie nazwy. Opcję tą należy włączyć w pliku [[TC-box#ustawienia pliku wcx_ftp.ini|wcx_ftp.ini]] (PreferIPv6= opcja).
 
-:: '''Połącz z FTP''' &nbsp; Otwiera [[przyciski#okno dialogowe: połączenie z serwerem FTP|okno dialogowe]] z zapisanych połączeń. Można otworzyć połączenie, klikając na nim podwójnie prawym przyciskiem myszki klawisz skrótu: '''CTRL+F''' 
+:: '''Połącz z FTP''' &nbsp; Otwiera [[przyciski#okno dialogowe: połączenie z serwerem ftp|okno dialogowe]] z zapisanych połączeń. Można otworzyć połączenie, klikając na nim podwójnie prawym przyciskiem myszki klawisz skrótu: '''CTRL+F''' 
 <!--...-->
 
 :: &nbsp; &nbsp; Po rozłączeniu, będziesz miał możliwość zapisania bieżącego połączenia, dzięki czemu można uzyskać do niego dostęp za pośrednictwem "FTP Connect" następnym razem, kiedy będziesz chciał się zalogować na tej stronie.
