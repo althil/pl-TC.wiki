@@ -1272,6 +1272,38 @@ Z tego okna można wybrać kodowanie lewego i prawego pliku, odpowiednio, np. gd
 <br />
 
 
+<a id="Synchronizacja-katalogów-i-serwerów-FTP">'''Synchronizacja katalogów i serwerów FTP'''</a>
+
+'''1. Przeznaczenie'''
+
+Funkcja ta może być używana, aby mieć serwer internetowy taki jak aktualna osobista strona główna. Strony są edytowane na komputerze lokalnym i tylko strony zmodyfikowane są przesyłane. Musisz zachować szczególną ostrożność, aby prawidłowo pracowały! Dlatego przeczytaj uważnie następujące czynności:
+
+'''2. Problem z datą pliku/godziną oraz FTP'''
+
+Zazwyczaj podczas kopiowania pliku z jednego katalogu lokalnego do drugiego, zachowuje on datę i godzinę "ostatniej modyfikacji". Jednak, podczas przesyłania na serwer FTP, często nie ma dostępnej funkcji data pliku/godzina! W związku z tym, plik będzie zawsze uzyskiwał '''aktualny czas lokalny z serwera FTP!''' Jest to problemem, bo nawet po przesłaniu, katalogu lokalnego i zdalnego będzie on '''inny!''' Tylko niektóre serwery obsługują jedno z poleceń MDTM, MFMT lub SITE UTIME do ustawienia znacznika czasu pliku zdalnego.
+
+'''3. Jak to jest rozwiązane w Total Commanderze'''
+
+Funkcja synchronizacji ustawia definicję daty/godziny pliku '''lokalnego''', aby data/godzina pliku zdalnego po pomyślnym przesłaniu pliku i serwer nie obsługuje MDTM, MFMT lub SITE UTIME. Teraz oba pliki będą wyglądać identycznie! Jednak, '''może to powodować inne problemy:''' Nie można zsynchronizować lokalnego katalogu z żadnym innym katalogiem na tym samym komputerze, lub po drugie sieć FTP, ponieważ '''za każdym razem po przesłaniu pliku, jest zmieniana data/godzina!''' ''Dlatego ważne jest, aby w przypadku używania synchronizacji pomiędzy katalogiem i FTP, można nie używać synchronizacji w tym katalogu dla więcej niż jednej lokalizacji!'' '''(v>=9.12):''' Total Commander nie zmienia daty/godziny pliku(ów) lokalnego, jeżeli jest zaznaczona opcja "ignoruj daty".
+
+'''4. Inne problemy i ich rozwiązania'''
+
+'''Problem:''' Serwer FTP może być w '''''innej strefie czasowej''''' niż Twój komputer! Na przykład serwer może znajdować się w Kalifornii, podczas gdy jesteś w Nowym Jorku, albo nawet w Europie!
+'''Rozwiązanie:''' Przed porównaniem, wybierz '''różnicę strefy czasowej''' w godzinach między Twoją lokalizacją i serwerem. Jeżeli serwer jest na zachodzie, różnica jest dodatnia. Przykład: Z Nowego Jorku do Kalifornii, to 3 godziny, a z Niemiec 9 godzin. '''Uwaga:''' Jeżeli polecenie '''MLSD''' jest używane, aby uzyskać listę plików, większość serwerów zwróci znaczniki czasu w UTC (czas uniwersalny), który jest niezależny od strefy czasowej. W tym przypadku różnica strefy czasowej musi być ustawiona na zero!
+
+'''Problem:''' Zanim rozpoczniesz używać synchronizacji katalogów można przesłać pliki bezpośrednio za pomocą Total Commandera lub innego narzędzia. Teraz nawet '''''identyczne pliki będą wyglądać inaczej.'''''
+'''Rozwiązanie:''' Aby tego uniknąć, należy ponownie przesłać lub pobrać wszystkie pliki, które są identyczne w każdym razie zaznaczyć wszystkie pliki, o których wiesz, że są one identyczne. Kliknij prawym przyciskiem myszki na nich, a następnie wybierz ''' 'Ustaw datę pliku lokalnego na zdalną datę' '''. W ten sposób pliki wyglądają identycznie.
+
+'''Problem:''' Urządzenia Unix rozróżniają pomiędzy '''''dużymi oraz małymi literami''''' nazwy pliku. Komputery z systemem Windows, jednak mogą tylko wyświetlać nazwy mieszane liter, lecz nie rozróżniają pomiędzy plikami z inną literą.
+'''Rozwiązanie:''' Kiedy Total Commander przesyła plik na serwer FTP, a plik ma taką samą nazwę ale z inną literą już istnieje na serwerze, przesłany plik otrzyma nazwę już istniejącego pliku. Pozwala to uniknąć, że dwa pliki o tej samej nazwie będą istnieć w tym samym katalogu. Jeżeli chcesz przesłać inną nazwę pliku z pliku, musisz najpierw usunąć plik docelowy (zaznacz+menu prawego kliknięcia->usuń). Dla plików, które nie istnieją już na serwerze, można wybrać, czy plik powinien być przesłany bez zmiany nazwy, lub z nazwą przekształconą na małe litery.
+
+'''Problem:''' Magazyn urządzeń Unix '''''pliki tekstowe''''' w inny sposób niż urządzenia DOS/Windows. Urządzenia Unix zapisują znak końca wiersza w pojedynczym znaku, natomiast DOS/Windows używa dwóch znaków (powrót karetki / wysunięcie wiersza). W związku z tym pliki tekstowe (w tym HTML) są mniejsze w Uniksie niż w urządzeniach DOS!
+'''Rozwiązanie:''' Kiedy Total Commander wykryje dwa pliki z takim samym znacznikiem czasu, ale różnej wielkości, liczy znak końca wiersza lokalnych plików i określa rozmiar pliku tekstowego w stylu Uniks. Jeżeli rozmiary pasują, pojawi się symbol funkcji Synchronizacji 
+
+Aby uzyskać więcej informacji, zobacz [[przyciski#dialog box: synchronize directories|Synchronizacja katalogów]] okno dialogowe.
+<br />
+
+
 ====cm_CopyFullNamesToClip====
 
 Przycisk 17 . Kopiuje nazwy z pełną ścieżką dostępu
