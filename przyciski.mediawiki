@@ -453,6 +453,104 @@ n*\x                                               SSSSSSSSS MM DD YYYY hh mm
 <br /><br />
 
 
+<a id="Okno-dialogowe:-Szczegóły-połączenia">'''Okno dialogowe: Szczegóły połączenia'''</a>
+
+Z tego okna dialogowego można ustawić szczegóły połączenia FTP.
+
+:: '''Sesja:''' &nbsp; Tutaj można podać dowolną nazwę do połączenia, np. '''Microsoft FTP serwer'''. Jeżeli połączenie jest przechowywane w podfolderze, komunikat jest wyświetlany na początku nazwy oddzielony pionową kreską | (symbol potoku).
+
+:: '''Nazwa hosta:''' &nbsp; W tym polu można wprowadzić nazwę serwera lub adres IP serwera FTP, np.. '''ftp.microsoft.com'''
+:: &nbsp; &nbsp; Różne numery portu można określić oddzielając od siebie dwukropkiem, np. '''ftp.firma.com:1021'''
+
+:: '''SSL/TLS''' &nbsp; Użyj szyfrowanego połączenia za pośrednictwem protokołu SSL lub TLS. Wymaga zainstalowania OpenSSL biblioteki libssl.dll (często nazywana ssleay.dll) oraz libeay.dll z www.openssl.org. Upewnij się, czy pobrana została najnowsza wersja! Certyfikaty główne mogą być umieszczone w pliku o nazwie wincmd.pem w tym samym katalogu, co wincmd.ini.
+:: &nbsp; &nbsp; Aby wyłączyć szyfrowanie połączenia danych, umieść polecenie '''PROT C''' w polu '''Wyślij polecenia'''.
+
+'''Logowanie anonimowe'''
+:: &nbsp; &nbsp; Naciśnij ten przycisk, aby skonfigurować Total Commander do połączenia anonimowego. Oznacza to, że '''anonimowo''' jest wysyłane do serwera jako nazwa użytkownika a Twój adres e-mail jako hasło. Total Commander zapyta o '''adres e-mail''' po każdym naciśnięciu tego przycisku.
+
+:: '''Nazwa użytkownika:''' &nbsp; Tutaj można wpisać nazwę użytkownika ('''anonimowy''' jeżeli nie masz konta na serwerze).
+
+:: '''Hasło:''' &nbsp; Tutaj można wprowadzić hasło dla sieci. '''Wprowadź tylko hasło, jeżeli komputer jest całkowicie bezpieczny!''' Nie jest to dobry pomysł, aby zapisać hasło na komputerach dostępnych dla innych ludzi! Total Commander zapyta Cię o hasło podczas łączenia (jeżeli hasło nie jest podane tutaj).
+
+'''Zmień hasło'''
+:: &nbsp; &nbsp; Przycisk jest widoczny, gdy hasło jest chronione hasłem głównym, a główne hasło nie zostało jeszcze wprowadzone.
+
+'''Użyj hasła głównego do ochrony hasła'''
+:: &nbsp; &nbsp; Pozwala na ochronę hasła za pomocą hasła głównego. Jest to przydatne, ponieważ trzeba pamiętać tylko jedno hasło, a Twoje hasła są chronione za pomocą silnego szyfrowania AES256. Należy używać wystarczająco długo, hasła głównego zawierającego zarówno duże jak i małe litery, cyfry i znaki interpunkcyjne. Szacunkowa siła używanego hasła jest również pokazana. Należy pamiętać, że nie sprawdza żadnych istniejących wyrażeń - jeżeli używasz istniejącego wyrażenia ze słownika, siła jest ZNACZNIE niższa!
+
+:: '''Katalog zdalny:''' &nbsp; Jeżeli podamy katalog tutaj, Total Commander będzie próbował zmienić ten katalog na hoście zdalnym natychmiast po połączeniu. '''WAŻNE:''' Części ścieżki są zazwyczaj oddzielone prawym ukośnikiem '/'.
+
+:: '''Katalog lokalny:''' &nbsp; Po połączeniu, Total Commander przejdzie do lokalnego katalogu (jeżeli podano) w '''innym oknie pliku'''. Części ścieżki muszą być rozdzielone lewym ukośnikiem '\'.
+
+'''Użyj trybu pasywnego dla przesyłania (jak w przeglądarce WWW)'''
+:: &nbsp; &nbsp; Każde przesyłanie plików (wysyłanie lub pobieranie) wymaga dodatkowego połączenia dla strumienia danych. Normalnie (w trybie aktywnym), '''serwer''' ustanowienie tego połączenia. Jednakże w trybie pasywnym '''klient''' ustanawia połączenie. Może być konieczne poprzez niektóre zapory, które nie pozwalają na połączenia z zewnątrz.
+
+'''Użyj zapory (serwer proxy)'''
+:: &nbsp; &nbsp; Jeżeli łączysz się z Internetem za pośrednictwem sieci firmowej (lub Intranet), może być konieczne, aby określić tutaj zaporę serwera. W tym celu, wybranie tej opcji otworzy kolejne [[przyciski#okno dialogowe: ustawienia zapory|okno dialogowe]].
+
+____
+
+'''Wyślij polecenia:'''
+:: &nbsp; &nbsp; Po nawiązaniu połączenia, wyślij określone polecenia do serwera FTP. Wiele poleceń można podać oddzielone średnikiem ";".
+
+:: '''Typ serwera:''' &nbsp; Większość serwerów publicznych w Internecie, jest obsługiwane przez tryb Total Commander 'automatyczne wykrywanie'. Jednak wiele komputerów typu 'komputery główne' (mainframe) lub serwery intranetowe używają własnych zastrzeżonych stylów listy plików, które nie są zrozumiałe przez Total Commandera. Ta opcja pozwala korzystać z takich serwerów. Aby skonfigurować serwer zastrzeżony, wybierz 'Definiowanie nowego typu', a następnie połączyć się z serwerem, jeżeli to możliwe, do katalogu z wieloma plikami i folderami. Będzie wyświetlone to w [[przyciski#definiowanie typu serwera|oknie dialogowym]], które pozwala na konfigurację ustawień dla tego serwera. Można także importować typy serwerów zdefiniowanych przez innych, wybierając "Importuj z pliku". Utwórz swój własny plik definicji poprzez zdefiniowanie nowego połączenia poprzez 'Definiowanie nowego typu', zapisz go, a następnie skopiuj sekcję z wcx_ftp.ini plików do osobnego pliku. Sekcja może wyglądać tak:
+:: &nbsp; &nbsp; [Unix1]
+:: Template1=pppppppppp                    &nbsp; !S* TTT DD UUUUU n*
+:: &nbsp; &nbsp; '''Uwaga:''' Kiedy polecenie MLSD jest używane zamiast LIST, opcja ta nie ma żadnego wpływu, ponieważ format MLSD (katalog listy urządzenia) jest ściśle określony w standardzie.
+
+&nbsp; &nbsp; Pozwala wysyłać polecenie zdefiniowane przez użytkownika co xx sekund w celu symulowania ruchu sieciowego. Jest to użyteczne dla serwerów FTP z bardzo krótkim czasem oczekiwania, np. kilka minut. Podtrzymywanie aktywności jest wysyłane tylko przez maksymalnie 1 godzinę, aby umożliwić innym użytkownikom na korzystanie z połączenia.
+
+'''Kodowanie nazwy pliku'''
+:: &nbsp; &nbsp; Określa, w jaki sposób nazwy plików są wysyłane przez serwer. Normalnie serwery wysyłają nazwę przez lokalne kodowanie serwera, zazwyczaj strona kodowa Windows/ANSI. Niektóre nowsze serwery obsługują również kodowanie UTF-8, co pozwala używać nazw plików w formacie Unicode. Kiedy ta opcja zostanie ustawiona na automatyczne, TC wyśle polecenie
+:: &nbsp; &nbsp; OPTS UTF8 WŁ
+:: &nbsp; &nbsp; aby określić, czy serwer obsługuje standard Unicode. TC powraca do kodowania ANSI (same strony kodowe jako klient)jeżeli serwer nie potwierdzi powyższego polecenia. TC sprawdza również odpowiedź poleceniem SYST dla zgłoszonego kodowania, np. Typ UNIX: L8, CP: 1252.
+:: &nbsp; &nbsp; Można również wybrać stronę kodową ręcznie z listy lub wprowadzić wartość liczbową strony kodowej jeżeli akcenty nie są prawidłowo wyświetlane.
+
+'''Zapamiętaj zawartość wszystkich odwiedzanych katalogów (w pamięci podręcznej)'''
+:: &nbsp; &nbsp; Jeżeli jest zaznaczone, Total Commander odświeża tylko listy plików za pierwszym razem, kiedy wprowadzasz katalog, lub gdy katalog jest zmieniany przez sam Total Commander . Można jednak, odświeżyć katalogi w dowolnym momencie przez F2 lub Ctrl+R. Usuń zaznaczenie tej opcji, jeśli zawartość serwera ftp często się zmienia, np. ponieważ inni ludzie przesyłają przez cały czas pliki na serwer.
+
+'''Użyj MLSD dla przeglądania katalogu (szary=automatyczne wykrywanie)'''
+:: &nbsp; &nbsp; Polecenie MLSD (Lista katalogów urządzenia) jest obsługiwane przez nowsze serwery ftp, aby przywrócić listę katalogów/folderów w standardowym formacie, który jest czytelny przez programy. Zwykłe polecenie LIST, jest jednak przede wszystkim przeznaczone do odczytu przez człowieka.
+:: &nbsp; &nbsp; Wielką zaletą standardu MLSD jest to, że znaczniki czasu muszą być zwrócone w UTC (Czas uniwersalny, strefa czasowa UK) zamiast czasu lokalnego. Pozwala to zobaczyć znaczniki czasowe plików w strefie czasowej użytkownika, zamiast strefy czasowej serwera. Dlatego MLSD należy używać w miarę możliwości.
+:: &nbsp; &nbsp; To jest pole wyboru z 3 państw:
+:: &nbsp; &nbsp; 1: Szare/wypełnione pole: Automatycznie wykrywa, czy serwer obsługuje MLSD czy nie poprzez polecenie FEAT
+:: &nbsp; &nbsp; 2: Zaznaczone: Spróbuj użyć MLSD nawet jeżeli serwer go nie zgłasza, lub polecenie FEAT jest wyłączone
+:: &nbsp; &nbsp; 3: Odznaczone: Użyj polecenia LIST zamiast MLSD aby uzyskać listę katalogów (jak w starej wersji TC)
+<br />
+
+
+<a id="Okno-dialogowe:-Ustawienia-zapory">'''Okno dialogowe: Ustawienia zapory'''</a>
+
+W tym oknie dialogowym można skonfigurować zaporę (połączenie pomiędzy siecią firmową a Internetem). Ustawienia są takie same dla wszystkich połączeń. Aby użyć zapory z nowym połączeniem, należy skonfigurować co najmniej jedno połączenie w oknie dialogowym szczegóły połączenia. Zazwyczaj uzyskasz to od administratora sieci firmowej.
+
+:: '''Metoda połączenia''' &nbsp; Wybierz metodę obsługiwaną przez zaporę.
+
+'''Wyślij polecenie USER użytkownik@nazwa_hosta'''
+:: &nbsp; &nbsp; Wysyła polecenie USER użytkownik@nazwa_hosta do zapory/serwera proxy. Metoda ta używana jest przez wiele programów, takich jak np. Wingate. Pola 'nazwa użytkownika' i 'hasło' należy pozostawić puste.
+'''Wyślij polecenie SITE (z logowaniem)'''
+:: &nbsp; &nbsp; Wyślij najpierw nazwę użytkownika i hasło do serwera proxy (jeżeli podano), a następnie polecenie 'SITE' nazwa komputera'. Pola 'nazwa użytkownika' i 'hasło' zazwyczaj są wymagane dla tego typu serwera proxy.
+'''Wyślij polecenie OPEN'''
+:: &nbsp; &nbsp; Wyślij najpierw nazwę użytkownika i hasło do serwera proxy (jeżeli podano), a następnie polecenie 'OPEN nazwa komputera'. Pola 'nazwa użytkownika' i 'hasło' zazwyczaj nie są wymagane dla tego typu serwera proxy.
+'''USER użytkownik@zapora_użytkownik@nazwa_hosta / PASS hasło@zapora_hasło'''
+:: &nbsp; &nbsp; Użyj tych dwóch poleceń do logowania.
+:: '''Przeźroczystość''' Najpierw użyj polecenia USER i PASS z nazwą użytkownika i hasłem zapory, a następnie za pomocą nazwy użytkownika i hasła host docelowy.
+'''Obsługa HTTP Proxy przez FTP'''
+:: &nbsp; &nbsp; W ten sam sposób, jak Netscape i Internet Explorer. Nie będzie to działać ze wszystkimi serwerami proxy, ponieważ zwrócona strona html nie ma standardu. Najważniejsze proxy są obsługiwane, chociaż. '''Proszę zauważyć:''' Nie można ustawić trybu przesyłania podczas łączenia przez proxy HTTP - serwer proxy sam określa tryb za pomocą typów MIME.
+:: '''SOCKS4''' &nbsp; Użycie serwera proxy SOCKS4. Ten serwer proxy zazwyczaj wymaga podania nazwy użytkownika lub ID użytkownika, ale nie hasła. Być może trzeba uruchomić serwer identd na komputerze. Jeden bezpłatny znajduje się na www.tucows.com. Jeżeli chcesz wprowadź nazwy domen, twoja sieć musi mieć "system nazw domenowych (DNS)", tj. serwer nazw.
+'''SOCKS5 (uwierzytelnianie podstawowe)'''
+:: &nbsp; &nbsp; Użycie serwera proxy SOCKS5. Zazwyczaj wymaga podania nazwy użytkownika i hasła. Uwierzytelnianie GSSAPI nie jest obsługiwane, ponieważ szwajcarskie ustawy nie są eksportowane.
+'''USER użytkownik@nazwa_hosta zapora_użytkownik PASS hasło ACCT zapora_hasło'''
+:: &nbsp; &nbsp; Użyj tych trzech poleceń do logowania.
+:: '''HTTP CONNECT'''  Opcja ta otwiera tunel FTP na serwerze proxy HTTP, który obsługuje polecenie CONNECT (wymagane jest HTTP 1.1). Nie wszystkie serwery proxy HTTP obsługują to polecenie. '''Proszę zauważyć:''' Ten tryb powinien być preferowany w trybie '''proxy HTTP z obsługą FTP''', ponieważ obsługuje wszystkie polecenia FTP łącznie z usuwaniem i tworzeniem katalogu. Tylko tryb pasywny jest możliwy w tego typu serwerach proxy.
+
+:: '''Logowanie do zapory''' &nbsp; Tutaj należy podać informacje na temat serwera zapory.
+
+:: '''Nazwa hosta:''' &nbsp; Tutaj można podać adres IP lub nazwę zapory serwera. Inny numer portu można określić oddzielając go dwukropkiem, np. zapora.mojafirma.com:1021
+:: '''Nazwa użytkownika:''' &nbsp; To pole pozwala na wpisanie swojej nazwy użytkownika w zaporze serwera. Wiele zapór nie wymaga nazwy użytkownika i hasła.
+:: '''Hasło:''' &nbsp; Tutaj można wpisać hasło zapory (jeżeli jest wymagane). Wprowadź tylko hasło, jeżeli komputer jest całkowicie bezpieczny! Total Commander zapyta Cię o hasło podczas łączenia (jeżeli hasło nie jest podane tutaj).
+<br />
+
+
 ====cm_FtpNew====
 
 Przycisk 13 . Nowe połączenie FTP
