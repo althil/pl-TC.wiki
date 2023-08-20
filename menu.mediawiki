@@ -95,7 +95,7 @@ To polecenie działa również na plikach w podkatalogach, jeżeli wybrano odpow
 
 Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest dostępna.
 
-Zobacz <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__change_attributes.htm okno dialogowe '''Zmiana atrybutów''']-->[[menu#okno dialogowe: zmiana atrybutów|okno dialogowe <b>Zmiana atrybutów</b>]]
+Zobacz [[menu#okno dialogowe: zmiana atrybutów|okno dialogowe <b>Zmiana atrybutów</b>]]
 
 Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [https://www.ghisler.ch/help/totalcmd/dialog_box__change_unix_attributes.htm okno dialogowe '''Zmień atrybuty UNIX'''].
 <br /><br />
@@ -143,7 +143,7 @@ Użyj tego okna dialogowego, aby zmienić atrybuty wybranych plików, jak równi
 
 Umożliwia pakowanie wybranych plików jednym z pakerów '''pkZIP, ARJ, LHA, RAR, UC2''' oraz '''ACE'''. <!--[https://www.ghisler.ch/help/totalcmd/select_files.htm Wybierz]-->[[przyciski#zaznaczanie|Wybierz]] pliki i katalogi, które chcesz spakować i kliknięciem wskazać Spakuj... z menu Pliki.
 
-Zostanie otwarte <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__pack.htm Okno dialogowe]-->[[przyciski#okno dialogowe: pakowanie|Okno dialogowe]] do wyboru parametrów pakowania.
+Zostanie otwarte [[przyciski#okno dialogowe: pakowanie|Okno dialogowe]] do wyboru parametrów pakowania.
 
 '''Ważne:''' W oknie dialogowym należy teraz określić '''nazwę pakera''' (zip, arj, lha, rar, uc2 lub ace) z dwukropkiem [ : ] pomiędzy pakerem a nazwą pliku, '''w przeciwnym razie pliki będą kopiowane!!'''
 
@@ -161,7 +161,7 @@ Pakowanie/rozpakowanie (ZIP i zewnętrzne pakery) oraz operacje kopiowania mogą
 
 Umożliwia rozpakowywanie wszystkich lub określonych plików z archiwum pod paskiem kursora lub z otwartego archiwum. Przesuń pasek kursora do właściwego archiwum i wybierz Rozpakuj... z poziomu menu Pliki lub naciśnij '''ALT+F9'''.
 
-Spowoduje to otwarcie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__unpack.htm Okna dialogowego]-->[[przyciski#okno dialogowe: wypakuj|Okna dialogowego]] do wybrania katalogu docelowego. Następnie można wpisać symbole wieloznaczne (jak *.doc *.txt), aby określić, które pliki rozpakować. Jeżeli chcesz, aby rozpakować plik zawierający spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
+Spowoduje to otwarcie [[przyciski#okno dialogowe: wypakuj|Okna dialogowego]] do wybrania katalogu docelowego. Następnie można wpisać symbole wieloznaczne (jak *.doc *.txt), aby określić, które pliki rozpakować. Jeżeli chcesz, aby rozpakować plik zawierający spacje, należy umieścić nazwę pliku w cudzysłowie, np. ''' "List do Pana Nowakowskiego.doc" '''.
 
 '''Wskazówka:''' W celu rozpakowania jedynie kilku plików, wystarczy dwukrotnie kliknąć na archiwum. Spowoduje to otwarcie archiwum i pokazanie jego zawartości. Następnie można skopiować pliki do wybranego katalogu za pomocą '''F5''' - kopiuj. Należy pamiętać, że w niektórych plikach RAR, także nazwy plików są szyfrowane. Total Commander to pokazuje, <nowiki><</nowiki>Zaszyfrowany -> F5>. Takie archiwa można rozpakowywać jedynie całkowicie za pomocą '''ALT+F9''' lub '''F5'''.
 <br /><br />
@@ -176,7 +176,7 @@ skrótem dla tej funkcji jest '''ALT+SHIFT+F9'''.
 <br /><br />
 
 
-<a id="Porównaj-według-zawartości"></a><!--Porównaj-według-zawartości-->
+<a id="Porównaj-według-zawartości"></a><!--Porównaj według zawartości-->
 =====Porównaj wg zawartości=====
 
 Porównuje zawartość dwóch plików. Różnice są podświetlone w podwójnej liście.
@@ -187,14 +187,14 @@ Oba pliki są dobierane w następujący sposób:
 : - Jeżeli tylko jeden plik jest zaznaczony, a nie jest zaznaczony plik w oknie docelowym, to będzie porównywany plik w innym oknie, o tej samej nazwie (jeżeli istnieje)
 : - Jeżeli nie zostanie zaznaczony żaden plik, porównywany jest plik pod kursorem z plikiem w innym oknie, o tej samej nazwie
 
-Zobacz również: Okno dialogowe - <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__compare_by_content.htm Porównaj według zawartości]-->[[przyciski#okno dialogowe: porównaj według zawartości|Porównaj według zawartości]]
+Zobacz również: Okno dialogowe - [[przyciski#okno dialogowe: porównaj według zawartości|Porównaj według zawartości]]
 <br /><br />
 
 
 <a id="Skojarz-z..."></a><!--Skojarz z...-->
 =====Skojarz=====
 
-Ta opcja menu otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm okno dialogowe]-->[[menu#okno dialogowe: skojarzenie|okno dialogowe]] gdzie można skojarzyć pliki danych z programami.
+Ta opcja menu otwiera [[menu#okno dialogowe: skojarzenie|okno dialogowe]] gdzie można skojarzyć pliki danych z programami.
 
 Skojarzenie umożliwia uruchomienie odpowiedniego edytora dla pliku, po prostu klikając dwukrotnie na pliku, skojarzenie nie ogranicza się do Total Commandera, ale działa również w menedżerze plików i menedżerze programu.
 
@@ -308,9 +308,6 @@ Z tego okna dialogowego można zdefiniować skojarzenia plików, które będą p
 |-
 | &nbsp; ||::::: '''Uwaga:''' 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Jeżeli wybrano wiele plików w różnych typach, skojarzenia  wewnętrzne będą pracować inaczej dla czasownika "otwórz" i dodatkowych czasowników:
-<!--
-If multiple files with different types are selected, internal associations will work differently for the "open" verb and additional verbs:
--->
 |-
 |
 |-
@@ -333,7 +330,7 @@ If multiple files with different types are selected, internal associations will 
 | &nbsp; || '''Dodaj...''' &nbsp; &nbsp; Utworzy nowy wpis w liście. Program najpierw poprosił o typ pliku. Następnie można zmienić 
 skojarzenia domyślnego czasownika (otwarte), ikony oraz zdefiniować dodatkowe czasowniki.
 |-
-| &nbsp; || '''Edycja...''' &nbsp; &nbsp; Edytuj wybrany filtr. Doprowadzi to bezpośrednio do <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm szczegółów skojarzenia]-->[[menu#okno dialogowe: edycja typu pliku (skojarzenia wewnętrzne)|szczegółów skojarzenia]].
+| &nbsp; || '''Edycja...''' &nbsp; &nbsp; Edytuj wybrany filtr. Doprowadzi to bezpośrednio do [[menu#okno dialogowe: edycja typu pliku (skojarzenia wewnętrzne)|szczegółów skojarzenia]].
 |-
 | &nbsp; || '''Usuń''' &nbsp; &nbsp; &nbsp; &nbsp; Usuwa wpis z listy.
 |-
@@ -411,17 +408,17 @@ Pozwala zmienić nazwę wszystkich <!--[https://www.ghisler.ch/help/totalcmd/sel
 
 Wyniki przedstawione są bezpośrednio w polu wyników, poniżej opcji zmiany nazwy, przed wykonaniem zmiany nazw plików.
 
-Zobacz <!--[https://www.ghisler.ch/help/totalcmd/dialog_box___multi_rename_tool.htm Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy]-->[[przyciski#okno dialogowe - narzędzie wielokrotnej zmiany nazwy|Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy]] szczegóły!
+Zobacz [[przyciski#okno dialogowe - narzędzie wielokrotnej zmiany nazwy|Okno dialogowe - Narzędzie wielokrotnej zmiany nazwy]] szczegóły!
 <br /><br />
 
 
 =====Edytuj komentarz=====
 
-Pozwala ustawić lub zmienić komentarz pliku zapisany w pliku o nazwie descript.ion lub files.bbs. Komentarze mogą być wyświetlane z Wyświetl - Komentarze (Ctrl+Shift+F2) w ramach listy plików, lub poprzez przesunięcie kursora nad nazwę pliku. Dla tych ostatnich, należy włączyć porady w stylu Win32 <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__display.htm Konfiguracja - Wyświetl] <tt>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</tt>-->[[Konfiguracja#konfiguracja - wyświetlanie|Konfiguracja - Wyświetl]] . 
+Pozwala ustawić lub zmienić komentarz pliku zapisany w pliku o nazwie descript.ion lub files.bbs. Komentarze mogą być wyświetlane z Wyświetl - Komentarze (Ctrl+Shift+F2) w ramach listy plików, lub poprzez przesunięcie kursora nad nazwę pliku. Dla tych ostatnich, należy włączyć porady w stylu Win32 [[Konfiguracja#konfiguracja - wyświetlanie|Konfiguracja - Wyświetl]] . 
 
 Uwaga: Komentarze pracują tylko z normalnymi plikami, a nie z plikami w archiwach (ZIP itp.), na serwerach FTP, lub wtyczkach.
 
-Zobacz <!--[https://www.ghisler.ch/help/totalcmd/dialog_box___edit_comment.htm Okno dialogowe - Edycja komentarza]-->[[menu#okno dialogowe - edytuj komentarz|Okno dialogowe - Edycja komentarza]], Aby zobaczyć więcej szczegółów!
+Zobacz [[menu#okno dialogowe - edytuj komentarz|Okno dialogowe - Edycja komentarza]], Aby zobaczyć więcej szczegółów!
 <br /><br />
 
 
@@ -775,7 +772,7 @@ Porównuje zawartość katalogu źródłowego i docelowego. Pliki, które są ta
 
 Otwiera okno dialogowe, z drzewa bieżącego napędu. Wybierz katalog (naciskając OK lub dwukrotnie kliknij na nim), aby zmienić wybrany katalog w oknie źródłowym.
 
-Zobacz również: <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__directory_tree.htm Okno dialogowe Drzewa]-->[[przyciski#okno dialogowe: drzewo katalogu|Okno dialogowe Drzewa]]
+Zobacz również: [[przyciski#okno dialogowe: drzewo katalogu|Okno dialogowe Drzewa]]
 <br /><br />
 
 
@@ -932,7 +929,7 @@ Aby dodać zadania do menedżera przesyłania w tle, wybierz pliki, które chces
 '''Tutaj znajdziesz opis elementów okna dialogowego:'''
 
 ::: '''<nowiki><</nowiki>Pasek postępu>''' &nbsp; Pokazuje postęp aktualnie przesyłanego pliku (nie ogólny postęp)
-<!--::: '''<nowiki><</nowiki>Progress bar 2>''' &nbsp; Shows the overall progress if available. Not working e.g. for folder downloads from FTP-->
+::: '''<nowiki><</nowiki>Pasek postępu 2>''' &nbsp; Pokazuje ogólny postęp, jeśli jest dostępny. Nie działa np. w przypadku pobierania folderów z FTP
 ::: '''<nowiki><</nowiki>Listbox>''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Pokazuje elementy w kolejce do przetwarzania, w tym aktualnie przetwarzanego z góry elementu. Elementy mogą być posortowane według przeciągnij&upuść, gdy bieżąca operacja jest wstrzymana.
 ::: '''+''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Przycisk, aby dodać nowe zadania do menedżera przesyłania
 ::: '''-''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Przycisk do usuwania wybranego zadania z menedżera. Aktualnie aktywne zadanie nie może być usunięte
@@ -1106,7 +1103,7 @@ Nowość: Jeśli wprowadzisz adres internetowy, na przykład <code>http://www.so
 =====FTP Ściągnij wg listy=====
 
 <!---'''FTP pobierz z listy'''--->
-: &nbsp; Pobierze wszystkie pliki z utworzonej przez użytkowników listy plików w podanym katalogu. Lista plików musi zawierać listę adresów URL do plików lub podkatalogów (takich jak <code>ftp://ftp.serwer.com/podkatalog/plik.zip</code>). Może także zawierać względną lub bezwzględną nazwę docelową, rozdzieloną przez strzałkę (<code>ftp://ftp.serwer.com/podkatalog/plik.zip -> c:\lokalny\plik.zip</code>). Można dodać plik do listy pobierania klikając prawym przyciskiem myszki na nim podczas połączenia FTP, a następnie wybierając w 'dodaj do listy pobierania'. Funkcja ta umożliwia również pobieranie z serwerów internetowych (<code>http://www.serwer.com</code>). <!-- -->Lista musi być zapisane albo jako zwykły tekst (ANSI) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM). Po wprowadzeniu tylko nazwy listy bez ścieżki, będzie przeszukiwany bieżący katalog.
+: &nbsp; Pobierze wszystkie pliki z utworzonej przez użytkowników listy plików w podanym katalogu. Lista plików musi zawierać listę adresów URL do plików lub podkatalogów (takich jak <code>ftp://ftp.serwer.com/podkatalog/plik.zip</code>). Może także zawierać względną lub bezwzględną nazwę docelową, rozdzieloną przez strzałkę (<code>ftp://ftp.serwer.com/podkatalog/plik.zip -> c:\lokalny\plik.zip</code>). Można dodać plik do listy pobierania klikając prawym przyciskiem myszki na nim podczas połączenia FTP, a następnie wybierając w 'dodaj do listy pobierania'. Funkcja ta umożliwia również pobieranie z serwerów internetowych (<code>http://www.serwer.com</code>). Lista musi być zapisane albo jako zwykły tekst (ANSI) lub UTF-8 (ze znacznikiem kolejności bajtów na początku BOM). Po wprowadzeniu tylko nazwy listy bez ścieżki, będzie przeszukiwany bieżący katalog.
 <!--
 :FTP Pobierz z listy &nbsp; Pobiera wszystkie pliki z pliku listy
 utworzonego przez użytkownika do danego katalogu. Plik listy musi zawierać listę adresów URL do plików lub podkatalogów (np. ftp://ftp.server.com/subdir/file.zip). Może również zawierać względną lub bezwzględną nazwę docelową, oddzieloną strzałką (ftp://ftp.server.com/subdir/file.zip -> c:\local\file.zip ). Możesz dodać plik do listy pobierania, klikając go prawym przyciskiem myszy podczas połączenia FTP i wybierając "dodaj do listy pobierania". Funkcja ta pozwala również na pobieranie z serwerów WEB (http//www.server.com).
@@ -1239,7 +1236,7 @@ Połączenie USB współpracuje z dowolną kombinacją Windows XP, Windows Vista
 
 '''Plik zawierający listę nazw krótkich, długich oraz komentarzy'''
 
-Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja]-->[[Konfiguracja#konfiguracja - operacje|Operacja]].
+Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [[Konfiguracja#konfiguracja - operacje|Operacja]].
 <br /><br />
 
 
@@ -1247,19 +1244,19 @@ Wyświetla tylko '''Krótkie''' nazwy plików. Jeżeli oba pliki opisu istnieją
 
 Plik zawierający listę nazw krótkich, długich oraz komentarzy
 
-Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę utworzenia oraz ich atrybuty. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja]-->[[Konfiguracja#konfiguracja - operacje|Konfiguracja - Operacja]].
+Wyśwetla '''Długie''' nazwy plików, a także rozmiar pliku, datę i godzinę utworzenia oraz ich atrybuty. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [[Konfiguracja#konfiguracja - operacje|Konfiguracja - Operacja]].
 <br /><br />
 
 
 =====Komentarze=====
 
-'''Komentarze''' Wyświetla komentarze do plików z plików descript.ion lub plików.bbsdescript.ion lub plików files.bbs. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__operation.htm Konfiguracja - Operacja]-->[[Konfiguracja#konfiguracja - operacje|Konfiguracja - Operacja]].
+'''Komentarze''' Wyświetla komentarze do plików z plików descript.ion lub plików.bbsdescript.ion lub plików files.bbs. Jeżeli oba pliki opisu istnieją w tym samym katalogu, program Total Commander pobierze opisy z preferowanego pliku zdefiniowanego w [[Konfiguracja#konfiguracja - operacje|Konfiguracja - Operacja]].
 <br />
 
 
 ======Konfiguruj własne kolumny======
 
-Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__custom_columns.htm Kolumny niestandardowe]-->[[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
+Tutaj można wybrać jeden z 29 trybów niestandardowych kolumn. Użytkownik może zdefiniować za pośrednictwem konfiguracji wyświetlanych pól - [[Konfiguracja#konfiguracja - kolumny niestandardowe|Kolumny niestandardowe]]. Tryby te są użyteczne do obsługi specjalnych plików, np. wyświetlania dodatkowych pól, takich jak data utworzenia + godzina, lub numer wersji programu, lub (za pomocą wtyczki) znaczniki mp3, takie jak nazwa wykonawcy, tytuł utworu itp.
 <br /><br />
 
 
@@ -1327,7 +1324,7 @@ Tutaj można wybrać tryb widoku niestandardowego. Można go zdefiniować poprze
 
 Opcja '''Drzewo''' pokazuje drzewo katalogu. Domyślnie Total Commander teraz odczytuje tylko najlepsze katalogi z poziomu drzewa, podobnie jak Eksplorator Windows. Następnie można rozwinąć/zwinąć gałęzie drzewa za pomocą przycisków +/- z klawiatury numerycznej, lub klikając na znak +/- po lewej stronie ikony folderu.
 
-Jeżeli wolisz stare drzewo Total Commandera, możne je skonfigurować w <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__display.htm konfiguracja - opcje - wyświetl] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|konfiguracja - opcje - wyświetl]] (Zawsze ładuj kompletne drzewo katalogu). W tym przypadku drzewo pokazuje wszystkie katalogi i podkatalogi bieżącego dysku. Po odczytaniu struktury katalogów, drzewo jest zapisywane w pliku '''treeinfo.wc''' w katalogu głównym dysku. Tylko ten plik jest zmieniany podczas dodawania i usuwania katalogów. Jest to o wiele szybsze niż ponowne skanowanie całego drzewa za każdym razem.
+Jeżeli wolisz stare drzewo Total Commandera, możne je skonfigurować w [[Konfiguracja#konfiguracja - wyświetlanie|konfiguracja - opcje - wyświetl]] (Zawsze ładuj kompletne drzewo katalogu). W tym przypadku drzewo pokazuje wszystkie katalogi i podkatalogi bieżącego dysku. Po odczytaniu struktury katalogów, drzewo jest zapisywane w pliku '''treeinfo.wc''' w katalogu głównym dysku. Tylko ten plik jest zmieniany podczas dodawania i usuwania katalogów. Jest to o wiele szybsze niż ponowne skanowanie całego drzewa za każdym razem.
 Jeżeli wybierzesz drzewo '''w lewym panelu''', drzewo dla '''prawego napędu''' jest wyświetlane (napęd jest pokazany w prawym katalogu).
 
 Jeśli dodano lub usunięto katalogi z zewnętrznego programu, należy przeskanować drzewo, naciskając '''F2''' lub '''CTRL+R''' w przypadku korzystania z pełnego rozwiniętego drzewa.
@@ -1367,7 +1364,7 @@ Widok z dwoma drzewami
 
 =====Widok miniatur=====
 
-Widok miniatur pokazuje podgląd zdjęć dla różnych typów plików. Wielkość zdjęć podglądu można skonfigurować za pomocą <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__thumbnails.htm Konfiguracja - Miniatury] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm </nowiki></sup>-->[[Konfiguracja#konfiguracja - miniatury|Konfiguracja - Miniatury]] , jak również kilka innych opcji. Oprócz miniatury i nazwy pliku, można wyświetlić pola zdefiniowane przez użytkownika, takie jak rozmiar pliku, lub (za pomocą wtyczki) cyfrowe informacja kamery jak czas ekspozycji.
+Widok miniatur pokazuje podgląd zdjęć dla różnych typów plików. Wielkość zdjęć podglądu można skonfigurować za pomocą [[Konfiguracja#konfiguracja - miniatury|Konfiguracja - Miniatury]] , jak również kilka innych opcji. Oprócz miniatury i nazwy pliku, można wyświetlić pola zdefiniowane przez użytkownika, takie jak rozmiar pliku, lub (za pomocą wtyczki) cyfrowe informacja kamery jak czas ekspozycji.
 
 Miniatury obecnie działają w trybie normalnego pliku, ale nie archiwa lub połączenia ftp. Niektóre wtyczki systemu plików mogą również obsługiwać teraz miniatury.
 <br /><br />
@@ -1527,7 +1524,7 @@ Do wyboru są podstrony z nagłówkiem:
 [[Konfiguracja#konfiguracja: układ|Układ]] <br />
 [[Konfiguracja#konfiguracja - wyświetlanie|Wyświetl]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - ikony|Ikony]] <br />
-&nbsp; <!--Czcionka <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__font.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - czcionka|Czcionka]] <br />
+&nbsp; [[Konfiguracja#konfiguracja - czcionka|Czcionka]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - kolory|Kolor]] <br />
 &nbsp; <span title=Tabulator>[[Konfiguracja#konfiguracja - stała szerokość okien|Kolumny]]</span> <br />
 &nbsp; [[Konfiguracja#konfiguracja - zakładki folderów|Zakładki-Folderów]]<!--Folder-Zakładki--> <br />
@@ -1542,7 +1539,7 @@ Do wyboru są podstrony z nagłówkiem:
 &nbsp; [[Konfiguracja#konfiguracja - szybkie wyszukiwanie|Szybkie wyszukiwanie]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - ftp|FTP]]  <br />
 &nbsp; [[Konfiguracja#konfiguracja - wtyczki|Wtyczki]] <br />
-&nbsp; <!--Miniatury <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__thumbnails.htm</nowiki></sup>-->[[Konfiguracja#konfiguracja - miniatury|Miniatury]] <br />
+&nbsp; [[Konfiguracja#konfiguracja - miniatury|Miniatury]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - plik dziennika|Plik dziennika]] <br />
 &nbsp; [[Konfiguracja#konfiguracja - lista ignorowanych|Lista ignorowanych]] <br />
 [[Konfiguracja#konfiguracja - paker|Paker]] <br />
@@ -1569,7 +1566,7 @@ Następujące przyciski są dostępne na wszystkich stronach okna dialogowego:
 Pozwala zmienić przyciski bezpośrednio pod menu głównym. 
 
 Zobacz
-<!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Konfiguracja - Zmiana paska przycisków]].
+[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Konfiguracja - Zmiana paska przycisków]].
 <br /><br />
 
 
@@ -1580,7 +1577,7 @@ Zobacz
 Pozwala zmienić przyciski dodatkowe w pionie między panelami.
 
 Zobacz
-<!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__configuration__change_button_bar.htm Konfiguracja - Zmiana paska przycisków] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__configuration__change_button_bar.htm</nowiki></sup>-->[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Konfiguracja - Zmiana paska przycisków]].
+[[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|Konfiguracja - Zmiana paska przycisków]].
 <br /><br />
 
 
@@ -1630,7 +1627,7 @@ Polecenie START MENU służy do wstawiania menu startowego w jego bieżącej poz
 
 Można umieścić swoje ulubione aplikacje w tym menu. Uruchom je automatycznie z pliku pod kursorem. 
 
-Zobacz również Okno dialogowe <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dialog_box__change_start_menu.htm " Zmiana Menu Start"]-->[[menu#okno dialogowe: zmiana menu start|" Zmiana Menu Start"]]
+Zobacz również Okno dialogowe [[menu#okno dialogowe: zmiana menu start|" Zmiana Menu Start"]]
 <br /><br />
 
 =====Edytuj menu główne programu=====
@@ -1772,7 +1769,7 @@ Aby przenieść elementy menu do innego wiersza, umieść pasek kursora na żąd
 :: '''Zmień Tytuł...''' &nbsp; Zmienia tytuł wpisu w menu.
 
 :: '''Polecenie:''' &nbsp; W tym oknie można określić program do uruchomienia łącznie ze ścieżką wyszukiwania. Można tutaj także określić parametry stałe. '''''Ważne:''''' Należy podać rozszerzenia '''.com''' oraz '''.bat''', ponieważ domyślnie Windows wyszukuje tylko '''.exe'''!
-:: &nbsp; &nbsp; Można również wybrać jedno z wewnętrznych poleceń Total Commandera, klikając na przycisk lupy. Otworzy się okno dialogowe "[[menu#okno dialogowe: wybór polecenia|Wyboru polecenia]]". Zobacz [[przyciski#okno dialogowe: konfiguracja - zmiana paska przycisków|'zmień pasek przycisków']] dla wszystkich możliwych poleceń (za wyjątkiem zmiany paska podrzędnego).
+:: &nbsp; &nbsp; Można również wybrać jedno z wewnętrznych poleceń Total Commandera, klikając na przycisk lupy. Otworzy się okno dialogowe "[[menu#okno dialogowe: wybór polecenia|Wyboru polecenia]]". Zobacz [[menu#okno dialogowe: konfiguracja - zmiana paska przycisków|'zmień pasek przycisków']] dla wszystkich możliwych poleceń (za wyjątkiem zmiany paska podrzędnego).
 
 :: '''>>''' &nbsp; Otwiera okno dialogowe, aby wyszukać żądaną nazwę pliku.
 
@@ -1871,7 +1868,7 @@ ____
 :: &nbsp; Z parametrem "/użytkownik:" (wszystko małymi literami!) można określić użytkownika do użycia dla połączenia do udziału zdalnego. Jeżeli nie podano nazwy użytkownika, użytkownik zostanie poproszony o podanie nazwy użytkownika i hasła.
 :: &nbsp; '''Przykład:''' cd \\serwer\udział /użytkownik:nazwa użytkownika
 :: '''4.''' Można również otworzyć połączenie ftp, używając także cd ftp://ftp.nazwa_serwera.com
-:: &nbsp; lub: '''FTPOPEN nazwa_sesja''', gdzie nazwa_sesja jest nazwą skonfigurowaną w <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__connect.htm oknie dialogowym połączenia FTP]-->[[przyciski#okno dialogowe: połączenie z serwerem ftp|oknie dialogowym połączenia FTP]].
+:: &nbsp; lub: '''FTPOPEN nazwa_sesja''', gdzie nazwa_sesja jest nazwą skonfigurowaną w [[przyciski#okno dialogowe: połączenie z serwerem ftp|oknie dialogowym połączenia FTP]].
 : lub: '''FTPOPEN nazwa_sesja|/podkatalog''', podłącza się do sesji (w preferowanym panelu plików), jeżeli nie jest jeszcze podłączonej, i przechodzi do określonego podkatalogu
 : lub '''FTPOPEN nazwa_sesja|*/podkatalog''', tak samo, ale zawsze w aktywnym panelu, np. dla Ctrl+D.
 :: '''5.''' Za pomocą polecenia '''zipfromlist''', można utworzyć plik zip z listy plików. Pole polecenia musi zawierać nazwę pliku zip, a pole parametrów nazwę pliku listy. Plik listy pliku musi zawierać listę plików, które mają być zapakowane, jeden plik na wiersz Obecnie obsługuje następujące parametry umieszczone przed nazwą pliku zip: -m przenieś, -o nadpisz bez pytania, -0 .. -9 współczynnik kompresji, -c0 szyfrowanie (zip20), -c1 AES128, -c2 AES192, -c3 AES256, -c0pass .. -c3pass szyfrowanie z podanego hasła
@@ -1946,8 +1943,8 @@ Parametry specjalne:
 :: '''Uruchom zmaksymalizowany:''' Program zostanie uruchomiony w trybie pełnoekranowym
 
 :: '''Plik ikony:''' &nbsp; Plik, który zawiera ikonę dla paska przycisków. Dla programów w systemie Windows, można określić nazwę samego pliku exe (np. notepad.exe). Dla poleceń wewnętrznych istnieją pewne ikony dostępne w '''wcmicons.dll'''. (Przy okazji: Z powodu wewnętrznego błędu systemu Windows, można stracić kilka bajtów przy każdej zmianie pliku ikony. Jednak po opuszczeniu Total Commandera, te bajty są zwalniane. Ten sam problem pojawia się np. w menedżerze programów!)
-:: &nbsp; The default icon for an extension .ext (e.g. for Windows store apps) can be specified in the form @anyname.ext
-<!--:: &nbsp; (By the way: Because of an internal Windows bug, you loose some bytes at every change of icon file. But after leaving Total Commander, these bytes are released. The same problem appears e.g. in program manager!)--->
+<!--:: &nbsp; The default icon for an extension .ext (e.g. for Windows store apps) can be specified in the form @anyname.ext
+:: &nbsp; (By the way: Because of an internal Windows bug, you loose some bytes at every change of icon file. But after leaving Total Commander, these bytes are released. The same problem appears e.g. in program manager!)--->
 :: &nbsp; Domyślna ikona rozszerzenia .ext (np. dla aplikacji ze sklepu Windows) może być określona w postaci @anyname.ext
 :: &nbsp; (Przy okazji: Z powodu wewnętrznego błędu systemu Windows tracisz kilka bajtów przy każdej zmianie pliku ikony. Ale po opuszczeniu Total Commandera te bajty są zwalniane. Ten sam problem pojawia się np. w menedżerze programów!)
 
