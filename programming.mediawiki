@@ -1,9 +1,216 @@
-== ==
+= Pisanie wtyczek pakujących WCX dla Total Commander =
 
-<!--[[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]-->
+[[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]
+
+Strony tej Wiki są oparte na pliku pomocy "Packers plugin writer guide" v2.21 SE, częściowo napisanym przez Jiriego Bartona. Najnowsza wersja tego pliku oraz niektóre wtyczki pakujące (część ze źródłami w C lub Delphi) powinny być dostępne na www.ghisler.com [https://www.ghisler.com/addons.htm 1], sekcja addons.
+
+Copyright © 2000-2003 by Christian Ghisler, C. Ghisler & Co. Wszelkie prawa zastrzeżone.
+
+Ten plik pomocy dotyczy pisania wtyczek pakujących dla menedżera plików Total Commander, dostępnego na stronie www.ghisler.com. Opisuje funkcje, które należy zaimplementować, aby dodać określony program pakujący do Total Commander. Powinieneś także spojrzeć na dostępne programy pakujące próbki (ze źródłem), które dają pewien wgląd w programowanie wtyczek. Istnieją próbki dla Microsoft Visual C++ i Delphi.
+
+WCX (WCX64) to nic innego jak (64)32-bitowa biblioteka DLL systemu Windows, której nazwa została zmieniona na ''*.WCX'', która obsługuje listę określonych funkcji. Total Commander ładuje tę bibliotekę dynamicznie w czasie wykonywania za pomocą <tt>LoadLibrary()</tt> i ładuje wszystkie dostępne funkcje za pomocą <code>GetProcAddress()</code>. Oznacza to, że nie wszystkie opisane tutaj funkcje muszą być zaimplementowane (patrz poniżej). Wszystkie funkcje używają konwencji wywoływania '' STDCALL '' bez zniekształcania nazw C++ (patrz poniżej), dokładnie tak, jak w większości standardowych bibliotek systemowych w Windows.
+
+'''Minimalne funkcje potrzebne do wtyczki tylko do odczytu to:'''
+
+'''[https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive]''' - mówi wtyczce, które archiwum powinna otworzyć w celu wyświetlenia lub przeczytania.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=ReadHeader ReadHeader]''' -ta funkcja jest wywoływana, dopóki wtyczka nie zwraca błędu — wtyczka musi zwrócić jedną nazwę pliku w archiwum na każde wywołanie.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=ProcessFile ProcessFile]''' - wywoływana natychmiast po ReadHeader. Nakazuje wtyczce wyodrębnić, przetestować lub pominąć ten plik.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=CloseArchive CloseArchive]''' - wywoływana po zwróceniu przez ReadHeader błędu.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=SetChangeVolProc SetChangeVolProc]''' - Ustaw funkcję wywołania zwrotnego, aby zażądać zmiany dysku od użytkownika.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=SetProcessDataProc SetProcessDataProc]''' - Ustaw funkcję wywołania zwrotnego, aby przekazać opinię i zezwolić na przerwanie operacji pakowania lub rozpakowywania.
+
+'''Wszystkie poniższe funkcje są opcjonalne.''' Jeśli chcesz je wspierać, musisz również zaimplementować [https://www.ghisler.ch/wiki/index.php?title=GetPackerCaps GetPackerCaps], aby poinformować Total Commander, które funkcje są obsługiwane. Jeśli [https://www.ghisler.ch/wiki/index.php?title=GetPackerCaps GetPackerCaps] nie jest dostępny, Total Commander zakłada, że wtyczka obsługuje tylko rozpakowywanie. Nawet z wtyczką tylko do odczytu możesz chcieć zaimplementować <tt>GetPackerCaps</tt> i zwrócić <tt>PK_CAPS_SEARCHTEXT</tt>, aby umożliwić Total Commanderowi wyszukiwanie tekstu w archiwach tego typu.
+
+'''Pierwsza grupa pozwala tworzyć lub modyfikować istniejące archiwa:'''
+
+'''[https://www.ghisler.ch/wiki/index.php?title=PackFiles PackFiles]''' - każe wtyczce spakować listę plików do danego archiwum. Jeśli archiwum istnieje, wtyczka powinna dodać pliki do tego archiwum. Total Commander poprosi użytkownika o potwierdzenie nadpisania, więc pliki, które już istnieją w archiwum, powinny zostać nadpisane.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=DeleteFiles DeleteFiles]''' - każe wtyczce usunąć pliki z podanego archiwum.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=ConfigurePacker ConfigurePacker]''' - pozwala wtyczce otworzyć okno konfiguracji do pakowania (nie rozpakowywania!). Jest wywoływany po naciśnięciu przycisku <span title='configure'>'konfiguruj'</span> w oknie dialogowym Pliki Total Commander - Pakowanie.
+
+'''Następujące opcjonalne funkcje służą do pakowania w pamięci:'''
+
+Jest to używane przez Total Commander do tworzenia plików TAR.Plugin w jednym kroku. Na przykład wtyczka ''.BZ2'' obsługuje te funkcje. Większość wtyczek może spakować wiele plików do jednego archiwum i dlatego nie będzie musiała implementować tych funkcji.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=StartMemPack StartMemPack]''' mówi wtyczce, aby przygotowała wewnętrzne struktury do spakowania do pamięci.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=PackToMem PackToMem]''' wysyła nowe dane (do spakowania) do wtyczki i odbiera z niej spakowane dane.
+
+'''[https://www.ghisler.ch/wiki/index.php?title=DoneMemPack DoneMemPack]''' kończy pakowanie do pamięci po udanej pętli PackToMem lub gdy użytkownik przerwie pakowanie.
+
+Następująca funkcja mówi wtyczce, aby sprawdziła, czy może obsłużyć określony nieznany plik, czy nie:
+
+'''[https://www.ghisler.ch/wiki/index.php?title=CanYouHandleThisFile CanYouHandleThisFile]''' pozwala wtyczce na obsługę plików, które mogą mieć inne rozszerzenie, np. samorozpakowujące się archiwa.
+
+'''Jak Total Commander wywołuje funkcje ekstrakcji:'''
+
+Oto prosta deklaracja pseudokodu, w jaki sposób Total Commander wywołuje funkcje ekstrakcji:
+
+'''1. Wykonaj pętlę, aby wyszukać pliki w archiwum:'''
+
+ OpenArchive() with OpenMode==PK_OM_LIST 
+ repeat 
+ 	ReadHeader() 
+ 	ProcessFile(...,PK_SKIP,...) 
+ until error returned 
+ CloseArchive()
+
+'''2. Zapętl, aby wyodrębnić pliki z archiwum:'''
+
+ OpenArchive() with OpenMode==PK_OM_EXTRACT 
+ repeat 
+ ReadHeader() 
+ if WantToExtractThisFile() 
+ 	ProcessFile(...,PK_EXTRACT,...) 
+ else 
+ 	ProcessFile(...,PK_SKIP,...) 
+ until error returned 
+ CloseArchive()
+
+'''Ważna uwaga dla programistów C i C++ z Visual C++:'''
+
+Jeśli używasz __stdcall, linker tworzy nazwy plików, takie jak "_ReadHeader@8"
+
+Aby uzyskać kompatybilną wtyczkę, plik "Def", np. wcx.def musi zostać dodany do twojego projektu.
+
+--Początek pliku wxc.def, aby zmienić nazwy eksportu dla konsolidatora
+ 
+ EXPORTS
+ 
+ CloseArchive=_CloseArchive@4 
+ DeleteFiles=_DeleteFiles@8 
+ GetPackerCaps=_GetPackerCaps@0 
+ OpenArchive=_OpenArchive@4 
+ PackFiles=_PackFiles@20 
+ ProcessFile=_ProcessFile@16 
+ ReadHeader=_ReadHeader@8 
+ SetChangeVolProc=_SetChangeVolProc@8 
+ SetProcessDataProc=_SetProcessDataProc@8 
+ ConfigurePacker=_ConfigurePacker@8
+
+--Koniec pliku wcx.def
+
+
+== Obsługa 64-bitów ==
+
+&nbsp; &nbsp; Wraz z Total Commander 8, Total Commander jest teraz dostępny również w wersji 64-bitowej. Ponieważ wtyczki są prostymi bibliotekami DLL, a programy 64-bitowe mogą ładować tylko 64-bitowe biblioteki DLL, wtyczka musi zostać ponownie skompilowana za pomocą 64-bitowego kompilatora, aby działała z 64-bitowym Total Commander.
+
+'''WAŻNE:''' Wtyczka 64-bitowa musi mieć taką samą nazwę jak wtyczka 32-bitowa i znajdować się w tym samym katalogu, ale do rozszerzenia musi być dopisane '64' . Przykład: filesystem.wcx -> filesystem.wcx64. Wtyczki obsługujące tylko wersje 64-bitowe również muszą kończyć się na '64'.
+
+Ponieważ wszystkie 64-bitowe wersje systemu Windows obsługują Unicode, wystarczy napisać 64-bitową wtyczkę obsługującą tylko Unicode. Jeśli jednak istniejąca wtyczka 32-bitowa obsługuje tylko funkcje ANSI, możesz ją przenieść bez modyfikacji do wersji 64-bitowej. Total Commander 64-bit obsługuje również funkcje ANSI, jeśli nie może znaleźć funkcji Unicode. 64-bitowe wtyczki Unicode nie mają rozszerzenia rozpoczynającego się na literę 'u', mają normalne rozszerzenie 'wcx64'.
+
+'''Kilka uwag dotyczących przenoszenia:'''
+Wszystkie parametry całkowite w funkcjach wtyczki pozostają 32-bitowe (np. w C: int, long, DWORD; Delphi: integer, dword), tylko wskaźniki i uchwyty mają teraz szerokość 64-bitową. Ponowna kompilacja programu lub biblioteki dll za pomocą kompilatora 64-bitowego zwykle zajmuje się tym automatycznie, bez konieczności wprowadzania wielu zmian. Problemy mogą pojawić się podczas konwersji wskaźników na liczby całkowite i odwrotnie. Upewnij się, że używasz 64-bitowych zmiennych całkowitych (np. size_t w C, ptrint lub ptruint w Lazarusie) do takich operacji.
+
+'''Jak najłatwiej przekonwertować istniejącą wtyczkę na wersję 64-bitową?'''
+
+'''1. Jeśli wtyczka została napisana w C lub C++:'''
+
+Jeśli masz program Visual Studio Professional 2005 lub nowszy, kompilator 64-bitowy jest już dołączony. Jeśli używasz bezpłatnej wersji Express lub programu Visual Studio 2003, oprócz programu Visual Studio Express '''potrzeba zainstalować zestaw Windows Software Development Kit (SDK).'''
+
+Oto jak dodać obsługę wersji 64-bitowej do istniejącej wtyczki:
+#	Sprawdź paski narzędzi w programie Visual Studio: dostępne są pola kombi dla typu kompilacji (debugowanie lub wydanie) oraz takie, które pokazuje „Win32”.
+#	Otwórz ten, który pokazuje „Win32” i kliknij „Menedżer konfiguracji”.
+#	Kliknij  "New" na liście Active Solution Platform (po prawej stronie). Zostanie wyświetlone nowe okno dialogowe „Nowa platforma rozwiązań”.
+#	W górnym polu wybierz "x64"
+#	W dolnym polu „kopiuj z” wybierz "Win32"
+#	Upewnij się, że pole wyboru <span title="Utwórz nową platformę projektu">"New Solution Platform"</span> jest zaznaczone
+#	Kliknij OK 
+##: Zobacz też: http://msdn.microsoft.com/en-us/library/9yb4317s.aspx
+#	Teraz możesz przełączać się w tym samym projekcie między Win32 i x64. Przełącz na x64.
+#	Otwórz ustawienia swojego projektu.
+#	Powinieneś ustawić następujące opcje:
+::      C++ - Generowanie kodu - biblioteka środowiska uruchomieniowego: Multi-threaded-Debug (/Mtd) <- nie wielowątkowa biblioteka debugowania!
+::      Linker - Ogólne - plik wyjściowy: wcx/pluginname.wcx64
+
+'''Pobierz linki:'''
+# Edycja Visual Studio Express C++:
+##: http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express
+# Zestaw programistyczny Windows (SDK):
+http://msdn.microsoft.com/en-us/windows/bb980924.aspx
+
+'''2. Jeśli wtyczka została napisana w Delphi lub Free Pascal:'''
+
+Dostępny jest 64-bitowy Lazarus/Free Pascal, którego można używać do tworzenia 64-bitowych bibliotek DLL. Sam Total Commander został skompilowany z Lazarusem jako aplikacja 64-bitowa. W menu "Tools" znajdują się pozycje menu służące do konwersji projektów i formularzy Delphi na Lazarus.
+
+Lazarus/Free Pascal działa nieco inaczej niż Delphi, więc niektóre funkcje mogą wymagać zmiany. Oto problemy napotkane podczas przenoszenia Total Commandera:
+#	Free pascal jest inny -> Użyj {$MODE Delphi} we wszystkich plikach *.pas do obsługi funkcji w sposób Delphi
+#	strnew tworzy wskaźnik NIL, gdy przekazany pchar ma długość 0 bajtów. -> Użyj własnej funkcji strnew.
+#	Komunikaty systemu Windows poniżej WM_USER nie są przekazywane do procedury systemu Windows. -> Użyj SetWindowLongPtr, aby podklasować okno
+#	Obliczenie p-bufor nie działa, gdy p jest pwidechar, buforuj tablicę widechar -> użyj p-pwidechar(@bufffer)
+#	INVALID_HANDLE_VALUE jest niepoprawnie ustawiony na 0 zamiast -1 w lcltype.pp! -> Umieść "windows" na końcu polecenia "uses" .
+
+'''Pobierz linki:'''
+Powinieneś pobrać i zainstalować 64-bitową codzienną migawkę z
+http://www.lazarus.freepascal.org/
+Kliknij na "Dzienne migawki", a następnie na np. Lazarus + fpc 2.4.4 '''win64'''
+Ostateczne wersje są bardzo przestarzałe, więc migawki zwykle działają znacznie lepiej.
+
+
+== Obsługa Unicode ==
+
+W Total Commander 7.5 (interfejs wtyczki pakującej 2.20) dodano obsługę Unicode do wszystkich typów wtyczek. Zasadniczo musisz zaimplementować te same funkcje, co w przypadku ANSI, z dwiema różnicami: nazwa funkcji jest zmieniana z FunctionName na FunctionNameW, a ciągi znaków Ansi są zmieniane na szerokie nazwy znaków.
+
+Total Commander wywoła funkcje Unicode we wszystkich systemach opartych na NT (Windows NT, 2000, XP), jeśli są obecne. Jeśli nie, lub w Windows 9x/ME, Total Commander wywoła funkcje Ansi.
+
+'''Następujące funkcje interfejsu wtyczki pakującej obsługują Unicode:'''
+
+: [https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive] 
+: [https://www.ghisler.ch/wiki/index.php?title=ReadHeader ReadHeaderEx] 
+: [https://www.ghisler.ch/wiki/index.php?title=ProcessFile ProcessFile] 
+: [https://www.ghisler.ch/wiki/index.php?title=SetChangeVolProc SetChangeVolProc] 
+: [https://www.ghisler.ch/wiki/index.php?title=SetProcessDataProc SetProcessDataProc] 
+: [https://www.ghisler.ch/wiki/index.php?title=PackFiles PackFiles] 
+: [https://www.ghisler.ch/wiki/index.php?title=DeleteFiles DeleteFiles] 
+: [https://www.ghisler.ch/wiki/index.php?title=StartMemPack StartMemPack] 
+: [https://www.ghisler.ch/wiki/index.php?title=CanYouHandleThisFile CanYouHandleThisFile]
+
+'''Następujące funkcje nie istnieją w formie Unicode i muszą być zaimplementowane jako Ansi:'''
+
+ ReadHeader - użyj ReadHeaderEx
+ CloseArchive 
+ GetPackerCaps 
+ ConfigurePacker 
+ PackToMem 
+ DoneMemPack 
+ PackSetDefaultParams 
+ ReadHeaderEx
+
+Jaki jest najłatwiejszy sposób obsługi Unicode w istniejącej wtyczce? <br />
+'''1.'''	Pobierz moją przykładową wtyczkę fsplugin (sekcja wtyczek systemu plików), nawet jeśli piszesz inny typ wtyczki! <br />
+'''2.'''	Dodaj pliki cunicode.hi cunicode.cpp do swojego projektu. Zawierają różne funkcje ułatwiające obsługę Unicode. <br />
+'''3.'''	Przekonwertuj istniejące funkcje na Unicode i zmień ich nazwy na <tt>FunctionNameW</tt>. W przypadku wszystkich funkcji plików, takich jak <tt>CreateFile</tt>, nie wywołuj bezpośrednio ich odpowiednika w Unicode, <tt>CreateFileW</tt>. Zamiast tego wywołaj funkcje z cunicode.cpp, takie jak <tt>CreateFileT</tt>. Funkcje te automatycznie wywołują właściwą funkcję ''Unicode'' lub ''Ansi'', a nawet obsługują nazwy plików o długości >259 znaków! <br />
+'''4.'''	Dla każdej przekonwertowanej funkcji, takiej jak <tt>FunctionNameW</tt>, utwórz ponownie funkcję <tt>FunctionName</tt>, którą wywołujesz w ten sposób:
+
+ int __stdcall FunctionName(char* SomeString1,char* SomeString2) 
+ { 
+ 	WCHAR SomeString1W[wdirtypemax],SomeString2W[wdirtypemax]; 
+ 	return 
+ FunctionNameW(awfilenamecopy(SomeString1W,SomeString1),awfilenamecopy(SomeString2W,SomeString2)); 
+ }
+
+Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na Unicode i zapisze go w <tt>inSomeString1W</tt>. Ta zmienna nie może być wskaźnikiem, ponieważ <tt>awfilenamecopy</tt> używa "countof", aby uzyskać docelową długość.
+
+
+* https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_guide
+* https://www.ghisler.ch/wiki/index.php?title=Plugins_source_examples
+
+
+= Pisanie wtyczek systemu plików dla Total Commander =
+
+Perl FS 1.05
+
+Plugin pozwala na pisanie wtyczek systemu plików dla Total Commandera w języku Perl.
+Po prostu weź plik wtyczki, który odpowiada wersji Perla (TotalCmdPerlFSplugin.ActivePerl5.6.wfx lub TotalCmdPerlFSplugin.ActivePerl5.8.wfx), zmień jego nazwę (np. MyPlugin.wfx) i utwórz nowy plik o tej samej nazwie i rozszerzeniu .pl (MyPlugin.pl), który będzie zawierał twój kod Perla.
+
 ;<tt>                                              </tt>
-<!--Pisanie wtyczek pakujących WCX dla Total Commander -->
-<!--Pisanie wtyczek systemu plików dla Total Commander -->
+
 <!--Pisanie wtyczek 'listera' dla Total Commander -->
 <!--Pisanie wtyczek treści dla Total Commander -->
 <div align=center> <sub> ciąg dalszy nastąpi ... </sub> </div>
