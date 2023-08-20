@@ -330,7 +330,7 @@ Z tego okna można otworzyć połączenia z serwerem FTP. Wybierz zapisane poł�
 
 : '''Połącz''' &nbsp; Otwiera połączenie.
 
-: '''Nowe połączenie''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__connection_details.htm okno dialogowe]<!--Okno dialogowe: Szczegóły połączenia--> które pozwala na zdefiniowanie nowego połączenia. Połączenia zostaną zapisane w kolejności alfabetycznej.
+: '''Nowe połączenie''' &nbsp; Otwiera <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__connection_details.htm okno dialogowe]--><!--Okno dialogowe: Szczegóły połączenia-->[[przyciski#okno dialogowe: szczegóły połączenia|okno dialogowe]] które pozwala na zdefiniowanie nowego połączenia. Połączenia zostaną zapisane w kolejności alfabetycznej.
 
 : '''Nowy URL''' &nbsp; W tym [[przyciski#okno dialogowe: nowe połączenie (ftp)|oknie dialogowym]] można wprowadzić nazwę serwera, jak ftp.microsoft.com lub adres URL, np. <code>ftp://użytkownik@ftp.microsoft.com/windows/</code>
 
