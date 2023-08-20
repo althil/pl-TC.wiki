@@ -950,7 +950,9 @@ Total Commander obsługuje 5 typów zmiennych środowiskowych:
 Przycisk 16 . Synchronizuje katalogi
 <br /><br />
 
-<a id="Dialog-box:-Synchronize-directories">'''Okno dialogowe: Synchronizacja katalogów'''</a>
+
+<a id="Dialog-box:-Synchronize-directories"></a><!--Dialog box: Synchronize directories-->
+<a id="Okno-dialogowe:-Synchronizacja-katalogów">'''Okno dialogowe: Synchronizacja katalogów'''</a>
 
 Za pomocą tego okna dialogowego można porównać ze sobą dwa katalogi, w tym podkatalogi, a następnie skopiować pliki z różnicami do katalogu docelowego lub dowolnego innego katalogu. Aby to zrobić, wykonaj następujące czynności:
 
