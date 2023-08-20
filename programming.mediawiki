@@ -209,20 +209,137 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 == Obowiązkowe funkcje ==
 
+
+=== OpenArchive ===
+
+...
+
+
+===ReadHeader===
+
+...
+
+
+===ProcessFile===
+
+...
+
+
+===CloseArchive===
+
+...
+
+
+===SetChangeVolProc===
+
+...
+
+
+===SetProcessDataProc===
+
 ...
 
 
 == Funkcje opcjonalne ==
+
+
+=== PackFiles ===
+
+...
+
+
+===DeleteFiles===
+
+...
+
+
+===GetPackerCaps===
+
+...
+
+
+===ConfigurePacker===
+
+...
+
+
+===StartMemPack===
+
+...
+
+
+===PackToMem===
+
+...
+
+
+===DoneMemPack===
+
+...
+
+
+===CanYouHandleThisFile===
+
+...
+
+
+===PackSetDefaultParams===
+
+...
+
+
+===PkSetCryptCallback===
+
+...
+
+
+===ReadHeaderEx===
+
+...
+
+
+===GetBackgroundFlags===
 
 ...
 
 
 == Struktury ==
 
+
+===tHeaderData===
+
+...
+
+
+===tHeaderDataEx===
+
+...
+
+
+===tOpenArchiveData===
+
+...
+
+
+===PackDefaultParamStruct===
+
 ...
 
 
 == Callbacks ==
+
+
+===tProcessDataProc===
+
+...
+
+
+===tChangeVolProc===
+
+...
+
+
+===PkCryptProc===
 
 ...
 
