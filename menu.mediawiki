@@ -874,8 +874,7 @@ Dzięki temu poleceniu, można porównać dwa katalogi ze wszystkimi podkataloga
 
 Funkcja ta jest również przydatna do porównywania CD-R (utworzonych za pomocą programu do nagrywania płyt CD) z oryginałami. Aby to zrobić, należy zaznaczyć opcję "według zawartości".
 
-'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP]-->[[przyciski#synchronizacja katalogów i serwerów ftp|Synchronizacja katalogów i serwerów FTP]]
- oraz [[menu#mlsd|Synchronizacja katalogów przez FTP i MLSD]].
+'''Ważna uwaga:''' Podczas przesyłania plików na serwer FTP za pomocą funkcji synchronizacji, data/godzina '''plik lokalny''' zostanie zmodyfikowany! Prosimy przeczytać <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/synchronize_dirs_and_ftp_servers.htm Synchronizacja katalogów i serwerów FTP]-->[[przyciski#synchronizacja katalogów i serwerów ftp|Synchronizacja katalogów i serwerów FTP]] oraz [[menu#mlsd|Synchronizacja katalogów przez FTP i MLSD]].
 
 Zobacz także
 - Okno dialogowe [[przyciski#okno dialogowe: synchronizacja katalogów|Synchronizacja katalogów]]
