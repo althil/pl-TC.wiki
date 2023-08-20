@@ -1194,6 +1194,7 @@ Total Commander obsługuje bezpośrednie połączenie za pośrednictwem kabla US
 [[menu#połączenie poprzez usb|Połączenie poprzez USB]]
 
 [https://www.ghisler.ch/help/totalcmd/direct_cable_connection_through_parallel_port.htm Połączenie poprzez port równoległy]
+<br />
 
 
 <a id="Połączenie-poprzez-USB"></a>
