@@ -470,7 +470,7 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
                                   /* icon), open with Ctrl+PgDn, not Enter*/
  #define PK_CAPS_ENCRYPT    512   /* Plugin supports PK_PACK_ENCRYPT option*/
   
- #define BACKGROUND_UNPACK   1    /* Which operations are thread-safe?    */
+ #define BACKGROUND_UNPACK   1    /* Które operacje są bezpieczne dla wątków?    */
  #define BACKGROUND_PACK     2
  #define BACKGROUND_MEMPACK  4
   
