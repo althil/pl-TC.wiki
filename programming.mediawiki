@@ -214,7 +214,7 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 OpenArchive powinien wykonać wszystkie niezbędne operacje, gdy archiwum ma zostać otwarte.
 
- HANDLE __stdcall OpenArchive ([[programming#tOpenArchiveData|tOpenArchiveData]] *ArchiveData);
+<code>HANDLE __stdcall OpenArchive (</code> [[programming#tOpenArchiveData|tOpenArchiveData]] <code>*ArchiveData);</code>
 
 '''Opis'''
 
@@ -416,11 +416,11 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 ==Nagłówek dla C(++)==
 
  
- /* Contents of file wcxhead.h */
- /* It contains definitions of error codes, flags and callbacks */
-  
- /* Error codes returned to calling application */
- #define E_END_ARCHIVE     10            /* No more files in archive */
+ /* Zawartość pliku wcxhead.h */
+ /* Zawiera definicje kodów błędów, flag i wywołań zwrotnych */
+ 
+ /* Kody błędów zwracane do aplikacji wywołującej */
+ #define E_END_ARCHIVE     10            /* Nie ma więcej plików w archiwum */
  #define E_NO_MEMORY       11            /* Not enough memory */
  #define E_BAD_DATA        12            /* CRC error in the data of the currently unpacked file */
  #define E_BAD_ARCHIVE     13            /* The archive as a whole is bad, e.g. damaged headers */
@@ -435,29 +435,29 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
  #define E_NO_FILES        22            /* No files found */
  #define E_TOO_MANY_FILES  23            /* Too many files to pack */
  #define E_NOT_SUPPORTED   24            /* Function not supported */
-  
- /* flags for unpacking */
+ 
+ /* flagi do rozpakowania */
  #define PK_OM_LIST          0
  #define PK_OM_EXTRACT       1
-  
- /* flags for ProcessFile */
- #define PK_SKIP             0            /* Skip this file */
+ 
+ /* flagi dla ProcessFile */
+ #define PK_SKIP             0            /* Pomiń ten plik */
  #define PK_TEST             1            /* Test file integrity */
  #define PK_EXTRACT          2            /* Extract to disk */
-  
- /* Flags passed through ChangeVolProc */
- #define PK_VOL_ASK          0            /* Ask user for location of next volume */
+ 
+ /* Flagi przekazywane przez ChangeVolProc */
+ #define PK_VOL_ASK          0            /* Zapytaj użytkownika o lokalizację następnego woluminu */
  #define PK_VOL_NOTIFY       1            /* Notify app that next volume will be unpacked */
-  
- /* Flags for packing */
-  
- /* For PackFiles */
- #define PK_PACK_MOVE_FILES  1    /* Delete original after packing        */
+ 
+ /* Flagi do pakowania */
+ 
+ /* Dla PackFiles */
+ #define PK_PACK_MOVE_FILES  1    /* Usuń oryginał po spakowaniu          */
  #define PK_PACK_SAVE_PATHS  2    /* Save path names of files             */
  #define PK_PACK_ENCRYPT     4    /* Ask user for password, then encrypt  */
   
- /* Returned by GetPackCaps */
- #define PK_CAPS_NEW         1    /* Can create new archives              */
+ /* Zwrócone przez GetPackCaps */
+ #define PK_CAPS_NEW         1    /* Może tworzyć nowe archiwa            */
  #define PK_CAPS_MODIFY      2    /* Can modify exisiting archives        */
  #define PK_CAPS_MULTIPLE    4    /* Archive can contain multiple files   */
  #define PK_CAPS_DELETE      8    /* Can delete files                     */
@@ -474,21 +474,21 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
  #define BACKGROUND_PACK     2
  #define BACKGROUND_MEMPACK  4
   
- /* Flags for packing in memory */
- #define MEM_OPTIONS_WANTHEADERS 1  /* Return archive headers with packed data */
+ /* Flagi do pakowania w pamięci */
+ #define MEM_OPTIONS_WANTHEADERS 1  /* Zwróć nagłówki archiwum z spakowanymi danymi */
   
- /* Errors returned by PackToMem */
- #define MEMPACK_OK          0    /* Function call finished OK, but there is more data */
+ /* Błędy zwrócone przez PackToMem */
+ #define MEMPACK_OK          0    /* Wywołanie funkcji zakończyło się OK, ale jest więcej danych */
  #define MEMPACK_DONE        1    /* Function call finished OK, there is no more data  */
   
  #define PK_CRYPT_SAVE_PASSWORD 1
  #define PK_CRYPT_LOAD_PASSWORD 2
- #define PK_CRYPT_LOAD_PASSWORD_NO_UI 3 // Load password only if master password has already been entered!
+ #define PK_CRYPT_LOAD_PASSWORD_NO_UI 3 // Załaduj hasło tylko wtedy, gdy hasło główne zostało już wprowadzone!
  #define PK_CRYPT_COPY_PASSWORD 4       // Copy encrypted password to new archive name
  #define PK_CRYPT_MOVE_PASSWORD 5       // Move password when renaming an archive
  #define PK_CRYPT_DELETE_PASSWORD 6     // Delete password
   
- #define PK_CRYPTOPT_MASTERPASS_SET 1   // The user already has a master password defined
+ #define PK_CRYPTOPT_MASTERPASS_SET 1   // Użytkownik ma już zdefiniowane hasło główne
   
  typedef struct {
      char ArcName[260];
@@ -577,8 +577,8 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
  char DefaultIniName[MAX_PATH];
  } PackDefaultParamStruct;
   
- /* Definition of callback functions called by the DLL
- Ask to swap disk for multi-volume archive */
+ /* Definicja funkcji wywołania zwrotnego wywoływanych przez bibliotekę DLL
+ Poproś o zamianę dysku na archiwum z wieloma woluminami */
  typedef int (__stdcall *tChangeVolProc)(char *ArcName,int Mode);
  typedef int (__stdcall *tChangeVolProcW)(WCHAR *ArcName,int Mode);
  /* Notify that data is processed - used for progress dialog */
@@ -588,7 +588,6 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
               char* ArchiveName,char* Password,int maxlen);
  typedef int (__stdcall *tPkCryptProcW)(int CryptoNr,int Mode,
               WCHAR* ArchiveName,WCHAR* Password,int maxlen);
-
 
 <br /><br />
 
