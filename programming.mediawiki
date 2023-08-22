@@ -2,7 +2,7 @@
 
 [[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]
 
-Strony tej Wiki są oparte na pliku pomocy "Packers plugin writer guide" v2.21 SE, częściowo napisanym przez Jiriego Bartona. Najnowsza wersja tego pliku oraz niektóre wtyczki pakujące (część ze źródłami w C lub Delphi) powinny być dostępne na www.ghisler.com [https://www.ghisler.com/addons.htm 1], sekcja addons.
+Strony tej Wiki są oparte na pliku pomocy "Packers plugin writer guide" v2.21 SE, częściowo napisanym przez Jiriego Bartona. Najnowsza wersja tego pliku oraz niektóre wtyczki pakujące (część ze źródłami w C lub Delphi) powinny być dostępne na www.ghisler.com <sub>[https://www.ghisler.com/addons.htm 1]</sub>, sekcja addons.
 
 Copyright © 2000-2003 by Christian Ghisler, C. Ghisler & Co. Wszelkie prawa zastrzeżone.
 
@@ -15,7 +15,7 @@ WCX (WCX64) to nic innego jak (64)32-bitowa biblioteka DLL systemu Windows, któ
 
 Minimalne funkcje potrzebne do wtyczki tylko do odczytu to: 
 
-'''[https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive]''' - mówi wtyczce, które archiwum powinna otworzyć w celu wyświetlenia lub przeczytania.
+'''<!--[https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive]-->[[programming#OpenArchive|OpenArchive]]''' - mówi wtyczce, które archiwum powinna otworzyć w celu wyświetlenia lub przeczytania.
 
 '''[https://www.ghisler.ch/wiki/index.php?title=ReadHeader ReadHeader]''' -ta funkcja jest wywoływana, dopóki wtyczka nie zwraca błędu — wtyczka musi zwrócić jedną nazwę pliku w archiwum na każde wywołanie.
 
@@ -170,7 +170,7 @@ Total Commander wywoła funkcje Unicode we wszystkich systemach opartych na NT (
 
 '''Następujące funkcje interfejsu wtyczki pakującej obsługują Unicode:'''
 
-: [https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive] 
+: <!--[https://www.ghisler.ch/wiki/index.php?title=OpenArchive OpenArchive]-->[[programming#OpenArchive|OpenArchive]] 
 : [https://www.ghisler.ch/wiki/index.php?title=ReadHeader ReadHeaderEx] 
 : [https://www.ghisler.ch/wiki/index.php?title=ProcessFile ProcessFile] 
 : [https://www.ghisler.ch/wiki/index.php?title=SetChangeVolProc SetChangeVolProc] 
@@ -211,8 +211,15 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 
 === OpenArchive ===
-
-...
+ 
+OpenArchive powinien wykonać wszystkie niezbędne operacje, gdy archiwum ma zostać otwarte.
+ 
+ HANDLE __stdcall OpenArchive ([[programming#tOpenArchiveData|tOpenArchiveData]] *ArchiveData);
+ 
+'''Opis'''
+ 
+OpenArchive powinien zwrócić unikalny uchwyt reprezentujący archiwum. Uchwyt powinien pozostać ważny do momentu wywołania [[programming#CloseArchive|CloseArchive]]. Jeśli wystąpi <span title="błąd">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors error]</span> , należy zwrócić zero i określić [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors błąd], ustawiając OpenResult członka ArchiveData.
+Możesz użyć ArchiveData do zapytania o informacje o otwartym archiwum i przechowywać informacje w ArchiveData w jakiejś lokalizacji, do której można uzyskać dostęp za pomocą uchwytu.
 
 
 ===ReadHeader===
@@ -221,13 +228,34 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 
 ===ProcessFile===
-
-...
+ 
+ProcessFile powinien rozpakować określony plik lub przetestować integralność archiwum.
+ 
+ int __stdcall ProcessFile (UCHWYT hArcData, int Operacja, char *DestPath, char *DestName);
+ 
+Opis
+ 
+ProcessFile powinien zwrócić zero w przypadku sukcesu lub jedną z [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędów] w przeciwnym razie.
+''hArcData'' zawiera uchwyt zwrócony wcześniej przez Ciebie w [[programming#OpenArchive|OpenArchive]]. Korzystając z tego, powinieneś być w stanie znaleźć informacje (takie jak nazwa pliku archiwum), które są potrzebne do wyodrębnienia plików z archiwum.
+W przeciwieństwie do [[programmingPackFiles|PackFiles]], ProcessFile przekazuje tylko jedną nazwę pliku. Albo ''DestName'' zawiera pełną ścieżkę i nazwę pliku, a ''DestPath'' ma wartość NULL, albo ''DestName'' zawiera tylko nazwę pliku, a ''DestPath'' ścieżkę do pliku. Odbywa się to w celu zapewnienia zgodności z plikiem unrar.dll.
+Kiedy Total Commander po raz pierwszy otwiera archiwum, skanuje wszystkie nazwy plików z OpenMode==PK_OM_LIST, więc ReadHeader() jest wywoływana w pętli z wywołaniem ProcessFile(...,PK_SKIP,...). Kiedy użytkownik wybierze jakieś pliki i zacznie je dekompresować, Total Commander ponownie wywołuje ReadHeader() w pętli. Dla każdego pliku, który ma zostać wyodrębniony, Total Commander wywołuje ProcessFile() z Operation==PK_EXTRACT natychmiast po wywołaniu ReadHeader() dla tego pliku. Jeśli plik musi zostać pominięty, wywołuje go za pomocą Operation==PK_SKIP.
+Za każdym razem ''DestName'' jest ustawione tak, aby zawierało nazwę pliku do wyodrębnienia, przetestowania lub pominięcia. Aby dowiedzieć się, jaką operację z tych trzech ostatnich należy zastosować do bieżącego pliku w archiwum, Operacja jest ustawiona na jedną z następujących czynności:
+<tt>Constant</tt> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Opis wartości'''
+<code>PK_SKIP</code> &nbsp; &nbsp; <code>0</code> &nbsp; &nbsp; Pomiń ten plik
+<code>PK_TEST</code> &nbsp; &nbsp; <code>1</code> &nbsp; &nbsp; Test integralności pliku
+<code>PK_EXTRACT</code> &nbsp; &nbsp; <code>2</code> &nbsp; &nbsp; Wypakuj na dysk
 
 
 ===CloseArchive===
-
-...
+ 
+CloseArchive powinien wykonać wszystkie niezbędne operacje, gdy archiwum ma zostać zamknięte.
+ 
+ int __stdcall CloseArchive (HANDLE hArcData);
+ 
+Opis
+ 
+CloseArchive powinno zwrócić zero w przypadku sukcesu lub jedną z <span title="error values">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędu]</span> w przeciwnym razie. Powinno zwolnić wszystkie zasoby związane z otwartym archiwum.
+Parametr ''hArcData'' odnosi się do wartości zwracanej przez programistę w ramach poprzedniego wywołania [[programming#OpenArchive|OpenArchive]].
 
 
 ===SetChangeVolProc===
@@ -244,8 +272,25 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 
 === PackFiles ===
-
-...
+ 
+PackFiles określa, co powinno się stać, gdy użytkownik tworzy lub dodaje pliki do archiwum.
+ 
+ int __stdcall PackFiles (char *PackedFile, char *SubPath, char *SrcPath, char *AddList, int Flags);
+ 
+Opis
+ 
+PackFiles powinien zwrócić zero w przypadku sukcesu lub jeden z <span title="error codes">[kodów błędów]</span> w przeciwnym razie.
+''PackedFile'' odnosi się do archiwum, które ma zostać utworzone lub zmodyfikowane. Ciąg zawiera pełną ścieżkę.
+''SubPath'' ma wartość NULL, gdy pliki powinny być spakowane ze ścieżkami podanymi w nhttps://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors azwach plików, lub nie NULL, gdy powinny być umieszczone poniżej podanego podkatalogu w archiwum. Przykład:
+SubPath="podkatalog"
+Nazwa w AddList="subdir2\filename.ext"
+-> Plik powinien być spakowany jako „subdirectory\subdir2\filename.ext”
+''SrcPath'' zawiera ścieżkę do plików w ''AddList''. ''SrcPath'' i ''AddList'' razem określają pliki, które mają być spakowane do ''PackedFile''. Każdy ciąg w ''AddList'' jest rozdzielany zerami (kończy się na zero), a ciąg ''AddList'' kończy się dodatkowym bajtem zerowym, tj. na końcu ''AddList'' są dwa bajty zerowe.
+''Flags'' mogą zawierać kombinację następujących wartości odzwierciedlających wybór użytkownika w Totalcmd:
+Opis stałej wartości
+PK_PACK_MOVE_FILES 1 Usuń oryginał po spakowaniu
+PK_PACK_SAVE_PATHS 2 Zapisz nazwy ścieżek plików
+PK_PACK_ENCRYPT 4 Zapytaj użytkownika o hasło, a następnie zaszyfruj plik tym hasłem
 
 
 ===DeleteFiles===
@@ -318,7 +363,31 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 ===tOpenArchiveData===
 
-...
+tOpenArchiveData jest używany w [[programming#OpenArchive|OpenArchive]].
+
+ typedef struct {
+     char* ArcName;
+     int OpenMode;
+     int OpenResult;
+     char* CmtBuf;
+     int CmtBufSize;
+     int CmtSize;
+     int CmtState;
+   } tOpenArchiveData;
+
+Opis
+
+''ArcName'' zawiera nazwę archiwum do otwarcia.
+''OpenMode'' jest ustawiona na jedną z następujących wartości:
+<tt>Constant</tt> &nbsp; &nbsp; <tt>Value</tt> &nbsp; &nbsp; '''Opis'''
+<code>PK_OM_LIST</code>         <code>0</code> &nbsp; &nbsp; Otwórz plik tylko do odczytu nazw plików
+<code>PK_OM_EXTRACT</code>     <code>1</code> &nbsp; &nbsp; Otwórz plik do przetworzenia (wyciąg lub test)
+
+''OpenResult'' używany do zwracania jednej z <span title=wartości błędów">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors error values]</span>, jeśli wystąpi błąd.
+Zmienne ''Cmt*'' dotyczą komentarza do pliku. Obecnie nie są używane przez Total Commander, więc mogą być ustawione na NULL.
+'''Nota:'''
+Jeśli plik zostanie otwarty z <tt>OpenMode==PK_OM_LIST</tt>, [[programming#ProcessFile|ProcessFile]] nigdy nie zostanie wywołany przez Total Commander.
+Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</tt> zamiast char* dla pól tekstowych.
 
 
 ===PackDefaultParamStruct===
@@ -946,7 +1015,7 @@ PROGRESSCALLBACKPROC to funkcja wywołania zwrotnego, którą Twoja wtyczka musi
 
 '''Deklaracja:'''
 
-typedef int (__stdcall *PROGRESSCALLBACKPROC)(int nextblockdata);
+ typedef int (__stdcall *PROGRESSCALLBACKPROC)(int nextblockdata);
 
 '''Opis parametrów:'''
 
