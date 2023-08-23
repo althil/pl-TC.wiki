@@ -625,7 +625,7 @@ Units &nbsp;
 maxlen &nbsp; 
 ::: Maksymalna liczba znaków, łącznie z końcowym 0, jaka może zostać zwrócona w każdym z pól.
 
-'''Wartość zwracana:'''
+'''Wartość zwracana:''' <br />
 
 Funkcja musi zwrócić jedną z następujących wartości: <br />
 ft_nomorefields &nbsp; FieldIndex jest poza ostatnim dostępnym polem. <br />
