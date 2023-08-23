@@ -622,7 +622,8 @@ Units &nbsp;
 ::: Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|MByty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0. 
 ::: Jeśli typem pola jest '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości.  '''Przykład:''' Pole "Typ pliku" wbudowanej wtyczki zawartości może mieć wartości "Plik", "Folder" i "Punkt ponownej analizy". Dostępne wybory należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy .  Stosowany jest ten sam separator, co w przypadku Jednostek. Możesz zwrócić maksymalnie długość znaków, wliczając końcowe 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
 
-maxlen &nbsp; Maksymalna liczba znaków, łącznie z końcowym 0, jaka może zostać zwrócona w każdym z pól.
+maxlen &nbsp; 
+::: Maksymalna liczba znaków, łącznie z końcowym 0, jaka może zostać zwrócona w każdym z pól.
 
 '''Wartość zwracana:'''
 
@@ -632,7 +633,8 @@ ft_numeric_32 &nbsp; 32-bitowa liczba ze znakiem <br />
 ft_numeric_64 &nbsp; 64-bitowa liczba ze znakiem, np. dla rozmiarów plików <br />
 ft_numeric_floating &nbsp; Liczba zmiennoprzecinkowa podwójnej precyzji <br />
 ft_date &nbsp; &nbsp; Wartość daty (rok, miesiąc, dzień) <br />
-ft_time &nbsp; &nbsp; Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. <br />
+ft_time &nbsp;  
+::: Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. <br />
 ft_boolean &nbsp; &nbsp; Wartość prawda/fałsz <br />
 ft_multiplechoice &nbsp; 
 ::: Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. <br />
