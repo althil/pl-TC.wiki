@@ -422,19 +422,19 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
  /* Kody błędów zwracane do aplikacji wywołującej */
  #define E_END_ARCHIVE     10            /* Nie ma więcej plików w archiwum */
  #define E_NO_MEMORY       11            /* Not enough memory */
- #define E_BAD_DATA        12            /* CRC error in the data of the currently unpacked file */
- #define E_BAD_ARCHIVE     13            /* The archive as a whole is bad, e.g. damaged headers */
- #define E_UNKNOWN_FORMAT  14            /* Archive format unknown */
- #define E_EOPEN           15            /* Cannot open existing file */
- #define E_ECREATE         16            /* Cannot create file */
- #define E_ECLOSE          17            /* Error closing file */
- #define E_EREAD           18            /* Error reading from file */
- #define E_EWRITE          19            /* Error writing to file */
- #define E_SMALL_BUF       20            /* Buffer too small */
- #define E_EABORTED        21            /* Function aborted by user */
- #define E_NO_FILES        22            /* No files found */
- #define E_TOO_MANY_FILES  23            /* Too many files to pack */
- #define E_NOT_SUPPORTED   24            /* Function not supported */
+ #define E_BAD_DATA        12            /* Błąd CRC w danych aktualnie rozpakowanego pliku */
+ #define E_BAD_ARCHIVE     13            /* Archiwum jako całość jest złe, np. uszkodzone nagłówki */
+ #define E_UNKNOWN_FORMAT  14            /* Format archiwum nieznany */
+ #define E_EOPEN           15            /* Nie można otworzyć istniejącego pliku */
+ #define E_ECREATE         16            /* Nie można utworzyć pliku */
+ #define E_ECLOSE          17            /* Błąd zamknięcia pliku */
+ #define E_EREAD           18            /* Błąd odczytu z pliku */
+ #define E_EWRITE          19            /* Błąd podczas zapisywania do pliku */
+ #define E_SMALL_BUF       20            /* Bufor za mały */
+ #define E_EABORTED        21            /* Funkcja przerwana przez użytkownika */
+ #define E_NO_FILES        22            /* Nie znaleziono plików */
+ #define E_TOO_MANY_FILES  23            /* Zbyt wiele plików do spakowania */
+ #define E_NOT_SUPPORTED   24            /* Funkcja nie jest obsługiwana */
  
  /* flagi do rozpakowania */
  #define PK_OM_LIST          0
@@ -442,33 +442,33 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
  
  /* flagi dla ProcessFile */
  #define PK_SKIP             0            /* Pomiń ten plik */
- #define PK_TEST             1            /* Test file integrity */
- #define PK_EXTRACT          2            /* Extract to disk */
+ #define PK_TEST             1            /* Testowanie integralności pliku */
+ #define PK_EXTRACT          2            /* Wyodrębnianie na dysk */
  
  /* Flagi przekazywane przez ChangeVolProc */
  #define PK_VOL_ASK          0            /* Zapytaj użytkownika o lokalizację następnego woluminu */
- #define PK_VOL_NOTIFY       1            /* Notify app that next volume will be unpacked */
+ #define PK_VOL_NOTIFY       1            /* Powiadom aplikację, że następny tom zostanie rozpakowany */
  
  /* Flagi do pakowania */
  
  /* Dla PackFiles */
  #define PK_PACK_MOVE_FILES  1    /* Usuń oryginał po spakowaniu          */
- #define PK_PACK_SAVE_PATHS  2    /* Save path names of files             */
- #define PK_PACK_ENCRYPT     4    /* Ask user for password, then encrypt  */
+ #define PK_PACK_SAVE_PATHS  2    /* Zapisywanie nazw ścieżek plików      */
+ #define PK_PACK_ENCRYPT     4    /* Zapytaj użytkownika o hasło, a następnie zaszyfruj  */
   
  /* Zwrócone przez GetPackCaps */
  #define PK_CAPS_NEW         1    /* Może tworzyć nowe archiwa            */
- #define PK_CAPS_MODIFY      2    /* Can modify exisiting archives        */
- #define PK_CAPS_MULTIPLE    4    /* Archive can contain multiple files   */
- #define PK_CAPS_DELETE      8    /* Can delete files                     */
- #define PK_CAPS_OPTIONS    16    /* Has options dialog                   */
- #define PK_CAPS_MEMPACK    32    /* Supports packing in memory           */
- #define PK_CAPS_BY_CONTENT 64    /* Detect archive type by content       */
- #define PK_CAPS_SEARCHTEXT 128   /* Allow searching for text in archives */
-                                  /* created with this plugin}            */
- #define PK_CAPS_HIDE       256   /* Show as normal files (hide packer    */
-                                  /* icon), open with Ctrl+PgDn, not Enter*/
- #define PK_CAPS_ENCRYPT    512   /* Plugin supports PK_PACK_ENCRYPT option*/
+ #define PK_CAPS_MODIFY      2    /* Może modyfikować istniejące archiwa  */
+ #define PK_CAPS_MULTIPLE    4    /* Archiwum może zawierać wiele plików  */
+ #define PK_CAPS_DELETE      8    /* Może usuwać pliki                    */
+ #define PK_CAPS_OPTIONS    16    /* Posiada okno dialogowe opcji         */
+ #define PK_CAPS_MEMPACK    32    /* Obsługuje pakowanie w pamięci        */
+ #define PK_CAPS_BY_CONTENT 64    /* Wykrywanie typu archiwum według zawartości  */
+ #define PK_CAPS_SEARCHTEXT 128   /* Zezwalaj na wyszukiwanie tekstu w archiwach */
+                                  /* utworzone za pomocą tej wtyczki}     */
+ #define PK_CAPS_HIDE       256   /* Pokaż jako normalne pliki (ukryj paker    */
+                                  /* ikonę ), otwórz za pomocą Ctrl+PgDn, a nie Enter*/
+ #define PK_CAPS_ENCRYPT    512   /* Wtyczka obsługuje PK_PACK_ENCRYPT opcję*/
   
  #define BACKGROUND_UNPACK   1    /* Które operacje są bezpieczne dla wątków?    */
  #define BACKGROUND_PACK     2
@@ -479,14 +479,14 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
   
  /* Błędy zwrócone przez PackToMem */
  #define MEMPACK_OK          0    /* Wywołanie funkcji zakończyło się OK, ale jest więcej danych */
- #define MEMPACK_DONE        1    /* Function call finished OK, there is no more data  */
+ #define MEMPACK_DONE        1    /* Wywołanie funkcji zakończone OK, nie ma więcej danych  */
   
  #define PK_CRYPT_SAVE_PASSWORD 1
  #define PK_CRYPT_LOAD_PASSWORD 2
  #define PK_CRYPT_LOAD_PASSWORD_NO_UI 3 // Załaduj hasło tylko wtedy, gdy hasło główne zostało już wprowadzone!
- #define PK_CRYPT_COPY_PASSWORD 4       // Copy encrypted password to new archive name
- #define PK_CRYPT_MOVE_PASSWORD 5       // Move password when renaming an archive
- #define PK_CRYPT_DELETE_PASSWORD 6     // Delete password
+ #define PK_CRYPT_COPY_PASSWORD 4       // Skopiuj zaszyfrowane hasło do nowej nazwy archiwum
+ #define PK_CRYPT_MOVE_PASSWORD 5       // Przenoszenie hasła podczas zmiany nazwy archiwum
+ #define PK_CRYPT_DELETE_PASSWORD 6     // Usuń hasło
   
  #define PK_CRYPTOPT_MASTERPASS_SET 1   // Użytkownik ma już zdefiniowane hasło główne
   
