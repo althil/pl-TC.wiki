@@ -612,12 +612,15 @@ ContentGetSupportedField jest wywoływana w celu wyliczenia wszystkich obsługiw
 
 '''Opis parametrów:'''
 
-FieldIndex &nbsp; Indeks pola, dla którego TC żąda informacji. Począwszy od 0, FieldIndex jest zwiększany, dopóki wtyczka nie zwróci błędu.
+FieldIndex &nbsp; 
+::: Indeks pola, dla którego TC żąda informacji. Począwszy od 0, FieldIndex jest zwiększany, dopóki wtyczka nie zwróci błędu.
 
-FieldName &nbsp; Tutaj wtyczka musi zwrócić nazwę pola z indeksem FieldIndex. Pole nie może zawierać następujących znaków: . (kropka) | (linia pionowa): (dwukropek). Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0.
+FieldName &nbsp; 
+::: Tutaj wtyczka musi zwrócić nazwę pola z indeksem FieldIndex. Pole nie może zawierać następujących znaków: . (kropka) | (linia pionowa): (dwukropek). Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0.
 
-Units &nbsp; Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|MByty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0. <br />
-Jeśli typem pola jest '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości. '''Przykład:''' Pole "Typ pliku" wbudowanej wtyczki zawartości może mieć wartości "Plik", "Folder" i "Punkt ponownej analizy". Dostępne wybory należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy .  Stosowany jest ten sam separator, co w przypadku Jednostek. Możesz zwrócić maksymalnie długość znaków, wliczając końcowe 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
+Units &nbsp; 
+::: Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|MByty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0. 
+::: Jeśli typem pola jest '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości.  '''Przykład:''' Pole "Typ pliku" wbudowanej wtyczki zawartości może mieć wartości "Plik", "Folder" i "Punkt ponownej analizy". Dostępne wybory należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy .  Stosowany jest ten sam separator, co w przypadku Jednostek. Możesz zwrócić maksymalnie długość znaków, wliczając końcowe 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
 
 maxlen &nbsp; Maksymalna liczba znaków, łącznie z końcowym 0, jaka może zostać zwrócona w każdym z pól.
 
@@ -628,15 +631,19 @@ ft_nomorefields &nbsp; FieldIndex jest poza ostatnim dostępnym polem. <br />
 ft_numeric_32 &nbsp; 32-bitowa liczba ze znakiem <br />
 ft_numeric_64 &nbsp; 64-bitowa liczba ze znakiem, np. dla rozmiarów plików <br />
 ft_numeric_floating &nbsp; Liczba zmiennoprzecinkowa podwójnej precyzji <br />
-ft_date &nbsp; Wartość daty (rok, miesiąc, dzień) <br />
-ft_time &nbsp; Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. <br />
-ft_boolean &nbsp; Wartość prawda/fałsz <br />
-ft_multiplechoice &nbsp; Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. <br />
+ft_date &nbsp; &nbsp; Wartość daty (rok, miesiąc, dzień) <br />
+ft_time &nbsp; &nbsp; Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. <br />
+ft_boolean &nbsp; &nbsp; Wartość prawda/fałsz <br />
+ft_multiplechoice &nbsp; 
+::: Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. <br />
 ft_string &nbsp; Ciąg tekstowy. Wartości zwracane przez ContentGetValue mogą być typu ft_stringw lub ft_string. <br />
-ft_fulltext &nbsp; Pełny tekst (wiele ciągów tekstowych), używany tylko do wyszukiwania. Może być używany m.in. do wyszukiwania w części tekstowej plików binarnych, gdzie wtyczka dokonuje niezbędnych tłumaczeń. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie pojawią się błędy w Total Commander! <br />
-ft_fulltextw &nbsp; Nowość w 2.11: To samo co ft_fulltext, ale z kodowaniem UTF-16. Możesz zgłosić ft_fulltext w ContentGetSupportedField, a następnie ft_fulltext lub ft_fulltextw w ContentGetValue, w zależności od pliku. <br />
-ft_datetime &nbsp; Sygnatura czasowa typu FILETIME, zwrócona np. przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych interwałów od 1 stycznia 1601. Czas MUSI być względny względem czasu uniwersalnego (Greenwich średni czas) zwracanego przez system plików, a nie czasu lokalnego! <br />
-ft_comparecontent: &nbsp; Ten typ może zostać zwrócony tylko dla FieldIndex >= 10'000! Jest używany tylko w „Synchronizuj katalogi” (patrz uwagi poniżej). Wymaga wersji wtyczki>=2.10.
+ft_fulltext &nbsp; 
+::: Pełny tekst (wiele ciągów tekstowych), używany tylko do wyszukiwania. Może być używany m.in. do wyszukiwania w części tekstowej plików binarnych, gdzie wtyczka dokonuje niezbędnych tłumaczeń. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie pojawią się błędy w Total Commander! <br />
+ft_fulltextw &nbsp; Nowość w 2.11: To samo co ft_fulltext, ale z kodowaniem UTF-16. Możesz zgłosić ft_fulltext w ::: ContentGetSupportedField, a następnie ft_fulltext lub ft_fulltextw w ContentGetValue, w zależności od pliku. <br />
+ft_datetime &nbsp; 
+::: Sygnatura czasowa typu FILETIME, zwrócona np. przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych interwałów od 1 stycznia 1601. Czas MUSI być względny względem czasu uniwersalnego (Greenwich średni czas) zwracanego przez system plików, a nie czasu lokalnego! <br />
+ft_comparecontent: &nbsp; 
+::: Ten typ może zostać zwrócony tylko dla FieldIndex >= 10'000! Jest używany tylko w "Synchronizuj katalogi" (patrz uwagi poniżej). Wymaga wersji wtyczki>=2.10.
 
 
 '''Uwagi:'''
@@ -664,7 +671,7 @@ FieldIndex &nbsp;
 :::: Indeks pola, którego zawartość ma zostać zwrócona. Jest to ten sam indeks, co wartość FieldIndex w ContentGetSupportedField.
 
 UnitIndex &nbsp; 
-:::: Indeks używanej jednostki. Przykład:
+:::: Indeks używanej jednostki. '''Przykład:'''
 :::: Jeśli wtyczka zwróciła następujący ciąg jednostek w ContentGetSupportedField:
 bajty|kbajty|MB
 :::: Wtedy UnitIndex o wartości 0 oznacza bajty, 1 oznacza kilobajty, a 2 oznacza megabajty
@@ -714,8 +721,8 @@ ft_ondemand &nbsp;
 
 '''Uwagi:'''
 
-Obsługa '''ft_fulltext''' jest trochę wyjątkowa. Służy wyłącznie do wyszukiwania w zinterpretowanej zawartości pliku, np. do wyszukiwania tekstu w plikach binarnych. Na przykład wtyczka ID3 używa ft_fulltext, aby umożliwić użytkownikowi wyszukiwanie ciągu znaków we WSZYSTKICH polach nagłówka.
-Połączenia działają w następujący sposób:
+Obsługa '''ft_fulltext''' jest trochę wyjątkowa. Służy wyłącznie do wyszukiwania w zinterpretowanej zawartości pliku, np. do wyszukiwania tekstu w plikach binarnych. Na przykład wtyczka ID3 używa ft_fulltext, aby umożliwić użytkownikowi wyszukiwanie ciągu znaków we WSZYSTKICH polach nagłówka. <br />
+Połączenia działają w następujący sposób: <br />
 Najpierw wywoływana jest funkcja ContentGetValue z wartością UnitIndex ustawioną na 0. Następnie wtyczka analizuje dane pliku i (w razie potrzeby) przechowuje je w pamięci podręcznej. Zapisuje pierwszy blok maxlen-1 bajtów do FieldValue i zwraca ft_fulltext. Zapisane dane muszą być łańcuchem zakończonym zerem! Następnie Total Commander przeszukuje blok i żąda następnego bloku z przesunięciem maxlen-1 itd. Gdy nie ma więcej danych, wtyczka musi zwrócić ft_fieldempty. W przypadku dopasowania TC sygnalizuje wtyczce, że może usunąć dane z pamięci podręcznej, wywołując ContentGetValue z UnitIndex ustawionym na -1! W tym przypadku wartością zwracaną powinno być ft_fieldempty. To wywołanie z UnitIndex=-1 nie ma miejsca, gdy wtyczka kończy wyszukiwanie z ft_fieldempty, ponieważ dotarła do końca pliku.
 
 Total Commander akceptuje teraz, że ContentGetValue zwraca inny typ danych niż ContentGetSupportedField dla tego samego pola, np. ciąg znaków „brak wartości” zamiast pola numerycznego. Zauważ, że w tym przypadku starsze wersje Total Commander uległy awarii w funkcji wyszukiwania, więc jeśli chcesz to zrobić, MUSISZ sprawdzić, czy wersja wtyczki jest zgłaszana jako >=1.3 (hi=1, low>=3 lub hi>= 2).
@@ -740,9 +747,9 @@ ContentGetDetectString  jest wywoływana, gdy wtyczka jest ładowana po raz pier
 
 '''Opis parametrów:'''
 
-DetectString &nbsp; Zwróć tutaj łańcuch wykrywania. Zobacz uwagi dotyczące składni.
+DetectString &nbsp; &nbsp; Zwróć tutaj łańcuch wykrywania. Zobacz uwagi dotyczące składni.
 
-maxlen &nbsp; Maksymalna długość w bajtach ciągu wykrywania (obecnie 2k).
+maxlen &nbsp; &nbsp; Maksymalna długość w bajtach ciągu wykrywania (obecnie 2k).
 
 '''Wartość zwracana:'''
 
@@ -755,7 +762,8 @@ Składnia łańcucha wykrywania jest następująca. Istnieją operandy, operator
 EXT &nbsp; Rozszerzenie pliku do załadowania (zawsze wielkie litery). <br />
 SIZE &nbsp; Rozmiar pliku do załadowania. <br />
 FORCE &nbsp; 1, jeśli użytkownik wybrał z menu „Obraz/Multimedia”, 0 w przeciwnym razie. <br />
-MULTIMEDIA &nbsp; Ten ciąg wykrywania jest wyjątkowy: zawsze ma wartość PRAWDA (również w starszych wersjach TC). Jeśli jest obecny w ciągu znaków, ta wtyczka zastępuje wewnętrzne przeglądarki multimediów w TC. Jeśli nie, używane są wewnętrzne przeglądarki. Sprawdź poniższy przykład! <br />
+MULTIMEDIA &nbsp; 
+:: Ten ciąg wykrywania jest wyjątkowy: zawsze ma wartość PRAWDA (również w starszych wersjach TC). Jeśli jest obecny w ciągu znaków, ta wtyczka zastępuje wewnętrzne przeglądarki multimediów w TC. Jeśli nie, używane są wewnętrzne przeglądarki. Sprawdź poniższy przykład! <br />
 [5] &nbsp; Piąty bajt w ładowanym pliku. Pierwsze 8192 bajty można sprawdzić pod kątem dopasowania. <br />
 12345 &nbsp; Numer 12345 <br />
 "TEST" &nbsp; Ciąg „TEST”
@@ -857,12 +865,13 @@ ContentCompareFiles jest wywoływana w synchronizacji katalogów w celu porówna
 
 '''Deklaracja:'''
 
- int __stdcall ContentCompareFiles(PROGRESSCALLBACKPROC progresscallback, int compareindex, TCHAR* filename1, 
- TCHAR* filename2, FileDetailsStruct* filedetails);
+<code>int __stdcall ContentCompareFiles(</code> [[programming#PROGRESSCALLBACKPROC|PROGRESSCALLBACKPROC]] <code>progresscallback, int compareindex, TCHAR* filename1, 
+TCHAR* filename2, [[programming#FileDetailsStruct|FileDetailsStruct]]* filedetails);</code>
 
 '''Opis parametrów:'''
 
-progresscallback &nbsp; Funkcja zwrotna informująca program wywołujący o postępie porównania
+progresscallback &nbsp; 
+:: Funkcja zwrotna informująca program wywołujący o postępie porównania
 :: Jeśli progresscallback zwrócił wartość inną niż zero (0), użytkownik nacisnął przycisk Przerwij/Anuluj i porównanie MUSI zostać przerwane z wartością zwróconą -2.
 :: Powinieneś wywoływać tę wiadomość tylko co 100-200 milisekund, ponieważ wywołania zwrotne są powolne
 Compareindex &nbsp; Wartość zwrócona przez ContentGetSupportedField dla tego pola porównania (zaczynając od 10000) <br />
@@ -872,13 +881,15 @@ filedetails &nbsp; Struktura, która informuje wtyczkę o rozmiarze, znaczniku c
 
 '''Wartość zwracana:'''
 
-1 &nbsp; Dwa pliki są równe, pokaż listę znaku równości <br />
-2 &nbsp; Dwa pliki są równe, pokaż znak równości z „TXT” pod nim na liście <br />
-0 &nbsp; Te dwa pliki są różne <br />
--1 &nbsp; Nie można otworzyć co najmniej jednego z plików <br />
--2 &nbsp; Porównanie przerwane <br />
--3 &nbsp; Nie można porównać pliku z tą funkcją, przejdź do następnej wtyczki. Przykład: wtyczka, która porównuje dwa pliki Worda według zawartości (nawet jeśli metadane są różne) musi zwrócić -3, jeśli co najmniej jeden z dwóch plików nie jest plikiem Worda
-100 lub więcej &nbsp; Oba pliki są równe. Plik wtyczki zawiera zasób ikony 16x16 z tym identyfikatorem numerycznym, który ma zostać załadowany przez
+1 &nbsp; &nbsp; Dwa pliki są równe, pokaż listę znaku równości <br />
+2 &nbsp; &nbsp; Dwa pliki są równe, pokaż znak równości z „TXT” pod nim na liście <br />
+0 &nbsp; &nbsp; Te dwa pliki są różne <br />
+-1 &nbsp; &nbsp; Nie można otworzyć co najmniej jednego z plików <br />
+-2 &nbsp; &nbsp; Porównanie przerwane <br />
+-3 &nbsp; 
+:: Nie można porównać pliku z tą funkcją, przejdź do następnej wtyczki. Przykład: wtyczka, która porównuje dwa pliki Worda według zawartości (nawet jeśli metadane są różne) musi zwrócić -3, jeśli co najmniej jeden z dwóch plików nie jest plikiem Worda
+100 lub więcej &nbsp; 
+:: Oba pliki są równe. Plik wtyczki zawiera zasób ikony 16x16 z tym identyfikatorem numerycznym, który ma zostać załadowany przez
 :: LoadImage(DllHandle,MAKEINTRESOURCE(id),IMAGE_ICON,16,16,LR_SHARED);
 który zostanie wyświetlony między dwoma plikami. Ikona musi zawierać 16-kolorowy obraz, a także może zawierać obrazy o większej liczbie kolorów. Przetestuj swoją ikonę przynajmniej z ustawieniami czarnego na białym i białego na czarnym oknie (Panel sterowania - Wyświetlacz).
 :: Istnieją dwa rodzaje ikon, których możesz użyć:
@@ -973,13 +984,17 @@ ContentDefaultParamStruct jest przekazywany do ContentSetDefaultParams w celu po
 
 '''Opis członków struktury:'''
 
-size &nbsp; Rozmiar struktury w bajtach. Późniejsze wersje interfejsu wtyczki mogą dodać więcej elementów struktury i odpowiednio dostosują to pole rozmiaru.
+size &nbsp; 
+::: Rozmiar struktury w bajtach. Późniejsze wersje interfejsu wtyczki mogą dodać więcej elementów struktury i odpowiednio dostosują to pole rozmiaru.
 
-PluginInterfaceVersionLow &nbsp; Niska wartość wersji interfejsu wtyczki. Jest to wartość po przecinku pomnożona przez 100! Przykład. Dla interfejsu wtyczki w wersji 1.30 niski DWORD to 30, a wysoki DWORD to 1.
+PluginInterfaceVersionLow &nbsp; 
+::: Niska wartość wersji interfejsu wtyczki. Jest to wartość po przecinku pomnożona przez 100! Przykład. Dla interfejsu wtyczki w wersji 1.30 niski DWORD to 30, a wysoki DWORD to 1.
 
-PluginInterfaceVersionHi &nbsp; Wysoka wartość wersji interfejsu wtyczki.
+PluginInterfaceVersionHi &nbsp; 
+::: Wysoka wartość wersji interfejsu wtyczki.
 
-DefaultIniName &nbsp; Sugerowana lokalizacja+nazwa pliku ini, w którym wtyczka mogłaby przechowywać swoje dane. To jest w pełni kwalifikowana ścieżka + nazwa pliku i będzie znajdować się w tym samym katalogu co plik wincmd.ini. Zaleca się przechowywanie danych wtyczek w tym pliku lub przynajmniej w tym katalogu, ponieważ katalog wtyczek lub katalog Windows może nie być zapisywalny!
+DefaultIniName &nbsp; 
+::: Sugerowana lokalizacja+nazwa pliku ini, w którym wtyczka mogłaby przechowywać swoje dane. To jest w pełni kwalifikowana ścieżka + nazwa pliku i będzie znajdować się w tym samym katalogu co plik wincmd.ini. Zaleca się przechowywanie danych wtyczek w tym pliku lub przynajmniej w tym katalogu, ponieważ katalog wtyczek lub katalog Windows może nie być zapisywalny!
 
 
 === FileDetailsStruct ===
@@ -999,11 +1014,14 @@ FileDetailsStruct jest przekazywany do ContentCompareFiles w celu poinformowania
 
 '''Opis członków struktury:'''
 
-filesize1,filesize2 &nbsp; Rozmiar pierwszego/drugiego pliku. Jeśli twój kompilator nie obsługuje liczb 64-bitowych, możesz podzielić je na 4 liczby DWORD: filesize1lo,filesize1hi,filesize2lo,filesize2hi;
+filesize1,filesize2 &nbsp; 
+::: Rozmiar pierwszego/drugiego pliku. Jeśli twój kompilator nie obsługuje liczb 64-bitowych, możesz podzielić je na 4 liczby DWORD: filesize1lo,filesize1hi,filesize2lo,filesize2hi;
 
-filetime1,filetime2 &nbsp; Znacznik czasu ostatniej modyfikacji plików w standardowym formacie Windows
+filetime1,filetime2 &nbsp; 
+::: Znacznik czasu ostatniej modyfikacji plików w standardowym formacie Windows
 
-attr1,attr2 &nbsp; Atrybuty dwóch plików. Oprócz standardowych atrybutów archiwum, tylko do odczytu, ukryty i systemowy, można ustawić tylko skompresowane NTFS i zaszyfrowane NTFS.
+attr1,attr2 &nbsp; 
+::: Atrybuty dwóch plików. Oprócz standardowych atrybutów archiwum, tylko do odczytu, ukryty i systemowy, można ustawić tylko skompresowane NTFS i zaszyfrowane NTFS.
 
 
 == Callbacks ==
@@ -1018,12 +1036,15 @@ PROGRESSCALLBACKPROC to funkcja wywołania zwrotnego, którą Twoja wtyczka musi
 
 '''Opis parametrów:'''
 
-nextblockdata &nbsp; Liczba bajtów porównanych od ostatniego wywołania PROGRESSCALLBACKPROC.
+nextblockdata &nbsp; 
+::: Liczba bajtów porównanych od ostatniego wywołania <tt>PROGRESSCALLBACKPROC</tt>.
 
 '''Wartość zwracana:'''
 
-0 &nbsp; Wszystko OK, kontynuuj
-inna niż 0 &nbsp; Użytkownik nacisnął przycisk Anuluj/Przerwij
+0 &nbsp; 
+::: Wszystko OK, kontynuuj
+inna niż 0 &nbsp; 
+::: Użytkownik nacisnął przycisk Anuluj/Przerwij
 
 
 == Pliki Lng dla wtyczek treści ==
