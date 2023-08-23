@@ -634,14 +634,15 @@ ft_numeric_64 &nbsp; 64-bitowa liczba ze znakiem, np. dla rozmiarów plików <br
 ft_numeric_floating &nbsp; Liczba zmiennoprzecinkowa podwójnej precyzji <br />
 ft_date &nbsp; &nbsp; Wartość daty (rok, miesiąc, dzień) <br />
 ft_time &nbsp;  
-::: Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. <br />
+::: Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. 
 ft_boolean &nbsp; &nbsp; Wartość prawda/fałsz <br />
 ft_multiplechoice &nbsp; 
-::: Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. <br />
+::: Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. 
 ft_string &nbsp; Ciąg tekstowy. Wartości zwracane przez ContentGetValue mogą być typu ft_stringw lub ft_string. <br />
 ft_fulltext &nbsp; 
-::: Pełny tekst (wiele ciągów tekstowych), używany tylko do wyszukiwania. Może być używany m.in. do wyszukiwania w części tekstowej plików binarnych, gdzie wtyczka dokonuje niezbędnych tłumaczeń. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie pojawią się błędy w Total Commander! <br />
-ft_fulltextw &nbsp; Nowość w 2.11: To samo co ft_fulltext, ale z kodowaniem UTF-16. Możesz zgłosić ft_fulltext w ::: ContentGetSupportedField, a następnie ft_fulltext lub ft_fulltextw w ContentGetValue, w zależności od pliku. <br />
+::: Pełny tekst (wiele ciągów tekstowych), używany tylko do wyszukiwania. Może być używany m.in. do wyszukiwania w części tekstowej plików binarnych, gdzie wtyczka dokonuje niezbędnych tłumaczeń. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie pojawią się błędy w Total Commander! 
+ft_fulltextw &nbsp; 
+::: Nowość w 2.11: To samo co ft_fulltext, ale z kodowaniem UTF-16. Możesz zgłosić ft_fulltext w  ContentGetSupportedField, a następnie ft_fulltext lub ft_fulltextw w ContentGetValue, w zależności od pliku. 
 ft_datetime &nbsp; 
 ::: Sygnatura czasowa typu FILETIME, zwrócona np. przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych interwałów od 1 stycznia 1601. Czas MUSI być względny względem czasu uniwersalnego (Greenwich średni czas) zwracanego przez system plików, a nie czasu lokalnego! <br />
 ft_comparecontent: &nbsp; 
