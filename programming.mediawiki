@@ -457,20 +457,20 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
  #define PK_PACK_ENCRYPT     4    /* Zapytaj użytkownika o hasło, a następnie zaszyfruj  */
   
  /* Zwrócone przez GetPackCaps */
- #define PK_CAPS_NEW         1    /* Może tworzyć nowe archiwa            */
- #define PK_CAPS_MODIFY      2    /* Może modyfikować istniejące archiwa  */
- #define PK_CAPS_MULTIPLE    4    /* Archiwum może zawierać wiele plików  */
- #define PK_CAPS_DELETE      8    /* Może usuwać pliki                    */
- #define PK_CAPS_OPTIONS    16    /* Posiada okno dialogowe opcji         */
- #define PK_CAPS_MEMPACK    32    /* Obsługuje pakowanie w pamięci        */
- #define PK_CAPS_BY_CONTENT 64    /* Wykrywanie typu archiwum według zawartości  */
- #define PK_CAPS_SEARCHTEXT 128   /* Zezwalaj na wyszukiwanie tekstu w archiwach */
-                                  /* utworzone za pomocą tej wtyczki}     */
- #define PK_CAPS_HIDE       256   /* Pokaż jako normalne pliki (ukryj paker    */
-                                  /* ikonę ), otwórz za pomocą Ctrl+PgDn, a nie Enter*/
- #define PK_CAPS_ENCRYPT    512   /* Wtyczka obsługuje PK_PACK_ENCRYPT opcję*/
+ #define PK_CAPS_NEW         1    /* Może tworzyć nowe archiwa                       */
+ #define PK_CAPS_MODIFY      2    /* Może modyfikować istniejące archiwa             */
+ #define PK_CAPS_MULTIPLE    4    /* Archiwum może zawierać wiele plików             */
+ #define PK_CAPS_DELETE      8    /* Może usuwać pliki                               */
+ #define PK_CAPS_OPTIONS    16    /* Posiada okno dialogowe opcji                    */
+ #define PK_CAPS_MEMPACK    32    /* Obsługuje pakowanie w pamięci                   */
+ #define PK_CAPS_BY_CONTENT 64    /* Wykrywanie typu archiwum według zawartości      */
+ #define PK_CAPS_SEARCHTEXT 128   /* Zezwalaj na wyszukiwanie tekstu w archiwach     */
+                                  /* utworzone za pomocą tej wtyczki}                */
+ #define PK_CAPS_HIDE       256   /* Pokaż jako normalne pliki (ukryj paker          */
+                                  /* ikonę), otwórz za pomocą Ctrl+PgDn, a nie Enter */
+ #define PK_CAPS_ENCRYPT    512   /* Wtyczka obsługuje PK_PACK_ENCRYPT opcję         */
   
- #define BACKGROUND_UNPACK   1    /* Które operacje są bezpieczne dla wątków?    */
+ #define BACKGROUND_UNPACK   1    /* Które operacje są bezpieczne dla wątków?        */
  #define BACKGROUND_PACK     2
  #define BACKGROUND_MEMPACK  4
   
@@ -616,26 +616,26 @@ FieldIndex &nbsp; Indeks pola, dla którego TC żąda informacji. Począwszy od 
 
 FieldName &nbsp; Tutaj wtyczka musi zwrócić nazwę pola z indeksem FieldIndex. Pole nie może zawierać następujących znaków: . (kropka) | (linia pionowa): (dwukropek). Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0.
 
-Units &nbsp; Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|MByty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0.
-Jeśli typem pola jest '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości. '''Przykład:''' Pole "Typ pliku" wbudowanej wtyczki zawartości może mieć wartości "Plik", "Folder" i "Punkt ponownej analizy". Dostępne wybory należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy . Stosowany jest ten sam separator, co w przypadku Jednostek. Możesz zwrócić maksymalnie długość znaków, wliczając końcowe 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
+Units &nbsp; Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|MByty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie makslen znaków, w tym końcowe 0. <br />
+Jeśli typem pola jest '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości. '''Przykład:''' Pole "Typ pliku" wbudowanej wtyczki zawartości może mieć wartości "Plik", "Folder" i "Punkt ponownej analizy". Dostępne wybory należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy .  Stosowany jest ten sam separator, co w przypadku Jednostek. Możesz zwrócić maksymalnie długość znaków, wliczając końcowe 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
 
 maxlen &nbsp; Maksymalna liczba znaków, łącznie z końcowym 0, jaka może zostać zwrócona w każdym z pól.
 
 '''Wartość zwracana:'''
 
-Funkcja musi zwrócić jedną z następujących wartości:
-ft_nomorefields &nbsp; FieldIndex jest poza ostatnim dostępnym polem.
-ft_numeric_32 &nbsp; 32-bitowa liczba ze znakiem
-ft_numeric_64 &nbsp; 64-bitowa liczba ze znakiem, np. dla rozmiarów plików
-ft_numeric_floating &nbsp; Liczba zmiennoprzecinkowa podwójnej precyzji
-ft_date &nbsp; Wartość daty (rok, miesiąc, dzień)
-ft_time &nbsp; Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym.
-ft_boolean &nbsp; Wartość prawda/fałsz
-ft_multiplechoice &nbsp; Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości.
-ft_string &nbsp; Ciąg tekstowy. Wartości zwracane przez ContentGetValue mogą być typu ft_stringw lub ft_string.
-ft_fulltext &nbsp; Pełny tekst (wiele ciągów tekstowych), używany tylko do wyszukiwania. Może być używany m.in. do wyszukiwania w części tekstowej plików binarnych, gdzie wtyczka dokonuje niezbędnych tłumaczeń. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie pojawią się błędy w Total Commander!
-ft_fulltextw &nbsp; Nowość w 2.11: To samo co ft_fulltext, ale z kodowaniem UTF-16. Możesz zgłosić ft_fulltext w ContentGetSupportedField, a następnie ft_fulltext lub ft_fulltextw w ContentGetValue, w zależności od pliku.
-ft_datetime &nbsp; Sygnatura czasowa typu FILETIME, zwrócona np. przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych interwałów od 1 stycznia 1601. Czas MUSI być względny względem czasu uniwersalnego (Greenwich średni czas) zwracanego przez system plików, a nie czasu lokalnego!
+Funkcja musi zwrócić jedną z następujących wartości: <br />
+ft_nomorefields &nbsp; FieldIndex jest poza ostatnim dostępnym polem. <br />
+ft_numeric_32 &nbsp; 32-bitowa liczba ze znakiem <br />
+ft_numeric_64 &nbsp; 64-bitowa liczba ze znakiem, np. dla rozmiarów plików <br />
+ft_numeric_floating &nbsp; Liczba zmiennoprzecinkowa podwójnej precyzji <br />
+ft_date &nbsp; Wartość daty (rok, miesiąc, dzień) <br />
+ft_time &nbsp; Wartość czasu (godzina, minuta, sekunda). Data i godzina są podane w czasie lokalnym. <br />
+ft_boolean &nbsp; Wartość prawda/fałsz <br />
+ft_multiplechoice &nbsp; Wartość pozwalająca na ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. <br />
+ft_string &nbsp; Ciąg tekstowy. Wartości zwracane przez ContentGetValue mogą być typu ft_stringw lub ft_string. <br />
+ft_fulltext &nbsp; Pełny tekst (wiele ciągów tekstowych), używany tylko do wyszukiwania. Może być używany m.in. do wyszukiwania w części tekstowej plików binarnych, gdzie wtyczka dokonuje niezbędnych tłumaczeń. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie pojawią się błędy w Total Commander! <br />
+ft_fulltextw &nbsp; Nowość w 2.11: To samo co ft_fulltext, ale z kodowaniem UTF-16. Możesz zgłosić ft_fulltext w ContentGetSupportedField, a następnie ft_fulltext lub ft_fulltextw w ContentGetValue, w zależności od pliku. <br />
+ft_datetime &nbsp; Sygnatura czasowa typu FILETIME, zwrócona np. przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych interwałów od 1 stycznia 1601. Czas MUSI być względny względem czasu uniwersalnego (Greenwich średni czas) zwracanego przez system plików, a nie czasu lokalnego! <br />
 ft_comparecontent: &nbsp; Ten typ może zostać zwrócony tylko dla FieldIndex >= 10'000! Jest używany tylko w „Synchronizuj katalogi” (patrz uwagi poniżej). Wymaga wersji wtyczki>=2.10.
 
 
@@ -695,7 +695,7 @@ maxlen &nbsp;
 flagi &nbsp;
 :::: Obecnie zdefiniowane są tylko dwie flagi:
 :::: CONTENT_DELAYIFSLOW: Jeśli ta flaga jest ustawiona, wtyczka powinna zwracać ft_delayed dla pól, których wyodrębnienie zajmuje dużo czasu, takich jak informacje o wersji pliku. Total Commander ponownie wywoła tę funkcję w wątku w tle bez flagi CONTENT_DELAYIFSLOW. Oznacza to, że Twoja wtyczka musi być zaimplementowana w sposób bezpieczny dla wątków, jeśli planujesz zwrócić ft_delayed.
-:::: Wtyczka może również zwrócić ft_ondemand, jeśli ustawiono CONTENT_DELAYIFSLOW. W takim przypadku pole zostanie pobrane tylko wtedy, gdy użytkownik naciśnie <SPACJA>. Jest to zalecane tylko w przypadku pól, które zajmują :::: BARDZO dużo czasu, np. rozmiar zawartości katalogu. W tym przypadku powinieneś zaoferować to samo pole dwa razy, raz jako opóźnione, a raz jako na żądanie. Pole zostanie pobrane w wątku tła również w tym przypadku.
+:::: Wtyczka może również zwrócić ft_ondemand, jeśli ustawiono CONTENT_DELAYIFSLOW. W takim przypadku pole zostanie pobrane tylko wtedy, gdy użytkownik naciśnie <SPACJA>. Jest to zalecane tylko w przypadku pól, które zajmują  BARDZO dużo czasu, np. rozmiar zawartości katalogu. W tym przypadku powinieneś zaoferować to samo pole dwa razy, raz jako opóźnione, a raz jako na żądanie. Pole zostanie pobrane w wątku tła również w tym przypadku.
 :::: CONTENT_PASSTHROUGH: Jeśli ta flaga jest ustawiona, FieldValue przekazuje rozmiar pliku do wtyczki jako ft_numeric_floating. Ta wartość jest ustawiana tylko wtedy, gdy zwrócono flagę contflags_passthrough_size_float z funkcji ContentGetSupportedFieldFlags. Żadne jednostki nie zostały jeszcze zastosowane, rozmiar jest przekazywany do wtyczki jako bajty. Następnie należy zastosować odpowiednią jednostkę i ustawić dodatkowe pole tekstowe. Ta opcja służy do wyświetlania rozmiaru nawet w miejscach, w których wtyczka nie działa, np. na połączeniach ftp lub wewnątrz archiwów.
 
 ''''Wartość zwracana:''''
@@ -750,28 +750,28 @@ Zwracana wartość jest nieużywana i powinna być ustawiona na 0. Funkcję moż
 
 '''Uwagi:'''
 
-Składnia łańcucha wykrywania jest następująca. Istnieją operandy, operatory i funkcje.
-<span title=Operands'''Argumenty:'''</span>
-EXT &nbsp; Rozszerzenie pliku do załadowania (zawsze wielkie litery).
-SIZE &nbsp; Rozmiar pliku do załadowania.
-FORCE &nbsp; 1, jeśli użytkownik wybrał z menu „Obraz/Multimedia”, 0 w przeciwnym razie.
-MULTIMEDIA &nbsp; Ten ciąg wykrywania jest wyjątkowy: zawsze ma wartość PRAWDA (również w starszych wersjach TC). Jeśli jest obecny w ciągu znaków, ta wtyczka zastępuje wewnętrzne przeglądarki multimediów w TC. Jeśli nie, używane są wewnętrzne przeglądarki. Sprawdź poniższy przykład!
-[5] &nbsp; Piąty bajt w ładowanym pliku. Pierwsze 8192 bajty można sprawdzić pod kątem dopasowania.
-12345 &nbsp; Numer 12345
+Składnia łańcucha wykrywania jest następująca. Istnieją operandy, operatory i funkcje. <br />
+<span title=Operands'''Argumenty:'''</span> <br />
+EXT &nbsp; Rozszerzenie pliku do załadowania (zawsze wielkie litery). <br />
+SIZE &nbsp; Rozmiar pliku do załadowania. <br />
+FORCE &nbsp; 1, jeśli użytkownik wybrał z menu „Obraz/Multimedia”, 0 w przeciwnym razie. <br />
+MULTIMEDIA &nbsp; Ten ciąg wykrywania jest wyjątkowy: zawsze ma wartość PRAWDA (również w starszych wersjach TC). Jeśli jest obecny w ciągu znaków, ta wtyczka zastępuje wewnętrzne przeglądarki multimediów w TC. Jeśli nie, używane są wewnętrzne przeglądarki. Sprawdź poniższy przykład! <br />
+[5] &nbsp; Piąty bajt w ładowanym pliku. Pierwsze 8192 bajty można sprawdzić pod kątem dopasowania. <br />
+12345 &nbsp; Numer 12345 <br />
 "TEST" &nbsp; Ciąg „TEST”
 
 '''Operatory'''
-& &nbsp; i. Lewe ORAZ prawe wyrażenie musi być prawdziwe (!=0).
-| &nbsp; LUB: lewe LUB prawe wyrażenie musi być prawdziwe (!=0).
-= &nbsp; RÓWNE: Lewe i prawe wyrażenie muszą być równe.
-!= &nbsp; NIERÓWNOŚĆ: Lewe i prawe wyrażenie nie mogą być równe.
-< &nbsp; MNIEJSZE: lewe wyrażenie jest mniejsze niż prawe wyrażenie. Porównanie liczby i łańcucha zwraca wartość false (0). Wartości logiczne są przechowywane jako 0 (fałsz) i 1 (prawda).
+& &nbsp; i. Lewe ORAZ prawe wyrażenie musi być prawdziwe (!=0). <br />
+| &nbsp; LUB: lewe LUB prawe wyrażenie musi być prawdziwe (!=0). <br />
+= &nbsp; RÓWNE: Lewe i prawe wyrażenie muszą być równe. <br />
+!= &nbsp; NIERÓWNOŚĆ: Lewe i prawe wyrażenie nie mogą być równe. <br />
+< &nbsp; MNIEJSZE: lewe wyrażenie jest mniejsze niż prawe wyrażenie. Porównanie liczby i łańcucha zwraca wartość false (0). Wartości logiczne są przechowywane jako 0 (fałsz) i 1 (prawda). <br />
 > &nbsp; LARGER: lewe wyrażenie jest większe niż prawe wyrażenie.
 
 '''Funkcje'''
-() &nbsp; Nawiasy klamrowe: Wyrażenie wewnątrz nawiasów klamrowych jest oceniane jako całość.
-!() &nbsp; NIE: Wyrażenie w nawiasach klamrowych zostanie odwrócone. Pamiętaj, że szelki są niezbędne!
-FIND() &nbsp; Tekst w nawiasach klamrowych jest przeszukiwany w pierwszych 8192 bajtach pliku. Zwraca 1 w przypadku sukcesu i 0 w przypadku niepowodzenia.
+() &nbsp; Nawiasy klamrowe: Wyrażenie wewnątrz nawiasów klamrowych jest oceniane jako całość. <br />
+!() &nbsp; NIE: Wyrażenie w nawiasach klamrowych zostanie odwrócone. Pamiętaj, że szelki są niezbędne! <br />
+FIND() &nbsp; Tekst w nawiasach klamrowych jest przeszukiwany w pierwszych 8192 bajtach pliku. Zwraca 1 w przypadku sukcesu i 0 w przypadku niepowodzenia. <br />
 FINDI() &nbsp; Tekst w nawiasach klamrowych jest przeszukiwany w pierwszych 8192 bajtach pliku. Wielkie/małe litery są ignorowane.
 
 '''Wewnętrzna obsługa zmiennych'''
@@ -799,16 +799,16 @@ EXT="TXT" & !(FINDI("<HEAD>") | FINDI("<BODY>")) &nbsp;
 MULTIMEDIA & (EXT="WAV" | EXT="MP3") &nbsp; 
 :::: Zastępuje wewnętrzny odtwarzacz plików WAV i MP3 (który zwykle używa programu Windows Media Player jako wtyczki). Wymaga TC 6.0 lub nowszego!
 
-'''Priorytet operatora:'''
+'''Priorytet operatora:''' <br />
 Najsilniejsze operatory to =, != < i >, następnie pojawia się &, a na końcu |. Co to znaczy? '''Przykład:'''
-wyrażenie1="a" & wyrażenie2 | wyrażenie3<5 & wyrażenie4!=b zostanie ocenione jako ((wyrażenie1="a") & wyrażenie2) | ((wyr3<5) & (wyr4!="b"))
+wyrażenie1="a" & wyrażenie2 | wyrażenie3<5 & wyrażenie4!=b zostanie ocenione jako ((wyrażenie1="a") & wyrażenie2) | ((wyr3<5) & (wyr4!="b")) <br />
 W razie wątpliwości po prostu użyj nawiasów klamrowych, aby kolejność oceny była jasna.
 
-'''Nowość w TC9:'''
-Ciąg wykrywania wtyczki obsługuje teraz symbole wieloznaczne? (jeden znak) i * (dowolna liczba)
-'''Przykłady:'''
-ext="JP?" -> JPG, JPE
-ext="JP*" -> to samo, ale także JPEG
+'''Nowość w TC9:''' <br />
+Ciąg wykrywania wtyczki obsługuje teraz symbole wieloznaczne? (jeden znak) i * (dowolna liczba) <br />
+'''Przykłady:''' <br />
+ext="JP?" -> JPG, JPE <br />
+ext="JP*" -> to samo, ale także JPEG 
 
 
 === ContentSetDefaultParams ===
@@ -865,18 +865,18 @@ ContentCompareFiles jest wywoływana w synchronizacji katalogów w celu porówna
 progresscallback &nbsp; Funkcja zwrotna informująca program wywołujący o postępie porównania
 :: Jeśli progresscallback zwrócił wartość inną niż zero (0), użytkownik nacisnął przycisk Przerwij/Anuluj i porównanie MUSI zostać przerwane z wartością zwróconą -2.
 :: Powinieneś wywoływać tę wiadomość tylko co 100-200 milisekund, ponieważ wywołania zwrotne są powolne
-Compareindex &nbsp; Wartość zwrócona przez ContentGetSupportedField dla tego pola porównania (zaczynając od 10000)
-filename1  &nbsp; Pierwsza nazwa do porównania
-filename2 &nbsp; Druga nazwa do porównania
-filedetails &nbsp; Struktura, która informuje wtyczkę o rozmiarze, znaczniku czasu i atrybutach obu plików
+Compareindex &nbsp; Wartość zwrócona przez ContentGetSupportedField dla tego pola porównania (zaczynając od 10000) <br />
+filename1  &nbsp; Pierwsza nazwa do porównania <br />
+filename2 &nbsp; Druga nazwa do porównania <br />
+filedetails &nbsp; Struktura, która informuje wtyczkę o rozmiarze, znaczniku czasu i atrybutach obu plików <br /><br />
 
 '''Wartość zwracana:'''
 
-1 &nbsp; Dwa pliki są równe, pokaż listę znaku równości
-2 &nbsp; Dwa pliki są równe, pokaż znak równości z „TXT” pod nim na liście
-0 &nbsp; Te dwa pliki są różne
--1 &nbsp; Nie można otworzyć co najmniej jednego z plików
--2 &nbsp; Porównanie przerwane
+1 &nbsp; Dwa pliki są równe, pokaż listę znaku równości <br />
+2 &nbsp; Dwa pliki są równe, pokaż znak równości z „TXT” pod nim na liście <br />
+0 &nbsp; Te dwa pliki są różne <br />
+-1 &nbsp; Nie można otworzyć co najmniej jednego z plików <br />
+-2 &nbsp; Porównanie przerwane <br />
 -3 &nbsp; Nie można porównać pliku z tą funkcją, przejdź do następnej wtyczki. Przykład: wtyczka, która porównuje dwa pliki Worda według zawartości (nawet jeśli metadane są różne) musi zwrócić -3, jeśli co najmniej jeden z dwóch plików nie jest plikiem Worda
 100 lub więcej &nbsp; Oba pliki są równe. Plik wtyczki zawiera zasób ikony 16x16 z tym identyfikatorem numerycznym, który ma zostać załadowany przez
 :: LoadImage(DllHandle,MAKEINTRESOURCE(id),IMAGE_ICON,16,16,LR_SHARED);
@@ -887,7 +887,7 @@ który zostanie wyświetlony między dwoma plikami. Ikona musi zawierać 16-kolo
 
 '''Uwagi:'''
 
-- Nie zwracaj 0 (różne pliki), jeśli dwa pliki są identyczne binarnie (zawierają dokładnie te same dane) tylko dlatego, że wtyczka nie może ich porównać - zakłóciłoby to normalną funkcję porównywania. Zamiast tego zwróć -3.
+- Nie zwracaj 0 (różne pliki), jeśli dwa pliki są identyczne binarnie (zawierają dokładnie te same dane) tylko dlatego, że wtyczka nie może ich porównać - zakłóciłoby to normalną funkcję porównywania. Zamiast tego zwróć -3. <br /> 
 - Zaleca się, aby najpierw dokonać porównania binarnego, jeśli wtyczka jest przeznaczona dla szerokiego zakresu plików, aby użytkownik mógł użyć *.* jako typu pliku. Przykład_ Zobacz naszą przykładową wtyczkę „filesys” (porównanie tekstu), która dokonuje porównania binarnego, dopóki nie znajdzie pierwszej różnicy, a następnie kontynuuje korzystanie z metody porównywania tekstu.
 
 
@@ -1039,51 +1039,51 @@ oryginał = przetłumaczony
 
 Przykład:
 
-[deu]
-kbytes=kbytes
-name=Name
-size=Grösse
-creationdate=Erstelldatum
-creationtime=Erstellzeit
-writedate=Aenderungsdatum
-writetime=Aenderungszeit
-accessdate=Zugriffsdatum
-accesstime=Zugriffszeit
-attributes=Attribute
-archive=Archiv
-read only=Nur lesen
-hidden=versteckt
-system=System
-compressed=komprimiert
-encrypted=verschlüsselt
-sparse=mager
-versionstring=Versionsstring
-versionnr=Versionsnr
-file type=Dateityp
-file=Datei
-folder=Ordner
-reparse point=symbolischer Link
+ [deu]
+ kbytes=kbytes
+ name=Name
+ size=Grösse
+ creationdate=Erstelldatum
+ creationtime=Erstellzeit
+ writedate=Aenderungsdatum
+ writetime=Aenderungszeit
+ accessdate=Zugriffsdatum
+ accesstime=Zugriffszeit
+ attributes=Attribute
+ archive=Archiv
+ read only=Nur lesen
+ hidden=versteckt
+ system=System
+ compressed=komprimiert
+ encrypted=verschlüsselt
+ sparse=mager
+ versionstring=Versionsstring
+ versionnr=Versionsnr
+ file type=Dateityp
+ file=Datei
+ folder=Ordner
+ reparse point=symbolischer Link
 
-[fra]
-name=Nom
-size=Taille
-creationdate=date de création
-creationtime=temps de création
-writedate=date d'écriture
-writetime=temps d'écriture
-accessdate=date d'accès
-accesstime=temps d'accès
-attributes=attributs
-archive=archive
-read only=lecture seule
-hidden=caché
-system=système
-compressed=compressé
-encrypted=crypté
-sparse=maigre
-versionstring=version(texte)
-versionnr=N° version
-file type=type fichier
+ [fra]
+ name=Nom
+ size=Taille
+ creationdate=date de création
+ creationtime=temps de création
+ writedate=date d'écriture
+ writetime=temps d'écriture
+ accessdate=date d'accès
+ accesstime=temps d'accès
+ attributes=attributs
+ archive=archive
+ read only=lecture seule
+ hidden=caché
+ system=système
+ compressed=compressé
+ encrypted=crypté
+ sparse=maigre
+ versionstring=version(texte)
+ versionnr=N° version
+ file type=type fichier
 
 <br /><br />
 
