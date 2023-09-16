@@ -1072,7 +1072,7 @@ Za pomocą tego okna dialogowego można porównać ze sobą dwa katalogi, w tym 
 
 Oto opis elementów okna dialogowego:
 
-:: [[FileSync-Zapis.png]]&nbsp; &nbsp; Zapisz katalogi i ustawienia (opcjonalnie) w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]]. Lista jest posortowana według nazwy. Nie można zapisać połączeń FTP. „Tylko wybrane” zostanie zapisane w osobnym pliku listy – zostaniesz poproszony o jego nazwę. Można otworzyć za pomocą F2.
+:: [[https://github.com/althil/pl-TC/blob/main/doc/Sync-Zapis.png]]&nbsp; &nbsp; Zapisz katalogi i ustawienia (opcjonalnie) w [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]]. Lista jest posortowana według nazwy. Nie można zapisać połączeń FTP. „Tylko wybrane” zostanie zapisane w osobnym pliku listy – zostaniesz poproszony o jego nazwę. Można otworzyć za pomocą F2.
 
 :: *.* &nbsp; &nbsp;Symbole wieloznaczne umożliwiające uwzględnienie/wykluczenie określonych typów plików. Zobacz [[przyciski#zaznaczanie plików|Wybierz pliki]], jak włączać/wyłączać pliki za pomocą symboli wieloznacznych. Wstępnie zdefiniowane filtry nie są obecnie obsługiwane.
 
