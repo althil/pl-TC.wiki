@@ -825,7 +825,7 @@ Z tego okna można zmienić nazwę wybranej listy plików w Total Commanderze. Z
 
 : '''Duże/małe litery''' &nbsp; Konwertuje wielkość liter całego ciągu na wielkie litery/małe litery/pierwsza litera wielka, pozostałe małe. Funkcja ta jest stosowana PO zastosowaniu maski zmiany nazw i funkcji szukaj&zastąp. Użyj [U], [L] oraz [n] Symbole zastępcze poddają konwersji tylko niektóre części nazwy na duże/małe litery!
 
-: &nbsp; &nbsp; Otwiera menu kontekstowe z następującymi opcjami:
+: [[https://github.com/althil/pl-TC/blob/main/doc/MRTMENU.gif]] &nbsp; &nbsp; Otwiera menu kontekstowe z następującymi opcjami:
 : &nbsp; '''Ładowanie nazwy z pliku:''' Określa plik tekstowy, z którego powinny być załadowane nowe nazwy
 : &nbsp; '''Edycja nazw:''' Zapisuje bieżące nazwy docelowe w pliku tekstowym, edytuje je i wkleja z powrotem.
 : &nbsp; '''Konfiguracja edytora:''' Wybierz inny edytor do edycji plików. Upewnij się, że edytor zapisuje jako zwykły tekst!
@@ -848,7 +848,7 @@ Z tego okna można zmienić nazwę wybranej listy plików w Total Commanderze. Z
 : '''<nowiki><</nowiki>Lista plików>''' &nbsp; Zmodyfikowane nazwy pokazano w kolumnie '''Nowa nazwa'''. Wszystkie zmiany w powyższych polach są natychmiast pokazane w tej kolumnie, lecz pliki nie są faktycznie zmienione aż do momentu naciśnięcia przycisku '''Rozpocznij!'''. Jeżeli maska <!--??-->zmiany nazwy zawiera błąd, jest wyświetlany jest strumień '''<nowiki><</nowiki>Błąd!>'''.
 : &nbsp; Poszczególne pozycje mogą być przenoszone w górę/w dół za pomocą przeciągnij&upuść lub klawiszami Shift+Kursor. Jest to przydatne do zmiany kolejności pliku dla funkcji licznika.
 
-: &nbsp; (następny krok) &nbsp; Ładuje wyniki zmiany nazwy w następnym etapie zmiany nazwy. Przydatne, jeżeli chcesz zastosować wiele reguł Zmiany nazwy w tym samym zestawie plików. Skrót: F5.
+: [[https://github.com/althil/pl-TC/blob/main/doc/RELOAD16.gif]] (następny krok) &nbsp; Ładuje wyniki zmiany nazwy w następnym etapie zmiany nazwy. Przydatne, jeżeli chcesz zastosować wiele reguł Zmiany nazwy w tym samym zestawie plików. Skrót: F5.
 : '''Start!''' &nbsp; Rozpoczyna zmieniać nazwy plików. Nie będzie ostrzeżenia jeżeli występują konflikty nazw.
 : '''Cofnij''' &nbsp; Próbuje cofnąć operację Zmiany nazwy w odwrotnej kolejności (najpierw ostatnio zmienione pliki). Działa to również PO zamknięciu Narzędzia wielokrotnej zmiany nazwy! Wystarczy je ponownie otworzyć z dowolnego pliku(ów).
 : '''Lista wyników''' &nbsp; Tworzy sprawozdanie ze zmiany nazwy plików.
