@@ -1102,7 +1102,7 @@ Tryb wewnętrznego porównania [=tc.compare as text] porównuje dwa pliki jako z
 :: = &nbsp; &nbsp; Pokazuje pliki, które są uważane za równe z bieżącymi ustawieniami porównywania.
 :: ≠ &nbsp; &nbsp; Pokazuje pliki, które wyglądają na różne, ale bez domyślnego kierunku kopiowania (np. ta sama data/godzina lub zignorowana data/godzina).
 Powyższe symbole pojawiają się również na liście porównywanych plików, pomiędzy porównywanymi plikami. Na tej liście pojawiają się trzy dodatkowe symbole:
-:: [[https://github.com/althil/pl-TC/blob/main/doc/Sync-comp.png]] &nbsp; &nbsp; Pojawia się tylko podczas porównywania serwera FTP z katalogiem lokalnym. Oznacza to, że pliki są identyczne tylko wtedy, gdy plik zdalny jest plikiem tekstowym na serwerze uniksowym. Aby uzyskać szczegółowe informacje, przeczytaj artykuł [[przyciski#synchronizacja katalogów i serwerów ftp |Synchronizuj katalogi i serwery FTP]].
+:: [[https://github.com/althil/pl-TC/blob/main/doc/EQTXT.gif]] &nbsp; &nbsp; Pojawia się tylko podczas porównywania serwera FTP z katalogiem lokalnym. Oznacza to, że pliki są identyczne tylko wtedy, gdy plik zdalny jest plikiem tekstowym na serwerze uniksowym. Aby uzyskać szczegółowe informacje, przeczytaj artykuł [[przyciski#synchronizacja katalogów i serwerów ftp |Synchronizuj katalogi i serwery FTP]].
 :: ❓ &nbsp; &nbsp; Pojawia się tylko podczas porównywania według zawartości, przed faktycznym porównaniem pary plików.
 :: Ø &nbsp; &nbsp; Przekreślone kółko jest wyświetlane dla plików, które są wykluczone z synchronizacji, np. dla plików, które różnią się tylko wielkością liter jak aa.txt i AA.txt.
 
