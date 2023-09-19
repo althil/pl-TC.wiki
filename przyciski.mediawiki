@@ -1178,13 +1178,13 @@ Po otwarciu okna dialogowego, Total Commander będzie wykonywał automatycznie k
 
 :: '''Czcionka Wybiera''' &nbsp; czcionkę dla dwóch okien listy.
 
-:: &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
+:: [[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES.gif]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
 
-:: &nbsp; Kontynuuje wyszukiwanie
+:: [[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES2.gif]] &nbsp; Kontynuuje wyszukiwanie
 
-:: &nbsp; Pokazuje dwa okna nad sobą
+:: [[https://github.com/althil/pl-TC/blob/main/doc/ONTOP.gif]] &nbsp; Pokazuje dwa okna nad sobą
 
-:: &nbsp; Otwiera okno dialogowe w celu zapisania zmienionego pliku(ów).
+:: [[https://github.com/althil/pl-TC/blob/main/doc/COMPSAVE.gif]] &nbsp; Otwiera okno dialogowe w celu zapisania zmienionego pliku(ów).
 
 :: '''Tryb edycji''' &nbsp; Umożliwia bezpośrednie edytowanie plików. Obsługiwane są pliki tekstowe oraz unicode. Oba pliki są automatycznie synchronizowane. Nowo dodane i zmienione linie otrzymują numer 0, a pozostałe linie zachowują swoją oryginalną numerację. Przy zamykaniu lub wykonywaniu ponownego porównywania, wyświetlane jest pytanie o zapisanie zmienionych plików. Przy zapisywaniu, typ końca wiersza (Windows, Unix, Mac) jest określony przez większość końców wiersza oryginalnego pliku, np. jeśli oryginalny plik zawierał końce wiersza Windows i tylko kilka końców wiersza Unix, zapisany plik zawiera tylko końce wiersza Windows. Przejście do trybu edycji umożliwia klawisz F6.
 
