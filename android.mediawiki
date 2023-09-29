@@ -266,11 +266,11 @@ Na urządzeniach z klawiaturą lub podczas korzystania z klawiatury Bluetooth pr
 '''2'''  Zmień nazwę <br />
 '''4'''  Edytuj <br />
 '''5/6'''  Kopiuj/Przenieś <br />
-'''7'''  Nowy folder 
+'''7'''  Nowy folder <br />
 '''8'''  Usuń <br />
 '''9'''  Sortuj listę <br />
 '''0'''  PageDown <br />
-'''SPACJA'''  Wybierz pojedynczy plik 
+'''SPACJA'''  Wybierz pojedynczy plik <br />
 '''+/-'''  Wybierz okno dialogowe <br />
 '''*'''  Odwróć zaznaczenie (pliki + foldery) <br />
 '''ENTER'''  Otwórz plik/folder <br />
