@@ -362,7 +362,7 @@ To okno dialogowe pozwala zmienić ustawienia przycisku.
 131 - Strona w górę <br />
 132 - Strona w dół <br />
 133 - Informacje o systemie <br />
-134 - Klawiatura do szybkiego wyszukiwania <br />
+134 - Szybkie wyszukiwanie z klawiatury <br />
 135 - Rozpakuj wszystkie zaznaczone <br />
 136 - Nowy plik (UTF-8) <br />
 137 - TC Media Player <br />
@@ -396,7 +396,7 @@ To okno dialogowe pozwala zmienić ustawienia przycisku.
 
 ==== Dostępne parametry: ====
 
-(Dozwolone wiele linii, jeden parametr na wiersz!)
+(Dozwolone wiele linii, jeden parametr na linie!)
 
 '''file:/path/name '''<br />
 Wyślij nazwę pliku jako adres URL
@@ -414,7 +414,7 @@ Ustawianie jawnego typu MIME
 Ustaw dodatkowe pole nazwy android.intent.extra.NAME z danymi wartości
 
 '''extra0:NAME:data '''<br />
-Ustaw dodatkowe pole nazwy NAZWA z danymi wartości
+Ustaw dodatkowe pole nazwy NAME z danymi wartości
 
 '''extra2:NAME:data '''<br />
 Dodatkowe pole wymagające listy ciągów znaków
@@ -452,12 +452,12 @@ Wewnętrzny edytor umożliwia edycję małych plików w formacie Ansi i Unicode.
 
 * '''Zapisz:''' Zapisz bieżący plik
 * '''Zapisz jako:''' Zapisz pod inną nazwą
-* '''Zamyknij:''' Zamknij edytor bez zapisywania
+* '''Zamknij:''' Zamknij edytor bez zapisywania
 * '''Ustawienia:''' Wybieranie czcionki, kolorów i zawijania wyrazów
 * '''Znajdź:''' Znajdowanie tekstu
 * '''Znajdź następny:''' Kontynuuj wyszukiwanie
 
-Nota: Kopiowanie/wklejanie można wykonać za pomocą menu kontekstowego
+Nota: Kopiowanie/Wklejanie można wykonać za pomocą menu kontekstowego
 
 
 == Wtyczki ==
@@ -466,9 +466,9 @@ Dostęp do wtyczek można uzyskać za pośrednictwem ekranu głównego.
 
 Obecnie dostępne są następujące wtyczki:
 
-[[android#zainstalowana wtyczka apps | Zainstalowana wtyczka Apps (preinstalowana)]]<br />
-[[android#wtyczka ftp| Wtyczka FTP]] <br />
-[[android#wtyczka lan| Wtyczka LAN]] <br />
+* [[android#zainstalowana wtyczka apps | Zainstalowana wtyczka Apps (preinstalowana)]]<!--<br />-->
+* [[android#wtyczka ftp| Wtyczka FTP]] <!--<br />-->
+* [[android#wtyczka lan| Wtyczka LAN]] <!--<br />-->
 <br />
 
 
