@@ -490,7 +490,7 @@ Można na nich wykonać następujące operacje:
 
 Wtyczka ftp pozwala na nawiązywanie połączeń z serwerami ftp.
 
-Stuknij w <Nowe połączenie> aby utworzyć nowe połączenie. Następnie wprowadź nazwę połączenia.<br />
+Stuknij w <nowiki><</nowiki>Nowe połączenie> aby utworzyć nowe połączenie. Następnie wprowadź nazwę połączenia.<br />
 Możesz teraz określić nazwę i port serwera, użytkownika, hasło, zdalny katalog, polecenia wysyłane podczas łączenia (oddziel wiele poleceń przez ;), typ serwera, zaporę, tryb pasywny i kodowanie nazwy pliku.
 
 ;Połączenie
