@@ -540,8 +540,9 @@ Jeśli nie masz uprawnień administratora:
 
 - utwórz nową zakładkę ze ścieżką /data/data/com.ghisler.android.TotalCommander, lub
 - utwórz nowy przycisk typu "Zmień katalog" za pomocą polecenia /data/data/com.ghisler.android.TotalCommander
-
 <br />
+
+
 === Resetowanie hasła głównego FTP lub LAN ===
 
 Jeśli zapomniałeś hasła głównego FTP lub LAN lub przez pomyłkę wprowadziłeś hasło główne, np. potwierdzając puste hasło:
@@ -549,37 +550,40 @@ Jeśli zapomniałeś hasła głównego FTP lub LAN lub przez pomyłkę wprowadzi
 Przejdź do folderu /data/data/com.ghisler.android.TotalCommander/shared_prefs/ i otwórz plik TotalCommander.xml.
 
 Klucz "AESVerify" jest używany jako hasło główne. Możesz usunąć ten klucz lub cały plik TotalCommander.xml. Następnie musisz zamknąć i ponownie otworzyć TC.
-
 <br />
+
+
 === Usuwanie pliku z zaszyfrowanymi hasłami ===
 
 Przejdź do folderu /data/data/com.ghisler.android.TotalCommander/shared_prefs/ i usuń plik plugin_pass_WebDAV.xml
 
-Następnie musisz jakoś wyjąć Total Commandera z pamięci, na przykład za pomocą zabójcy zadań lub restartu.
-
+Następnie musisz jakoś wyjąć Total Commandera z pamięci, na przykład za pomocą <span title="zabójcy zadań">task killer</span> lub <span title=reboot>restartu</span>.
 <br />
+
+
 === Tworzenie pliku dziennika FTP ===
 
 Możesz utworzyć plik dziennika, aby zobaczyć, co się dzieje podczas korzystania z wtyczki FTP.
 
-# Przejdź do ekranu głównego (dotknij ikony domu)
+# Przejdź do ekranu głównego (dotknij ikony <span title=house>domu</span>)
 # Stuknij w kartę SD
-# Sprawdź, czy folder .TotalCommander istnieje. Jeśli nie, utwórz go za pomocą przycisku "Utwórz nowy folder".
+# Sprawdź, czy folder <tt>.TotalCommander</tt> istnieje. Jeśli nie, utwórz go za pomocą przycisku <span title='Create new folder'>"Utwórz nowy folder"</span>.
 # Otwórz ten folder
 # Przytrzymaj palec na linii znajdującej się najwyżej (..), aż pojawi się menu kontekstowe
-# Stuknij w "Nowy plik tekstowy"
+# Stuknij w <span title='New text file'>"Nowy plik tekstowy"</span>
 # Wpisz nazwę: log.txt
 # Zamknij program Total Commander za pomocą menu i uruchom go ponownie
-
 <br />
+
+
 === Zapis do chronionego systemu plików ===
 
 Aby móc zapisywać w chronionym systemie plików, takim jak /system/app, istnieją trzy warunki:
 
-* System plików musi być odczytywany/zapisywany. Aby zmienić go z tylko do odczytu, dodaj przycisk do paska przycisków:<br />
-'''Typ przycisku: Polecenie'''<br />
-'''wewnętrzne Polecenie: 119'''<br />
-Przycisk pokaże "r" dla systemów plików tylko do odczytu, "rw" dla odczytu + zapisu. Możesz go dotknąć, aby zmienić stan.<br />
+* System plików musi być odczytywany/zapisywany. Aby zmienić go z tylko do odczytu, dodaj przycisk do paska przycisków: <br />
+'''Typ przycisku: Polecenie wewnętrzne''' <br />
+'''Polecenie: 119''' <br />
+Przycisk pokaże "r" dla systemów plików tylko do odczytu, "rw" dla odczytu+zapisu. Możesz go dotknąć, aby zmienić stan. <br />
 Zauważ, że Android używa oddzielnych systemów plików dla niektórych folderów, takich jak /data!
 
 * Folder, w którym pracujesz, musi również umożliwiać zapis! Możesz sprawdzić uprawnienia do folderu, przytrzymując palec na folderze, aż pojawi się menu kontekstowe, a następnie otwórz właściwości.
