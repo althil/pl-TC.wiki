@@ -275,7 +275,7 @@ Na urządzeniach z klawiaturą lub podczas korzystania z klawiatury Bluetooth pr
 '''*'''  Odwróć zaznaczenie (pliki + foldery) <br />
 '''ENTER'''  Otwórz plik/folder <br />
 '''# / @'''  Właściwości <br />
-'''ESC/Backspace''' w górę o jeden poziom <br />
+'''ESC/Backspace''' W górę o jeden poziom <br />
 
 
 == Pasek przycisków ==
@@ -331,56 +331,65 @@ To okno dialogowe pozwala zmienić ustawienia przycisku.
 100 - Historia <br />
 101 - Zakładki <br />
 102 - Szukaj <br />
-103 - Wyjście <br />
+103 - Zakończ <br />
 104 - Nowy folder <br />
-105 - Konfiguracja <br />
+105 - Konfiguruj <br />
 106 - Właściwości <br />
 107 - Kopiuj do schowka <br />
 108 - Wytnij do schowka <br />
 109 - Wklej ze schowka <br />
-110 - Wybierz <br />
+110 - Zaznacz <br />
 111 - Kopiuj <br />
-112 - Paczka <br />
+112 - Spakuj <br />
 113 - Usuń <br />
-114 - Sortuj <br />
-115 - Oblicz zajęte miejsce <br />
+114 - Sortuj Rosnąco <br />
+115 - Oblicz ilość zajętego miejsca <br />
 116 - Nowy plik <br />
 117 - Katalog domowy <br />
-118 - Przeładuj <br />
-119 - Ponowne zamontowanie (wymaga dostępu administratora) <br />
-120 - Folder nadrzędny <br />
-121 - Skopiuj nazwy do schowka <br />
+118 - Odśwież <br />
+119 - Zamontuj (wymaga konta root) <br />
+120 - Katalog nadrzędny <br />
+121 - Kopiuj nazwę do schowka <br />
 122 - Pełne nazwy do schowka <br />
 123 - Zapisz nazwy do pliku <br />
 124 - Pełne nazwy do pliku <br />
-125 - Ignoruj listę włączoną / wyłączoną <br />
-126 - Wróć <br />
-127 - Idź do przodu <br />
-128 - Pokaż ukryte pliki / foldery <br />
+125 - Lista ignorowanych wł./wył. <br />
+126 - Do tyłu <br />
+127 - Do przodu <br />
+128 - Pokaż ukryte pliki/katalogi <br />
 129 - Zmień nazwę <br />
-130 - Przeładuj (MTP + PC)<br />
+130 - Odśwież (MTP->PC) <br />
 131 - Strona w górę <br />
 132 - Strona w dół <br />
 133 - Informacje o systemie <br />
 134 - Klawiatura do szybkiego wyszukiwania <br />
-135 - Rozpakuj wszystkie wybrane <br />
+135 - Rozpakuj wszystkie zaznaczone <br />
 136 - Nowy plik (UTF-8) <br />
 137 - TC Media Player <br />
-138 - Zagraj w wybrane <br />
-139 - Kolejka wybrana <br />
-140 - Wybrano grę (sortuj: kolejność losowa) <br />
-141 - Wybrano Play (Powtórz wszystko (pętla)) <br />
-142 - Zagraj wybrane (Sortuj: kolejność losowa, Powtórz wszystko (pętla))<br />
-143 - Wybrano kolejkę (Sortuj: kolejność losowa)<br />
-144 - Według nazwy, rosnąco <br />
-145 - Według nazwy, malejąco <br />
-146 - Przez rozszerzenie <br />
-147 - Przez rozszerzenie <br />
-148 - Według rozmiaru , rosnąco <br />
-149 - Według rozmiaru, malejąco <br />
-150 - Według daty/godziny, rosnąco <br />
-151 - Według daty / godziny, malejąco <br />
-152 - Również Sortuj foldery <br />
+138 - Odtwarzaj wybrane <br />
+139 - Dodaj wybrane do kolejki <br />
+140 - Odtwarzaj wybrane (Sortowanie: kolejność losowa) <br />
+141 - Odtwarzaj wybrane (Powtórz wszystkie (pętla)) <br />
+142 - Odtwarzaj wybrane (Sortowanie: kolejność Losowa, Powtórz wszystkie (pętla))<br />
+143 - Dodaj wybrane do kolejki (Sortowanie: kolejność Losowa)<br />
+144 - Według nazwy, Rosnąco <br />
+145 - Według nazwy, Malejąco <br />
+146 - Według rozszerzenia <br />
+147 - Według rozszerzenia <br />
+148 - Według rozmiaru , Rosnąco <br />
+149 - Według rozmiaru, Malejąco <br />
+150 - Według daty/czasu, Rosnąco <br />
+151 - Według daty/czasu, Malejąco <br />
+152 - Sortuj również katalogi <br />
+153 - Przełączanie skrótów klawiszowych (4=edycja, 5=kopiowanie...) <br />
+154 - Klawiatura (nie skróty) do szybkiego wyszukiwania <br />
+155 - Zakończ (killProcess) <br />
+156 - Przełącz do innego panelu <br />
+157 - Ustaw bieżący katalog w innym panelu do bieżącego katalogu w tym panelu <br />
+158 - Narzędzie wielokrotnej zmiany nazwy <br />
+159 - Jasny/Ciemny <br />
+160 - Katalog nadrzędny + ↑↑ <br />
+161 - Porónaj wybrane pliki <br />
 500 - Menu główne
 <br /><br />
 
