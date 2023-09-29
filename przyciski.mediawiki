@@ -1298,7 +1298,7 @@ Funkcja synchronizacji ustawia definicję daty/godziny pliku '''lokalnego''', ab
 '''Rozwiązanie:''' Kiedy Total Commander przesyła plik na serwer FTP, a plik ma taką samą nazwę ale z inną literą już istnieje na serwerze, przesłany plik otrzyma nazwę już istniejącego pliku. Pozwala to uniknąć, że dwa pliki o tej samej nazwie będą istnieć w tym samym katalogu. Jeżeli chcesz przesłać inną nazwę pliku z pliku, musisz najpierw usunąć plik docelowy (zaznacz+menu prawego kliknięcia->usuń). Dla plików, które nie istnieją już na serwerze, można wybrać, czy plik powinien być przesłany bez zmiany nazwy, lub z nazwą przekształconą na małe litery.
 
 '''Problem:''' Magazyn urządzeń Unix '''''pliki tekstowe''''' w inny sposób niż urządzenia DOS/Windows. Urządzenia Unix zapisują znak końca wiersza w pojedynczym znaku, natomiast DOS/Windows używa dwóch znaków (powrót karetki / wysunięcie wiersza). W związku z tym pliki tekstowe (w tym HTML) są mniejsze w Uniksie niż w urządzeniach DOS!
-'''Rozwiązanie:''' Kiedy Total Commander wykryje dwa pliki z takim samym znacznikiem czasu, ale różnej wielkości, liczy znak końca wiersza lokalnych plików i określa rozmiar pliku tekstowego w stylu Uniks. Jeżeli rozmiary pasują, pojawi się symbol funkcji Synchronizacji 
+'''Rozwiązanie:''' Kiedy Total Commander wykryje dwa pliki z takim samym znacznikiem czasu, ale różnej wielkości, liczy znak końca wiersza lokalnych plików i określa rozmiar pliku tekstowego w stylu Uniks. Jeżeli rozmiary pasują, pojawi się symbol funkcji Synchronizacji [[https://github.com/althil/pl-TC/blob/main/doc/EQTXT.gif]]
 
 Aby uzyskać więcej informacji, zobacz [[przyciski#dialog box: synchronize directories|Synchronizacja katalogów]] okno dialogowe.
 <br /><br />
