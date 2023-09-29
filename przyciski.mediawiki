@@ -1158,7 +1158,7 @@ Tutaj można rozpocząć aktualnie operację synchronizacji. Można określić k
 :: '''OK''' &nbsp; &nbsp; Rozpoczyna wybrane operacje. Przytrzymaj klawisz Shift, aby bezpośrednio usunąć pliki, jeżeli jest włączony kosz.
 
 Zobacz również: Okno dialogowe [[przyciski#okno dialogowe: synchronizacja katalogów|Synchronizacja katalogów]]
-<br /><br />
+<br /><br /><br />
 
 
 <a id="Okno-dialogowe:-Porównaj-według-zawartości">'''Okno dialogowe: Porównaj według zawartości'''</a>
