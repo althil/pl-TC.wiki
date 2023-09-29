@@ -255,24 +255,26 @@ Menu kontekstowe są wywoływane przez przytrzymanie palca/pióra przez około 1
 
 Menu plików lokalnych zawiera polecenia Zmień nazwę, Właściwości, Kopiuj/Przenieś do schowka, Wklej tutaj.
 
-Wszystkie przyciski zdefiniowane przez użytkownika mają również menu kontekstowe, aby je zmienić lub usunąć
+Wszystkie przyciski zdefiniowane przez użytkownika mają również menu kontekstowe, aby je zmienić lub usunąć .
 
 
 == Skróty klawiaturowe ==
 
 Na urządzeniach z klawiaturą lub podczas korzystania z klawiatury Bluetooth program Total Commander obsługuje następujące skróty klawiaturowe:
 
-'''1''' PageUp <br />
-'''2''' Zmień nazwę <br />
-'''4''' Edytuj <br />
-'''5/6''' Kopiuj/Przenieś <br />
-'''7''' Nowy folder 8 Usuń <br />
-'''9''' Sortuj listę <br />
-'''0''' PageDown <br />
-'''SPACJA''' Wybierz pojedynczy plik +/- Wybierz okno dialogowe <br />
-'''+/-'''  Odwróć zaznaczenie (pliki + foldery) <br />
-'''ENTER''' Otwórz plik/folder <br />
-'''# / @''' Właściwości <br />
+'''1'''  PageUp <br />
+'''2'''  Zmień nazwę <br />
+'''4'''  Edytuj <br />
+'''5/6'''  Kopiuj/Przenieś <br />
+'''7'''  Nowy folder 
+'''8'''  Usuń <br />
+'''9'''  Sortuj listę <br />
+'''0'''  PageDown <br />
+'''SPACJA'''  Wybierz pojedynczy plik 
+'''+/-'''  Wybierz okno dialogowe <br />
+'''*'''  Odwróć zaznaczenie (pliki + foldery) <br />
+'''ENTER'''  Otwórz plik/folder <br />
+'''# / @'''  Właściwości <br />
 '''ESC/Backspace''' w górę o jeden poziom <br />
 
 
