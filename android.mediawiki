@@ -600,10 +600,12 @@ Wielokrotny wybór: Aby skopiować lub przenieść, spakować lub rozpakować, p
 Tworzenie nowego pliku TXT: przytrzymując ".." (katalog nadrzędny) na górze panelu może utworzyć nowy plik TXT.
 
 
-Możesz zastąpić niektóre domyślne skróty na ekranie głównym (karta SD, zdjęcia, pobrane pliki), przytrzymując palec na łączu, aż pojawi się menu kontekstowe z opcją "Zmień lokalizację". Nie można zmienić ikony.
+Możesz zastąpić niektóre domyślne skróty na ekranie głównym (karta SD, zdjęcia, pobrane pliki), przytrzymując palec na łączu, aż pojawi się menu kontekstowe z opcją <span title='Change location'>"Zmień lokalizację"</span>. Nie można zmienić ikony.
+
 
 ==Linki zewnętrzne==
-;Total Commander dla Androida
+
+; Total Commander dla Androida
 * [https://www.ghisler.com/android.htm Official Oficjalna strona domowa Total Commander na Androida]
 ** [https://www.ghisler.ch/board/viewtopic.php?t=76644 Total Commander dla Androida do pobrania bezpośrednio]
 ** [https://www.ghisler.ch/board/viewforum.php?f=22 Forum pomocy technicznej Total Commander dla Androida (oferuje również obsługę wtyczek)]
