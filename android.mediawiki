@@ -490,11 +490,11 @@ Można na nich wykonać następujące operacje:
 
 Wtyczka ftp pozwala na nawiązywanie połączeń z serwerami ftp.
 
-Stuknij w <nowiki><</nowiki>Nowe połączenie> aby utworzyć nowe połączenie. Następnie wprowadź nazwę połączenia.<br />
+Stuknij w <nowiki><</nowiki>Nowe połączenie> aby utworzyć <span title="New connection">nowe połączenie</span>. Następnie wprowadź nazwę połączenia.<br />
 Możesz teraz określić nazwę i port serwera, użytkownika, hasło, zdalny katalog, polecenia wysyłane podczas łączenia (oddziel wiele poleceń przez ;), typ serwera, zaporę, tryb pasywny i kodowanie nazwy pliku.
 
 ;Połączenie
-Stuknij w połączenie, aby się połączyć. Po nawiązaniu połączenia ikona programu pakującego zmieni się w ikonę połączenia. Użyj tej ikony, aby zmienić tryb przesyłania (binarny, tekstowy lub automatyczny) i rozłączyć. W tym samym czasie obsługiwane jest tylko jedno połączenie na panelu.
+Stuknij w <span title=connection>połączenie</span>, aby połączyć się. Po nawiązaniu połączenia ikona programu pakującego zmieni się w ikonę połączenia. Użyj tej ikony, aby zmienić tryb przesyłania (binarny, tekstowy lub automatyczny) i rozłączyć. W tym samym czasie obsługiwane jest tylko jedno połączenie na panelu.
 
 ;Typ serwera:
 Jeśli serwer nie zostanie wykryty, możesz zdefiniować typ serwera w programie Total Commander dla Windows i zaimportować go do wersji Android. Aby to zrobić, otwórz wcx_ftp.ini i poszukaj sekcji podobnej do tej: <br>
@@ -516,7 +516,7 @@ Wtyczka LAN umożliwia dostęp do często odwiedzanych serwerów w sieci LAN (si
 # Wprowadź nazwę listy, np. Server1
 # Wprowadź nazwę serwera w sieci
 
-Aby móc się połączyć, potrzebujesz rzeczywistego połączenia LAN z siecią (np. przez WLAN).
+Aby móc połączyć się, potrzebujesz rzeczywistego połączenia LAN z siecią (np. przez WLAN).
 
 
 == Problemy+rozwiązywanie problemów ==
