@@ -598,9 +598,10 @@ Ogólne | [[przyciski#znajdź pliki: zaawansowane|Zaawansowane]] | [[przyciski#z
 
 Ta strona pozwala na wyszukiwanie nazw plików, części nazw plików oraz tekstu wewnątrz plików.
 
-: '''Pole''' &nbsp; '''Znaczenie'''
-
-: '''Szukaj w:''' &nbsp; W tym polu można wprowadzić maskę wyszukiwania dla plików, które chcesz znaleźć. Znak zapytania ? oznacza dokładnie jeden znak, a gwiazdka * oznacza dowolną liczbę znaków. Wiele masek wyszukiwania może być wprowadzone, oddzielone spacjami (patrz przykłady poniżej). Wszystkie maski po znaku symbolu potoku | będą traktowane jako wykluczenie maski.
+{| <!--border="0" frame="void" rules="none"-->
+!'''Pole''' &nbsp; !!'''Znaczenie'''
+|-
+|valign="top"|'''Szukaj w:''' &nbsp; ||W tym polu można wprowadzić maskę wyszukiwania dla plików, które chcesz znaleźć. Znak zapytania ? oznacza dokładnie jeden znak, a gwiazdka * oznacza dowolną liczbę znaków. Wiele masek wyszukiwania może być wprowadzone, oddzielone spacjami (patrz przykłady poniżej). Wszystkie maski po znaku symbolu potoku | będą traktowane jako wykluczenie maski.
 : &nbsp; '''Uwaga:''' &nbsp; Nazwy ze spacjami nie muszą być umieszczone w cudzysłowach, np. List do Nowakowskiego.doc. Total Commander szuka teraz zarówno całej nazwy i indywidualnie nazwy części. Jednakże gdy używany jest znak symbolu potoku | w wykluczeniu maski, nazwy ze spacjami należy umieścić w podwójnych cudzysłowach.
 : &nbsp; Kiedy łańcuch wyszukiwania zawiera kropkę, Total Commander będzie szukać dokładnie pasującej nazwy.
 : &nbsp; Użyj Shift+Del do usunięcia nie chcianych wpisów z historii wyszukiwania.
@@ -619,71 +620,105 @@ Ta strona pozwala na wyszukiwanie nazw plików, części nazw plików oraz tekst
 : &nbsp; Wstaw "ev:" przed ciągiem wyszukiwania, aby przekazać je do wszystkiego niezmienionego. Następnie trzeba będzie użyć wszystkiej składni wyszukiwania, zobacz www.voidtools.com.
 : ('''''v>=9.12'''''): Wstaw "ed:" przed ciągiem wyszukiwania: Podobnie jak "ev:", ale szukaj tylko w katalogach określonych w polu "Szukaj w". Obsługuje również opcję "szukaj podkatalogów". Jest to obsługiwane przez poprzedzenie ścieżki:c:\Ścieżka i opcjonalnie rodzice:<nowiki><</nowiki>nr do wprowadzonego ciągu wyszukiwania.
 
-: '''Szukaj w:''' &nbsp; Tutaj można wpisać jedno lub kilka katalogów wyjściowych, oddzielonych ";". Można teraz rozpocząć wyszukiwanie wewnątrz archiwum.
+|-
+|valign="top"|'''Szukaj w:''' &nbsp; ||Tutaj można wpisać jedno lub kilka katalogów wyjściowych, oddzielonych ";". Można teraz rozpocząć wyszukiwanie wewnątrz archiwum.
 : &nbsp; ('''v>=9.12'''): Można podać nazwę pliku tekstowego (ANSI, UTF-8 lub UTF-16, dwa ostatnie z BOM) zawierające listę plików i katalogów, które mają być przeszukane, w formie @c:\ścieżka\plik listy.txt. Plik musi zawierać jedną nazwę pliku/katalogu na wiersz, albo ścieżkę bezwzględną lub względną do lokalizacji pliku listy. Plik tekstowy obsługuje również symbole wieloznaczne i wyrażenia regularne.
 : Przykładowa lista: &nbsp; Opis
-: c:\testdir\ &nbsp; Wyszukuje "c:\testdir" dla plików określonych w "szukaj"
-: c:\testdir\*.txt *.doc &nbsp; &nbsp; Wyszukuje "c:\testdir" dla plików txt i doc
-: c:\testdir\<nowiki><</nowiki>wyrażenie regularne &nbsp; Wyszukuje "c:\testdir" używając wyrażeń regularnych
-: c:\testdir\filename.txt &nbsp; Wyszukuje tylko dla "nazwa_pliku.txt" w "c:\testdir"
+: c:\testdir\  &nbsp;  Wyszukuje "c:\testdir" dla plików określonych w "szukaj"
+: c:\testdir\*.txt *.doc  &nbsp; &nbsp;  Wyszukuje "c:\testdir" dla plików txt i doc
+: c:\testdir\<nowiki><</nowiki>wyrażenie regularne  &nbsp;  Wyszukuje "c:\testdir" używając wyrażeń regularnych
+: c:\testdir\filename.txt  &nbsp;  Wyszukuje tylko dla "nazwa_pliku.txt" w "c:\testdir"
 : &nbsp; ('''''v>=9.12'''''): Umieść '>' znak w tym polu przed zapisaniem wyszukiwania zachowanego pola "Szukaj w" odznaczonego, podczas ładowania zapisanego wyszukiwania.
 
-: '''>>''' &nbsp; Wybierz katalog początkowy dla wyszukiwania.
+|-
+|'''>>''' &nbsp; ||Wybierz katalog początkowy dla wyszukiwania.
 
-: '''Napędy''' &nbsp; Wybiera napęd(y), które chcesz wyszukać. Można wybrać wiele napędów.
+|-
+|'''Napędy''' &nbsp; ||Wybiera napęd(y), które chcesz wyszukać. Można wybrać wiele napędów.
 
-: '''RegEx''' &nbsp; Szukaj w nazwach plików przy użyciu [[TC-box#wyrażenia regularne|wyrażeń regularnych]].
+|-
+|'''RegEx''' &nbsp; ||Szukaj w nazwach plików przy użyciu [[TC-box#wyrażenia regularne|wyrażeń regularnych]].
 
-'''Wyszukiwanie tylko w wybranych katalogach/plikach'''
-: &nbsp; Wyszukuje tylko w wybranych plików i katalogów w oknie pliku aktywnego Total Commandera. Pozwala uwzględnić/wykluczyć poszczególne pliki i katalogi z wyszukiwania. Obecnie nie jest dostępne w "Szukaj w osobnym procesie" (Alt+Shift+F7).
-
-: '''Wszystko''' &nbsp; Użyj programu "Wszystko", aby wyszukać NTFS sformatowanych dysków. Narzędzie daje dostęp do wewnętrznego indeksu plików (Master File Table, MFT) na dysku sformatowanym w systemie NTFS. Dlatego działa to bez własnego tworzenia czasochłonnego indeksu wyszukiwania. Jednak MFT zawiera tylko nazwy pliku. Szukanie innych atrybutów pliku takich jak rozmiar, pole zawartości wtyczki lub zawartość pliku nie jest przyspieszane.
-
-: '''Szukaj archiwów''' &nbsp; Umożliwia wyszukiwanie w plikach z rozszerzeniem ZIP, ARJ, LZH, RAR, TAR, GZ, CAB and ACE. Tekst może być również wyszukiwany w archiwach! Pliki są rozpakowywane, wyszukiwane i usuwane w locie.
-
-'''Szukaj podkatalogów'''
+|-
+|colspan="2"|
+|-
+|colspan="2"|'''Wyszukiwanie tylko w wybranych katalogach/plikach'''
+|-
+|
+|Wyszukuje tylko w wybranych plików i katalogów w oknie pliku aktywnego Total Commandera. Pozwala uwzględnić/wykluczyć poszczególne pliki i katalogi z wyszukiwania. Obecnie nie jest dostępne w "Szukaj w osobnym procesie" (Alt+Shift+F7).
+|-
+|colspan="2"|
+|-
+|'''Wszystko''' &nbsp; ||Użyj programu "Wszystko", aby wyszukać NTFS sformatowanych dysków. Narzędzie daje dostęp do wewnętrznego indeksu plików (Master File Table, MFT) na dysku sformatowanym w systemie NTFS. Dlatego działa to bez własnego tworzenia czasochłonnego indeksu wyszukiwania. Jednak MFT zawiera tylko nazwy pliku. Szukanie innych atrybutów pliku takich jak rozmiar, pole zawartości wtyczki lub zawartość pliku nie jest przyspieszane.
+|-
+|colspan="2"|
+|-
+|'''Szukaj archiwów''' &nbsp; ||Umożliwia wyszukiwanie w plikach z rozszerzeniem ZIP, ARJ, LZH, RAR, TAR, GZ, CAB and ACE. Tekst może być również wyszukiwany w archiwach! Pliki są rozpakowywane, wyszukiwane i usuwane w locie.
+|-
+|colspan="2"|
+|-
+|colspan=1|&nbsp;||'''Szukaj podkatalogów'''
 : &nbsp; Pozwala określić, gdzie szukać: Zarówno we wszystkich podkatalogach, albo tylko w katalogu bieżącym, lub do określonej głębokości w bieżącym katalogu.
-
-____
-
-: &nbsp; '''Znajdź tekst''' &nbsp; Jeżeli ta opcja jest zaznaczona, można wpisać tekst do wyszukania. Dzięki \t znajdziesz pozycje tabulacji oraz \n podziały wiersza (ENTER) w tekstach. Aby znaleźć lewy ukośnik, należy podać go dwukrotnie: \\ .
-
-: &nbsp; '''Tylko całe wyrażenia''' &nbsp; Ogranicza wyszukiwanie tylko do całych wyrażeń.
-: '''Z uwzględnieniem wielkości liter''' &nbsp; Rozpoznaje przypadki (małe lub duże litery) wyrażenia.
+|-
+|&nbsp; ||align="center"| ____
+|-
+|'''Znajdź tekst''' &nbsp; ||Jeżeli ta opcja jest zaznaczona, można wpisać tekst do wyszukania. Dzięki \t znajdziesz pozycje tabulacji oraz \n podziały wiersza (ENTER) w tekstach. Aby znaleźć lewy ukośnik, należy podać go dwukrotnie: \\ .
+|-
+|colspan="2"|
+|-
+|'''Tylko całe wyrażenia''' &nbsp; ||Ogranicza wyszukiwanie tylko do całych wyrażeń.
+|-
+|'''Z uwzględnieniem wielkości liter''' &nbsp; ||Rozpoznaje przypadki (małe lub duże litery) wyrażenia.
 : &nbsp; Przykład: '''Windows''' znajduje tylko "Windows", ale nie "WINDOWS"
-: '''RegEx (2)''' &nbsp; Szukaj w zawartości pliku za pomocą wyrażeń regularnych.
-: '''Hex''' &nbsp; Szukaj znaków szesnastkowych, np. 00 FF 12, lub mieszanych, np. "PK"0102
+|-
+|'''RegEx (2)''' &nbsp; ||Szukaj w zawartości pliku za pomocą wyrażeń regularnych.
+|-
+|'''Hex''' &nbsp; ||Szukaj znaków szesnastkowych, np. 00 FF 12, lub mieszanych, np. "PK"0102
 : &nbsp; '''Uwaga:''' Kiedy wielkość liter nie jest zaznaczona, znaki o różnej wielkości liter będzie można także znaleźć. Przykład: '''4B''' nie tylko znalezione 'K', ale również mała litera 'k' (Hex. '''6B''')
-'''Znajdź pliki NIE zawierające tekstu'''
-: &nbsp; Wyszukuje wszystkie pliki, które nie zawierają danego tekstu, ale spełniają wszystkie pozostałe kryteria wyszukiwania. Aplikacja: Wiele plików musi być modyfikowane, a tylko jeszcze nie modyfikowane powinny być pokazane.
-
-Kodowanie: Teraz można sprawdzić więcej niż jedną z następujących opcji w tym samym czasie:
-'''Zestaw znaków ANSI (Windows)'''
+|-
+|colspan="2"|'''Znajdź pliki NIE zawierające tekstu''' &nbsp;
+:::: Wyszukuje wszystkie pliki, które nie zawierają danego tekstu, ale spełniają wszystkie pozostałe kryteria wyszukiwania. Aplikacja: Wiele plików musi być modyfikowane, a tylko jeszcze nie modyfikowane powinny być pokazane.
+|-
+|colspan="2"|
+|-
+|colspan="2"|Kodowanie: Teraz można sprawdzić więcej niż jedną z następujących opcji w tym samym czasie:
+|-
+|colspan="2"|'''Zestaw znaków ANSI (Windows)'''
 : &nbsp; Używa zestawu znaków Windows z kodowaniem języka domyślnego
-: '''Zestaw znaków ASCII (DOS)''' &nbsp; Znaki specjalne, takie jak znak funta (€) są tłumaczone na ich odpowiedniki DOS (mają inne miejsce w zestawie znaków DOS niż w zestawie znaków systemu Windows).
-: '''Unicode UTF-16''' &nbsp; Szukaj w plikach Unicode. W tych przypadkach, każda litera jest kodowana przez 2 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000.
-: '''UTF8''' &nbsp; Szukaj w plikach Unicode zakodowanych UTF-8. W nich, każda litera jest kodowana przez 1 do 4 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000. Uwaga: W tej chwili wyszukiwania UTF-8 jest rozróżniana wielkość liter (ze względu na ograniczenia używanej funkcji wyszukiwania).
-: '''Office xml (docx, xlsx, odt itp.)+EPUB''' &nbsp; Wyszukiwanie w Microsoft Office, OpenOffice/LibreOffice oraz plikach EPUB, które właśnie zmieniły nazwę plików ZIP zawierające tekst HTML lub XML. Nie ma potrzeby sprawdzania opcji "Szukaj archiwów".
-: '''Wtyczki: ...''' &nbsp; Szukaj w określoej zawartości wtyczek dla tekstu podanego w "Szukanie tekstu". Użyteczne np. znajdź komentarze lub tekst pdf.
+|-
+|'''Zestaw znaków ASCII (DOS)''' &nbsp; ||Znaki specjalne, takie jak znak funta (€) są tłumaczone na ich odpowiedniki DOS (mają inne miejsce w zestawie znaków DOS niż w zestawie znaków systemu Windows).
+|-
+|'''Unicode UTF-16''' &nbsp; ||Szukaj w plikach Unicode. W tych przypadkach, każda litera jest kodowana przez 2 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000.
+|-
+|'''UTF8''' &nbsp; ||Szukaj w plikach Unicode zakodowanych UTF-8. W nich, każda litera jest kodowana przez 1 do 4 bajty. Ten format jest używany głównie w Windows NT oraz Windows 2000. Uwaga: W tej chwili wyszukiwania UTF-8 jest rozróżniana wielkość liter (ze względu na ograniczenia używanej funkcji wyszukiwania).
+|-
+|colspan="2"|'''Office xml (docx, xlsx, odt itp.)+EPUB''' &nbsp; 
+:::: Wyszukiwanie w Microsoft Office, OpenOffice/LibreOffice oraz plikach EPUB, które właśnie zmieniły nazwę plików ZIP zawierające tekst HTML lub XML. Nie ma potrzeby sprawdzania opcji "Szukaj archiwów".
+|-
+|'''Wtyczki: ...''' &nbsp; ||Szukaj w określoej zawartości wtyczek dla tekstu podanego w "Szukanie tekstu". Użyteczne np. znajdź komentarze lub tekst pdf.
+|-
+|&nbsp; ||align="center"| ____
+|-
+|'''<nowiki><</nowiki>Lista wyników>''' &nbsp; ||Pokazuje listę wszystkich plików znajdujących się w aktualnej operacji wyszukiwania. Szczegóły (data, godzina, rozmiar) są przedstawione w stopce, ze względu na ograniczoną ilość miejsca. Kliknij dwukrotnie na pliku, aby przejść do katalogu, w którym się znajduje. Aby skopiować całą listę plików do schowka, kliknij w tym okienku i naciśnij '''Ctrl+C'''.
 
-____
-
-: '''<nowiki><</nowiki>Lista wyników>''' &nbsp; Pokazuje listę wszystkich plików znajdujących się w aktualnej operacji wyszukiwania. Szczegóły (data, godzina, rozmiar) są przedstawione w stopce, ze względu na ograniczoną ilość miejsca. Kliknij dwukrotnie na pliku, aby przejść do katalogu, w którym się znajduje. Aby skopiować całą listę plików do schowka, kliknij w tym okienku i naciśnij '''Ctrl+C'''.
-
-: '''<nowiki><</nowiki>Stan wiersza>''' &nbsp; Wiersz stanu (stopka) pokazuje katalog aktualnie przeszukiwany, oraz po zakończeniu szczegóły wyszukiwania plików. Klikając na część katalogu możliwe jest pominięcie tego katalogu (po potwierdzeniu).
-
-____
-
-: '''Zasil pole listy''' &nbsp; Przesyła pliki, które znajdują się w oknie plików źródłowych, w którym mogą być podglądane, kopiowane lub nawet usuwane. Lista wyników będzie otwarta w nowej zakładce, jeżeli przytrzymasz wciśnięty klawisz Shift. F2 lub Ctrl+R, można powrócić do normalnego trybu wyświetlania plików.
+|-
+|'''<nowiki><</nowiki>Stan wiersza>''' &nbsp; ||Wiersz stanu (stopka) pokazuje katalog aktualnie przeszukiwany, oraz po zakończeniu szczegóły wyszukiwania plików. Klikając na część katalogu możliwe jest pominięcie tego katalogu (po potwierdzeniu).
+|-
+|&nbsp; ||align="center"| ____
+|-
+|'''Zasil pole listy''' &nbsp; ||Przesyła pliki, które znajdują się w oknie plików źródłowych, w którym mogą być podglądane, kopiowane lub nawet usuwane. Lista wyników będzie otwarta w nowej zakładce, jeżeli przytrzymasz wciśnięty klawisz Shift. F2 lub Ctrl+R, można powrócić do normalnego trybu wyświetlania plików.
 : &nbsp; Istnieją dwa możliwe przypadki wyszukwania w archiwach: Jeżeli wszystkie pliki zostały znalezione w jednym archiwum, pliki będą pokazane w oknie plików źródłowych. W przeciwnym razie pojawią się archiwa, same w sobie.
 
-: '''Przejdź do pliku''' &nbsp; Jeżeli wybrany plik jest na liście znalezionych plików, można przejść do katalogu tego pliku przez naciśnięcie przejdź do pliku. Będzie otwarta nowa zakładka, jeżeli przytrzymasz wciśnięty klawisz Shift.
+|-
+|'''Przejdź do pliku''' &nbsp; ||Jeżeli wybrany plik jest na liście znalezionych plików, można przejść do katalogu tego pliku przez naciśnięcie przejdź do pliku. Będzie otwarta nowa zakładka, jeżeli przytrzymasz wciśnięty klawisz Shift.
+|-
+|&nbsp; ||align="center"| ____
+|-
+|'''Rozpocznij szukanie:''' &nbsp; ||Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwane przez naciśnięcie '''ESC''' lub przycisku '''Anuluj'''.
 
-____
-
-: '''Rozpocznij szukanie:''' &nbsp; Ten przycisk rozpoczyna wyszukiwanie. Może to być przerwane przez naciśnięcie '''ESC''' lub przycisku '''Anuluj'''.
-
-: '''Anuluj''' &nbsp; Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
+|-
+|'''Anuluj''' &nbsp; ||Przerywa proces wyszukiwania lub zamyka okno dialogowe. Położenie w oknie dialogowym jest zapisywane automatycznie, gdy jest zamykane.
+|}
 <br /><br />
 
 
