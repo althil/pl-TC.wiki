@@ -120,7 +120,7 @@ Polecenie z menu , która odwraca zaznaczenie w panelu ( Odwróć zaznaczenie ).
 
 Aby zaznaczyć plik, należy kliknąć go myszą lub wskazać kursorem i nacisnąć klawisz ''insert''. Jeżeli w konfiguracji określono, że do zaznaczania używany jest prawy przycisk myszki, lewy przycisk tylko przesuwa kursor. Należy używać prawego przycisku myszki do zaznaczania elementów. Jeżeli zaznaczono folder, używając '''spacji''', pokazana jest całkowita ilość miejsca używana przez ten katalog.
 
-Można zaznaczać pliki jednym kliknięciem na ich ikonach (v>=8.5).
+Można zaznaczać pliki jednym kliknięciem na ich ikonach (wersja>=TC8.5).
 
 '''Zaznaczanie wielu kolejnych plików'''
 
