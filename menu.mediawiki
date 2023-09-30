@@ -108,25 +108,40 @@ Użyj tego okna dialogowego, aby zmienić atrybuty wybranych plików, jak równi
 '''Przeszukiwanie podkatalogów'''
 :::: Jeżeli katalogi są zaznaczone oraz wybrano tą opcję, atrybuty plików w tych podkatalogach będą również zmienione. W przeciwnym wypadku, tylko atrybuty samych katalogów zostaną zmienione.
 
-'''Archiwalny (a)''' &nbsp; &nbsp; Tutaj można zmienić stan bitu archiwum. Bit archiwum jest automatycznie ustawiany za każdym razem, podczas zmiany pliku. <br />
-'''Tylko do odczytu (r)''' &nbsp; &nbsp; Poprzez ustawienie bitu tylko do odczytu, można zapobiec przypadkowemu usunięciu ważnych plików. Total Commander może usunąć pliki z tym bitem, ale zostaniesz wcześniej poproszony o potwierdzenie. <br />
-'''Ukryty (h)''' &nbsp; &nbsp; Oznacza plik jako ukryty. Ukryte pliki nie są wyświetlane w wykazie '''katalogów'''. Total Commander może być skonfigurowany tak, aby pokazywać pliki ukryte. (Zobacz [[Konfiguracja#konfiguracja - wyświetlanie |Konfiguracja]]) <br />
-'''Systemowy (s)''' &nbsp; &nbsp; Oznacza plik jako systemowy. Pliki <!--'''IO.SYS'''--> '''PAGEFILE.S'''YS oraz <!--'''MSDOS.SYS'''--> '''SWAPFILE.SYS ''' w katalogu głównym dysku startowego są plikami systemowymi. Pliki systemowe nie mogą być przenoszone podczas optymalizacji, takiej jak '''defragmentacja'''. <br />
+'''Archiwalny (a)''' &nbsp; 
+:::: Tutaj można zmienić stan bitu archiwum. Bit archiwum jest automatycznie ustawiany za każdym razem, podczas zmiany pliku. <br />
+'''Tylko do odczytu (r)''' &nbsp;
+:::: poprzez ustawienie bitu tylko do odczytu, można zapobiec przypadkowemu usunięciu ważnych plików. Total Commander może usunąć pliki z tym bitem, ale zostaniesz wcześniej poproszony o potwierdzenie. <br />
+'''Ukryty (h)''' &nbsp; &nbsp; 
+:::: Oznacza plik jako ukryty. Ukryte pliki nie są wyświetlane w wykazie '''katalogów'''. Total Commander może być skonfigurowany tak, aby pokazywać pliki ukryte. (Zobacz [[Konfiguracja#konfiguracja - wyświetlanie |Konfiguracja]]) <br />
+'''Systemowy (s)''' &nbsp; &nbsp; 
+:::: Oznacza plik jako systemowy. Pliki <!--'''IO.SYS'''--> '''PAGEFILE.S'''YS oraz <!--'''MSDOS.SYS'''--> '''SWAPFILE.SYS ''' w katalogu głównym dysku startowego są plikami systemowymi. Pliki systemowe nie mogą być przenoszone podczas optymalizacji, takiej jak '''defragmentacja'''. <br />
 
-'''Szary''' &nbsp; &nbsp; Pozostawia atrybut niezmieniony. <br />
-'''Zaznaczone''' &nbsp; &nbsp; Ustawia atrybut dla wszystkich zaznaczonych plików. <br />
-'''Niezaznaczone''' &nbsp; &nbsp; Usuwa atrybut z zaznaczonych plików. 
+'''Szary''' &nbsp; &nbsp; 
+:::: Pozostawia atrybut niezmieniony. <br />
+'''Zaznaczone''' &nbsp; &nbsp; 
+:::: Ustawia atrybut dla wszystkich zaznaczonych plików. <br />
+'''Niezaznaczone''' &nbsp; &nbsp; 
+:::: Usuwa atrybut z zaznaczonych plików. 
 
-'''Zmiana daty/godziny''' &nbsp; Wybierz tę opcję, aby zmienić datę i godzinę plików. <br />
-'''Data''' &nbsp; &nbsp; Tutaj można wprowadzić żądaną datę. Musi być pokazywana w formacie literowym! <br />
-'''Czas''' &nbsp; &nbsp; Tutaj można wprowadzić żądaną godzinę. Można opuścić sekundy (będą one ustawione na 0) <br />
-'''Aktualne''' &nbsp; &nbsp; Wstawia aktualną datę i godzinę.
+'''Zmiana daty/godziny''' &nbsp; 
+:::: Wybierz tę opcję, aby zmienić datę i godzinę plików. <br />
+'''Data''' &nbsp; &nbsp; 
+:::: Tutaj można wprowadzić żądaną datę. Musi być pokazywana w formacie literowym! <br />
+'''Czas''' &nbsp; &nbsp; 
+:::: Tutaj można wprowadzić żądaną godzinę. Można opuścić sekundy (będą one ustawione na 0) <br />
+'''Aktualne''' &nbsp; &nbsp; 
+:::: Wstawia aktualną datę i godzinę.
 
 '''Zmiana atrybutów wtyczki:''' <br />
-'''Wtyczka''' &nbsp; &nbsp; Wybierz wtyczkę, której atrybuty chcesz zmienić. 
-'''Właściwości''' &nbsp; &nbsp; Wybierz właściwości do zmiany. Będą wymienione tylko właściwości, które mogą być zmieniane. <br />
-'''Wartość''' &nbsp; &nbsp; Wprowadź nową wartość dla tej właściwości <br />
-'''+''' &nbsp; &nbsp; Wartości właściwości mogą być odczytywane z innej wtyczki, np. ustawienie komentarza do krótkiej nazwy.
+'''Wtyczka''' &nbsp; &nbsp; 
+:::: Wybierz wtyczkę, której atrybuty chcesz zmienić. 
+'''Właściwości''' &nbsp; &nbsp; 
+:::: Wybierz właściwości do zmiany. Będą wymienione tylko właściwości, które mogą być zmieniane. <br />
+'''Wartość''' &nbsp; &nbsp; 
+:::: Wprowadź nową wartość dla tej właściwości <br />
+'''+''' &nbsp; &nbsp; 
+:::: Wartości właściwości mogą być odczytywane z innej wtyczki, np. ustawienie komentarza do krótkiej nazwy.
 
 '''F2 Ładuj/zapisz ustawienia'''
 :::: Pozwala załadować lub zapisać ustawienia sekcji "zmiana atrybutów wtyczki".
