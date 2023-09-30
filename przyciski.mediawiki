@@ -93,7 +93,7 @@ Z tego okna dialogowego można wybrać ścieżkę docelową do której chcesz sk
 
 :: '''Drukuj...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print.htm okno dialogowe] drukowania w drzewie katalogu.
 
-:: '''OK''' &nbsp; &nbsp; Zamyka okno i kopiuje wybraną ścieżkę do pola edycji.
+:: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zamyka okno i kopiuje wybraną ścieżkę do pola edycji.
 
 :: '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zmiany oryginalnej ścieżki.
 <br />
@@ -270,7 +270,7 @@ Można nawet zapakować do podkatalogu w archiwum, ale tylko przy pomocy wewnęt
 
 : '''Konfiguruj''' &nbsp; Otwiera okno dialogowe [[Konfiguracja#konfiguracja - paker|Konfiguracja - paker]].
 
-: '''OK''' &nbsp; &nbsp; Zamyka okno i uruchamia wybrany paker.
+: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zamyka okno i uruchamia wybrany paker.
 
 : '''Anuluj''' &nbsp; Zamyka okno dialogowe bez pakowania plików.
 
@@ -303,7 +303,7 @@ Z tego okna można wybrać ustawienia dla rozpakowywania plików. Te pliki są r
 '''Rozpakuj każde archiwum do oddzielnego podkatalogu (nazwa archiwum)'''
 : &nbsp; Przydatne podczas rozpakowywania wielu wybranych archiwów na raz. Każde będzie rozpakowane do katalogu, który jest tworzony w ten sposób: "nazwa pliku.zip" -> "nazwa pliku".
 
-'''OK''' &nbsp; &nbsp; Zamyka okno i rozpoczyna rozpakowywanie.
+'''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zamyka okno i rozpoczyna rozpakowywanie.
 
 '''Anuluj''' &nbsp; Zamyka okno dialogowe bez rozpakowywania plików.
 
@@ -367,7 +367,7 @@ To okno dialogowe umożliwia skonfigurowanie serwerów, które nie są rozpoznaw
 
 '''Załaduj istniejący typ...'''
 : &nbsp; Jeżeli masz już zdefiniowany specjalny typ serwera, można załadować swój ciąg(i) zdefiniowane tutaj. Można także importować typy serwerów zdefiniowane przez innych. Pozwala to administratorom systemu do zaoferowania predefiniowanego pliku szablonu dla serwera(ów) firmowych. Aby utworzyć taki plik, określ serwer w tym oknie dialogowym, a następnie skopiuj definicję serwera z wcx_ftp.ini do oddzielnego pliku ini. Następnie można udostępnić go wszystkim innym użytkownikom.
-: '''OK''' &nbsp; &nbsp; Przypisuje bieżące połączenie do zdefiniowanego typu serwera. Jeżeli masz zmodyfikowany ciąg definicji, zostaniesz poproszony o zapisanie nowej definicji serwera.
+: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Przypisuje bieżące połączenie do zdefiniowanego typu serwera. Jeżeli masz zmodyfikowany ciąg definicji, zostaniesz poproszony o zapisanie nowej definicji serwera.
 : '''Anuluj''' &nbsp; Zamyka okno dialogowe bez zapisywania. Total Commander będzie używał trybu 'automatycznego'.
 
 '''Lista znaków specjalnych definicji (rozróżniane są duże/małe litery!):'''
@@ -574,7 +574,7 @@ Z tego okna dialogowego można otworzyć nowe połączenie z serwerem FTP. Wybie
 '''Użyj zapory (serwer proxy)'''
 : &nbsp; Jeżeli łączysz się z Internetem za pośrednictwem sieci firmowej (lub Intranetu), może być konieczne, aby określić tutaj zaporę serwera. W tym celu, wybranie tej opcji otworzy inne <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__firewall_settings.htm okno dialogowe]-->[[przyciski#okno dialogowe: ustawienia zapory|okno dialogowe]].
 
-: '''OK''' &nbsp; &nbsp; Otwiera połączenie i dodaje adres URL / nazwę serwera na dole listy rozwijalnej. Nawet jeżeli wprowadzono hasło, za pomocą powyższego sposobu, hasło '''NIE''' będzie zapisane w tej liście.
+: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Otwiera połączenie i dodaje adres URL / nazwę serwera na dole listy rozwijalnej. Nawet jeżeli wprowadzono hasło, za pomocą powyższego sposobu, hasło '''NIE''' będzie zapisane w tej liście.
 
 : '''Anuluj''' &nbsp; Zamyka okno dialogowe bez otwierania połączenia.
 <br />
