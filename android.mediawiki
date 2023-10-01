@@ -528,7 +528,7 @@ Umożliwia wysyłanie plików i adresów URL między dwoma urządzeniami z Andro
 
 '''Wysłanie:''' Wybierz niektóre pliki, dotknij [[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png|Copybtn.png]] - Kopiuj  a następnie "przez WiFi".
 
-'''Otrzymanie:''' Stuknij w "Transfer WiFi" w folderze domowym. Następnie zeskanuj kod QR lub wprowadź adres URL ręcznie.
+'''Otrzymanie:''' Stuknij w "Transfer WiFi" w folderze <span title=Home>''domowym''</span> ⌂ . Następnie zeskanuj kod QR lub wprowadź adres URL manualnie.
 <br /><br />
 
 :'''Wysłanie przez Wi-Fi'''
