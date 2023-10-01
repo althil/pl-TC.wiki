@@ -469,6 +469,7 @@ Obecnie dostępne są następujące wtyczki:
 * [[android#zainstalowana wtyczka apps | Zainstalowana wtyczka Apps (preinstalowana)]]
 * [[android#wtyczka ftp| Wtyczka FTP]] 
 * [[android#wtyczka lan| Wtyczka LAN]] 
+* [[android#wtyczka wifi| Wtyczka WiFi (WLAN)]] 
 <br />
 
 
@@ -517,6 +518,25 @@ Wtyczka LAN umożliwia dostęp do często odwiedzanych serwerów w sieci LAN (si
 # Wprowadź nazwę serwera w sieci
 
 Aby móc połączyć się, potrzebujesz rzeczywistego połączenia LAN z siecią (np. przez WLAN).
+<br /><br />
+
+
+<a id="Wtyczka-WiFi"></a>
+=== Wtyczka WiFi (WLAN) ===
+
+Umożliwia wysyłanie plików i adresów URL między dwoma urządzeniami z Androidem lub z jednego urządzenia z Androidem na dowolny komputer, tablet lub smartfon z przeglądarką internetową.
+
+'''Wysłanie:''' Wybierz niektóre pliki, dotknij [[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png|Copybtn.png]], Kopiuj  a następnie "przez WiFi".
+
+'''Otrzymanie:''' Stuknij w "Transfer WiFi" w folderze domowym. Następnie zeskanuj kod QR lub wprowadź adres URL ręcznie.
+<br />
+
+'''Wysłanie przez Wi-Fi'''
+
+Umożliwia wysyłanie wybranych plików przez Wi-Fi poprzez utworzenie lokalnego serwera WebDAV. Potrzebuje wtyczki Wi-Fi.
+
+Adres URL serwera będzie również wyświetlany jako kod QR. Jako cel możliwe jest użycie wtyczki Wifi na innych urządzeniach z systemem Android lub dowolnym czytniku kodów QR wraz z przeglądarką internetową.
+
 
 
 == Problemy+rozwiązywanie problemów ==
