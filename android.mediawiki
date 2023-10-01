@@ -529,13 +529,13 @@ Umożliwia wysyłanie plików i adresów URL między dwoma urządzeniami z Andro
 '''Wysłanie:''' Wybierz niektóre pliki, dotknij [[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png|Copybtn.png]], Kopiuj  a następnie "przez WiFi".
 
 '''Otrzymanie:''' Stuknij w "Transfer WiFi" w folderze domowym. Następnie zeskanuj kod QR lub wprowadź adres URL ręcznie.
-<br />
+<br /><br />
 
-'''Wysłanie przez Wi-Fi'''
+:'''Wysłanie przez Wi-Fi'''
 
-Umożliwia wysyłanie wybranych plików przez Wi-Fi poprzez utworzenie lokalnego serwera WebDAV. Potrzebuje wtyczki Wi-Fi.
+:Umożliwia wysyłanie wybranych plików przez Wi-Fi poprzez utworzenie lokalnego serwera WebDAV. Potrzebuje wtyczki Wi-Fi.
 
-Adres URL serwera będzie również wyświetlany jako kod QR. Jako cel możliwe jest użycie wtyczki Wifi na innych urządzeniach z systemem Android lub dowolnym czytniku kodów QR wraz z przeglądarką internetową.
+:Adres URL serwera będzie również wyświetlany jako kod QR. Jako cel możliwe jest użycie wtyczki Wifi na innych urządzeniach z systemem Android lub dowolnym czytniku kodów QR wraz z przeglądarką internetową.
 
 
 
