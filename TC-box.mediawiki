@@ -77,36 +77,36 @@ lub:
 '''/REMOVEDRIVERQ''' &nbsp; 
 :::: Like /REMOVEDRIVER, ale ciche usuwanie
 
-Przełączniki NIE uwzględniają wielkości liter.
+Przełączniki NIE uwzględniają wielkości liter. <br />
 
 '''Przykłady:'''
 {|
 |totalcmd.exe c:\windows &nbsp; &nbsp; 
-:::::: katalog c:\windows <br />
+:::::::: katalog c:\windows <br />
 |-
 |totalcmd.exe d:\dane c:\programy &nbsp; &nbsp; 
-:::::: d:\dane, prawe: c:\programy <br />
+:::::::: d:\dane, prawe: c:\programy <br />
 |-
 |totalcmd.exe "d:\Listy do Mr. Smith" &nbsp; &nbsp; 
-:::::: Lewy panel: długa nazwa -> w cudzysłowie! <br />
+:::::::: Lewy panel: długa nazwa -> w cudzysłowie! <br />
 |-
 |totalcmd.exe /R="d:\Listy od Millera" &nbsp; &nbsp; 
-:::::: Ładuje katalog z długą nazwą w prawym oknie <br />
+:::::::: Ładuje katalog z długą nazwą w prawym oknie <br />
 |-
 |totalcmd.exe c:\dane\kopia zapasowa.zip &nbsp; &nbsp; 
-:::::: otwiera plik kopii zapasowej .zip w lewym oknie <br />
+:::::::: otwiera plik kopii zapasowej .zip w lewym oknie <br />
 |-
 |totalcmd.exe /I=Miller.ini /F=MFtp.ini &nbsp; &nbsp; 
-:::::: użyj Miller.ini zamiast wincmd.ini dla wszystkich ustawień, a MFtp.ini dla FTP <br />
+:::::::: użyj Miller.ini zamiast wincmd.ini dla wszystkich ustawień, a MFtp.ini dla FTP <br />
 |-
 |totalcmd.exe /O /L=c:\ /R="d:\doc" &nbsp; &nbsp; 
-:::::: Aktywuje uruchomiony Total Commander i ustawia ścieżkę lewego panela do c:\, a ścieżkę prawego panela do d:\doc <br />
+:::::::: Aktywuje uruchomiony Total Commander i ustawia ścieżkę lewego panela do c:\, a ścieżkę prawego panela do d:\doc <br />
 |-
 |totalcmd.exe /O /S /R=c:\dowolna_ścieżka &nbsp; &nbsp; 
-:::::: Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu.  Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego <br />
+:::::::: Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu.  Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego <br />
 |-
 |totalcmd.exe /O /T /L=c:\dowolna_ścieżka &nbsp; &nbsp; 
-:::::: Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\jakakolwiek ścieżka w nim.
+:::::::: Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\jakakolwiek ścieżka w nim.
 |}
 
 
