@@ -77,7 +77,7 @@ lub:
 '''/REMOVEDRIVERQ''' &nbsp; 
 :::: Like /REMOVEDRIVER, ale ciche usuwanie
 
-Przełączniki NIE uwzględniają wielkości liter. <br />
+Przełączniki NIE uwzględniają wielkości liter. <br /><br />
 
 '''Przykłady:'''
 {|
