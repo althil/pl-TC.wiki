@@ -13,7 +13,7 @@ lub:
 '''Parametry:'''
 
 :: '''Napęd:\katalog''' &nbsp; katalog przekazany w wierszu poleceń do lewego okna, a Ładuje pierwszy drugi do prawego okna. Nazwy katalogów zawierających spacje '''muszą''' być umieszczone w cudzysłowach! Należy zawsze podawać pełną nazwę ścieżki łącznie z literą napędu! Aby otworzyć zapisane połączenia FTP, użyj '''FTPOPEN:stored_ftp_name''' jako ścieżki.
-:: &nbsp; Zamiast katalogu można również przekazać plik .tab, aby załadować zapisane zakładki (zastępując aktualne zakładki 
+:: &nbsp; &nbsp; Zamiast katalogu można również przekazać plik .tab, aby załadować zapisane zakładki (zastępując aktualne zakładki 
 :: '''/O''' Jeżeli Total Commander jest już uruchomiony, aktywuj go i przekaż ścieżkę(i) w wierszu poleceń do tej instancji (zastępuje ustawienia w oknie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm dialogowym konfiguracji] <sup><tt>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</tt></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|dialogowym konfiguracji]], aby mieć wiele okien)
 :: '''/N''' &nbsp; Otwiera w każdym przypadku nowe okno Total Commandera (nadpisuje ustawienia w oknie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm dialogowym konfiguracji] <sup><tt>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</tt></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|dialogowym konfiguracji]] w celu umożliwienia uruchomienia tylko jednej kopii Total Commandera w tym samym czasie)
 :: '''/L=''' &nbsp; Ustawia ścieżkę w lewym oknie
@@ -22,11 +22,11 @@ lub:
 :: '''/S''' Interpretuje przekazywane katalogi jako źródłowy/docelowy, zamiast lewy/prawy (do użycia z przełącznikiem /O). Na przykład, katalog określony dla parametru /R= będzie interpretowany jako docelowy.
 : '''/S=C''' &nbsp; Rozpoczyna "Porównywanie według zawartości" bez okna głównego TC, np. totalcmd.exe /S=C c:\plik1 d:\plik2
 :: '''/S=F''' &nbsp; Otwiera okno dialogowe "Znajdź pliki" dialog bez okna głównego TC, np. totalcmd.exe /S=F "c:\ścieżka startowa"
-:: &nbsp; Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=F:S1Lnazwa
+:: &nbsp; &nbsp; Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=F:S1Lnazwa
 :: &nbsp; '''S''' &nbsp; Sortuje wyniki według: 1=nazwy, 2=rozszerzenia, 3=rozmiaru, 4=daty/godziny. Ujemne wartości malejąco
 :: &nbsp; '''L<nowiki><</nowiki>x>''' &nbsp; Jako OSTATNI parametr: Ładuj szukanie z nazwą <nowiki><</nowiki>x>, np.  "/S=F:Lmax 1 dzień starszy"
 :: '''/S=L''' &nbsp; Uruchamia bezpośrednio przeglądarkę, przekazuje nazwę pliku do przeglądania (wymaga pełnej nazwy wraz ze ścieżką). Mogą zawierać zakładki w plikach html, np. c:\test\test.html#bookmark
-:: &nbsp; Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=L:AT1C1250
+:: &nbsp; &nbsp; Akceptuje dodatkowe parametry rozdzielone dwukropkiem np. /S=L:AT1C1250
 ::: '''A''' &nbsp; Tekst ANSI/Windows
 ::: '''S''' &nbsp; Tekst ASCII/DOS
 ::: '''V''' &nbsp; Zmienna szerokość tekstu
@@ -36,7 +36,7 @@ lub:
 ::: '''P<nowiki><</nowiki>x>''' &nbsp; Jako OSTATNI parametr: Wybierz wtyczkę, np. /S=L:Piclview dla wtyczki iclview (jak pokazano w tytule przeglądarki)
 :: '''/S=P:PORT''' &nbsp; Uruchamia bezpośrednie połączenie kablem przez port równoległy lub serwer USB (Użyj jako nazwy portu LPT1 lub USB)
 :: '''/S=S''' &nbsp; Rozpoczyna bezpośrednio "Synchronizację katalogów", przyjmuje jako parametry dwie ścieżki, albo alternatywnie ustawienia w formie nazwy /S=S:Nazwa ustawień
-:: &nbsp; Jeżeli parametr zaczyna się znakiem równości "=", np. /S=S:=Nazwa ustawień, porównanie rozpocznie się natychmiast. Jeżeli znak równości to tylko parametr, np. /S=S:= , rozpocznie porównanie z przekazanych katalogów i ostatnio używanych opcji.
+:: &nbsp; &nbsp; Jeżeli parametr zaczyna się znakiem równości "=", np. /S=S:=Nazwa ustawień, porównanie rozpocznie się natychmiast. Jeżeli znak równości to tylko parametr, np. /S=S:= , rozpocznie porównanie z przekazanych katalogów i ostatnio używanych opcji.
 :: '''/O=list_name''' &nbsp; Tylko w połączeniu z /S=S: Przekazuje plik listy dla funkcji "Tylko wybrane (w oknie głównym)", np. /O=%F
 :: '''/T''' &nbsp; Otwiera podany katalog(i) w nowej zakładce(ach). Teraz pracuje również gdy Total Commander nie jest jeszcze otwarty.
 :: '''/P=''' &nbsp; Ustawia aktywny panel po uruchomieniu programu: /P=L lewy, /P=R prawy. Nadpisuje wincmd.ini opcja ActiveRight=.
