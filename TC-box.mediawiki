@@ -13,8 +13,8 @@ lub:
 '''Parametry:'''
 
 '''Napęd:\katalog''' &nbsp; 
-::: katalog przekazany w wierszu poleceń do lewego okna, a Ładuje pierwszy drugi do prawego okna. Nazwy katalogów zawierających spacje '''muszą''' być umieszczone w cudzysłowach! Należy zawsze podawać pełną nazwę ścieżki łącznie z literą napędu! Aby otworzyć zapisane połączenia FTP, użyj '''FTPOPEN:stored_ftp_name''' jako ścieżki.
-::: Zamiast katalogu można również przekazać plik .tab, aby załadować zapisane zakładki (zastępując aktualne zakładki 
+:::: katalog przekazany w wierszu poleceń do lewego okna, a Ładuje pierwszy drugi do prawego okna. Nazwy katalogów zawierających spacje '''muszą''' być umieszczone w cudzysłowach! Należy zawsze podawać pełną nazwę ścieżki łącznie z literą napędu! Aby otworzyć zapisane połączenia FTP, użyj '''FTPOPEN:stored_ftp_name''' jako ścieżki.
+:::: Zamiast katalogu można również przekazać plik .tab, aby załadować zapisane zakładki (zastępując aktualne zakładki 
 '''/O''' &nbsp; 
 :::: Jeżeli Total Commander jest już uruchomiony, aktywuj go i przekaż ścieżkę(i) w wierszu poleceń do tej instancji (zastępuje ustawienia w oknie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm dialogowym konfiguracji] <sup><tt>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</tt></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|dialogowym konfiguracji]], aby mieć wiele okien)
 '''/N''' &nbsp; 
@@ -60,7 +60,8 @@ lub:
 :::: Podobny do /T, ale karta jest otwierana w tle (nie aktywowana), gdy jest otwierana w już uruchomionym programie
 '''/M=''' 
 :::: Ustaw opcję trybu ciemnego: 0=jasny, 1=automatyczny (jak aplikacje dla systemu Windows 10), 2=ciemny
-'''/P=''' &nbsp; Ustawia aktywny panel po uruchomieniu programu: /P=L lewy, /P=R prawy. Nadpisuje wincmd.ini opcja ActiveRight=.
+'''/P=''' &nbsp; 
+:::: Ustawia aktywny panel po uruchomieniu programu: /P=L lewy, /P=R prawy. Nadpisuje wincmd.ini opcja ActiveRight=.
 '''/i=name.ini''' &nbsp; 
 :::: Używa innego pliku INI nazwa.ini, zamiast wincmd.ini do zapisania ustawień (zobacz również: <!--[https://www.ghisler.ch/help/totalcmd/ini_file_settings.htm Opis pliku INI]-->[[TC-box#ustawienia pliku wincmd.ini (część 1)|Opis pliku INI]] ).
 '''/F=ftpname.ini''' &nbsp; 
@@ -79,16 +80,34 @@ lub:
 Przełączniki NIE uwzględniają wielkości liter.
 
 '''Przykłady:'''
-
-totalcmd.exe c:\windows &nbsp; &nbsp; katalog c:\windows <br />
-totalcmd.exe d:\dane c:\programy &nbsp; &nbsp; lewe okno: d:\dane, prawe: c:\programy <br />
-totalcmd.exe "d:\Listy do Mr. Smith" &nbsp; &nbsp; Lewy panel: długa nazwa -> w cudzysłowie! <br />
-totalcmd.exe /R="d:\Listy od Millera" &nbsp; &nbsp; Ładuje katalog z długą nazwą w prawym oknie <br />
-totalcmd.exe c:\dane\kopia zapasowa.zip &nbsp; &nbsp; otwiera plik kopii zapasowej .zip w lewym oknie <br />
-totalcmd.exe /I=Miller.ini /F=MFtp.ini &nbsp; &nbsp; użyj Miller.ini zamiast wincmd.ini dla wszystkich ustawień, a MFtp.ini dla FTP <br />
-totalcmd.exe /O /L=c:\ /R="d:\doc" &nbsp; &nbsp; Aktywuje uruchomiony Total Commander i ustawia ścieżkę lewego panela do c:\, a ścieżkę prawego panela do d:\doc <br />
-totalcmd.exe /O /S /R=c:\dowolna_ścieżka &nbsp; &nbsp; Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu.  Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego <br />
-totalcmd.exe /O /T /L=c:\dowolna_ścieżka &nbsp; &nbsp; Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\jakakolwiek ścieżka w nim.
+{|
+|totalcmd.exe c:\windows &nbsp; &nbsp; 
+:::::: katalog c:\windows <br />
+|-
+|totalcmd.exe d:\dane c:\programy &nbsp; &nbsp; 
+:::::: d:\dane, prawe: c:\programy <br />
+|-
+|totalcmd.exe "d:\Listy do Mr. Smith" &nbsp; &nbsp; 
+:::::: Lewy panel: długa nazwa -> w cudzysłowie! <br />
+|-
+|totalcmd.exe /R="d:\Listy od Millera" &nbsp; &nbsp; 
+:::::: Ładuje katalog z długą nazwą w prawym oknie <br />
+|-
+|totalcmd.exe c:\dane\kopia zapasowa.zip &nbsp; &nbsp; 
+:::::: otwiera plik kopii zapasowej .zip w lewym oknie <br />
+|-
+|totalcmd.exe /I=Miller.ini /F=MFtp.ini &nbsp; &nbsp; 
+:::::: użyj Miller.ini zamiast wincmd.ini dla wszystkich ustawień, a MFtp.ini dla FTP <br />
+|-
+|totalcmd.exe /O /L=c:\ /R="d:\doc" &nbsp; &nbsp; 
+:::::: Aktywuje uruchomiony Total Commander i ustawia ścieżkę lewego panela do c:\, a ścieżkę prawego panela do d:\doc <br />
+|-
+|totalcmd.exe /O /S /R=c:\dowolna_ścieżka &nbsp; &nbsp; 
+:::::: Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu.  Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego <br />
+|-
+|totalcmd.exe /O /T /L=c:\dowolna_ścieżka &nbsp; &nbsp; 
+:::::: Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\jakakolwiek ścieżka w nim.
+|}
 
 
 <a id="Ustawienia-pliku-wincmd.ini-(Część-1)"></a>
