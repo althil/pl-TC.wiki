@@ -106,7 +106,7 @@ Przełączniki NIE uwzględniają wielkości liter. <br /><br />
 :::::::: Otwórz c:\jakaś_ścieżka w bieżącym panelu DOCELOWYM uruchomionego programu.  Objaśnienie: /S wywołuje Total Commandera do odczytu ścieżki /L jako źródłowej oraz /R jako katalogu docelowego, zamiast lewego i prawego <br />
 |-
 |totalcmd.exe /O /T /L=c:\dowolna_ścieżka &nbsp; &nbsp; 
-:::::::: Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\jakakolwiek ścieżka w nim.
+:::::::: Otwiera nową zakładkę katalogu w lewym bocznym panelu już uruchomionego programu Total Commander przy pomocy c:\dowolnaŚcieżka w nim.
 |}
 
 
