@@ -1006,7 +1006,8 @@ CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję we
 : Sync*= &nbsp; Synchronizacja katalogów
 : TreeDlg*= &nbsp; Widok drzewa
 
-: '''[left]''' <br />: Lewe okno (Tak samo dla prawego okna)
+: '''[left]''' <br />
+: Lewe okno (Tak samo dla prawego okna)
 : path=D:\TPW\ &nbsp; Ostatnio aktywny katalog
 : ShowAllDetails=1 &nbsp; 0=tylko nazwy pliku, 1=wszystkie dane, 2=drzewo
 : show=1 &nbsp; 1=wszystko, 2=tylko programy, 3=zdefiniowane przez użytkownika
