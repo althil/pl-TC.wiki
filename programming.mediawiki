@@ -1833,10 +1833,11 @@ Lazarus/Free Pascal działa nieco inaczej niż Delphi, więc niektóre funkcje m
 # Obliczenie p-buffer nie działa, gdy p jest pwidecharem, buforuj tablicę widechar -> użyj p-pwidechar(@buffer)
 # INVALID_HANDLE_VALUE jest niepoprawnie ustawione na 0 zamiast -1 w lcltype.pp! -> Umieść "windows" na końcu polecenia "uses".
 
-'''Download linki :'''
-Powinieneś pobrać i zainstalować 64-bitową codzienną migawkę z
+'''Download linki :''' <br />
+Powinieneś pobrać i zainstalować 64-bitową codzienną migawkę z <br />
 http://www.lazarus.freepascal.org/
-Kliknij w "Zrzuty dzienne", a następnie np. Łazarz + fpc 2.4.4 '''win64'''
+<br />
+Kliknij w "Zrzuty dzienne", a następnie np. Lazarus + fpc 2.4.4 '''win64''' <br />
 Ostateczne wersje są bardzo przestarzałe, więc migawki zwykle działają znacznie lepiej.
 
 
