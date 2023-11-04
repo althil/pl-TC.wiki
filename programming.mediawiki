@@ -1842,6 +1842,8 @@ Ostateczne wersje są bardzo przestarzałe, więc migawki zwykle działają znac
 
 ==8. Pliki nagłówkowe==
 
+<br />
+
 
 ===fsplugin.h===
 
@@ -2112,6 +2114,7 @@ BOOL __stdcall FsContentGetDefaultViewW(WCHAR* ViewContents,WCHAR* ViewHeaders,W
 int __stdcall FsGetBackgroundFlags(void);
 
 </pre>
+<br />
 
 
 ===fsplugin.pas===
@@ -2393,8 +2396,9 @@ implementation
 end. 
 </pre>
 
-<br />
 (Delphi)
+<br /><br />
+
 
 ======Perl FS 1.05======
 
