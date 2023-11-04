@@ -82,6 +82,8 @@ Oto prosta deklaracja pseudokodu, w jaki sposób Total Commander wywołuje funkc
  until error returned 
  CloseArchive()
 
+<br />
+
 === Ważna uwaga dla programistów C i C++ z Visual C++: ===
 
 Jeśli używasz __stdcall, linker tworzy nazwy plików, takie jak "_ReadHeader@8"
@@ -209,6 +211,7 @@ Makro <tt>awfilenamecopy</tt> przekonwertuje ciąg Ansi <tt>SomeString1</tt> na 
 
 == Obowiązkowe funkcje ==
 
+<br />
 
 === OpenArchive ===
 
@@ -220,11 +223,13 @@ OpenArchive powinien wykonać wszystkie niezbędne operacje, gdy archiwum ma zos
 
 OpenArchive powinien zwrócić unikalny uchwyt reprezentujący archiwum. Uchwyt powinien pozostać ważny do momentu wywołania [[programming#CloseArchive|CloseArchive]]. Jeśli wystąpi <span title="błąd">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors error]</span> , należy zwrócić zero i określić [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors błąd], ustawiając OpenResult członka ArchiveData.
 Możesz użyć ArchiveData do zapytania o informacje o otwartym archiwum i przechowywać informacje w ArchiveData w jakiejś lokalizacji, do której można uzyskać dostęp za pomocą uchwytu.
+<br /><br />
 
 
 ===ReadHeader===
 
 ...
+<br /><br />
 
 
 ===ProcessFile===
@@ -244,6 +249,7 @@ Za każdym razem ''DestName'' jest ustawione tak, aby zawierało nazwę pliku do
 <code>PK_SKIP</code> &nbsp; &nbsp; <code>0</code> &nbsp; &nbsp; Pomiń ten plik <br />
 <code>PK_TEST</code> &nbsp; &nbsp; <code>1</code> &nbsp; &nbsp; Test integralności pliku <br />
 <code>PK_EXTRACT</code> &nbsp; &nbsp; <code>2</code> &nbsp; &nbsp; Wypakuj na dysk
+<br /><br />
 
 
 ===CloseArchive===
@@ -256,11 +262,13 @@ Opis
 
 CloseArchive powinno zwrócić zero w przypadku sukcesu lub jedną z <span title="error values">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędu]</span> w przeciwnym razie. Powinno zwolnić wszystkie zasoby związane z otwartym archiwum.
 Parametr ''hArcData'' odnosi się do wartości zwracanej przez programistę w ramach poprzedniego wywołania [[programming#OpenArchive|OpenArchive]].
+<br /><br />
 
 
 ===SetChangeVolProc===
 
 ...
+<br /><br />
 
 
 ===SetProcessDataProc===
@@ -270,6 +278,7 @@ Parametr ''hArcData'' odnosi się do wartości zwracanej przez programistę w ra
 
 == Funkcje opcjonalne ==
 
+<br />
 
 === PackFiles ===
 
@@ -291,56 +300,67 @@ Nazwa w AddList="subdir2\filename.ext" <br />
 <code>PK_PACK_MOVE_FILES</code> &nbsp; &nbsp; <code>1</code> &nbsp; Usuń oryginał po spakowaniu <br />
 <code>PK_PACK_SAVE_PATHS</code> &nbsp; &nbsp; <code>2</code> &nbsp; Zapisz nazwy ścieżek plików <br />
 <code>PK_PACK_ENCRYPT</code> &nbsp; &nbsp; <code>4</code> &nbsp; Zapytaj użytkownika o hasło, a następnie zaszyfruj plik tym hasłem 
+<br /><br />
 
 
 ===DeleteFiles===
 
 ...
+<br /><br />
 
 
 ===GetPackerCaps===
 
 ...
+<br /><br />
 
 
 ===ConfigurePacker===
 
 ...
+<br /><br />
 
 
 ===StartMemPack===
 
 ...
+<br /><br />
 
 
 ===PackToMem===
 
 ...
+<br /><br />
 
 
 ===DoneMemPack===
 
 ...
+<br /><br />
 
 
 ===CanYouHandleThisFile===
 
 ...
+<br /><br />
 
 
 ===PackSetDefaultParams===
 
 ...
+<br /><br />
 
 
 ===PkSetCryptCallback===
 
 ...
+<br /><br />
 
 
 ===ReadHeaderEx===
 
 ...
+<br /><br />
 
 
 ===GetBackgroundFlags===
@@ -350,15 +370,19 @@ Nazwa w AddList="subdir2\filename.ext" <br />
 
 == Struktury ==
 
+<br />
+
 
 ===tHeaderData===
 
 ...
+<br /><br />
 
 
 ===tHeaderDataEx===
 
 ...
+<br /><br />
 
 
 ===tOpenArchiveData===
@@ -388,6 +412,7 @@ Zmienne ''Cmt*'' dotyczą komentarza do pliku. Obecnie nie są używane przez To
 '''Nota:'''
 Jeśli plik zostanie otwarty z <tt>OpenMode==PK_OM_LIST</tt>, [[programming#ProcessFile|ProcessFile]] nigdy nie zostanie wywołany przez Total Commander.
 Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</tt> zamiast char* dla pól tekstowych.
+<br /><br />
 
 
 ===PackDefaultParamStruct===
@@ -397,15 +422,19 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 
 == Callbacks ==
 
+<br />
+
 
 ===tProcessDataProc===
 
 ...
+<br /><br />
 
 
 ===tChangeVolProc===
 
 ...
+<br /><br />
 
 
 ===PkCryptProc===
@@ -414,7 +443,6 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 
 
 ==Nagłówek dla C(++)==
-
  
  /* Zawartość pliku wcxhead.h */
  /* Zawiera definicje kodów błędów, flag i wywołań zwrotnych */
@@ -1026,6 +1054,8 @@ int __stdcall ContentGetValue(char* FileName,int FieldIndex,int UnitIndex,void* 
      }
  } 
 
+<br />
+
 
 === ptimeformat ===
 
@@ -1053,6 +1083,7 @@ int __stdcall ContentGetValue(char* FileName,int FieldIndex,int UnitIndex,void* 
      }
  } 
 
+<br />
 
 === ContentDefaultParamStruct ===
 
@@ -1080,6 +1111,7 @@ PluginInterfaceVersionHi &nbsp;
 
 DefaultIniName &nbsp; 
 ::: Sugerowana lokalizacja+nazwa pliku ini, w którym wtyczka mogłaby przechowywać swoje dane. To jest w pełni kwalifikowana ścieżka + nazwa pliku i będzie znajdować się w tym samym katalogu co plik wincmd.ini. Zaleca się przechowywanie danych wtyczek w tym pliku lub przynajmniej w tym katalogu, ponieważ katalog wtyczek lub katalog Windows może nie być zapisywalny!
+<br />
 
 
 === FileDetailsStruct ===
@@ -1110,6 +1142,7 @@ attr1,attr2 &nbsp;
 
 
 == Callbacks ==
+
 
 === PROGRESSCALLBACKPROC ===
 
