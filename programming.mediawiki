@@ -907,12 +907,94 @@ który zostanie wyświetlony między dwoma plikami. Ikona musi zawierać 16-kolo
 
 === ContentFindValue ===
 
-...
+Funkcja ContentFindValue jest wywoływana w celu bezpośredniego wyszukiwania określonego ciągu wyszukiwania. Ta funkcja jest nowością od Total Commander 10, wersja interfejsu wtyczki 2.12.
+Zwykle Total Commander po prostu wywołałby ContentGetValue i porównał zwróconą wartość z szukanym ciągiem. Jednakże, zwracając nową flagę contflags_fieldsearch, można nakazać Total Commanderowi, aby zamiast tego wywoływał tę funkcję dla określonych pól. Może to być przydatne m.in. do przekazywania szukanego ciągu bezpośrednio do bazy danych wyszukiwania. Można wywołać ContentGetSupportedOperators w celu zdefiniowania własnych operatorów wyszukiwania zamiast domyślnych, takich jak „zawiera”.
+
+'''Deklaracja:'''
+
+ int __stdcall ContentFindValue(char* FileName, int FieldIndex, int UnitIndex, int OperationIndex, int FieldType, int flags, void* FieldValue);
+
+'''Opis parametrów:'''
+
+FileName  &nbsp; &nbsp; Nazwa pliku, który ma zostać przeszukany.
+
+FieldIndex &nbsp; &nbsp; Indeks pola, które ma zostać wyszukane. Jest to ten sam indeks, co wartość FieldIndex w ContentGetSupportedField.
+
+UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. '''Przykład:'''
+::::Jeśli wtyczka zwróciła następujący ciąg jednostkowy w ContentGetSupportedField:
+::::bajty|kbajty|MBajty
+::::Wtedy UnitIndex równy 0 oznacza bajty, 1 oznacza kbajty, a 2 oznacza MByty
+::::Jeśli nie zwrócono żadnego ciągu jednostkowego, UnitIndex wynosi 0.
+
+OperationIndex &nbsp; &nbsp; Indeks operacji wyświetlany w kolumnie „OP” w funkcji wyszukiwania Total Commander. Jeśli skorzystasz z ContentGetSupportedOperators, otrzymasz z powrotem indeks operatora wybranego przez użytkownika z tej listy. W przeciwnym razie indeks zależy od typu pola. Domyślnymi operatorami są:
+::::ft_numeric_32,ft_numeric_64,ft_numeric_floating,ft_datetime,ft_data,ft_time:
+::::    > <nowiki><</nowiki> >= <nowiki><</nowiki>= = !=
+::::ft_boolean:
+::::    =
+::::ft_multiplechoice
+::::    =!=
+::::ft_string, ft_stringw:
+::::    zawiera !contains cont.(przypadek) !cont.(przypadek) = != =(przypadek) !=(przypadek) wyrażenie regularne !regex
+::::ft_fulltext, ft_fulltextw
+::::    zawiera !contains cont.(przypadek) !cont.(case) wyrażenie regularne !regex
+
+FieldType &nbsp; &nbsp; Typ danych wysyłanych do wtyczki w FieldValue. Total Commander wysyła ft_stringw nawet w przypadku pól ft_string, które zawierają zarówno ciąg wyszukiwania ANSI, jak i Unicode.
+
+flags &nbsp; &nbsp; &nbsp; Obecnie zdefiniowana jest tylko jedna flaga:
+::::CONTENT_DELAYIFSLOW: Jeśli ta flaga jest ustawiona, wtyczka powinna zwrócić ft_delayed dla pól, których wyodrębnienie zajmuje dużo czasu, takich jak informacje o wersji pliku. Total Commander następnie ponownie wywoła tę funkcję w wątku w tle bez flagi CONTENT_DELAYIFSLOW. Oznacza to, że Twoja wtyczka musi być zaimplementowana w sposób bezpieczny dla wątków, jeśli planujesz zwrócić ft_delayed.
+
+FieldValue &nbsp; &nbsp; Tutaj wtyczka pobiera kryteria wyszukiwania. Format danych zależy od typu pola:
+::::ft_numeric_32: FieldValue wskazuje na 32-bitową zmienną całkowitą ze znakiem. 
+::::ft_numeric_64: FieldValue wskazuje na 64-bitową zmienną całkowitą ze znakiem.
+::::ft_numeric_floating: FieldValue wskazuje na 64-bitową zmienną zmiennoprzecinkową (podwójna precyzja w standardzie ISO)
+::::Zobacz uwagę poniżej dotyczącą dodatkowego pola tekstowego!
+::::ft_date: FieldValue wskazuje strukturę zawierającą rok, miesiąc, dzień w postaci wartości 2-bajtowych.
+::::ft_time: FieldValue wskazuje strukturę zawierającą godzinę, minuty i sekundy w postaci wartości 2-bajtowych.
+::::ft_boolean: FieldValue wskazuje liczbę 32-bitową. 0 oznacza fałsz, wszystko inne oznacza prawdę.
+::::ft_string, 
+::::ft_stringw, 
+::::ft_fulltext, 
+::::ft_fulltextw: FieldValue jest wskaźnikiem do 2 oddzielnych wskaźników: Pierwszy wskazuje na ciąg ANSI zakończony 0, drugi na ciąg Unicode zakończony 0. Za nim następuje wartość BOOL informująca użytkownika, czy ciąg znaków Unicode zawiera jakieś znaki, których nie można przedstawić za pomocą ciągu ANSI. Jeśli to możliwe, przeprowadź wyszukiwanie w Unicode. Jeśli musisz to zrobić w Ansi, zwróć FAŁSZ, jeśli wartość BOOL ma tutaj wartość PRAWDA.
+::::ft_multiplechoice: FieldValue jest wskaźnikiem do łańcucha ANSI zakończonego zerem.
+::::ft_datetime: Znacznik czasu typu FILETIME, zwracany np. przez: przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych odstępów od 1 stycznia 1601 roku. Czas MUSI być względny w stosunku do czasu uniwersalnego (średniego czasu Greenwich) zwracanego przez system plików, a nie czasu lokalnego!
+
+'''Wartość zwracana:'''
+
+W przypadku powodzenia zwróć typ pola, w przeciwnym razie jedną z następujących wartości błędu: <br />
+ft_found &nbsp; &nbsp; Znaleziono szukany ciąg <br />
+ft_notfound &nbsp; &nbsp; NIE znaleziono szukanego ciągu <br />
+ft_nosuchfield &nbsp; &nbsp; Podany indeks pola jest nieprawidłowy <br />
+ft_fileerror &nbsp; &nbsp; Błąd dostępu do określonego pliku FileName <br />
+ft_fieldempty &nbsp; &nbsp; Plik nie zawiera określonego pola <br />
+ft_delayed &nbsp; &nbsp; Wyodrębnienie pola zajęłoby dużo czasu, więc Total Commander powinien zażądać tego ponownie w wątku w tle. Ten błąd może zostać zwrócony tylko jeśli ustawiono flagę CONTENT_DELAYIFSLOW i wtyczka jest bezpieczna dla wątków.
+
+'''Uwagi:'''
+
+'''Uwaga dotycząca Unicode:''' ft_stringw, ft_fulltext i ft_fulltextw zawsze przekazują dwa wskaźniki do funkcji wyszukiwania, pierwszy wskazuje na ciąg wyszukiwania ANSI, drugi na ciąg wyszukiwania Unicode. Jeśli to możliwe, zaleca się wyszukiwanie przy użyciu ciągu Unicode, ponieważ użytkownik mógł wprowadzić znaki Unicode, które nie mają żadnej reprezentacji w ANSI (bieżące kodowanie).
 
 
 === ContentGetSupportedOperators ===
 
-...
+ContentGetSupportedOperators jest wywoływany w celu zwrócenia listy obsługiwanych operatorów, takich jak „zawiera” lub „=”. Ta funkcja jest wywoływana tylko wtedy, gdy dla pola zwrócono flagę contflags_fieldsearch. Ta funkcja jest nowością od Total Commander 10, wersja interfejsu wtyczki 2.12.
+
+'''Deklaracja:'''
+
+ int __stdcall ContentGetSupportedOperators(int FieldIndex, char* FieldOperators, int maxlen);
+
+'''Opis parametrów:'''
+
+FieldIndex &nbsp; &nbsp; Indeks pola, dla którego TC żąda informacji. Zaczynając od 0, FieldIndex jest zwiększany, aż wtyczka zwróci błąd.
+
+FieldOperators &nbsp; &nbsp; Zwróć tutaj listę obsługiwanych operatorów, w języku angielskim, oddzieloną spacjami. Operatory używające domyślnych nazw, takich jak „zawiera”, zostaną przetłumaczone za pomocą wewnętrznych ciągów znaków Total Commander, w przeciwnym razie za pośrednictwem pliku językowego wtyczki. Operatory NIE mogą zawierać spacji i muszą być zwracane jako ciąg znaków oddzielony spacjami, np.
+zawiera !zawiera = !=
+
+maxlen &nbsp; &nbsp; Maksymalna liczba znaków, łącznie z końcowym 0, która może zostać zwrócona w FieldOperators.
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić liczbę operatorów (obecnie sprawdzane jest tylko !=0) lub 0, jeśli nie jest obsługiwane.
+
+Nota: ta funkcja jest dostępna tylko w formacie Ansi, a nie Unicode.
 
 
 == Struktury ==
@@ -1335,7 +1417,7 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 ...
 
 
-===2e. Do Wielowątkowego-Nawlekania===
+===2e. Do wielowątkowości - przesyłanie w tle===
 
 
 ====FsGetBackgroundFlags====
@@ -1387,13 +1469,13 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 ==5. Ikony==
 
 
-===Jak zdefiniować ikonę===
+===Jak zdefiniować ikonę - opcjonalnie===
 
 Każda wtyczka może mieć ikonę w Otoczeniu sieciowym po lewej stronie jej nazwy. Totalcmd załaduje PIERWSZĄ ikonę, jaką może znaleźć (według indeksu) w bibliotece DLL wtyczki, więc po prostu dołącz plik zasobów zawierający dokładnie jedną ikonę. Ikona powinna zawierać co najmniej jeden obraz o wymiarach 16x16 pikseli, chociaż większe obrazy zostaną zmniejszone w celu wyświetlenia w Totalcmd. Jeśli w bibliotece DLL wtyczki nie ma żadnej ikony, Totalcmd wyświetli domyślną ikonę folderu.
 
 Ikony w podfolderach zostaną określone w normalnym procesie kojarzenia plików w systemie Windows.
 
-==6. Unicode Support==
+==6. Obsługa Unicode==
 
 W Total Commander 7.5 (interfejs wtyczki fs 2.0) do wszystkich typów wtyczek dodano obsługę Unicode. W zasadzie należy zaimplementować te same funkcje, co w przypadku ANSI, z dwiema różnicami: nazwa funkcji zostaje zmieniona z FunctionName na FunctionNameW, a ciągi znaków ANSI zostają zmienione na szerokie nazwy znaków.
 
@@ -1542,7 +1624,7 @@ Ostateczne wersje są bardzo przestarzałe, więc migawki zwykle działają znac
 ===fsplugin.h===
 
 <pre>
-// zawartość fsplugin.h wersja 2.1 (27.04.2010)
+// zawartość fsplugin.h wersja 2.1 (27.04.2010) - C/C++
  
 // identyfikatory dla FsGetFile
 #define FS_FILE_OK 0
@@ -1812,6 +1894,7 @@ int __stdcall FsGetBackgroundFlags(void);
 
 ===fsplugin.pas===
 
+<!--Delphi-->
 <pre>
 unit fsplugin;    {Plugin definitions version 2.1}
  
@@ -2089,7 +2172,7 @@ end.
 </pre>
 
 <br />
-
+(Delphi)
 
 ======Perl FS 1.05======
 
