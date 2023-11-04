@@ -1260,7 +1260,13 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 
 ==2. Funkcje==
 
+<br />
+
+
 ===2a. Obowiązkowe===
+
+<br />
+
 
 ====FsInit====
 
@@ -1287,19 +1293,24 @@ Zwracana wartość jest obecnie nieużywana. Powinieneś zwrócić 0, jeśli si�
 '''Uwagi:'''
 
 FsInit NIE jest wywoływany, gdy użytkownik po raz pierwszy instaluje wtyczkę. W tym przypadku wywoływany jest tylko plik [[programming#FsGetDefRootName|FsGetDefRootName]]., a następnie biblioteka DLL wtyczki jest ponownie wyładowywana. Biblioteka DLL wtyczki jest ładowana, gdy użytkownik wejdzie do katalogu głównego wtyczki w Otoczeniu sieciowym.
+<br /><br />
 
 
 ====FsFindFirst====
 
 ...
+<br /><br />
 
 
 ====FsFindNext====
 
 ...
+<br /><br />
 
 
 ===2b. Opcjonalne===
+
+<br />
 
 
 ====FsSetCryptCallback====
@@ -1325,85 +1336,102 @@ Ta funkcja nie zwraca żadnej wartości.
 '''Uwagi:'''
 
 Możesz użyć tej funkcji wywołania zwrotnego do przechowywania haseł w bezpiecznym magazynie haseł Total Commander. Użytkownik zostanie automatycznie poproszony o podanie hasła głównego.
+<br /><br />
 
 
 ====FsGetDefRootName====
 
 ...
+<br /><br />
 
 
 ====FsGetFile====
 
 ...
+<br /><br />
 
 
 ====FsPutFile====
 
 ...
+<br /><br />
 
 
 ====FsRenMovFile====
 
 ...
+<br /><br />
 
 
 ====FsDeleteFile====
 
 ...
+<br /><br />
 
 
 ====FsRemoveDir====
 
 ...
+<br /><br />
 
 
 ====FsMkDir====
 
 ...
+<br /><br />
 
 
 ====FsExecuteFile====
 
 ...
-
+<br /><br />
 
 
 ====FsSetAttr====
 
 ...
+<br /><br />
 
 
 ====FsSetTime====
 
 ...
+<br /><br />
 
 
 ====FsDisconnect====
 
 ...
+<br /><br />
 
 
 ====FsStatusInfo====
 
 ...
+<br /><br />
 
 
 ====FsExtractCustomIcon====
 
 ...
+<br /><br />
 
 
 ====FsSetDefaultParams====
 
 ...
+<br /><br />
 
 
 ====FsGetPreviewBitmap====
 
 ...
+<br /><br />
 
 
 ===2c. Do panelu tymczasowego===
+
+<br />
 
 
 ====FsLinksToLocalFiles====
@@ -1433,14 +1461,18 @@ Jeśli Twoja wtyczka jest tymczasową wtyczką panelu, następujące funkcje MUS
 — FsGetLocalName <br />
 Oznacza to, że podczas przesyłania w tle podkatalogów z wtyczki na FTP, Total Commander wywoła te funkcje w wątku w tle. Jeżeli użytkownik będzie kontynuował pracę na pierwszym planie, w tym samym czasie mogą wystąpić wywołania funkcji FsFindFirst i FsFindNext! Dlatego bardzo ważne jest, aby używać uchwytu wyszukiwania do przechowywania tymczasowych informacji o wyszukiwaniu.
 FsStatusInfo NIE zostanie wywołane z wątku w tle!
+<br /><br />
 
 
 ====FsGetLocalName====
 
 ...
+<br /><br />
 
 
 ===2d. Niestandardowe kolumny===
+
+<br />
 
 
 ====FsContentGetSupportedField====
@@ -1484,44 +1516,54 @@ ft_datetime &nbsp; &nbsp; Znacznik czasu typu FILETIME, zwracany np. przez: prze
 '''Uwagi:'''
 
 Należy pamiętać, że pola typu ft_fulltext pojawiają się tylko w funkcji wyszukiwania, a nie w narzędziu zmiany nazwy ani na listach plików. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie w Total Commanderze pojawią się błędy! Jest to konieczne, ponieważ pola te zostaną usunięte z list pól m.in. w oknie dialogowym „konfiguruj niestandardowy widok kolumny”. Powinieneś używać typu ft_string dla krótszych, jednoliniowych tekstów odpowiednich do wyświetlania na listach plików i do zmiany nazwy.
+<br /><br />
 
 
 ====FsContentGetValue====
 
 ...
+<br /><br />
 
 
 ====FsContentStopGetValue====
 
 ...
+<br /><br />
 
 
 ====FsContentGetDefaultSortOrder====
 
 ...
+<br /><br />
 
 
 ====FsContentPluginUnloading====
 
 ...
+<br /><br />
 
 
 ====FsContentGetSupportedFieldFlags====
 
 ...
+<br /><br />
 
 
 ====FsContentSetValue====
 
 ...
+<br /><br />
 
 
 ====FsContentGetDefaultView====
 
 ...
+<br /><br />
 
 
 ===2e. Do wielowątkowości - przesyłanie w tle===
+
+<br />
 
 
 ====FsGetBackgroundFlags====
@@ -1553,15 +1595,39 @@ Jeśli flaga BG_ASK_USER NIE jest ustawiona, wszystkie wysyłanie i pobieranie z
 
 ==3. Struktury==
 
+<br />
+
 
 ===RemoteInfoStruct===
 
-...
+RemoteInfoStruct jest przekazywany do [[programming#FsGetFile|FsGetFile]] i [[programming#FsRenMovFile|FsRenMovFile]]. Zawiera szczegółowe informacje na temat kopiowanego pliku zdalnego.
+
+'''Deklaracja:'''
+ 
+ typedef struct {
+     DWORD SizeLow,SizeHigh;
+     FILETIME LastWriteTime;
+     int Attr;
+ } RemoteInfoStruct;
+
+'''Opis elementów struktury:'''
+
+SizeLow, SizeHigh &nbsp; &nbsp; Niski i wysoki DWORD (32-bitowy każdy) rozmiaru pliku zdalnego. Przydatne jako wskaźnik postępu.
+
+LastWriteTime &nbsp; &nbsp; Znacznik czasu pliku zdalnego - należy skopiować razem z plikiem.
+
+Attr &nbsp; &nbsp; Atrybuty pliku zdalnego - należy je skopiować razem z plikiem.
+
+'''Ważna nota:'''
+
+Ta struktura jest przekazywana do FsGetFile i FsRenMovFile, aby ułatwić wtyczce kopiowanie pliku. Można oczywiście zignorować ten parametr.
+<br /><br />
 
 
 ===WIN32_FIND_DATA===
 
 ...
+<br /><br />
 
 
 ===FsDefaultParamStruct===
@@ -1571,20 +1637,49 @@ Jeśli flaga BG_ASK_USER NIE jest ustawiona, wszystkie wysyłanie i pobieranie z
 
 ==4. Funkcje Callback==
 
+<br />
+
 
 ===ProgressProc===
 
-...
+ProgressProc to funkcja wywołania zwrotnego, którą wtyczka może wywołać, aby pokazać postęp kopiowania. Adres tej funkcji wywołania zwrotnego jest otrzymywany poprzez funkcję [[programming#FsInit|FsInit]]() podczas ładowania wtyczki.
+
+'''Deklaracja:'''
+
+ int __stdcall ProgressProc(int PluginNr, char* SourceName, char* TargetName, int PercentDone);
+
+'''Opis parametrów:'''
+
+PluginNr &nbsp; &nbsp; W tym przypadku wtyczka musi przekazać numer wtyczki otrzymany przez funkcję FsInit().
+
+SourceName &nbsp; &nbsp; Nazwa kopiowanego pliku źródłowego. W zależności od kierunku operacji (Get, Put) może to być lokalna nazwa pliku o nazwie w systemie plików wtyczki.
+
+TargetName &nbsp; &nbsp; Nazwa, do której kopiowany jest plik.
+
+PercentDone &nbsp; &nbsp; Procent kopiowania TEGO pliku. Total Commander automatycznie wyświetla drugi pasek procentowy, jeśli to możliwe, podczas kopiowania wielu plików.
+
+'''Wartość zwracana:'''
+
+Total Commander zwraca 1, jeśli użytkownik chce przerwać kopiowanie, i 0, jeśli operacja może być kontynuowana.
+
+'''Ważna nota:'''
+
+Powinieneś wywołać tę funkcję co najmniej dwukrotnie w funkcjach kopiowania [[programming#FsGetFile|FsGetFile]](), [[programming#FsPutFile|FsPutFile]]() i [[programming#FsRenMovFile|FsRenMovFile]](), na początku i na końcu. Jeśli nie możesz określić postępu, nazwij go 0% na początku i 100% na końcu.
+
+Nowość w wersji 1.3: Podczas pętli FsFindFirst/FsFindNext/FsFindClose wtyczka może teraz wywołać ProgressProc, aby wyświetlić okno dialogowe postępu. Jest to przydatne w przypadku bardzo wolnych połączeń. Nie dzwoń do ProgressProc, aby uzyskać szybkie połączenia! Okno dialogowe postępu będzie wyświetlane tylko w przypadku normalnych zmian katalogów, a nie w przypadku operacji złożonych, takich jak get/put. Wywołania ProgressProc będą również ignorowane przez pierwsze 5 sekund, więc użytkownikowi nie będzie przeszkadzać okno dialogowe postępu przy każdej zmianie katalogu.
+<br /><br />
 
 
 ===LogProc===
 
 ...
+<br /><br />
 
 
 ===RequestProc===
 
 ...
+<br /><br />
 
 
 ===CryptProc===
@@ -1594,6 +1689,7 @@ Jeśli flaga BG_ASK_USER NIE jest ustawiona, wszystkie wysyłanie i pobieranie z
 
 ==5. Ikony==
 
+<br />
 
 ===Jak zdefiniować ikonę - opcjonalnie===
 
