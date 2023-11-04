@@ -702,7 +702,7 @@ FieldValue &nbsp;
 maxlen &nbsp; 
 :::: Maksymalna liczba bajtów mieszczących się w zmiennej FieldValue. Uwaga: Używając ciągów Unicode, musisz podzielić tę wartość przez 2, aby uzyskać maksymalną liczbę znaków!
 
-flagi &nbsp;
+flags &nbsp;
 :::: Obecnie zdefiniowane są tylko dwie flagi:
 :::: CONTENT_DELAYIFSLOW: Jeśli ta flaga jest ustawiona, wtyczka powinna zwracać ft_delayed dla pól, których wyodrębnienie zajmuje dużo czasu, takich jak informacje o wersji pliku. Total Commander ponownie wywoła tę funkcję w wątku w tle bez flagi CONTENT_DELAYIFSLOW. Oznacza to, że Twoja wtyczka musi być zaimplementowana w sposób bezpieczny dla wątków, jeśli planujesz zwrócić ft_delayed.
 :::: Wtyczka może również zwrócić ft_ondemand, jeśli ustawiono CONTENT_DELAYIFSLOW. W takim przypadku pole zostanie pobrane tylko wtedy, gdy użytkownik naciśnie <SPACJA>. Jest to zalecane tylko w przypadku pól, które zajmują  BARDZO dużo czasu, np. rozmiar zawartości katalogu. W tym przypadku powinieneś zaoferować to samo pole dwa razy, raz jako opóźnione, a raz jako na żądanie. Pole zostanie pobrane w wątku tła również w tym przypadku.
@@ -811,7 +811,7 @@ MULTIMEDIA & (EXT="WAV" | EXT="MP3") &nbsp;
 :::: Zastępuje wewnętrzny odtwarzacz plików WAV i MP3 (który zwykle używa programu Windows Media Player jako wtyczki). Wymaga TC 6.0 lub nowszego!
 
 '''Priorytet operatora:''' <br />
-Najsilniejsze operatory to =, != < i >, następnie pojawia się &, a na końcu |. Co to znaczy? '''Przykład:'''
+Najsilniejsze operatory to =, != <nowiki><</nowiki> i >, następnie pojawia się &, a na końcu |. Co to znaczy? '''Przykład:'''
 wyrażenie1="a" & wyrażenie2 | wyrażenie3<5 & wyrażenie4!=b zostanie ocenione jako ((wyrażenie1="a") & wyrażenie2) | ((wyr3<5) & (wyr4!="b")) <br />
 W razie wątpliwości po prostu użyj nawiasów klamrowych, aby kolejność oceny była jasna.
 
