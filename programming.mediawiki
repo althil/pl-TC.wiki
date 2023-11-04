@@ -1114,67 +1114,67 @@ Przykład:
 
 = Pisanie wtyczek systemu plików dla Total Commander =
 
-Dotyczy pisania wtyczek systemu plików dla programu Total Commander. Wtyczki systemu plików pojawią się w Otoczeniu sieciowym, a nie w nowym systemie plików. Zaleca się, aby jako punkt wyjścia użyć źródła istniejącej wtyczki.
+Wtyczki systemu plików pojawią się w Otoczeniu sieciowym, a nie w nowym systemie plików. Zaleca się, aby jako punkt wyjścia użyć źródła istniejącej wtyczki.
 
 
 '''Minimalne funkcje potrzebne wtyczce tylko do odczytu (przeglądania) to:'''
 
-[[FsInit]] &nbsp; &nbsp; &nbsp; Zainicjuj wtyczkę i przekaż do niej funkcje wywołania zwrotnego
-[[FsFindFirst]] &nbsp; &nbsp; Pobierz pierwszy plik w katalogu
-[[FsFindNext]] &nbsp; &nbsp; Pobierz następny plik w katalogu
-[[FsFindClose]] &nbsp; &nbsp; Zamknij uchwyt wyszukiwania
+[[programming#FsInit|FsInit]] &nbsp; &nbsp; &nbsp; Zainicjuj wtyczkę i przekaż do niej funkcje wywołania zwrotnego <br />
+[[programming#FsFindFirst|FsFindFirst]] &nbsp; &nbsp; Pobierz pierwszy plik w katalogu <br />
+[[programming#FsFindNext|FsFindNext]] &nbsp; &nbsp; Pobierz następny plik w katalogu <br />
+[[programming#FsFindClose|FsFindClose]] &nbsp; &nbsp; Zamknij uchwyt wyszukiwania <br />
 
 
 '''Poniższe opcjonalne funkcje pozwalają na manipulację pojedynczymi plikami.''' Jeśli go nie zaimplementujesz, NIE dodawaj go jako pustej funkcji! Total Commander będzie próbował załadować te funkcje jedna po drugiej i wywołać tylko te, które zaimplementowałeś. 
-[[FsGetDefRootName]] &nbsp;&nbsp; Pyta wtyczkę o nazwę folderu głównego pokazanego w Otoczeniu sieciowym. Jeśli nie zostanie zaimplementowany, Totalcmd użyje nazwy biblioteki DLL (bez rozszerzenia).
-[[FsGetFile]] &nbsp; &nbsp; Pobierz plik z systemu plików wtyczki na dysk lokalny
-[[FsPutFile]] &nbsp; &nbsp; Prześlij plik z dysku lokalnego do systemu plików wtyczki
-[[FsRenMovFile]] &nbsp; &nbsp; Skopiuj, zmień nazwę lub przenieś plik w systemie plików wtyczek
-[[FsDeleteFile]] &nbsp; &nbsp; Usuń plik w systemie plików wtyczki
-[[FsRemoveDir]] &nbsp; &nbsp; Usuń katalog w systemie plików wtyczki
-[[FsMkDir]] &nbsp; &nbsp; Utwórz nowy katalog w systemie plików wtyczek
-[[FsExecuteFile]] &nbsp; &nbsp; Wykonaj polecenie lub uruchom plik w systemie plików wtyczki lub pokaż właściwości
-[[FsSetAttr]] &nbsp; &nbsp; Ustawia atrybuty pliku lub katalogu
-[[FsSetTime]] &nbsp; &nbsp; Ustawia czasy plików
-[[FsDisconnect]] &nbsp; &nbsp; Dla systemów plików wymagających połączenia: Użytkownik nacisnął przycisk rozłączania
-[[FsExtractCustomIcon]] &nbsp; &nbsp; Wyodrębnij ikonę listy plików
-[[FsStatusInfo]] &nbsp; &nbsp; Informuje wtyczkę o rozpoczęciu lub zakończeniu operacji (czysto informacyjnie)
-[[FsGetPreviewBitmap]] &nbsp; &nbsp; Zwraca mapę bitową dla widoku miniatur
-[[FsLinksToLocalFiles]] &nbsp; &nbsp; Ta funkcja jest potrzebna tylko podczas implementowania wtyczki panelu tymczasowego
-[[FsGetLocalName]] &nbsp; &nbsp; Zobacz FsLinksToLocalFiles
+[[programming#FsGetDefRootName|FsGetDefRootName]] &nbsp;&nbsp; Pyta wtyczkę o nazwę folderu głównego pokazanego w Otoczeniu sieciowym. Jeśli nie zostanie zaimplementowany, Totalcmd użyje nazwy biblioteki DLL (bez rozszerzenia). <br />
+[[programming#FsGetFile|FsGetFile]] &nbsp; &nbsp; Pobierz plik z systemu plików wtyczki na dysk lokalny <br />
+[[programming#FsPutFile|FsPutFile]] &nbsp; &nbsp; Prześlij plik z dysku lokalnego do systemu plików wtyczki <br />
+[[programming#FsRenMovFile|FsRenMovFile]] &nbsp; &nbsp; Skopiuj, zmień nazwę lub przenieś plik w systemie plików wtyczek <br />
+[[programming#FsDeleteFile|FsDeleteFile]] &nbsp; &nbsp; Usuń plik w systemie plików wtyczki <br />
+[[programming#FsRemoveDir|FsRemoveDir]] &nbsp; &nbsp; Usuń katalog w systemie plików wtyczki <br />
+[[programming#FsMkDir|FsMkDir]] &nbsp; &nbsp; Utwórz nowy katalog w systemie plików wtyczek <br />
+[[programming#FsExecuteFile|FsExecuteFile]] &nbsp; &nbsp; Wykonaj polecenie lub uruchom plik w systemie plików wtyczki lub pokaż właściwości <br />
+[[programming#FsSetAttr|FsSetAttr]] &nbsp; &nbsp; Ustawia atrybuty pliku lub katalogu <br />
+[[programming#FsSetTime|FsSetTime]] &nbsp; &nbsp; Ustawia czasy plików <br />
+[[programming#FsDisconnect|FsDisconnect]] &nbsp; &nbsp; Dla systemów plików wymagających połączenia: Użytkownik nacisnął przycisk rozłączania <br />
+[[programming#FsExtractCustomIcon|FsExtractCustomIcon]] &nbsp; &nbsp; Wyodrębnij ikonę listy plików <br />
+[[programming#FsStatusInfo|FsStatusInfo]] &nbsp; &nbsp; Informuje wtyczkę o rozpoczęciu lub zakończeniu operacji (czysto informacyjnie) <br />
+[[programming#FsGetPreviewBitmap|FsGetPreviewBitmap]] &nbsp; &nbsp; Zwraca mapę bitową dla widoku miniatur <br />
+[[programming#FsLinksToLocalFiles|FsLinksToLocalFiles]] &nbsp; &nbsp; Ta funkcja jest potrzebna tylko podczas implementowania wtyczki panelu tymczasowego <br />
+[[programming#FsGetLocalName|FsGetLocalName]] &nbsp; &nbsp; Zobacz [[programming#FsLinksToLocalFiles|FsLinksToLocalFiles]] <br />
 FsContent* &nbsp; &nbsp; Funkcje te są prawie identyczne z funkcjami Content* interfejsu wtyczki treści
 
-[[FsGetBackgroundFlags]] &nbsp; &nbsp; Umożliwia obsługę przesyłania i pobierania w tle (oddzielny wątek)
+[[programming#FsGetBackgroundFlags|FsGetBackgroundFlags]] &nbsp; &nbsp; Umożliwia obsługę przesyłania i pobierania w tle (oddzielny wątek) <br />
 
-'''Istnieją również 3 funkcje wywołania zwrotnego, które wtyczka może wywołać:'''
-[[ProgressProc]] &nbsp; &nbsp; Wywołaj tę opcję, aby wskazać postęp w procentach pojedynczej operacji kopiowania
-[[LogProc]] &nbsp; &nbsp; Wywołaj, aby dodać informacje do pliku dziennika i wyświetlić pasek narzędzi FTP
-[[RequestProc]] &nbsp; &nbsp; Żądanie danych wejściowych od użytkownika, np.: nazwę użytkownika, hasło itp.
+'''Istnieją również 3 funkcje wywołania zwrotnego, które wtyczka może wywołać:''' <br />
+[[programming#ProgressProc|ProgressProc]] &nbsp; &nbsp; Wywołaj tę opcję, aby wskazać postęp w procentach pojedynczej operacji kopiowania <br />
+[[programming#LogProc|LogProc]] &nbsp; &nbsp; Wywołaj, aby dodać informacje do pliku dziennika i wyświetlić pasek narzędzi FTP <br />
+[[programming#RequestProc|RequestProc]] &nbsp; &nbsp; Żądanie danych wejściowych od użytkownika, np.: nazwę użytkownika, hasło itp.
 
 
 '''Jak to działa:'''
 
-Kiedy użytkownik instaluje wtyczkę w Total Commander, wtyczka jest ładowana i wywoływana jest funkcja [[FsGetDefRootName]] bez wcześniejszego wywołania funkcji FsInit . Zwrócona nazwa zostanie zapisana w pliku wincmd.ini. Następnie wtyczka zostanie wyładowana. Kiedy użytkownik wejdzie do Otoczenia sieciowego, Totalcmd wyliczy wszystkie wtyczki wymienione w wincmd.ini bez ładowania wtyczek! Wtyczka zostanie załadowana dopiero wtedy, gdy użytkownik spróbuje wejść do katalogu głównego wtyczki. Możliwe jest również, że użytkownik przeskoczy bezpośrednio do podkatalogu wtyczki, korzystając z funkcji 'hotlisty katalogów' lub 'historii katalogów' w Totalcmd.
+Kiedy użytkownik instaluje wtyczkę w Total Commander, wtyczka jest ładowana i wywoływana jest funkcja [[programming#FsGetDefRootName|GetDefRootName]] bez wcześniejszego wywołania funkcji FsInit . Zwrócona nazwa zostanie zapisana w pliku wincmd.ini. Następnie wtyczka zostanie wyładowana. Kiedy użytkownik wejdzie do Otoczenia sieciowego, Totalcmd wyliczy wszystkie wtyczki wymienione w wincmd.ini bez ładowania wtyczek! Wtyczka zostanie załadowana dopiero wtedy, gdy użytkownik spróbuje wejść do katalogu głównego wtyczki. Możliwe jest również, że użytkownik przeskoczy bezpośrednio do podkatalogu wtyczki, korzystając z funkcji 'hotlisty katalogów' lub 'historii katalogów' w Totalcmd.
 
-Po załadowaniu wtyczki Totalcmd próbuje uzyskać adresy powyższych funkcji. Jeśli którakolwiek z minimalnych funkcji nie jest zaimplementowana, załadowanie wtyczki nie powiedzie się. Jeżeli brakuje którejkolwiek z opcjonalnych funkcji, wczytanie zakończy się pomyślnie, ale funkcje (np. usunięcie) nie będą dostępne dla użytkownika. Po pobraniu adresów funkcji Totalcmd wywoła [[FsInit]] , aby poinformować wtyczkę o swoim numerze i adresach funkcji wywołania zwrotnego.
+Po załadowaniu wtyczki Totalcmd próbuje uzyskać adresy powyższych funkcji. Jeśli którakolwiek z minimalnych funkcji nie jest zaimplementowana, załadowanie wtyczki nie powiedzie się. Jeżeli brakuje którejkolwiek z opcjonalnych funkcji, wczytanie zakończy się pomyślnie, ale funkcje (np. usunięcie) nie będą dostępne dla użytkownika. Po pobraniu adresów funkcji Totalcmd wywoła [[programming#FsInit|FsInit]] , aby poinformować wtyczkę o swoim numerze i adresach funkcji wywołania zwrotnego.
 
-Framework (Total Commander) odświeży listę plików za każdym razem, gdy użytkownik wejdzie do dowolnego katalogu w systemie plików wtyczki. Ta sama procedura zostanie wykonana również, jeśli framework będzie chciał pracować z podkatalogami, np. podczas kopiowania/przenoszenia/usuwania plików w podkatalogu wybranym przez użytkownika. Odbywa się to poprzez rekurencyjne wywoływanie funkcji [[FsFindFirst]]()...[[FsFindNext]]()...[[FsFindClose]]() dla każdego katalogu napotkanego w drzewie. W tym tekście system ten będzie nazywany FNC (znajdź pierwszy-następny-zamknij).
+Framework (Total Commander) odświeży listę plików za każdym razem, gdy użytkownik wejdzie do dowolnego katalogu w systemie plików wtyczki. Ta sama procedura zostanie wykonana również, jeśli framework będzie chciał pracować z podkatalogami, np. podczas kopiowania/przenoszenia/usuwania plików w podkatalogu wybranym przez użytkownika. Odbywa się to poprzez rekurencyjne wywoływanie funkcji [[programming#FsFindFirst|FsFindFirst]]()...[[programming#FsFindNext|FsFindNext]]()...[[programming#FsFindClose|FsFindClose]]() dla każdego katalogu napotkanego w drzewie. W tym tekście system ten będzie nazywany FNC (znajdź pierwszy-następny-zamknij).
 
-W przypadku katalogu głównego wtyczki Totalcmd wywołuje funkcję [[FsFindFirst]]() z parametrem Path ustawionym na "\". Wtyczka powinna zwrócić wszystkie elementy w katalogu głównym, np. litery dysków zdalnej maszyny, dostępne systemy plików itp. Gdy zwrócony element ma ustawioną flagę katalogu, Totalcmd użyje tej nazwy do zbudowania ścieżki do podkatalogu. Podkatalogi buduje się poprzez łączenie zwróconych nazw katalogów oddzielonych odwrotnymi ukośnikami, np. \dysk1\c:\jakiś\podkatalog
+W przypadku katalogu głównego wtyczki Totalcmd wywołuje funkcję [[programming#FsFindFirst|FsFindFirst]]() z parametrem Path ustawionym na "\". Wtyczka powinna zwrócić wszystkie elementy w katalogu głównym, np. litery dysków zdalnej maszyny, dostępne systemy plików itp. Gdy zwrócony element ma ustawioną flagę katalogu, Totalcmd użyje tej nazwy do zbudowania ścieżki do podkatalogu. Podkatalogi buduje się poprzez łączenie zwróconych nazw katalogów oddzielonych odwrotnymi ukośnikami, np. \dysk1\c:\jakiś\podkatalog
 
 Podczas pobierania lub zdalnego kopiowania całych drzew katalogów framework wykonuje pełną pętlę FNC podkatalogu i przechowuje pliki na wewnętrznej liście. Następnie sprawdza listę pod kątem plików i kopiuje te pliki, a w drugiej pętli sprawdza listę pod kątem katalogów, a jeśli je napotka, rekurencyjnie kopiuje podkatalogi. Pozwala to na rekurencyjne kopiowanie całego drzewa.
 
-Do zliczania plików w podkatalogach i do usuwania plików potrzebnych jest wiele uchwytów otwartych plików. Dlatego powinieneś zainicjować tymczasową strukturę za każdym razem, gdy wywoływana jest funkcja [[FsFindFirst]](), zwrócić jej uchwyt (wskaźnik) do struktury i usunąć ją w funkcji [[FsFindClose]](), używając tego samego uchwytu, który jest teraz zwracany. Ważne jest, aby wiedzieć, że jednocześnie może być wiele otwartych uchwytów wyszukiwania, chociaż należy zachować szczególną ostrożność, aby tego uniknąć.
+Do zliczania plików w podkatalogach i do usuwania plików potrzebnych jest wiele uchwytów otwartych plików. Dlatego powinieneś zainicjować tymczasową strukturę za każdym razem, gdy wywoływana jest funkcja [[programming#FsFindFirst|FsFindFirst]](), zwrócić jej uchwyt (wskaźnik) do struktury i usunąć ją w funkcji [[programming#FsFindClose|FsFindClose]](), używając tego samego uchwytu, który jest teraz zwracany. Ważne jest, aby wiedzieć, że jednocześnie może być wiele otwartych uchwytów wyszukiwania, chociaż należy zachować szczególną ostrożność, aby tego uniknąć.
 
-Niektóre funkcje frameworka mogą w razie potrzeby wywoływać inne funkcje - na przykład [[FsRemoveDir]]() jest wywoływana podczas przenoszenia plików w celu usunięcia niepotrzebnych już katalogów.
+Niektóre funkcje frameworka mogą w razie potrzeby wywoływać inne funkcje - na przykład [[programming#FsRemoveDir|FsRemoveDir]]() jest wywoływana podczas przenoszenia plików w celu usunięcia niepotrzebnych już katalogów.
 
 Oto kilka przypadków, w których NIE MOŻNA polegać na tym, że FNC zostanie wywołane (ponieważ zostało już wywołane wcześniej):
 - podczas kopiowania niektórych plików w aktualnie aktywnym katalogu i nie wybrano żadnych katalogów do kopiowania
 - podczas przeglądania pliku za pomocą klawisza F3
 
-Jeśli zaimplementowano [[FsStatusInfo]], wtyczka będzie informowana o każdym rozpoczęciu i zakończeniu operacji. Żadne funkcje wtyczki z wyjątkiem FsInit i FsDisconnect nie zostaną wywołane bez otaczającej pary wywołań [[FsStatusInfo]] .
+Jeśli zaimplementowano [[programming#FsStatusInfo|FsStatusInfo]], wtyczka będzie informowana o każdym rozpoczęciu i zakończeniu operacji. Żadne funkcje wtyczki z wyjątkiem FsInit i FsDisconnect nie zostaną wywołane bez otaczającej pary wywołań [[programming#FsStatusInfo|FsStatusInfo]] .
 
-Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego modyfikację, np. z bardzo prostym źródłem próbek fplugin. Następnie najpierw zaimplementuj [[FsInit]], [[FsFindFirst]], [[FsFindNext]] i [[FsFindClose]], aby przeglądać system plików. Gdy to zadziała, możesz dodać inne funkcje, aby dodać takie funkcje, jak przesyłanie i pobieranie.
+Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego modyfikację, np. z bardzo prostym źródłem próbek fplugin. Następnie najpierw zaimplementuj [[programming#FsInit|FsInit]], [[programming#FsFindFirst|FsFindFirst]], [[programming#FsFindNext|FsFindNext]] i [[programming#FsFindClose|FsFindClose]], aby przeglądać system plików. Gdy to zadziała, możesz dodać inne funkcje, aby dodać takie funkcje, jak przesyłanie i pobieranie.
 
 ==2. Funkcje==
 
@@ -1403,39 +1403,39 @@ Total Commander wywoła funkcje Unicode we wszystkich systemach opartych na NT (
 
 '''Następujące funkcje interfejsu wtyczek systemu plików obsługują Unicode:'''
 
-[[FsInit]]W <br />
-[[FsFindFirst]]W <br />
-[[FsFindNext]]W <br />
-[[FsSetCryptCallback]]W <br />
-[[FsGetFile]]W <br />
-[[FsPutFile]]W <br />
-[[FsDeleteFile]]W <br />
-[[FsRemoveDir]]W <br />
-[[FsRenMovFile]]W <br />
-[[FsMkDir]]W <br />
-[[FsSetAttr]]W <br />
-[[FsSetTime]]W <br />
-[[FsExecuteFile]]W <br />
-[[FsDisconnect]]W <br />
-[[FsStatusInfo]]W <br />
-[[FsExtractCustomIcon]]W <br />
-[[FsGetPreviewBitmap]]W <br />
-[[FsGetLocalName]]W <br />
-[[FsContentGetValue]]W <br />
-[[FsContentStopGetValue]]W <br />
-[[FsContentSetValue]]W <br />
-[[FsContentGetDefaultView]]W <br />
+[[programming#FsInit|FsInit]]W <br />
+[[programming#FsFindFirst|FsFindFirst]]W <br />
+[[programming#FsFindNext|FsFindNext]]W <br />
+[[programming#FsSetCryptCallback|FsSetCryptCallback]]W <br />
+[[programming#FsGetFile|FsGetFile]]W <br />
+[[programming#FsPutFile|FsPutFile]]W <br />
+[[programming#FsDeleteFile|FsDeleteFile]]W <br />
+[[programming#FsRemoveDir|FsRemoveDir]]W <br />
+[[programming#FsRenMovFile|FsRenMovFile]]W <br />
+[[programming#FsMkDir|FsMkDir]]W <br />
+[[programming#FsSetAttr|FsSetAttr]]W <br />
+[[programming#FsSetTime|FsSetTime]]W <br />
+[[programming#FsExecuteFile|FsExecuteFile]]W <br />
+[[programming#FsDisconnect|FsDisconnect]]W <br />
+[[programming#FsStatusInfo|FsStatusInfo]]W <br />
+[[programming#FsExtractCustomIcon|FsExtractCustomIcon]]W <br />
+[[programming#FsGetPreviewBitmap|FsGetPreviewBitmap]]W <br />
+[[programming#FsGetLocalName|FsGetLocalName]]W <br />
+[[programming#FsContentGetValue|FsContentGetValue]]W <br />
+[[programming#FsContentStopGetValue|FsContentStopGetValue]]W <br />
+[[programming#FsContentSetValue|FsContentSetValue]]W <br />
+[[programming#FsContentGetDefaultView|FsContentGetDefaultView]]W <br />
 
 '''Następujące funkcje nie istnieją w formie Unicode i muszą być zaimplementowane jako ANSI:'''
 
-[[FsFindClose]] <br />
-[[FsGetDefRootName]] <br />
-[[FsSetDefaultParams]] <br />
-[[FsLinksToLocalFiles]] <br />
-[[FsContentGetSupportedField]] - nazwy pól MUSZĄ być w formacie ANSI! <br />
-[[FsContentGetSupportedFieldFlags]] <br />
-[[FsContentGetDefaultSortOrder]] <br />
-[[FsContentPluginUnloading]] <br />
+[[programming#FsFindClose|FsFindClose]] <br />
+[[programming#FsGetDefRootName|FsGetDefRootName]] <br />
+[[programming#FsSetDefaultParams|FsSetDefaultParams]] <br />
+[[programming#FsLinksToLocalFiles|FsLinksToLocalFiles]] <br />
+[[programming#FsContentGetSupportedField|FsContentGetSupportedField]] - nazwy pól MUSZĄ być w formacie ANSI! <br />
+[[programming#FsContentGetSupportedFieldFlags|FsContentGetSupportedFieldFlags]] <br />
+[[programming#FsContentGetDefaultSortOrder|FsContentGetDefaultSortOrder]] <br />
+[[programming#FsContentPluginUnloading|FsContentPluginUnloading]] <br />
 
 '''Jaki jest najłatwiejszy sposób obsługi Unicode w istniejącej wtyczce?
 
