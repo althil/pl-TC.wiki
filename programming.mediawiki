@@ -1264,7 +1264,29 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 
 ====FsInit====
 
-...
+FsInit jest wywoływany podczas ładowania wtyczki. Przekazane wartości należy zapisać we wtyczce do późniejszego wykorzystania.
+
+'''Deklaracja:'''
+
+ int __stdcall FsInit(int PluginNr, tProgressProc pProgressProc, tLogProc pLogProc, tRequestProc pRequestProc);
+
+'''Opis parametrów:'''
+
+PluginNr  &nbsp; &nbsp; Numer wewnętrzny tej wtyczki został nadany w Total Commander. Musi zostać przekazany jako pierwszy parametr we wszystkich funkcjach wywołania zwrotnego, aby Totalcmd wiedział, która wtyczka wysłała żądanie.
+
+pProgressProc &nbsp; &nbsp; Wskaźnik do funkcji wywołania zwrotnego postępu.
+
+pLogProc &nbsp; &nbsp; Wskaźnik do funkcji rejestrowania
+
+pRequestProc &nbsp; &nbsp; Wskaźnik do tekstu żądania proc
+
+'''Wartość zwracana:'''
+
+Zwracana wartość jest obecnie nieużywana. Powinieneś zwrócić 0, jeśli się powiedzie.
+
+'''Uwagi:'''
+
+FsInit NIE jest wywoływany, gdy użytkownik po raz pierwszy instaluje wtyczkę. W tym przypadku wywoływany jest tylko plik [[programming#FsGetDefRootName|FsGetDefRootName]]., a następnie biblioteka DLL wtyczki jest ponownie wyładowywana. Biblioteka DLL wtyczki jest ładowana, gdy użytkownik wejdzie do katalogu głównego wtyczki w Otoczeniu sieciowym.
 
 
 ====FsFindFirst====
@@ -1282,7 +1304,27 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 
 ====FsSetCryptCallback====
 
-...
+FsSetCryptCallback jest wywoływany podczas ładowania wtyczki. Przekazane wartości należy zapisać we wtyczce do późniejszego wykorzystania. Ta funkcja jest potrzebna tylko wtedy, gdy chcesz używać bezpiecznego magazynu haseł w Total Commander.
+
+Deklaracja:
+
+ void __stdcall FsSetCryptCallback(tCryptProc pCryptProc,int CryptoNr,int Flags);
+
+'''Opis parametrów:'''
+
+pCryptProc &nbsp; &nbsp; Wskaźnik do funkcji wywołania zwrotnego kryptowalut. Zobacz [[programming#CryptProc|CryptProc]], aby zapoznać się z opisem tej funkcji
+
+CryptoNr &nbsp; &nbsp; Parametr, który należy przekazać do funkcji wywołania zwrotnego
+
+Flagi Flagi &nbsp; &nbsp; dotyczące połączenia kryptograficznego. Obecnie zdefiniowano tylko FS_CRYPTOPT_MASTERPASS_SET. Jest ustawiane, gdy użytkownik zdefiniował hasło główne.
+
+'''Wartość zwracana:'''
+
+Ta funkcja nie zwraca żadnej wartości.
+
+'''Uwagi:'''
+
+Możesz użyć tej funkcji wywołania zwrotnego do przechowywania haseł w bezpiecznym magazynie haseł Total Commander. Użytkownik zostanie automatycznie poproszony o podanie hasła głównego.
 
 
 ====FsGetDefRootName====
@@ -1366,7 +1408,31 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 
 ====FsLinksToLocalFiles====
 
-...
+Nie wolno implementować FsLinksToLocalFiles, chyba że Twoja wtyczka jest wtyczką tymczasowego panelu plików! Panele plików tymczasowych przechowują po prostu łącza do plików w lokalnym systemie plików.
+
+Deklaracja:
+
+ BOOL __stdcall FsLinksToLocalFiles(void);
+
+'''Opis parametrów:'''
+
+Nie ma żadnych parametrów.
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić jedną z następujących wartości: <br />
+true &nbsp; &nbsp; &nbsp; Wtyczka jest tymczasową wtyczką przypominającą panel <br />
+false &nbsp; &nbsp; &nbsp; Wtyczka jest zwykłą wtyczką systemu plików
+
+'''Ważna uwaga:'''
+Jeśli Twoja wtyczka jest tymczasową wtyczką panelu, następujące funkcje MUSZĄ być bezpieczne dla wątków (można je wywołać z menedżera transferu w tle): <br />
+-FsLinksToLocalFiles <br />
+- FsFindFirst <br />
+- FsFindNext <br />
+- FsFindClose <br />
+— FsGetLocalName <br />
+Oznacza to, że podczas przesyłania w tle podkatalogów z wtyczki na FTP, Total Commander wywoła te funkcje w wątku w tle. Jeżeli użytkownik będzie kontynuował pracę na pierwszym planie, w tym samym czasie mogą wystąpić wywołania funkcji FsFindFirst i FsFindNext! Dlatego bardzo ważne jest, aby używać uchwytu wyszukiwania do przechowywania tymczasowych informacji o wyszukiwaniu.
+FsStatusInfo NIE zostanie wywołane z wątku w tle!
 
 
 ====FsGetLocalName====
@@ -1379,7 +1445,45 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 
 ====FsContentGetSupportedField====
 
-...
+FsContentGetSupportedField jest wywoływany w celu wyliczenia wszystkich obsługiwanych pól. FieldIndex jest zwiększany o 1, zaczynając od 0, aż wtyczka zwróci ft_nomorefields.
+
+Ta funkcja jest identyczna z funkcją ContentGetSupportedField we wtyczkach Content, z tą różnicą, że ft_fulltext nie jest obecnie obsługiwana.
+
+'''Deklaracja:'''
+
+ int __stdcall FsContentGetSupportedField(int FieldIndex,char* FieldName,
+                char* Units,int maxlen);
+
+'''Opis parametrów:'''
+
+FieldIndex &nbsp; &nbsp; Indeks pola, dla którego TC żąda informacji. Zaczynając od 0, FieldIndex jest zwiększany, aż wtyczka zwróci błąd.
+
+FieldName &nbsp; &nbsp; Tutaj wtyczka musi zwrócić nazwę pola z indeksem FieldIndex. Pole nie może zawierać następujących znaków: . (kropka) | (linia pionowa): (dwukropek). Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0.
+
+Units &nbsp; &nbsp; Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|Mbajty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0.
+Jeśli typ pola to '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości. '''Przykład:''' Pole „Typ pliku” wbudowanej wtyczki treści może mieć wartości „Plik”, „Folder” i „Punkt ponownej analizy”. Dostępne opcje należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy. Używany jest ten sam separator co w przypadku Jednostek. Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
+
+maxlen &nbsp; &nbsp; Maksymalna liczba znaków, łącznie z końcowym 0, która może zostać zwrócona w każdym z pól.
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić jedną z następujących wartości: <br /> 
+ft_nomorefields &nbsp; &nbsp; Wartość FieldIndex wykracza poza ostatnie dostępne pole. <br />
+ft_numeric_32 &nbsp; &nbsp; 32-bitowa liczba ze znakiem <br />
+ft_numeric_64 &nbsp; &nbsp; 64-bitowa liczba ze znakiem, np. dla rozmiarów plików <br />
+ft_numeric_floating &nbsp; &nbsp; Liczba zmiennoprzecinkowa podwójnej precyzji <br />
+ft_date &nbsp; &nbsp; Wartość daty (rok, miesiąc, dzień) <br />
+ft_time &nbsp; &nbsp; Wartość czasu (godzina, minuta, sekunda). Data i godzina podane są w czasie lokalnym. <br />
+ft_boolean &nbsp; &nbsp; Wartość prawda/fałsz <br />
+ft_multiplechoice &nbsp; &nbsp; Wartość umożliwiająca ograniczoną liczbę wyborów. Użyj pola Jednostki, aby zwrócić wszystkie możliwe wartości. <br />
+ft_string &nbsp; &nbsp; Ciąg tekstowy <br />
+ft_fulltext &nbsp; &nbsp; To pole nie jest obecnie obsługiwane we wtyczkach systemu plików. <br />
+ft_datetime &nbsp; &nbsp; Znacznik czasu typu FILETIME, zwracany np. przez: przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych odstępów od 1 stycznia 1601 roku. Czas MUSI być względny w stosunku do czasu uniwersalnego (średniego czasu Greenwich) zwracanego przez system plików, a nie czasu lokalnego!
+
+
+'''Uwagi:'''
+
+Należy pamiętać, że pola typu ft_fulltext pojawiają się tylko w funkcji wyszukiwania, a nie w narzędziu zmiany nazwy ani na listach plików. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie w Total Commanderze pojawią się błędy! Jest to konieczne, ponieważ pola te zostaną usunięte z list pól m.in. w oknie dialogowym „konfiguruj niestandardowy widok kolumny”. Powinieneś używać typu ft_string dla krótszych, jednoliniowych tekstów odpowiednich do wyświetlania na listach plików i do zmiany nazwy.
 
 
 ====FsContentGetValue====
@@ -1422,7 +1526,29 @@ Zdecydowanie zaleca się rozpoczęcie od istniejącego źródła wtyczki i jego 
 
 ====FsGetBackgroundFlags====
 
-...
+Funkcja FsGetBackgroundFlags jest wywoływana przez program Total Commander 7.51 lub nowszy w celu ustalenia, czy wtyczka obsługuje operacje w tle (przesyłanie i pobieranie), a jeśli tak, w jaki sposób są one obsługiwane.
+
+'''Deklaracja:'''
+
+ int __stdcall FsGetBackgroundFlags(void);
+
+'''Opis parametrów:'''
+
+Nie ma żadnych parametrów
+
+'''Wartość zwracana:'''
+
+'''Kombinacja następujących flag:''' <br />
+BG_DOWNLOAD &nbsp; &nbsp; Obsługiwane jest pobieranie w tle <br />
+BG_UPLOAD &nbsp; &nbsp; Obsługiwane jest przesyłanie w tle <br />
+BG_ASK_USER &nbsp; &nbsp; Jeśli ta flaga jest ustawiona, użytkownik musi zostać zapytany PRZED rozpoczęciem przesyłania, czy plik powinien zostać wysłany/odzyskany w tle czy na pierwszym planie. Jest to konieczne w przypadku wtyczek, gdzie potrzebne jest osobne połączenie do transferów w tle, np. wtyczka SFTP (bezpieczne ftp).
+::::Jeśli flaga nie jest ustawiona, w oknie aktualnego postępu pojawi się przycisk „tło”.
+
+'''Uwagi:'''
+
+Jeżeli ustawiona jest flaga BG_ASK_USER i użytkownik zaznaczy opcję przesłania pliku w tle, Total Commander uruchamia wątek w tle i wywołuje FsStatusInfo z parametrami FS_STATUS_START i FS_STATUS_OP_GET_MULTI_THREAD zamiast FS_STATUS_OP_GET_MULTI dla pobrań i FS_STATUS_OP_PUT_MULTI_THREAD zamiast FS_STATUS_ OP_PUT_MULTI do przesyłania. Po zakończeniu transferu wysyłany jest odpowiedni komunikat FS_STATUS_END. Powiadomienia te można wykorzystać do nawiązania połączenia w tle i zamknięcia go po zakończeniu. Aby rozpoznać operację w tle, musisz użyć GetCurrentThreadID(). GetCurrentThreadID() zwróci tę samą wartość dla całej operacji w FsStatusInfo, FsGetFile i FsPutFile.
+
+Jeśli flaga BG_ASK_USER NIE jest ustawiona, wszystkie wysyłanie i pobieranie za pomocą klawisza F5 lub F6 będą rozpoczynane w wątku w tle. Początkowo wyświetlane będzie normalne okno transferu na pierwszym planie, które zostanie zmienione na okno transferu w tle, gdy użytkownik kliknie „Tło”. Jednak w przypadku wtyczki cała operacja odbędzie się w tym samym wątku w tle. Ta metoda jest zalecana tylko w przypadku wtyczek, w których nie są potrzebne żadne dodatkowe połączenia dla wielu równoległych transferów lub gdzie dodatkowe połączenia są budowane bardzo szybko. Przykładem wtyczki korzystającej z tej metody jest wtyczka WinCE dla urządzeń z systemem Windows Mobile.
 
 
 ==3. Struktury==
