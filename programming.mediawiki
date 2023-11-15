@@ -1816,19 +1816,131 @@ Nowość w wersji 1.3: Podczas pętli FsFindFirst/FsFindNext/FsFindClose wtyczka
 
 ===LogProc===
 
-...
+LogProc to funkcja wywołania zwrotnego, którą wtyczka może wywołać, aby wyświetlić pasek narzędzi połączeń FTP i przekazać do niego komunikaty dziennika. Totalcmd może wyświetlić te komunikaty w oknie dziennika (pasek narzędzi FTP) i zapisać je w pliku dziennika. Adres tej funkcji wywołania zwrotnego jest otrzymywany poprzez funkcję [[programming#FsInit|FsInit]]() podczas ładowania wtyczki.
+
+'''Deklaracja:'''
+
+ void __stdcall LogProc(int PluginNr,int MsgType,char* LogString);
+
+Opis parametrów:
+
+PluginNr &nbsp; &nbsp; W tym przypadku wtyczka musi przekazać numer wtyczki otrzymany przez funkcję [[programming#FsInit|FsInit]]().
+
+MsgType &nbsp; &nbsp; Może być jedną z flag MSGTYPE_XXX:
+:::: MSGTYPE_CONNECT Połącz się z systemem plików wymagającym rozłączenia
+:::: MSGTYPE_DISCONNECT Pomyślnie rozłączono
+:::: MSGTYPE_DETAILS Nie tak ważne komunikaty, jak zmiana katalogu
+:::: MSGTYPE_TRANSFERCOMPLETE Transfer pliku został pomyślnie zakończony
+:::: MSGTYPE_CONNECTCOMPLETE nieużywany
+:::: MSGTYPE_IMPORTANTERROR Wystąpił ważny błąd
+:::: MSGTYPE_OPERATIONCOMPLETE Zakończono operację inną niż przesyłanie pliku
+:::: Total Commander obsługuje logowanie do plików. Podczas gdy jeden plik dziennika będzie przechowywać wszystkie komunikaty, drugi będzie przechowywać tylko ważne błędy, połączenia, rozłączenia i zakończone operacje/transfery, ale nie będzie przechowywać komunikatów typu MSGTYPE_DETAILS.
+
+LogString &nbsp; &nbsp; Ciąg znaków, który powinien być rejestrowany.
+:::: Gdy MsgType==MSGTYPE_CONNECT, ciąg MUSI mieć określony format:
+:::: "CONNECT" , po którym następuje pojedyncza spacja, a następnie katalog główny systemu plików, który został podłączony, bez końcowego ukośnika odwrotnego. Przykład: CONNECT \System plików
+:::: Gdy MsgType==MSGTYPE_TRANSFERCOMPLETE, parametr ten powinien zawierać zarówno nazwę źródłową, jak i docelową, oddzielone strzałką „ ->”, np.
+:::: Pobieranie ukończone: \Filesystem\dir1\file1.txt -> c:\localdir\file1.txt
+
+'''Wartość zwracana:'''
+
+Nie ma wartości zwracanej.
+
+'''Ważna nota:'''
+
+NIE wywołuj LogProc z MSGTYPE_CONNECT, jeśli twoja wtyczka nie wymaga łączenia/rozłączania! Jeśli wywołasz ją za pomocą MsgType==MSGTYPE_CONNECT, funkcja FsDisconnect zostanie wywołana (jeśli została zdefiniowana), gdy użytkownik naciśnie przycisk Rozłącz.
+
+'''Przykłady:''' <br />
+- FTP wymaga połączenia/rozłączenia, więc wywołaj LogProc z MSGTYPE_CONNECT, gdy połączenie zostanie nawiązane. <br />
+- Dostęp do lokalnych systemów plików (np. Linux EXT2) nie wymaga łączenia/rozłączania
 <br /><br />
 
 
 ===RequestProc===
 
-...
+RequestProc to funkcja wywołania zwrotnego, którą wtyczka może wywołać, aby poprosić użytkownika o wprowadzenie danych. W przypadku użycia jednego ze standardowych parametrów żądanie będzie w wybranym języku. Adres tej funkcji wywołania zwrotnego jest otrzymywany poprzez funkcję [[programming#FsInit|FsInit]]() podczas ładowania wtyczki.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall RequestProc(int PluginNr, int RequestType, char* CustomTitle, char* CustomText, char* 
+ ReturnedText, int maxlen);
+
+'''Opis parametrów:'''
+
+PluginNr &nbsp; &nbsp; W tym przypadku wtyczka musi przekazać numer wtyczki otrzymany przez funkcję FsInit().
+
+RequestType &nbsp; &nbsp; Typ żądania Może być jedną z flag RT_XXX: <br />
+RT_Other &nbsp; &nbsp; Żądany ciąg nie jest żadnym z typów domyślnych <br />
+RT_UserName &nbsp; &nbsp; Zapytaj o nazwę użytkownika, np. dla połączenia <br />
+RT_Password &nbsp; &nbsp; Zapytaj o hasło, np. dla połączenia (pokazuje ***) <br />
+RT_Account &nbsp; &nbsp; Zapytaj o konto (wymagane w przypadku niektórych serwerów FTP) <br />
+RT_UserNameFirewall &nbsp; &nbsp; Nazwa użytkownika zapory sieciowej <br />
+RT_PasswordFirewall &nbsp; &nbsp; Hasło dla zapory sieciowej <br />
+RT_TargetDir &nbsp; &nbsp; pyta o katalog lokalny (z przyciskiem przeglądania) <br />
+RT_URL &nbsp; &nbsp; Pyta o adres URL <br />
+RT_MsgOK &nbsp; &nbsp; Wyświetla MessageBox z przyciskiem OK <br />
+RT_MsgYesNo &nbsp; &nbsp; Pokazuje MessageBox z przyciskami Tak/Nie <br />
+RT_MsgOKCancel &nbsp; &nbsp; Wyświetla MessageBox z przyciskami OK/Anuluj <br />
+
+CustomTitle &nbsp; &nbsp; Niestandardowy tytuł okna dialogowego. Jeśli NULL lub jest pusty, będzie to „Total Commander”
+
+CustomText &nbsp; &nbsp; Zastąp tekst zdefiniowany za pomocą RequestType. Ustaw tę wartość na NULL lub pusty ciąg, aby użyć tekstu domyślnego. Domyślny tekst zostanie przetłumaczony na język ustawiony w programie wywołującym.
+
+ReturnedText &nbsp; &nbsp; Ten ciąg zawiera domyślny tekst prezentowany użytkownikowi i otrzyma (zmodyfikowany) tekst wprowadzony przez użytkownika. ustaw ReturnedText[0]=0, aby nie mieć domyślnego tekstu.
+
+maxlen &nbsp; &nbsp; Maksymalna dozwolona długość zwracanego tekstu. Wskaźnik ReturnedText musi wskazywać bufor, który może pomieścić co najmniej maxlen znaków.
+
+'''Wartość zwracana:'''
+
+Zwraca wartość PRAWDA, jeśli użytkownik kliknął OK lub Tak, w przeciwnym razie FAŁSZ.
+
+'''Ważna nota:'''
+
+Jeśli chcesz użyć (przetłumaczonych) ciągów domyślnych, pozostaw pole CustomText puste!
 <br /><br />
 
 
 ===CryptProc===
 
-...
+CryptProc to funkcja wywołania zwrotnego, którą wtyczka może wywołać w celu przechowywania haseł w bezpiecznym magazynie haseł, odczytywania ich lub kopiowania do nowego połączenia.
+
+'''Deklaracja:'''
+
+ int __stdcall CryptProc(int PluginNr, int CryptoNumber, int mode, char* ConnectionName, char* Password, int 
+ maxlen);
+
+Opis parametrów:
+
+PluginNr &nbsp; &nbsp; W tym przypadku wtyczka musi przekazać numer wtyczki otrzymany przez funkcję [[programming#FsInit|FsInit]]().
+
+CryptoNumber &nbsp; &nbsp; W tym przypadku wtyczka musi przekazać numer kryptograficzny otrzymany za pomocą funkcji [[programming#FsSetCryptCallback|FsSetCryptCallback]]().
+
+mode &nbsp; &nbsp; Tryb pracy:
+:::: FS_CRYPT_SAVE_PASSWORD: Zapisz hasło w magazynie haseł
+:::: FS_CRYPT_LOAD_PASSWORD: Załaduj hasło z magazynu haseł
+:::: FS_CRYPT_LOAD_PASSWORD_NO_UI: Załaduj hasło tylko wtedy, gdy zostało już wprowadzone hasło główne
+:::: FS_CRYPT_COPY_PASSWORD: Skopiuj hasło do nowego połączenia. Tutaj drugi parametr ciągu „Hasło” nie jest hasłem, ale nazwą połączenia docelowego
+:::: FS_CRYPT_MOVE_PASSWORD: Jak wyżej, ale usuń hasło źródłowe
+:::: FS_CRYPT_DELETE_PASSWORD: Usuń hasło danego połączenia
+
+ConnectionName &nbsp; &nbsp; Nazwa połączenia dla tej operacji
+
+Password &nbsp; &nbsp; Hasło Specyficzne dla operacji, zwykle hasło do przechowywania/odzyskania lub połączenie docelowe podczas kopiowania/przenoszenia połączenia
+
+maxlen &nbsp; &nbsp; Maksymalna długość w znakach, jaką bufor haseł może przechowywać podczas wywoływania jednej z funkcji ładowania
+
+'''Wartość zwracana:'''
+
+Total Commander zwraca jedną z następujących wartości: <br />
+FS_FILE_OK &nbsp; &nbsp; Sukces <br />
+FS_FILE_NOTSUPPORTED &nbsp; &nbsp; Szyfrowanie/odszyfrowywanie nie powiodło się <br />
+FS_FILE_WRITEERROR &nbsp; &nbsp; Nie można zapisać hasła w magazynie haseł <br />
+FS_FILE_READERROR &nbsp; &nbsp; Hasło nie zostało znalezione w magazynie haseł <br />
+FS_FILE_NOTFOUND &nbsp; &nbsp; Nie wprowadzono jeszcze hasła głównego
+
+'''Notatka:'''
+
+Zobacz źródła wtyczek WebDAV, aby zapoznać się z przykładem korzystania z tych funkcji. Pokazując szczegóły istniejącego połączenia, powinieneś najpierw wywołać FS_CRYPT_LOAD_PASSWORD_NO_UI. W przypadku błędu FS_FILE_NOTFOUND pokaż przycisk „Edytuj hasło”. Wywołuj FS_CRYPT_LOAD_PASSWORD tylko wtedy, gdy użytkownik kliknie ten przycisk lub spróbuje się połączyć. Dzięki temu użytkownik nie musi wpisywać hasła głównego, jeśli chce po prostu dokonać innych zmian w ustawieniach połączenia.
 
 
 ==5. Ikony==
