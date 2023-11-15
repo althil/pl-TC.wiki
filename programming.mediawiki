@@ -1708,13 +1708,75 @@ Ta struktura jest przekazywana do FsGetFile i FsRenMovFile, aby ułatwić wtyczc
 
 ===WIN32_FIND_DATA===
 
-...
+WIN32_FIND_DATA jest używany przez FsFindFirst i FsFindNext. Jest zdefiniowany w Windows SDK.
+
+'''Deklaracja:'''
+
+ typedef struct _WIN32_FIND_DATA {
+   DWORD    dwFileAttributes;
+   FILETIME ftCreationTime;
+   FILETIME ftLastAccessTime;
+   FILETIME ftLastWriteTime;
+   DWORD    nFileSizeHigh;
+   DWORD    nFileSizeLow;
+   DWORD    dwReserved0;
+   DWORD    dwReserved1;
+   TCHAR    cFileName[ MAX_PATH ];
+   TCHAR    cAlternateFileName[ 14 ];
+ } WIN32_FIND_DATA, *PWIN32_FIND_DATA;
+
+'''Total Commander używa obecnie następujących elementów struktury:'''
+
+dwFileAttributes &nbsp; &nbsp; Atrybuty pliku. Użyj co najmniej flagi FILE_ATTRIBUTE_DIRECTORY, aby rozróżnić pliki i katalogi. Linki należy zwrócić w postaci plików.
+
+ftCreationTime &nbsp; &nbsp; Obecnie nieużywany. Jeśli jest dostępny, ustaw godzinę utworzenia pliku.
+
+ftLastAccessTime &nbsp; &nbsp; Obecnie nieużywany. Jeśli jest dostępny, ustaw czas ostatniego dostępu do pliku.
+
+ftLastWriteTime &nbsp; &nbsp; Znacznik czasu pokazywany na liście plików programu Total Commander i kopiowany z plikami. Użyj następujących ustawień dla plików, które nie mają czasu:
+:::: ftLastWriteTime.dwHighDateTime=0xFFFFFFFF;
+:::: ftLastWriteTime.dwLowDateTime=0xFFFFFFFE;
+
+nFileSizeHigh &nbsp; &nbsp; Wysokie DWORD określające rozmiar pliku
+
+nFileSizeLow &nbsp; &nbsp; Niskie DWORD rozmiaru pliku
+
+dwReserved0 &nbsp; &nbsp; W systemach Unix możesz | (lub) pole dwFileAttributes z wartością 0x80000000 i ustaw parametr dwReserved0 na tryb pliku Unix (uprawnienia). Zostaną one następnie pokazane w Totalcmd. Można je zmienić poprzez Pliki - Zmień atrybuty.
+
+dwReserved1 &nbsp; &nbsp; Nieużywany, musi być ustawiony na 0. Zarezerwowany dla przyszłych ulepszeń wtyczek.
+
+cFileName &nbsp; &nbsp; Lokalna nazwa pliku w stosunku do katalogu (bez ścieżki)
+
+cAlternateFileName &nbsp; &nbsp; Nazwa pliku w stylu DOS (opcjonalnie), ustaw pierwszy znak na 0, jeśli nie jest używany.
+
+'''Ważna nota:'''
+
+Przed wypełnieniem pól należy wypełnić całą strukturę zerami, np. z memset(FindData,0,sizeof(WIN32_FIND_DATA));
 <br /><br />
 
 
 ===FsDefaultParamStruct===
 
-...
+FsDefaultParamStruct jest przekazywany do FsSetDefaultParams w celu poinformowania wtyczki o aktualnej wersji interfejsu wtyczki i lokalizacji pliku ini.
+
+'''Deklaracja:'''
+
+ typedef struct {
+ int size;
+ DWORD PluginInterfaceVersionLow;
+ DWORD PluginInterfaceVersionHi;
+ char DefaultIniName[MAX_PATH];
+ } FsDefaultParamStruct;
+
+'''Opis elementów struktury:'''
+
+size &nbsp; &nbsp; Rozmiar struktury w bajtach. Późniejsze wersje interfejsu wtyczki mogą dodać więcej elementów struktury i odpowiednio dostosować to pole rozmiaru.
+
+PluginInterfaceVersionLow &nbsp; &nbsp; Niska wartość wersji interfejsu wtyczki. To jest wartość po przecinku pomnożona przez 100! Przykład. W przypadku interfejsu wtyczki w wersji 1.3 najniższy DWORD to 30, a wysoki DWORD to 1.
+
+PluginInterfaceVersionHi &nbsp; &nbsp; Wysoka wartość wersji interfejsu wtyczki.
+
+DefaultIniName &nbsp; &nbsp; Sugerowana lokalizacja+nazwa pliku ini, w którym wtyczka może przechowywać swoje dane. Jest to w pełni kwalifikowana ścieżka + nazwa pliku, która będzie znajdować się w tym samym katalogu, co plik wincmd.ini. Zaleca się przechowywanie danych wtyczki w tym pliku lub przynajmniej w tym katalogu, ponieważ katalog wtyczek lub katalog Windows może nie nadawać się do zapisu!
 
 
 ==4. Funkcje Callback==
