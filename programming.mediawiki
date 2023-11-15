@@ -1340,30 +1340,29 @@ FsFindFirst jest wywoływany w celu pobrania pierwszego pliku z katalogu systemu
 
 '''Opis parametrów:'''
 
-
 Ścieżka &nbsp; &nbsp; 
 :::: Pełna ścieżka do katalogu, dla którego należy pobrać listę katalogów. '''Ważne:''' do wtyczki nie są przekazywane żadne symbole wieloznaczne! Wszystkie separatory będą ukośnikami odwrotnymi, więc będziesz musiał je przekonwertować na ukośniki do przodu, jeśli Twój system plików ich używa!
-Jako root do wtyczki przekazywany jest pojedynczy ukośnik odwrotny. Elementy główne pojawiają się w katalogu podstawowym wtyczki pobranym przez [[programming#FsGetDefRootName|FsGetDefRootName]] w czasie instalacji. Ta domyślna nazwa root NIE jest częścią ścieżki przekazywanej do wtyczki!
-Wszystkie podkatalogi są zbudowane z nazw katalogów, które wtyczka zwraca poprzez FsFindFirst i FsFindNext, oddzielonych pojedynczymi ukośnikami odwrotnymi, np.
+:::: Jako root do wtyczki przekazywany jest pojedynczy ukośnik odwrotny. Elementy główne pojawiają się w katalogu podstawowym wtyczki pobranym przez [[programming#FsGetDefRootName|FsGetDefRootName]] w czasie instalacji. Ta domyślna nazwa root NIE jest częścią ścieżki przekazywanej do wtyczki!
+:::: Wszystkie podkatalogi są zbudowane z nazw katalogów, które wtyczka zwraca poprzez FsFindFirst i FsFindNext, oddzielonych pojedynczymi ukośnikami odwrotnymi, np.
 \Jakiś serwer\c:\podkatalog
- 
+
 FindData &nbsp; &nbsp; 
 :::: Standardowa struktura [[programming#WIN32_FIND_DATA|WIN32_FIND_DATA]] zdefiniowana w Windows SDK, która zawiera szczegóły pliku lub katalogu. Użyj pola dwFileAttributes ustawionego na FILE_ATTRIBUTE_DIRECTORY, aby odróżnić pliki od katalogów. W systemach Unix możesz | (lub) pole dwFileAttributes z wartością 0x80000000 i ustaw parametr dwReserved0 na tryb pliku Unix (uprawnienia).
 
 '''Wartość zwracana:'''
 
 Zwróć INVALID_HANDLE_VALUE (==-1, nie zero!), jeśli wystąpi błąd, lub wybraną liczbę, jeśli nie. Zalecane jest przekazanie wskaźnika do struktury wewnętrznej w postaci tego uchwytu, który przechowuje aktualny stan wyszukiwania. Umożliwi to rekurencyjne przeszukiwanie katalogów potrzebne do kopiowania całych drzew. Ten uchwyt zostanie przekazany do FsFindNext() przez program wywołujący.
- 
+
 Gdy wystąpi błąd, wywołaj '''SetLastError()''' , aby ustawić przyczynę błędu. Total Commander sprawdza następujące dwa błędy:
 # ERROR_NO_MORE_FILES: Katalog istnieje, ale jest pusty (Totalcmd może go otworzyć, np. aby skopiować do niego pliki)
 # Każdy inny błąd: Katalog nie istnieje i Total Commander nie będzie próbował go otworzyć.
- 
+
 '''Ważne notatki:'''
- 
+
 1. FsFindFirst można wywołać bezpośrednio z podkatalogiem wtyczki! Nie można polegać na tym, że zostanie wywołany z rootem \ po załadowaniu. '''Powód:''' Użytkownicy mogli zapisać podkatalog wtyczki na gorącej liście katalogów Ctrl+D w poprzedniej sesji z wtyczką.
- 
+
 2. "Ścieżka" może mieć długość do 259 (MAX_PATH-1) znaków, gdy nie jest zaimplementowana funkcja FsFindFirstW i do 1023 znaków, gdy zaimplementowano funkcję FsFindFirstW (również w wersji ANSI)! Nie obejmuje to końcowego znaku 0.
- 
+
 '''Zobacz także:''' [[programming#FsFindNext|FsFindNext]], [[programming#FsFindClose|FsFindClose]]
 <br /><br />
 
@@ -1371,22 +1370,22 @@ Gdy wystąpi błąd, wywołaj '''SetLastError()''' , aby ustawić przyczynę bł
 ====FsFindNext====
 
 FsFindNext jest wywoływany w celu pobrania następnego pliku w katalogu systemu plików wtyczki.
- 
+
 '''Deklaracja:'''
 
  BOOL __stdcall FsFindNext(HANDLE Hdl, WIN32_FIND_DATA *FindData);
 
 '''Opis parametrów:'''
- 
+
 Hdl &nbsp; &nbsp; Uchwyt wyszukiwania zwrócony przez FsFindFirst.
- 
+
 FindData &nbsp; &nbsp; 
 :::: Standardowa struktura [[programming#WIN32_FIND_DATA|WIN32_FIND_DATA]] zdefiniowana w Windows SDK, która zawiera szczegóły pliku lub katalogu. Użyj pola dwFileAttributes ustawionego na FILE_ATTRIBUTE_DIRECTORY, aby odróżnić pliki od katalogów. W systemach Unix możesz | (lub) pole dwFileAttributes z wartością 0x80000000 i ustaw parametr <code>dwReserved0</code> na tryb pliku Unix (uprawnienia).
 
 '''Wartość zwracana:'''
- 
+
 Zwróć FALSE, jeśli wystąpi błąd lub jeśli nie ma więcej plików, lub PRAWDA w przeciwnym razie. Funkcja SetLastError() nie musi być wywoływana.
- 
+
 Zobacz także: [[programming#FsFindFirst|FsFindFirst]], [[programming#FsFindClose|FsFindClose]]
 <br /><br />
 
