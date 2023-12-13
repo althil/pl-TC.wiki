@@ -1578,7 +1578,18 @@ Podczas kopiowania pliku, ale przynajmniej na początku i na końcu, wywołaj Pr
 
 ====FsDeleteFile====
 
-...
+FsDeleteFile jest wywoływany w celu usunięcia pliku z systemu plików wtyczki.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsDeleteFile(char* RemoteName);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Nazwa pliku do usunięcia z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami.
+
+'''Wartość zwracana:''' <br />
+Zwróć wartość TRUE, jeśli plik można usunąć, FALSE, jeśli nie.
 <br /><br />
 
 
