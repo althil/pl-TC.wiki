@@ -1683,7 +1683,25 @@ Zwróć TRUE, jeśli się powiedzie, FALSE, jeśli funkcja się nie powiedzie. N
 
 ====FsSetTime====
 
-...
+FsSetTime jest wywoływany w celu ustawienia czasów plików (w stylu Windows) dla pliku/katalogu.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsSetTime(char* RemoteName, FILETIME *CreationTime, FILETIME *LastAccessTime, FILETIME *LastWriteTime);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Nazwa pliku/katalogu, którego atrybuty mają zostać ustawione
+
+CreationTime &nbsp; &nbsp; Czas utworzenia pliku. Może mieć wartość NULL, aby pozostawić ją bez zmian.
+
+LastAccessTime &nbsp; &nbsp; Czas ostatniego dostępu do pliku. Może mieć wartość NULL, aby pozostawić ją bez zmian.
+
+LastWriteTime &nbsp; &nbsp; Czas ostatniego zapisu pliku. Może mieć wartość NULL, aby pozostawić ją bez zmian. Jeśli Twój system plików obsługuje tylko jeden raz, użyj tego parametru!
+
+
+'''Wartość zwracana:''' <br />
+Zwróć TRUE, jeśli się powiedzie, FALSE, jeśli funkcja się nie powiedzie. NIE eksportuj tej funkcji, jeśli nie jest obsługiwana przez Twoją wtyczkę!
 <br /><br />
 
 
