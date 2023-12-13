@@ -1707,7 +1707,27 @@ Zwróć TRUE, jeśli się powiedzie, FALSE, jeśli funkcja się nie powiedzie. N
 
 ====FsDisconnect====
 
-...
+FsDisconnect jest wywoływany, gdy użytkownik naciśnie przycisk Rozłącz na pasku narzędzi połączeń FTP. Ten pasek narzędzi jest wyświetlany tylko wtedy, gdy do funkcji LogProc() przekazano MSGTYPE_CONNECT.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsDisconnect(char* DisconnectRoot);
+
+'''Opis parametrów:'''
+
+DisconnectRoot &nbsp; &nbsp; Jest to katalog główny przekazany do LogProc podczas łączenia. Umożliwia wtyczce tworzenie otwartych połączeń serwerowych z różnymi systemami plików (np. serwerami FTP). Powinno być \ (dla pojedynczego możliwego połączenia) lub \Nazwa_serwera (np. w przypadku wielu otwartych połączeń).
+
+'''Wartość zwracana:'''
+
+Zwróć wartość PRAWDA, jeśli połączenie zostało zamknięte (lub nigdy nie otwarte), FAŁSZ, jeśli nie można go zamknąć.
+
+'''Ważna nota:'''
+
+Aby uzyskać wywołanie tej funkcji, wtyczka MUSI wywołać LogProc z parametrem MSGTYPE_CONNECT. Parametr LogString MUSI zaczynać się od „CONNECT”, po którym następuje jedna biała spacja i katalog główny systemu plików, który został podłączony. Ten katalog główny systemu plików zostanie przekazany do FsDisconnect, gdy użytkownik naciśnie przycisk Rozłącz, więc wtyczka będzie wiedziała, które połączenie zamknąć.
+NIE wywołuj LogProc z MSGTYPE_CONNECT, jeśli twoja wtyczka nie wymaga łączenia/rozłączania!
+'''Przykłady:'''
+*- FTP wymaga połączenia/rozłączenia. Połączenie może zostać wykonane automatycznie, gdy użytkownik wejdzie do podkatalogu, a rozłączenie, gdy użytkownik kliknie przycisk Rozłącz.
+*- Dostęp do lokalnych systemów plików (np. Linux EXT2) nie wymaga łączenia/rozłączania, więc nie wywołuj LogProc z parametrem MSGTYPE_CONNECT.
 <br /><br />
 
 
