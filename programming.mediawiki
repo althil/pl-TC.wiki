@@ -1355,12 +1355,12 @@ Poniższy przykładowy kod rozciągnie mapę bitową o wymiarach bigwidth*bighei
     }
     return FS_BITMAP_NONE;
  }
-<br /><br />
+<br />
 
 
 ===2c. Do panelu tymczasowego===
 
-<br />
+<!-- --><br /><!-- -->
 
 
 ====FsLinksToLocalFiles====
@@ -1395,7 +1395,34 @@ FsStatusInfo NIE zostanie wywołane z wątku w tle!
 
 ====FsGetLocalName====
 
-...
+Nie wolno implementować FsGetLocalName, chyba że Twoja wtyczka jest wtyczką tymczasowego panelu plików! Panele plików tymczasowych przechowują po prostu łącza do plików w lokalnym systemie plików.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsGetLocalName(char* RemoteName,int maxlen);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; In: Pełna ścieżka do nazwy pliku w przestrzeni nazw wtyczki, np. \jakiś katalog\plik.roz
+Out: zwraca ścieżkę pliku w lokalnym systemie plików, np. c:\windows\plik.roz
+
+maxlen &nbsp; &nbsp; Maksymalna liczba znaków, które możesz zwrócić w RemoteName, łącznie z końcowym 0.
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić jedną z następujących wartości:
+true &nbsp; &nbsp; Nazwa wskazuje na plik lokalny, który jest zwracany w RemoteName.
+false &nbsp; &nbsp; Nazwa nie wskazuje na plik lokalny, RemoteName pozostaje niezmieniona.
+
+'''Ważna nota:'''
+Jeśli Twoja wtyczka jest tymczasową wtyczką panelu, następujące funkcje MUSZĄ być bezpieczne dla wątków (można je wywołać z menedżera transferu w tle):
+*- FsGetLocalName
+*- FsLinksToLocalFiles
+*- FsFindFirst
+*- FsFindNext
+*- FsFindClose
+Oznacza to, że podczas przesyłania w tle podkatalogów z wtyczki na FTP, Total Commander wywoła te funkcje w wątku w tle. Jeżeli użytkownik będzie kontynuował pracę na pierwszym planie, w tym samym czasie mogą wystąpić wywołania funkcji FsFindFirst i FsFindNext! Dlatego bardzo ważne jest, aby używać uchwytu wyszukiwania do przechowywania tymczasowych informacji o wyszukiwaniu.
+FsStatusInfo NIE zostanie wywołane z wątku w tle!
 <br /><br />
 
 
