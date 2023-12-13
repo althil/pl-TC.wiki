@@ -1629,7 +1629,29 @@ Zwróć wartość PRAWDA, jeśli katalog można utworzyć, FAŁSZ, jeśli nie.
 
 ====FsExecuteFile====
 
-...
+FsExecuteFile jest wywoływany w celu wykonania pliku w systemie plików wtyczki lub wyświetlenia jego karty właściwości. Nazywa się to również pokazywaniem okna dialogowego konfiguracji wtyczki, gdy użytkownik kliknie prawym przyciskiem myszy katalog główny wtyczki i wybierze „właściwości”. Następnie wywoływana jest wtyczka z parametrami RemoteName="\" i Verb="properties" (wymaga TC>=5.51).
+
+'''Deklaracja:'''
+
+ int __stdcall FsExecuteFile(HWND MainWin,char* RemoteName,char* Verb);
+
+'''Opis parametrów:'''
+
+MainWin &nbsp; &nbsp; Okno nadrzędne , którego można użyć do pokazania arkusza właściwości.
+
+RemoteName &nbsp; &nbsp; Nazwa pliku, który ma zostać wykonany, z pełną ścieżką.
+
+Verb &nbsp; &nbsp; Czasownik Może to być "otwarty", "właściwości", "chmod" lub "cytat" (wielkość liter nie ma znaczenia).
+:::: '''open:''' Jest wywoływane, gdy użytkownik naciśnie ENTER na pliku. Można sobie z tym poradzić na trzy sposoby:
+:::: a) W przypadku poleceń wewnętrznych, takich jak „Dodaj nowe połączenie”, wykonaj je we wtyczce i zwróć  FS_EXEC_OK lub FS_EXEC_ERROR
+:::: b) Pozwól programowi Total Commander pobrać plik i uruchomić go lokalnie: zwróć FS_EXEC_YOURSELF
+:::: c) Jeśli plik jest łączem (symbolicznym), ustaw RemoteName na lokalizację, na którą wskazuje łącze (w tym pełną ścieżkę wtyczki) i zwróć FS_EXEC_SYMLINK. Total Commander przełączy się następnie do tego katalogu. Możesz także przełączyć się do katalogu na lokalnym dysku twardym! Aby to zrobić, zwróć ścieżkę zaczynającą się od litery dysku lub lokalizacji UNC (\\serwer\udział). Maksymalna dozwolona długość takiej ścieżki to MAX_PATH-1 = 259 znaków!
+:::: '''właściwości:''' Pokaż arkusz właściwości pliku (opcjonalnie). Obecnie nie są obsługiwane przez wewnętrzne funkcje Totalcmd, jeśli zwrócony zostanie FS_EXEC_YOURSELF, więc wtyczka musi to zrobić wewnętrznie.
+:::: '''chmod xxx:''' xxx oznacza nowy tryb Uniksa (atrybuty), który ma zostać zastosowany do pliku RemoteName. Czasownik ten jest używany tylko podczas zwracania atrybutów Uniksa poprzez [[programming#FsFindFirst|FsFindFirst]]/[[programming#FsFindNext|FsFindNext]]
+:::: '''quote Commandline:''' Wykonaj linię poleceń wprowadzoną przez użytkownika w katalogu RemoteName . Jest to wywoływane, gdy użytkownik wprowadzi polecenie w wierszu poleceń Totalcmd i naciśnie ENTER. Jest to opcjonalne i pozwala na wysyłanie poleceń specyficznych dla wtyczki. To, co tu wspierać, zależy od autora wtyczki. Jeśli użytkownik wpisał np. polecenie katalogu cd, możesz zwrócić nową ścieżkę w RemoteName (maks. 259 znaków) i podać FS_EXEC_SYMLINK jako wartość zwracaną. Zwróć FS_EXEC_OK, aby spowodować odświeżenie (ponowny odczyt) aktywnego panelu.
+
+'''Wartość zwracana:''' <br />
+Zwróć FS_EXEC_YOURSELF, jeśli Total Commander powinien pobrać plik i uruchomić go lokalnie, FS_EXEC_OK, jeśli polecenie zostało pomyślnie wykonane we wtyczce (lub jeśli polecenie nie ma zastosowania i nie jest potrzebne żadne dalsze działanie), FS_EXEC_ERROR, jeśli wykonanie nie powiodło się, lub FS_EXEC_SYMLINK, jeśli tak był (symbolicznym) łączem lub plikiem .lnk wskazującym na inny katalog.
 <br /><br />
 
 
