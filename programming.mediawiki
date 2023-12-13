@@ -1657,7 +1657,27 @@ Zwróć FS_EXEC_YOURSELF, jeśli Total Commander powinien pobrać plik i uruchom
 
 ====FsSetAttr====
 
-...
+FsSetAttr jest wywoływany w celu ustawienia atrybutów pliku (w stylu Windows) dla pliku/katalogu. FsExecuteFile jest wywoływany dla atrybutów w stylu uniksowym.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsSetAttr(char* RemoteName,int NewAttr);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Nazwa pliku/katalogu, którego atrybuty mają zostać ustawione
+
+NewAttr &nbsp; &nbsp; Nowe atrybuty pliku. Są to kombinacje następujących standardowych atrybutów plików:
+:::: FILE_ATTRIBUTE_READONLY 0x01
+:::: FILE_ATTRIBUTE_HIDDEN 0x02
+:::: FILE_ATTRIBUTE_SYSTEM 0x04
+:::: FILE_ATTRIBUTE_ARCHIVE 0x20
+
+
+'''Wartość zwracana:''' <br />
+Zwróć TRUE, jeśli się powiedzie, FALSE, jeśli funkcja się nie powiedzie. NIE eksportuj tej funkcji, jeśli nie jest obsługiwana przez Twoją wtyczkę!
+
+'''Zobacz także:''' [[programming#FsExecuteFile|FsExecuteFile]]
 <br /><br />
 
 
