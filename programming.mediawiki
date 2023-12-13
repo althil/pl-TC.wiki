@@ -1612,7 +1612,18 @@ Zwróć wartość PRAWDA, jeśli katalog można usunąć, FAŁSZ, jeśli nie.
 
 ====FsMkDir====
 
-...
+FsMkDir jest wywoływany w celu utworzenia katalogu w systemie plików wtyczki.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsMkDir(char* Path);
+
+'''Opis parametrów:'''
+
+Path &nbsp; &nbsp; Nazwa tworzonego katalogu z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami.
+
+'''Wartość zwracana:''' <br />
+Zwróć wartość PRAWDA, jeśli katalog można utworzyć, FAŁSZ, jeśli nie.
 <br /><br />
 
 
