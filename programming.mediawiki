@@ -1494,7 +1494,45 @@ Podczas kopiowania pliku, ale przynajmniej na początku i na końcu, wywołaj Pr
 
 ====FsPutFile====
 
-...
+FsPutFile jest wywoływany w celu przesłania pliku z normalnego systemu plików (litery dysków lub UNC) do systemu plików wtyczki.
+
+'''Deklaracja:'''
+
+ int __stdcall FsPutFile(char* LocalName,char* RemoteName,int CopyFlags);
+
+'''Opis parametrów:'''
+
+LocalName &nbsp; &nbsp; Nazwa pliku lokalnego z pełną ścieżką, z literą dysku lub ścieżką UNC (\\Server\Share\nazwa pliku). Plik ten należy załadować do systemu plików wtyczki.
+
+RemoteName &nbsp; &nbsp; Nazwa pliku zdalnego z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami. Wtyczka może zmienić NAZWĘ/ROZSZERZENIE pliku (np. po zakończeniu konwersji pliku), ale nie ścieżkę!
+
+CopyFlags &nbsp; &nbsp; Może być kombinacją flag FS_COPYFLAGS_xxx
+:::: FS_COPYFLAGS_OVERWRITE: Jeśli ustawione, zastąp dowolny istniejący plik bez pytania. Jeśli nie jest ustawiony, po prostu nie uda się kopiować.
+:::: FS_COPYFLAGS_RESUME: Wznów przerwany lub nieudany transfer.
+:::: FS_COPYFLAGS_MOVE: Po przesłaniu wtyczka musi usunąć plik lokalny
+:::: FS_COPYFLAGS_EXISTS_SAMECASE: Wskazówka od programu wywołującego: Plik zdalny istnieje i ma takie same litery (duże/małe) jak plik lokalny.
+:::: FS_COPYFLAGS_EXISTS_DIFFERENTCASE: Wskazówka od programu wywołującego: Plik zdalny istnieje i ma inną wielkość liter (duże/małe) niż plik lokalny.
+:::: ''Poniżej znajdziesz ważne uwagi!''
+
+'''Wartość zwracana:''' <br />
+Zwróć jedną z następujących wartości: <br />
+FS_FILE_OK &nbsp; &nbsp; Plik został skopiowany OK <br />
+FS_FILE_EXISTS &nbsp; &nbsp; Plik zdalny już istnieje i wznowienie nie jest obsługiwane <br />
+FS_FILE_NOTFOUND &nbsp; &nbsp; Nie można znaleźć lub otworzyć pliku lokalnego. <br />
+FS_FILE_READERROR &nbsp; &nbsp; Wystąpił błąd podczas odczytu z pliku lokalnego <br />
+FS_FILE_WRITEERROR &nbsp; &nbsp; Wystąpił błąd podczas zapisu do pliku zdalnego, np. Dysk jest pełny <br />
+FS_FILE_USERABORT &nbsp; &nbsp; Kopiowanie zostało przerwane przez użytkownika (poprzez ProgressProc) <br />
+FS_FILE_NOTSUPPORTED &nbsp; &nbsp; Operacja nie jest obsługiwana (np. wznowienie) <br />
+FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; Plik zdalny już istnieje i obsługiwane jest wznowienie <br />
+
+'''Ważne notatki'''
+
+Total Commander zwykle wywołuje tę funkcję dwukrotnie, z następującymi parametrami w CopyFlags:
+*- raz bez ustawionego FS_COPYFLAGS_RESUME ani FS_COPYFLAGS_OVERWRITE. Jeśli plik zdalny istnieje i wznowienie jest obsługiwane, zwróć FS_FILE_EXISTSRESUMEALLOWED. Jeśli wznowienie nie jest dozwolone, zwróć FS_FILE_EXISTS
+*- drugi raz z FS_COPYFLAGS_RESUME lub FS_COPYFLAGS_OVERWRITE w zależności od wyboru użytkownika. Opcja wznowienia jest oferowana użytkownikowi tylko wtedy, gdy przy pierwszym wywołaniu zwrócono FS_FILE_EXISTSRESUMEALLOWED.
+*- Flagi FS_COPYFLAGS_EXISTS_SAMECASE lub FS_COPYFLAGS_EXISTS_DIFFERENTCASE są dodawane do CopyFlags, gdy plik zdalny istnieje i wymaga nadpisania. To jest wskazówka dla wtyczki, aby umożliwić optymalizację: W zależności od typu wtyczki sprawdzanie serwera pod kątem każdego pojedynczego pliku podczas przesyłania może być bardzo powolne.
+*- Jeśli ustawiona jest flaga FS_COPYFLAGS_MOVE, wtyczka musi usunąć plik lokalny po pomyślnym przesłaniu.
+Podczas kopiowania pliku, ale przynajmniej na początku i na końcu, wywołaj ProgressProc, aby pokazać postęp kopiowania i pozwolić użytkownikowi na przerwanie operacji.
 <br /><br />
 
 
