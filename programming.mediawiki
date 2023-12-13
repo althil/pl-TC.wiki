@@ -1858,7 +1858,101 @@ Ta funkcja jest wywoływana tylko w Total Commander 5.51 i nowszych wersjach. We
 
 ====FsGetPreviewBitmap====
 
-...
+FsGetPreviewBitmap jest wywoływany, gdy plik/katalog jest wyświetlany w widoku miniatur. Można go użyć do zwrócenia niestandardowej mapy bitowej dla tego pliku/katalogu. Ta funkcja jest nowością w wersji 1.4. Wymaga programu Total Commander >=7.0, ale jest ignorowany przez starsze wersje.
+
+'''Deklaracja:'''
+
+ int __stdcall FsGetPreviewBitmap(char* RemoteName, int width, int height, HBITMAP* ReturnedBitmap);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Jest to pełna ścieżka do pliku lub katalogu, którego bitmapę chcesz pobrać. Podczas wyodrębniania mapy bitowej możesz zwrócić tutaj nazwę mapy bitowej - gwarantuje to, że ikona zostanie zapisana w pamięci podręcznej tylko raz w programie wywołującym. Zwrócona nazwa bitmapy nie może być dłuższa niż MAX_PATH znaków (łącznie z zakończeniem 0!). Uchwyt bitmapy nadal musi zostać zwrócony w ReturnedBitmap!
+
+width, height &nbsp; &nbsp;  szerokość, wysokość Maksymalne wymiary bitmapy podglądu. Jeśli Twój obraz jest mniejszy lub ma inny współczynnik boków, musisz zwrócić obraz mniejszy niż te wymiary! Zobacz notatki poniżej!
+
+ReturnedBitmap &nbsp; &nbsp; Tutaj musisz zwrócić uchwyt mapy bitowej.
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić jedną z następujących wartości: <br />
+FS_BITMAP_NONE &nbsp; &nbsp; Brak mapy bitowej podglądu. <br />
+FS_BITMAP_EXTRACTED &nbsp; &nbsp; Obraz został wyodrębniony i zwrócony w ReturnedBitmap <br />
+FS_BITMAP_EXTRACT_YOURSELF &nbsp; &nbsp; Mówi wywołującemu, aby sam wyodrębnił obraz. Pełna ścieżka lokalna do pliku musi zostać zwrócona w RemoteName. Zwrócona nazwa mapy bitowej nie może być dłuższa niż MAX_PATH. 
+FS_BITMAP_EXTRACT_YOURSELF_ANDDELETE
+:::: Informuje osobę wywołującą, aby samodzielnie wyodrębniła obraz, a następnie usunęła tymczasowy plik obrazu. Pełna ścieżka lokalna do tymczasowego pliku obrazu musi zostać zwrócona w RemoteName. Zwrócona nazwa mapy bitowej nie może być dłuższa niż MAX_PATH. W tym przypadku wtyczka pobiera plik do TEMP, a następnie prosi TC o wypakowanie obrazu.
+
+FS_BITMAP_CACHE &nbsp; &nbsp; Ta wartość musi zostać DODANA do jednej z powyższych wartości, jeśli wywołujący powinien buforować obraz. NIE dodawaj tego obrazu, jeśli sam umieścisz go w pamięci podręcznej!
+
+'''Ważne notatki:'''
+# Ta funkcja jest wywoływana tylko w Total Commander 7.0 i nowszych wersjach. Zgłoszona wersja wtyczki będzie >= 1.4.
+# Uchwyt bitmapy przechodzi w posiadanie Total Commandera, który po jego użyciu usunie go. Wtyczka nie może usuwać uchwytu mapy bitowej!
+#
+# Upewnij się, że poprawnie przeskalowałeś obraz do żądanej maksymalnej szerokości i wysokości! Nie wypełniaj reszty bitmapy - zamiast tego utwórz bitmapę MNIEJSZĄ niż żądana! W ten sposób Total Commander może wyśrodkować obraz i wypełnić resztę domyślnym kolorem tła.
+
+Poniższy przykładowy kod rozciągnie mapę bitową o wymiarach bigwidth*bigheight do max. szerokość*wysokość przy zachowaniu właściwych proporcji (proporcji):
+ int __stdcall FsGetPreviewBitmap(char* RemoteName,int width,int height, HBITMAP* ReturnedBitmap)
+ {
+    int w,h,bigx,bigy;
+    int stretchx,stretchy;
+    OSVERSIONINFO vx;
+    BOOL is_nt;
+    BITMAP bmpobj;
+    HBITMAP bmp_image,bmp_thumbnail,oldbmp_image,oldbmp_thumbnail;
+    HDC maindc,dc_thumbnail,dc_image;
+    POINT pt;
+  
+    // sprawdź system operacyjny: Windows 9x NIE obsługuje trybu rozciągania HALFTONE!
+    vx.dwOSVersionInfoSize=sizeof(vx);
+    GetVersionEx(&vx);
+    is_nt=vx.dwPlatformId==VER_PLATFORM_WIN32_NT;
+  
+    // tutaj ładujesz swój obraz
+    bmp_image=SomeHowLoadImageFromFile(RemoteName);
+  
+    if (bmp_image && GetObject(bmp_image,sizeof(bmpobj),&bmpobj)) {
+       bigx=bmpobj.bmWidth;
+       bigy=bmpobj.bmHeight;
+       // do we need to stretch?
+       if ((bigx>=width || bigy>=height) && (bigx>0 && bigy>0)) {
+          stretchy=MulDiv(width,bigy,bigx);
+          if (stretchy<=height) {
+             w=width;
+             h=stretchy;
+             if (h<1) h=1;
+         } else {
+             stretchx=MulDiv(height,bigx,bigy);
+             w=stretchx;
+             if (w<1) w=1;
+             h=height;
+         }
+  
+         maindc=GetDC(GetDesktopWindow());
+         dc_thumbnail=CreateCompatibleDC(maindc);
+         dc_image=CreateCompatibleDC(maindc);
+         bmp_thumbnail=CreateCompatibleBitmap(maindc,w,h);
+         ReleaseDC(GetDesktopWindow(),maindc);
+         oldbmp_image=(HBITMAP)SelectObject(dc_image,bmp_image);
+         oldbmp_thumbnail=(HBITMAP)SelectObject(dc_thumbnail,bmp_thumbnail);
+         if(is_nt) {
+             SetStretchBltMode(dc_thumbnail,HALFTONE);
+             SetBrushOrgEx(dc_thumbnail,0,0,&pt);
+         } else {
+             SetStretchBltMode(dc_thumbnail,COLORONCOLOR);
+         }
+         StretchBlt(dc_thumbnail,0,0,w,h,dc_image,0,0,bigx,bigy,SRCCOPY);
+         SelectObject(dc_image,oldbmp_image);
+         SelectObject(dc_thumbnail,oldbmp_thumbnail);
+         DeleteDC(dc_image);
+         DeleteDC(dc_thumbnail);
+         DeleteObject(bmp_image);
+         *ReturnedBitmap=bmp_thumbnail;
+         return FS_BITMAP_EXTRACTED | FS_BITMAP_CACHE;
+       }
+       *ReturnedBitmap=bmp_image;
+       return FS_BITMAP_EXTRACTED | FS_BITMAP_CACHE;
+    }
+    return FS_BITMAP_NONE;
+ }
 <br /><br />
 
 
