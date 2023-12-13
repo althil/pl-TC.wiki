@@ -1781,6 +1781,26 @@ Należy również pamiętać, że ta funkcja jest wywoływana tylko w przypadku 
 <br /><br />
 
 
+=====FsFindClose=====
+
+Funkcja FsFindClose jest wywoływana w celu zakończenia pętli FsFindFirst/FsFindNext po pobraniu wszystkich plików lub po przerwaniu pętli przez użytkownika.
+
+'''Deklaracja:'''
+
+ int __stdcall FsFindClose(HANDLE Hdl);
+
+'''Opis parametrów:'''
+
+Hdl Uchwyt wyszukiwania zwrócony przez FsFindFirst.
+
+'''Wartość zwracana:'''
+
+Aktualnie nieużywane, powinno zwrócić 0.
+
+'''Zobacz też:''' [[programming#FsFindFirst|FsFindFirst]], [[programming#FsFindNext|FsFindNext]]
+<br /><br />
+
+
 ====FsExtractCustomIcon====
 
 ...
