@@ -1383,11 +1383,11 @@ false &nbsp; &nbsp; &nbsp; Wtyczka jest zwykłą wtyczką systemu plików
 
 '''Ważna uwaga:'''
 Jeśli Twoja wtyczka jest tymczasową wtyczką panelu, następujące funkcje MUSZĄ być bezpieczne dla wątków (można je wywołać z menedżera transferu w tle): <br />
--FsLinksToLocalFiles <br />
+- FsLinksToLocalFiles <br />
 - FsFindFirst <br />
 - FsFindNext <br />
 - FsFindClose <br />
-— FsGetLocalName <br />
+- FsGetLocalName <br />
 Oznacza to, że podczas przesyłania w tle podkatalogów z wtyczki na FTP, Total Commander wywoła te funkcje w wątku w tle. Jeżeli użytkownik będzie kontynuował pracę na pierwszym planie, w tym samym czasie mogą wystąpić wywołania funkcji FsFindFirst i FsFindNext! Dlatego bardzo ważne jest, aby używać uchwytu wyszukiwania do przechowywania tymczasowych informacji o wyszukiwaniu.
 FsStatusInfo NIE zostanie wywołane z wątku w tle!
 <br /><br />
@@ -1414,7 +1414,7 @@ Funkcja musi zwrócić jedną z następujących wartości:
 true &nbsp; &nbsp; Nazwa wskazuje na plik lokalny, który jest zwracany w RemoteName.
 false &nbsp; &nbsp; Nazwa nie wskazuje na plik lokalny, RemoteName pozostaje niezmieniona.
 
-'''Ważna nota:'''
+'''Ważna nota:''' <br />
 Jeśli Twoja wtyczka jest tymczasową wtyczką panelu, następujące funkcje MUSZĄ być bezpieczne dla wątków (można je wywołać z menedżera transferu w tle):
 *- FsGetLocalName
 *- FsLinksToLocalFiles
@@ -1448,8 +1448,9 @@ FieldIndex &nbsp; &nbsp; Indeks pola, dla którego TC żąda informacji. Zaczyna
 
 FieldName &nbsp; &nbsp; Tutaj wtyczka musi zwrócić nazwę pola z indeksem FieldIndex. Pole nie może zawierać następujących znaków: . (kropka) | (linia pionowa): (dwukropek). Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0.
 
-Units &nbsp; &nbsp; Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|Mbajty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0.
-Jeśli typ pola to '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości. '''Przykład:''' Pole „Typ pliku” wbudowanej wtyczki treści może mieć wartości „Plik”, „Folder” i „Punkt ponownej analizy”. Dostępne opcje należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy. Używany jest ten sam separator co w przypadku Jednostek. Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
+Units &nbsp; &nbsp; 
+:::: Jeśli pole obsługuje kilka jednostek, takich jak bajty, kilobajty, megabajty itp., należy je tutaj określić w następującej formie: bajty|kbajty|Mbajty . Separatorem jest pionowa kreska (Alt+0124). Jako nazwy pól nazwy jednostek nie mogą zawierać pionowej kreski, kropki ani dwukropka. Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0.
+:::: Jeśli typ pola to '''ft_multiplechoice''', wtyczka musi zwrócić tutaj wszystkie możliwe wartości. '''Przykład:''' Pole "Typ pliku" wbudowanej wtyczki treści może mieć wartości "Plik", "Folder" i "Punkt ponownej analizy". Dostępne opcje należy zwrócić w następującej formie: Plik|Folder|Punkt ponownej analizy. Używany jest ten sam separator co w przypadku Jednostek. Możesz zwrócić maksymalnie maksymalną liczbę znaków, łącznie z końcowym 0. Typ pola ft_multiplechoice NIE obsługuje żadnych jednostek.
 
 maxlen &nbsp; &nbsp; Maksymalna liczba znaków, łącznie z końcowym 0, która może zostać zwrócona w każdym z pól.
 
@@ -1471,13 +1472,73 @@ ft_datetime &nbsp; &nbsp; Znacznik czasu typu FILETIME, zwracany np. przez: prze
 
 '''Uwagi:'''
 
-Należy pamiętać, że pola typu ft_fulltext pojawiają się tylko w funkcji wyszukiwania, a nie w narzędziu zmiany nazwy ani na listach plików. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie w Total Commanderze pojawią się błędy! Jest to konieczne, ponieważ pola te zostaną usunięte z list pól m.in. w oknie dialogowym „konfiguruj niestandardowy widok kolumny”. Powinieneś używać typu ft_string dla krótszych, jednoliniowych tekstów odpowiednich do wyświetlania na listach plików i do zmiany nazwy.
+Należy pamiętać, że pola typu ft_fulltext pojawiają się tylko w funkcji wyszukiwania, a nie w narzędziu zmiany nazwy ani na listach plików. Wszystkie pola tego typu MUSZĄ być umieszczone na KOŃCU listy pól, w przeciwnym razie w Total Commanderze pojawią się błędy! Jest to konieczne, ponieważ pola te zostaną usunięte z list pól m.in. w oknie dialogowym "konfiguruj niestandardowy widok kolumny". Powinieneś używać typu ft_string dla krótszych, jednoliniowych tekstów odpowiednich do wyświetlania na listach plików i do zmiany nazwy.
 <br /><br />
 
 
 ====FsContentGetValue====
 
-...
+FsContentGetValue wywoływany jest w celu pobrania wartości konkretnego pola dla danego pliku, np. pole daty pliku.
+
+'''Deklaracja:'''
+
+ int __stdcall FsContentGetValue(char* FileName,int FieldIndex,int UnitIndex,
+                void* FieldValue,int maxlen,int flags);
+
+'''Opis parametrów:'''
+
+FileName &nbsp; &nbsp; Nazwa pliku (w przestrzeni nazw wtyczki), dla którego wtyczka ma zwracać dane pola.
+
+FieldIndex &nbsp; &nbsp; Indeks pola, dla którego ma zostać zwrócona treść. Jest to ten sam indeks, co wartość FieldIndex w FsContentGetSupportedField.
+
+UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. Przykład:
+Jeśli wtyczka zwróciła następujący ciąg jednostkowy w FsContentGetSupportedField:
+bajty|kbajty|MBajty
+Wtedy UnitIndex równy 0 oznacza bajty, 1 oznacza kbajty, a 2 oznacza MByty
+Jeśli nie zwrócono żadnego ciągu jednostkowego, UnitIndex wynosi 0.
+W przypadku ft_fulltext UnitIndex zawiera przesunięcie danych do odczytania.
+
+FieldValue &nbsp; &nbsp; Tutaj wtyczka musi zwrócić żądane dane. Format danych zależy od typu pola:
+:::: ft_numeric_32: FieldValue wskazuje na 32-bitową zmienną całkowitą ze znakiem.
+:::: ft_numeric_64: FieldValue wskazuje na 64-bitową zmienną całkowitą ze znakiem.
+:::: ft_numeric_floating: FieldValue wskazuje na 64-bitową zmienną zmiennoprzecinkową (podwójna precyzja w standardzie ISO)
+:::: Zobacz uwagę poniżej dotyczącą dodatkowego pola tekstowego!
+:::: ft_date: FieldValue wskazuje strukturę zawierającą rok, miesiąc, dzień w postaci wartości 2-bajtowych.
+:::: ft_time: FieldValue wskazuje strukturę zawierającą godzinę, minuty i sekundy w postaci wartości 2-bajtowych.
+:::: ft_boolean: FieldValue wskazuje liczbę 32-bitową. 0 neans fałsz, wszystko inne oznacza prawdę.
+:::: ft_string lub ft_multiplechoice: FieldValue jest wskaźnikiem do łańcucha zakończonego zerem.
+:::: ft_fulltext: Odczyt maxlen bajtów zinterpretowanych danych, zaczynając od offsetu UnitIndex. Dane muszą być ciągiem zakończonym 0.
+:::: ft_datetime: Znacznik czasu typu FILETIME, zwracany np. przez: przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych odstępów od 1 stycznia 1601 roku. Czas MUSI być względny w stosunku do czasu uniwersalnego (średniego czasu Greenwich) zwracanego przez system plików, a nie czasu lokalnego!
+:::: ft_delayed, ft_ondemand: Możesz zwrócić ciąg znaków zakończony zerem, jak w ft_string, który będzie wyświetlany do momentu wyodrębnienia rzeczywistej wartości. Wymaga wersji wtyczki>=1.4.
+
+
+maxlen &nbsp; &nbsp; Maksymalna liczba bajtów mieszcząca się w zmiennej FieldValue.
+
+flags &nbsp; &nbsp; 
+:::: Obecnie zdefiniowana jest tylko jedna flaga:
+:::: CONTENT_DELAYIFSLOW: Jeśli ta flaga jest ustawiona, wtyczka powinna zwrócić ft_delayed dla pól, których wyodrębnienie zajmuje dużo czasu, takich jak informacje o wersji pliku. Total Commander następnie ponownie wywoła tę funkcję w wątku w tle bez flagi CONTENT_DELAYIFSLOW. Oznacza to, że Twoja wtyczka musi być zaimplementowana w sposób bezpieczny dla wątków, jeśli planujesz zwrócić ft_delayed.
+:::: Wtyczka może także ponownie wysłać polecenie ft_ondemand, jeśli ustawiono CONTENT_DELAYIFSLOW. W tym przypadku pole zostanie pobrane dopiero po naciśnięciu przez użytkownika klawisza <SPACJA>. Jest to zalecane tylko w przypadku pól, które zajmują BARDZO dużo czasu, np. rozmiar zawartości katalogu. W takim przypadku należy dwukrotnie zaoferować to samo pole, raz z opóźnieniem i raz na żądanie. Pole zostanie pobrane w wątku tła również w tym przypadku.
+
+'''Wartość zwracana:'''
+
+W przypadku powodzenia zwróć typ pola, w przeciwnym razie jedną z następujących wartości błędu: <br />
+ft_nosuchfield &nbsp; &nbsp; Podany indeks pola jest nieprawidłowy <br />
+ft_fileerror &nbsp; &nbsp; Błąd dostępu do określonego pliku FileName <br />
+ft_fieldempty &nbsp; &nbsp; Plik nie zawiera określonego pola <br />
+ft_delayed &nbsp; &nbsp; Wyodrębnienie pola zajęłoby dużo czasu, więc Total Commander powinien zażądać tego ponownie w wątku w tle. Ten błąd może zostać zwrócony tylko jeśli ustawiono flagę CONTENT_DELAYIFSLOW i wtyczka jest bezpieczna dla wątków. <br />
+ft_ondemand &nbsp; &nbsp; Wyodrębnienie pola zajęłoby bardzo dużo czasu, dlatego powinno zostać pobrane tylko wtedy, gdy użytkownik naciśnie spację. Ten błąd może zostać zwrócony tylko jeśli ustawiono flagę CONTENT_DELAYIFSLOW i wtyczka jest bezpieczna dla wątków.
+
+'''Uwagi:'''
+
+'''ft_fulltext''' Obsługa jest nieco wyjątkowa. Służy wyłącznie do wyszukiwania w zinterpretowanej zawartości pliku, np. do wyszukiwania tekstu w plikach binarnych. Na przykład wtyczka ID3 używa ft_fulltext, aby umożliwić użytkownikowi wyszukiwanie ciągu znaków we WSZYSTKICH polach nagłówka.
+Połączenia działają w ten sposób:
+Najpierw wywoływana jest funkcja FsContentGetValue z UnitIndex ustawionym na 0. Następnie wtyczka analizuje dane pliku i (jeśli to konieczne) przechowuje je w pamięci podręcznej. Zapisuje pierwszy blok maksymalnie 1 bajtów do FieldValue i zwraca ft_fulltext. Zapisane dane muszą być ciągiem znaków zakończonym 0! Następnie Total Commander przeszukuje blok i żąda następnego bloku z przesunięciem maxlen-1 itd. Gdy nie ma już więcej danych, wtyczka musi ponownie uruchomić ft_fieldempty. Jeśli istnieje dopasowanie, TC sygnalizuje wtyczce, że może usunąć dane z pamięci podręcznej, wywołując funkcję FsContentGetValue z UnitIndex ustawionym na -1! W tym przypadku zwracaną wartością powinno być ft_fieldempty. To wywołanie z UnitIndex=-1 nie ma miejsca, gdy wtyczka kończy wyszukiwanie za pomocą ft_fieldempty, ponieważ dotarło ono do końca pliku.
+
+Total Commander akceptuje fakt, że FsContentGetValue zwraca dla tego samego pola inny typ danych niż FsContentGetSupportedField, np. ciąg znaków „brak wartości” zamiast pola numerycznego.
+
+'''ft_numeric_floating:''' Możesz teraz umieścić ciąg znaków zakończony 0 bezpośrednio za 64-bitową zmienną zmiennoprzecinkową, która będzie następnie wyświetlana na listach plików. Jest to przydatne, jeśli dokładność konwersji stosowana przez najaktywniejszych użytkowników nie jest odpowiednia dla Twoich zmiennych. Zmienna numeryczna będzie nadal używana do sortowania i wyszukiwania. Jeśli ciąg znaków jest pusty, TC go zignoruje (przed wywołaniem tej funkcji jest ustawiane na 0, więc funkcja pozostanie kompatybilna wstecz). Przykład: Wartość liczbowa to 0,000002. Możesz zwrócić tę wartość jako zmienną 64-bitową i ciąg znaków, który uznasz za najbardziej odpowiedni, np. „2*10^-6” lub „0,000002”.
+
+'''About caching the data:''' ~Informacje o buforowaniu danych~ Total Commander nie wywoła miksu FsContentGetValue dla różnych plików, wywoła go tylko dla następnego pliku, gdy będzie można zamknąć poprzedni. Dlatego wystarczyłaby jedna pamięć podręczna na uruchomiony program Total Commander. Mogą jednak występować inne wywołania FsContentGetValue z żądaniami do innych pól w tle, np. do wyświetlania list wyników. Jednocześnie może istnieć wiele instancji Total Commander, więc jeśli używasz pliku TEMP do przechowywania danych w pamięci podręcznej, pamiętaj o nadaniu mu unikalnej nazwy (np. poprzez GetTempFileName).
 <br /><br />
 
 
