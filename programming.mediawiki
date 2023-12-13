@@ -1595,7 +1595,18 @@ Zwróć wartość TRUE, jeśli plik można usunąć, FALSE, jeśli nie.
 
 ====FsRemoveDir====
 
-...
+FsRemoveDir jest wywoływany w celu usunięcia katalogu z systemu plików wtyczki.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsRemoveDir(char* RemoteName);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Nazwa katalogu, który ma zostać usunięty, z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami.
+
+'''Wartość zwracana:''' <br />
+Zwróć wartość PRAWDA, jeśli katalog można usunąć, FAŁSZ, jeśli nie.
 <br /><br />
 
 
