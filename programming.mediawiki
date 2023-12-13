@@ -1775,7 +1775,7 @@ Ta funkcja nie zwraca wartości.
 
 '''Ważna nota:'''
 
-Ta funkcja została dodana dla wygody twórców wtyczek. Wszystkie wywołania funkcji wtyczki będą ujęte w parę wywołań FsStatusInfo(): na początku FsStatusInfo(...,FS_STATUS_START,...) i po zakończeniu operacji '''FsStatusInfo(...,FS_STATUS_END,...)'''. Pomiędzy tymi dwoma wywołaniami może znajdować się wiele wywołań wtyczek. Na przykład pobieranie może zawierać wiele wywołań funkcji [[programming#FsGetFile|FsGetFile]]() i [[programming#FsFindFirst|FsFindFirst]](), [[programming#FsFindNext|FsFindNext]](), [[programming#FsFindClose|FsFindClose]]() (do kopiowania podkatalogów).
+Ta funkcja została dodana dla wygody twórców wtyczek. Wszystkie wywołania funkcji wtyczki będą ujęte w parę wywołań FsStatusInfo(): na początku '''FsStatusInfo(...,FS_STATUS_START,...)''' i po zakończeniu operacji '''FsStatusInfo(...,FS_STATUS_END,...)'''. Pomiędzy tymi dwoma wywołaniami może znajdować się wiele wywołań wtyczek. Na przykład pobieranie może zawierać wiele wywołań funkcji [[programming#FsGetFile|FsGetFile]]() i [[programming#FsFindFirst|FsFindFirst]](), [[programming#FsFindNext|FsFindNext]](), [[programming#FsFindClose|FsFindClose]]() (do kopiowania podkatalogów).
 
 Należy również pamiętać, że ta funkcja jest wywoływana tylko w przypadku operacji na plikach. Nie jest wywoływana w przypadku żadnej funkcji FsContent* w celu uzyskania szczegółów pliku, a także nie w przypadku następujących funkcji: [[programming#FsSetDefaultParams|FsSetDefaultParams]], [[programming#FsGetLocalName|FsGetLocalName]], [[programming#FsGetPreviewBitmap|FsGetPreviewBitmap]], [[programming#FsExtractCustomIcon|FsExtractCustomIcon]], [[programming#FsDisconnect|FsDisconnect]].
 <br /><br />
@@ -1791,7 +1791,7 @@ Funkcja FsFindClose jest wywoływana w celu zakończenia pętli FsFindFirst/FsFi
 
 '''Opis parametrów:'''
 
-Hdl Uchwyt wyszukiwania zwrócony przez FsFindFirst.
+Hdl &nbsp; &nbsp; Uchwyt wyszukiwania zwrócony przez FsFindFirst.
 
 '''Wartość zwracana:'''
 
@@ -1803,7 +1803,34 @@ Aktualnie nieużywane, powinno zwrócić 0.
 
 ====FsExtractCustomIcon====
 
-...
+FsExtractCustomIcon jest wywoływany, gdy plik/katalog jest wyświetlany na liście plików. Można go użyć do określenia niestandardowej ikony dla tego pliku/katalogu. Ta funkcja jest nowością w wersji 1.1. Wymaga programu Total Commander >=5,51, ale jest ignorowany przez starsze wersje.
+
+'''Deklaracja:'''
+
+ int __stdcall FsExtractCustomIcon(char* RemoteName, int ExtractFlags, HICON* TheIcon);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Jest to pełna ścieżka do pliku lub katalogu, którego ikona ma zostać pobrana. Podczas wyodrębniania ikony możesz zwrócić tutaj nazwę ikony - gwarantuje to, że ikona zostanie zapisana w pamięci podręcznej tylko raz w programie wywołującym. Zwrócona nazwa ikony nie może być dłuższa niż MAX_PATH znaków (łącznie z kończącą się wartością 0!). Uchwyt ikony nadal musi zostać zwrócony w TheIcon!
+
+ExtractFlags &nbsp; &nbsp; Flagi operacji wyodrębniania. Kombinacja następujących elementów:
+:::: FS_ICONFLAG_SMALL Żąda małej ikony 16x16
+:::: FS_ICONFLAG_BACKGROUND Funkcja wywoływana jest z wątku w tle (patrz uwaga poniżej)
+
+TheIcon &nbsp; &nbsp; Tutaj musisz zwrócić uchwyt ikony.
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić jedną z następujących wartości: <br />
+FS_ICON_USEDEFAULT &nbsp; &nbsp; Żadna ikona nie jest zwracana. Aplikacja wywołująca powinna wyświetlać domyślną ikonę dla tego typu pliku. <br />
+FS_ICON_EXTRACTED &nbsp; &nbsp; Ikona została zwrócona w TheIcon. Ikona NIE może zostać zwolniona przez aplikację wywołującą, np. ponieważ został załadowany za pomocą LoadIcon lub biblioteka DLL obsługuje niszczenie ikony. <br />
+FS_ICON_EXTRACTED_DESTROY &nbsp; &nbsp; W TheIcon zwrócono ikonę. Ikona MUSI zostać zniszczona przez aplikację wywołującą, np. ponieważ został utworzony za pomocą CreateIcon() lub wyodrębniony za pomocą ExtractIconEx(). <br />
+FS_ICON_DELAYED &nbsp; &nbsp; Ta zwracana wartość jest prawidłowa tylko wtedy, gdy NIE ustawiono FS_ICONFLAG_BACKGROUND. Informuje aplikację wywołującą, aby pokazała domyślną ikonę i zażądała prawdziwej ikony w wątku w tle. Patrz przypis poniżej.
+
+
+'''Ważna nota:'''
+
+Jeśli zwrócisz FS_ICON_DELAYED, funkcja FsExtractCustomIcon() zostanie ponownie wywołana z wątku w tle w późniejszym czasie. Sekcja krytyczna jest używana przez aplikację wywołującą, aby zapewnić, że funkcja FsExtractCustomIcon() nigdy nie zostanie wprowadzona dwukrotnie w tym samym czasie. Tę wartość zwracaną należy stosować w przypadku ikon, których wyodrębnienie zajmuje trochę czasu, np. Ikony EXE. W przykładowej wtyczce fplugin ikony dysków są zwracane natychmiast (ponieważ są przechowywane w samej wtyczce), ale ikony EXE są ładowane z opóźnieniem. Jeżeli użytkownik wyłączy ładowanie ikon w tle, funkcja zostanie wywołana na pierwszym planie z flagą FS_ICONFLAG_BACKGROUND.
 <br /><br />
 
 
