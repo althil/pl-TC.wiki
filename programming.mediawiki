@@ -1425,7 +1425,7 @@ Możesz użyć tej funkcji wywołania zwrotnego do przechowywania haseł w bezpi
 
 FsGetDefRootName jest wywoływany tylko wtedy, gdy wtyczka jest zainstalowana. Prosi wtyczkę o domyślną nazwę root, która powinna pojawić się w otoczeniu sieciowym. Ta nazwa główna NIE jest częścią ścieżki przekazywanej do wtyczki, gdy Totalcmd uzyskuje dostęp do systemu plików wtyczki! Katalogiem głównym będzie zawsze „\”, a wszystkie podścieżki zostaną zbudowane z nazw katalogów zwróconych przez wtyczkę.
 
-'''Przykła'''d: nazwa główna może brzmieć „System plików Linux” dla wtyczki uzyskującej dostęp do dysków Linux. Jeśli ta funkcja nie jest zaimplementowana, Totalcmd zasugeruje nazwę biblioteki DLL (bez rozszerzenia .DLL) jako katalog główny wtyczki. Funkcja ta jest wywoływana bezpośrednio po załadowaniu wtyczki (gdy użytkownik ją instaluje), funkcja FsInit() NIE jest wywoływana podczas instalacji wtyczki.
+'''Przykład:''' nazwa główna może brzmieć „System plików Linux” dla wtyczki uzyskującej dostęp do dysków Linux. Jeśli ta funkcja nie jest zaimplementowana, Totalcmd zasugeruje nazwę biblioteki DLL (bez rozszerzenia .DLL) jako katalog główny wtyczki. Funkcja ta jest wywoływana bezpośrednio po załadowaniu wtyczki (gdy użytkownik ją instaluje), funkcja FsInit() NIE jest wywoływana podczas instalacji wtyczki.
 
 '''Deklaracja:'''
 
@@ -1448,7 +1448,47 @@ Nic.
 
 ====FsGetFile====
 
-...
+FsGetFile jest wywoływany w celu przesłania pliku z systemu plików wtyczki do normalnego systemu plików (litery dysków lub UNC).
+
+'''Deklaracja:'''
+
+ int __stdcall FsGetFile(char* RemoteName, char* LocalName, int CopyFlags, RemoteInfoStruct* ri);
+
+'''Opis parametrów:'''
+
+RemoteName &nbsp; &nbsp; Nazwa pliku do pobrania, z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami.
+
+LocalName &nbsp; &nbsp; Nazwa pliku lokalnego z pełną ścieżką, z literą dysku lub ścieżką UNC (\\Server\Share\nazwa pliku). Wtyczka może zmienić NAZWĘ/ROZSZERZENIE pliku (np. po zakończeniu konwersji pliku), ale nie ścieżkę!
+
+CopyFlags &nbsp; &nbsp; Może być kombinacją następujących trzech flag:
+FS_COPYFLAGS_OVERWRITE: Jeśli ustawione, zastąp dowolny istniejący plik bez pytania. Jeśli nie jest ustawiony, po prostu nie uda się kopiować.
+FS_COPYFLAGS_RESUME: Wznów przerwany lub nieudany transfer.
+FS_COPYFLAGS_MOVE: Po przesłaniu wtyczka musi usunąć zdalny plik
+Poniżej znajdziesz ważne uwagi!
+
+ri &nbsp; &nbsp; Ten parametr zawiera informacje o zdalnym pliku, który został wcześniej pobrany za pomocą FsFindFirst/FsFindNext: rozmiar, data/godzina i atrybuty pliku zdalnego. Może być przydatne do skopiowania atrybutów z plikiem i do wyświetlenia okna dialogowego postępu.
+
+'''Wartość zwracana''':
+
+Zwróć jedną z następujących wartości: <br />
+FS_FILE_OK &nbsp; &nbsp; Plik został skopiowany OK <br />
+FS_FILE_EXISTS &nbsp; &nbsp; Plik lokalny już istnieje i wznowienie nie jest obsługiwane <br />
+FS_FILE_NOTFOUND &nbsp; &nbsp; Nie można znaleźć lub otworzyć pliku zdalnego. <br />
+FS_FILE_READERROR &nbsp; &nbsp; Wystąpił błąd podczas odczytu ze zdalnego pliku <br />
+FS_FILE_WRITEERROR &nbsp; &nbsp; Wystąpił błąd podczas zapisu do pliku lokalnego, np. Dysk jest pełny <br />
+FS_FILE_USERABORT &nbsp; &nbsp; Kopiowanie zostało przerwane przez użytkownika (poprzez ProgressProc) <br />
+FS_FILE_NOTSUPPORTED &nbsp; &nbsp; Operacja nie jest obsługiwana (np. wznowienie) <br />
+FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; Plik lokalny już istnieje i obsługiwane jest wznowienie <br />
+
+'''Ważne notatki'''
+
+Total Commander zwykle wywołuje tę funkcję dwukrotnie: 
+*- raz z CopyFlags==0 lub CopyFlags==FS_COPYFLAGS_MOVE. Jeśli plik lokalny istnieje i obsługiwane jest wznawianie, zwróć FS_FILE_EXISTSRESUMEALLOWED. Jeśli wznowienie nie jest dozwolone, zwróć FS_FILE_EXISTS 
+*- drugi raz z FS_COPYFLAGS_RESUME lub FS_COPYFLAGS_OVERWRITE w zależności od wyboru użytkownika. Opcja wznowienia jest oferowana użytkownikowi tylko wtedy, gdy przy pierwszym wywołaniu zwrócono FS_FILE_EXISTSRESUMEALLOWED.
+*- FS_COPYFLAGS_EXISTS_SAMECASE i FS_COPYFLAGS_EXISTS_DIFFERENTCASE NIGDY nie są przekazywane do tej funkcji, ponieważ wtyczka może łatwo określić, czy plik lokalny istnieje, czy nie.
+*- Ustawiono FS_COPYFLAGS_MOVE, wtyczka musi usunąć zdalny plik po pomyślnym pobraniu.
+
+Podczas kopiowania pliku, ale przynajmniej na początku i na końcu, wywołaj ProgressProc, aby pokazać postęp kopiowania i pozwolić użytkownikowi na przerwanie operacji.
 <br /><br />
 
 
