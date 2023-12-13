@@ -1423,7 +1423,26 @@ Możesz użyć tej funkcji wywołania zwrotnego do przechowywania haseł w bezpi
 
 ====FsGetDefRootName====
 
-...
+FsGetDefRootName jest wywoływany tylko wtedy, gdy wtyczka jest zainstalowana. Prosi wtyczkę o domyślną nazwę root, która powinna pojawić się w otoczeniu sieciowym. Ta nazwa główna NIE jest częścią ścieżki przekazywanej do wtyczki, gdy Totalcmd uzyskuje dostęp do systemu plików wtyczki! Katalogiem głównym będzie zawsze „\”, a wszystkie podścieżki zostaną zbudowane z nazw katalogów zwróconych przez wtyczkę.
+
+'''Przykła'''d: nazwa główna może brzmieć „System plików Linux” dla wtyczki uzyskującej dostęp do dysków Linux. Jeśli ta funkcja nie jest zaimplementowana, Totalcmd zasugeruje nazwę biblioteki DLL (bez rozszerzenia .DLL) jako katalog główny wtyczki. Funkcja ta jest wywoływana bezpośrednio po załadowaniu wtyczki (gdy użytkownik ją instaluje), funkcja FsInit() NIE jest wywoływana podczas instalacji wtyczki.
+
+'''Deklaracja:'''
+
+ void __stdcall FsGetDefRootName(char* DefRootName, int maxlen);
+
+'''Opis parametrów:'''
+
+DefRootName &nbsp; &nbsp; Wskaźnik do bufora (przydzielonego przez program wywołujący), który może otrzymać nazwę główną.
+
+maxlen &nbsp; &nbsp; Maksymalna liczba znaków (łącznie z końcowym 0), które mieszczą się w buforze.
+
+
+'''Wartość zwracana:'''
+
+Nic.
+
+'''Zobacz też:''' [[programming#FsFindFirst|FsFindFirst]], [[programming#FsFindNext|FsFindNext]]
 <br /><br />
 
 
