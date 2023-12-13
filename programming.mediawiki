@@ -1733,7 +1733,51 @@ NIE wywołuj LogProc z MSGTYPE_CONNECT, jeśli twoja wtyczka nie wymaga łączen
 
 ====FsStatusInfo====
 
-...
+FsStatusInfo wywoływany jest jako informacja dla wtyczki o rozpoczęciu lub zakończeniu określonej operacji. Można go używać do przydzielania/zwalniania buforów i/lub opróżniania danych z pamięci podręcznej. Nie ma potrzeby implementowania tej funkcji, jeśli wtyczka tego nie wymaga.
+
+'''Deklaracja:'''
+
+ void __stdcall FsStatusInfo(char* RemoteDir,int InfoStartEnd,int InfoOperation);
+
+'''Opis parametrów:'''
+
+RemoteDir &nbsp; &nbsp; Jest to bieżący katalog źródłowy w chwili rozpoczęcia operacji. Można go użyć do sprawdzenia, której części systemu plików dotyczy problem.
+
+InfoStartEnd &nbsp; &nbsp; Informacja o rozpoczęciu lub zakończeniu operacji. Możliwa wartość:
+FS_STATUS_START Rozpoczyna się operacja (w razie potrzeby przydziel bufory)
+FS_STATUS_END Operacja została zakończona (wolne bufory, opróżnianie pamięci podręcznej itp.)
+
+InfoOperation &nbsp; &nbsp; Informacja o rozpoczęciu/zakończeniu operacji. Możliwa wartość:
+:::: FS_STATUS_OP_LIST Pobierz listę katalogów
+:::: FS_STATUS_OP_GET_SINGLE Pobierz pojedynczy plik z systemu plików wtyczek
+:::: FS_STATUS_OP_GET_MULTI Pobierz wiele plików, może zawierać podkatalogi
+:::: FS_STATUS_OP_PUT_SINGLE Umieść pojedynczy plik w systemie plików wtyczek
+:::: FS_STATUS_OP_PUT_MULTI Umieść wiele plików, może zawierać podkatalogi
+:::: FS_STATUS_OP_RENMOV_SINGLE Zmień nazwę/Przenieś/Zdalnie skopiuj pojedynczy plik
+:::: FS_STATUS_OP_RENMOV_MULTI RenMov wiele plików, może zawierać podkatalogi
+:::: FS_STATUS_OP_DELETE Usuń wiele plików, może zawierać podkatalogi
+:::: FS_STATUS_OP_ATTRIB Zmień atrybuty/czasy, może obejmować podkatalogi
+:::: FS_STATUS_OP_MKDIR Utwórz pojedynczy katalog
+:::: FS_STATUS_OP_EXEC Uruchom pojedynczy element zdalny lub wiersz poleceń
+:::: FS_STATUS_OP_CALCSIZE Obliczanie rozmiaru podkatalogu (użytkownik nacisnął SPACJĘ)
+:::: FS_STATUS_OP_SEARCH Wyszukiwanie tylko nazw plików (używając FsFindFirst/Next/Close)
+:::: FS_STATUS_OP_SEARCH_TEXT Wyszukiwanie zawartości pliku (przy użyciu również wywołań FsGetFile())
+:::: FS_STATUS_OP_SYNC_SEARCH Synchronizuj katalogi wyszukuje informacje w podkatalogach
+:::: FS_STATUS_OP_SYNC_GET Synchronizuj: Pobieranie plików z wtyczki
+:::: FS_STATUS_OP_SYNC_PUT Synchronizuj: Przesyłanie plików do wtyczki
+:::: FS_STATUS_OP_SYNC_DELETE Synchronizuj: Usuwanie plików z wtyczki
+
+Należy pamiętać, że przyszłe wersje frameworku mogą wysyłać dodatkowe wartości!
+
+'''Wartość zwracana:'''
+
+Ta funkcja nie zwraca wartości.
+
+'''Ważna nota:'''
+
+Ta funkcja została dodana dla wygody twórców wtyczek. Wszystkie wywołania funkcji wtyczki będą ujęte w parę wywołań FsStatusInfo(): na początku FsStatusInfo(...,FS_STATUS_START,...) i po zakończeniu operacji '''FsStatusInfo(...,FS_STATUS_END,...)'''. Pomiędzy tymi dwoma wywołaniami może znajdować się wiele wywołań wtyczek. Na przykład pobieranie może zawierać wiele wywołań funkcji [[programming#FsGetFile|FsGetFile]]() i [[programming#FsFindFirst|FsFindFirst]](), [[programming#FsFindNext|FsFindNext]](), [[programming#FsFindClose|FsFindClose]]() (do kopiowania podkatalogów).
+
+Należy również pamiętać, że ta funkcja jest wywoływana tylko w przypadku operacji na plikach. Nie jest wywoływana w przypadku żadnej funkcji FsContent* w celu uzyskania szczegółów pliku, a także nie w przypadku następujących funkcji: [[programming#FsSetDefaultParams|FsSetDefaultParams]], [[programming#FsGetLocalName|FsGetLocalName]], [[programming#FsGetPreviewBitmap|FsGetPreviewBitmap]], [[programming#FsExtractCustomIcon|FsExtractCustomIcon]], [[programming#FsDisconnect|FsDisconnect]].
 <br /><br />
 
 
