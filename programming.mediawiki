@@ -1478,7 +1478,7 @@ FS_FILE_READERROR &nbsp; &nbsp; Wystąpił błąd podczas odczytu ze zdalnego pl
 FS_FILE_WRITEERROR &nbsp; &nbsp; Wystąpił błąd podczas zapisu do pliku lokalnego, np. Dysk jest pełny <br />
 FS_FILE_USERABORT &nbsp; &nbsp; Kopiowanie zostało przerwane przez użytkownika (poprzez ProgressProc) <br />
 FS_FILE_NOTSUPPORTED &nbsp; &nbsp; Operacja nie jest obsługiwana (np. wznowienie) <br />
-FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; Plik lokalny już istnieje i obsługiwane jest wznowienie <br />
+FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; Plik lokalny już istnieje i obsługiwane jest wznowienie 
 
 '''Ważne notatki'''
 
@@ -1523,7 +1523,7 @@ FS_FILE_READERROR &nbsp; &nbsp; Wystąpił błąd podczas odczytu z pliku lokaln
 FS_FILE_WRITEERROR &nbsp; &nbsp; Wystąpił błąd podczas zapisu do pliku zdalnego, np. Dysk jest pełny <br />
 FS_FILE_USERABORT &nbsp; &nbsp; Kopiowanie zostało przerwane przez użytkownika (poprzez ProgressProc) <br />
 FS_FILE_NOTSUPPORTED &nbsp; &nbsp; Operacja nie jest obsługiwana (np. wznowienie) <br />
-FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; Plik zdalny już istnieje i obsługiwane jest wznowienie <br />
+FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; Plik zdalny już istnieje i obsługiwane jest wznowienie 
 
 '''Ważne notatki'''
 
@@ -1538,7 +1538,41 @@ Podczas kopiowania pliku, ale przynajmniej na początku i na końcu, wywołaj Pr
 
 ====FsRenMovFile====
 
-...
+FsRenMovFile jest wywoływany w celu przesłania (skopiowania lub przeniesienia) pliku w systemie plików wtyczki.
+
+'''Deklaracja:'''
+
+ int __stdcall FsRenMovFile(char* OldName, char* NewName, BOOL Move, BOOL OverWrite, RemoteInfoStruct* ri);
+
+'''Opis parametrów:'''
+
+OldName &nbsp; &nbsp; Nazwa zdalnego pliku źródłowego z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami.
+
+NewName &nbsp; &nbsp; Nazwa zdalnego pliku docelowego z pełną ścieżką. Nazwa zawsze zaczyna się od ukośnika odwrotnego, a następnie nazwy zwracane przez FsFindFirst/FsFindNext oddzielane są odwrotnymi ukośnikami.
+
+Move &nbsp; &nbsp; Jeśli ma wartość true, plik należy przenieść do nowej lokalizacji i nowej nazwy. Wiele systemów plików umożliwia zmianę nazwy/przeniesienie pliku bez przenoszenia jakichkolwiek danych, a jedynie wskaźnika do niego.
+
+OverWrite &nbsp; &nbsp; Informuje funkcję, czy powinna zastąpić plik docelowy, czy nie. Zobacz uwagi poniżej dotyczące sposobu użycia tego parametru.
+
+ri &nbsp; &nbsp; Struktura typu RemoteInfoStruct zawierająca parametry pliku, którego nazwa jest zmieniana/przenoszona (nie pliku docelowego!). W TC 5.51 pola dla katalogów są ustawione następująco: SizeLow=0, SizeHigh=0xFFFFFFFF.
+
+'''Wartość zwracana:''' <br />
+Zwróć jedną z następujących wartości: <br />
+FS_FILE_OK &nbsp; &nbsp; Plik został skopiowany/przeniesiony OK <br />
+FS_FILE_EXISTS &nbsp; &nbsp; Plik docelowy już istnieje <br />
+FS_FILE_NOTFOUND &nbsp; &nbsp; Nie można znaleźć lub otworzyć pliku źródłowego. <br />
+FS_FILE_READERROR &nbsp; &nbsp; Wystąpił błąd podczas odczytu z pliku źródłowego <br />
+FS_FILE_WRITEERROR &nbsp; &nbsp; Wystąpił błąd podczas zapisu do pliku docelowego, np. Dysk jest pełny <br />
+FS_FILE_USERABORT &nbsp; &nbsp; Kopiowanie zostało przerwane przez użytkownika (poprzez ProgressProc) <br />
+FS_FILE_NOTSUPPORTED &nbsp; &nbsp; Operacja nie jest obsługiwana (np. wznowienie) <br />
+FS_FILE_EXISTSRESUMEALLOWED &nbsp; &nbsp; nie jest tutaj używany 
+
+'''Ważne notatki:'''
+
+Total Commander zwykle wywołuje tę funkcję dwukrotnie:
+*- raz z OverWrite==false. Jeśli plik zdalny istnieje, zwróć FS_FILE_EXISTS. Jeśli nie istnieje, spróbuj skopiować plik i zwróć odpowiedni kod błędu.
+*- drugi raz z OverWrite==true, jeśli użytkownik zdecydował się na nadpisanie pliku.
+Podczas kopiowania pliku, ale przynajmniej na początku i na końcu, wywołaj ProgressProc, aby pokazać postęp kopiowania i pozwolić użytkownikowi na przerwanie operacji.
 <br /><br />
 
 
