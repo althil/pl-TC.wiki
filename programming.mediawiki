@@ -1817,7 +1817,7 @@ ExtractFlags &nbsp; &nbsp; Flagi operacji wyodrębniania. Kombinacja następują
 :::: FS_ICONFLAG_SMALL Żąda małej ikony 16x16
 :::: FS_ICONFLAG_BACKGROUND Funkcja wywoływana jest z wątku w tle (patrz uwaga poniżej)
 
-TheIcon &nbsp; &nbsp; Tutaj musisz zwrócić uchwyt ikony.
+TheIcon &nbsp; &nbsp; Tutaj musisz zwrócić uchwyt ikony. <br />
 
 '''Wartość zwracana:'''
 
@@ -1836,7 +1836,23 @@ Jeśli zwrócisz FS_ICON_DELAYED, funkcja FsExtractCustomIcon() zostanie ponowni
 
 ====FsSetDefaultParams====
 
-...
+FsSetDefaultParams jest wywoływana bezpośrednio po funkcji FsInit(). Ta funkcja jest nowością w wersji 1.3. Wymaga programu Total Commander >=5,51, ale jest ignorowany przez starsze wersje.
+
+'''Deklaracja:'''
+
+ void __stdcall FsSetDefaultParams(FsDefaultParamStruct* dps);
+
+'''Opis parametrów:'''
+
+dps &nbsp; &nbsp; Ta struktura typu [[programming#FsDefaultParamStruct|FsDefaultParamStruct]] zawiera obecnie numer wersji interfejsu wtyczki oraz sugerowaną lokalizację pliku ustawień (plik ini). Zaleca się przechowywanie wszelkich informacji dotyczących wtyczki bezpośrednio w tym pliku lub w tym katalogu pod inną nazwą. Upewnij się, że używasz unikalnego nagłówka podczas przechowywania danych w tym pliku, ponieważ jest on współdzielony przez inne wtyczki systemu plików! Jeśli Twoja wtyczka potrzebuje więcej niż 1 kilobajt danych, powinieneś użyć własnego pliku ini, ponieważ pliki ini są ograniczone do 64 KB.
+
+'''Wartość zwracana:'''
+
+Funkcja nie zwraca wartości:
+
+'''Ważna nota:'''
+
+Ta funkcja jest wywoływana tylko w Total Commander 5.51 i nowszych wersjach. Wersja wtyczki będzie >= 1.3.
 <br /><br />
 
 
