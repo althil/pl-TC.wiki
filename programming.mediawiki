@@ -1491,12 +1491,12 @@ FileName &nbsp; &nbsp; Nazwa pliku (w przestrzeni nazw wtyczki), dla którego wt
 
 FieldIndex &nbsp; &nbsp; Indeks pola, dla którego ma zostać zwrócona treść. Jest to ten sam indeks, co wartość FieldIndex w FsContentGetSupportedField.
 
-UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. Przykład:
-Jeśli wtyczka zwróciła następujący ciąg jednostkowy w FsContentGetSupportedField:
+UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. '''Przykład:'''
+:::: Jeśli wtyczka zwróciła następujący ciąg jednostkowy w FsContentGetSupportedField:
 bajty|kbajty|MBajty
-Wtedy UnitIndex równy 0 oznacza bajty, 1 oznacza kbajty, a 2 oznacza MByty
-Jeśli nie zwrócono żadnego ciągu jednostkowego, UnitIndex wynosi 0.
-W przypadku ft_fulltext UnitIndex zawiera przesunięcie danych do odczytania.
+:::: Wtedy UnitIndex równy 0 oznacza bajty, 1 oznacza kbajty, a 2 oznacza MByty
+:::: Jeśli nie zwrócono żadnego ciągu jednostkowego, UnitIndex wynosi 0.
+:::: W przypadku ft_fulltext UnitIndex zawiera przesunięcie danych do odczytania.
 
 FieldValue &nbsp; &nbsp; Tutaj wtyczka musi zwrócić żądane dane. Format danych zależy od typu pola:
 :::: ft_numeric_32: FieldValue wskazuje na 32-bitową zmienną całkowitą ze znakiem.
@@ -1530,13 +1530,13 @@ ft_ondemand &nbsp; &nbsp; Wyodrębnienie pola zajęłoby bardzo dużo czasu, dla
 
 '''Uwagi:'''
 
-'''ft_fulltext''' Obsługa jest nieco wyjątkowa. Służy wyłącznie do wyszukiwania w zinterpretowanej zawartości pliku, np. do wyszukiwania tekstu w plikach binarnych. Na przykład wtyczka ID3 używa ft_fulltext, aby umożliwić użytkownikowi wyszukiwanie ciągu znaków we WSZYSTKICH polach nagłówka.
-Połączenia działają w ten sposób:
+'''ft_fulltext''' Obsługa jest nieco wyjątkowa. Służy wyłącznie do wyszukiwania w zinterpretowanej zawartości pliku, np. do wyszukiwania tekstu w plikach binarnych. Na przykład wtyczka ID3 używa ft_fulltext, aby umożliwić użytkownikowi wyszukiwanie ciągu znaków we WSZYSTKICH polach nagłówka. <br />
+Połączenia działają w ten sposób: <br />
 Najpierw wywoływana jest funkcja FsContentGetValue z UnitIndex ustawionym na 0. Następnie wtyczka analizuje dane pliku i (jeśli to konieczne) przechowuje je w pamięci podręcznej. Zapisuje pierwszy blok maksymalnie 1 bajtów do FieldValue i zwraca ft_fulltext. Zapisane dane muszą być ciągiem znaków zakończonym 0! Następnie Total Commander przeszukuje blok i żąda następnego bloku z przesunięciem maxlen-1 itd. Gdy nie ma już więcej danych, wtyczka musi ponownie uruchomić ft_fieldempty. Jeśli istnieje dopasowanie, TC sygnalizuje wtyczce, że może usunąć dane z pamięci podręcznej, wywołując funkcję FsContentGetValue z UnitIndex ustawionym na -1! W tym przypadku zwracaną wartością powinno być ft_fieldempty. To wywołanie z UnitIndex=-1 nie ma miejsca, gdy wtyczka kończy wyszukiwanie za pomocą ft_fieldempty, ponieważ dotarło ono do końca pliku.
 
 Total Commander akceptuje fakt, że FsContentGetValue zwraca dla tego samego pola inny typ danych niż FsContentGetSupportedField, np. ciąg znaków „brak wartości” zamiast pola numerycznego.
 
-'''ft_numeric_floating:''' Możesz teraz umieścić ciąg znaków zakończony 0 bezpośrednio za 64-bitową zmienną zmiennoprzecinkową, która będzie następnie wyświetlana na listach plików. Jest to przydatne, jeśli dokładność konwersji stosowana przez najaktywniejszych użytkowników nie jest odpowiednia dla Twoich zmiennych. Zmienna numeryczna będzie nadal używana do sortowania i wyszukiwania. Jeśli ciąg znaków jest pusty, TC go zignoruje (przed wywołaniem tej funkcji jest ustawiane na 0, więc funkcja pozostanie kompatybilna wstecz). Przykład: Wartość liczbowa to 0,000002. Możesz zwrócić tę wartość jako zmienną 64-bitową i ciąg znaków, który uznasz za najbardziej odpowiedni, np. „2*10^-6” lub „0,000002”.
+'''ft_numeric_floating:''' Możesz teraz umieścić ciąg znaków zakończony 0 bezpośrednio za 64-bitową zmienną zmiennoprzecinkową, która będzie następnie wyświetlana na listach plików. Jest to przydatne, jeśli dokładność konwersji stosowana przez najaktywniejszych użytkowników nie jest odpowiednia dla Twoich zmiennych. Zmienna numeryczna będzie nadal używana do sortowania i wyszukiwania. Jeśli ciąg znaków jest pusty, TC go zignoruje (przed wywołaniem tej funkcji jest ustawiane na 0, więc funkcja pozostanie kompatybilna wstecz). Przykład: Wartość liczbowa to 0,000002. Możesz zwrócić tę wartość jako zmienną 64-bitową i ciąg znaków, który uznasz za najbardziej odpowiedni, np. "2*10^-6" lub "0.000002".
 
 '''About caching the data:''' ~Informacje o buforowaniu danych~ Total Commander nie wywoła miksu FsContentGetValue dla różnych plików, wywoła go tylko dla następnego pliku, gdy będzie można zamknąć poprzedni. Dlatego wystarczyłaby jedna pamięć podręczna na uruchomiony program Total Commander. Mogą jednak występować inne wywołania FsContentGetValue z żądaniami do innych pól w tle, np. do wyświetlania list wyników. Jednocześnie może istnieć wiele instancji Total Commander, więc jeśli używasz pliku TEMP do przechowywania danych w pamięci podręcznej, pamiętaj o nadaniu mu unikalnej nazwy (np. poprzez GetTempFileName).
 <br /><br />
@@ -1560,7 +1560,7 @@ Funkcja nie ma wartości zwracanej.
 
 '''Notatka:'''
 
-Tę funkcję należy zaimplementować tylko w przypadku obsługi bardzo wolnych pól, np. obliczenie całkowitego rozmiaru wszystkich plików w katalogu. Zostanie wywołane tylko wtedy, gdy wywołanie FsContentGetValue jest aktywne w wątku w tle.
+Tę funkcję należy zaimplementować tylko w przypadku obsługi bardzo wolnych pól, np. obliczenie całkowitego rozmiaru wszystkich plików w katalogu. Zostanie wywołane tylko wtedy, gdy wywołanie FsContentGetValue jest aktywne w wątku w tle. <br />
 Wtyczka mogłaby obsłużyć ten mechanizm w następujący sposób:
 # Po wywołaniu funkcji FsContentGetValue ustaw zmienną GetAborted na wartość false
 # Po wywołaniu funkcji FsContentStopGetValue ustaw opcję GetAborted na wartość true
@@ -1601,7 +1601,7 @@ FsContentPluginUnloading wywoływany jest tuż przed wyładowaniem wtyczki, np. 
 '''Opis parametrów:'''
 
 Nie ma żadnych parametrów.
- 
+
 '''Wartość zwracana:'''
 
 Nie ma wartości zwracanej.
@@ -1632,13 +1632,13 @@ Funkcja musi zwrócić kombinację następujących flag:
 
 contflags_edit &nbsp; &nbsp; Wtyczka umożliwia edycję (modyfikację) tego pola poprzez opcję Pliki - Zmień atrybuty. Należy to zwrócić tylko dla pól, w których ma to sens, np. data pliku.
 
-Tylko JEDNA z następujących flag: (Zobacz opis i przykład w sekcji „Uwaga”).
-contflags_substsize &nbsp; &nbsp; użyj rozmiaru pliku
-contflags_substdatetime &nbsp; &nbsp; użyj daty i godziny pliku (ft_datetime)
-contflags_substdate &nbsp; &nbsp; użyj daty pliku (fd_date)
-contflags_substtime &nbsp; &nbsp; użyj czasu pliku (fd_time)
-contflags_substattributes &nbsp; &nbsp; używają atrybutów pliku (numerycznych)
-contflags_substattributestr &nbsp; &nbsp; użyj ciągu atrybutów pliku w postaci -a--
+Tylko JEDNA z następujących flag: (Zobacz opis i przykład w sekcji „Uwaga”). <br />
+contflags_substsize &nbsp; &nbsp; użyj rozmiaru pliku <br />
+contflags_substdatetime &nbsp; &nbsp; użyj daty i godziny pliku (ft_datetime) <br />
+contflags_substdate &nbsp; &nbsp; użyj daty pliku (fd_date) <br />
+contflags_substtime &nbsp; &nbsp; użyj czasu pliku (fd_time) <br />
+contflags_substattributes &nbsp; &nbsp; używają atrybutów pliku (numerycznych) <br />
+contflags_substattributestr &nbsp; &nbsp; użyj ciągu atrybutów pliku w postaci -a-- <br />
 contflags_substmask &nbsp; &nbsp; Kombinacja wszystkich powyższych flag podstawień. Powinien zostać zwrócony dla indeksu -1, jeśli wtyczka treści zawiera DOWOLNE z podstawionych pól.
 
 
@@ -1664,12 +1664,12 @@ FileName &nbsp; &nbsp; Nazwa pliku (w przestrzeni nazw wtyczki), dla którego wt
 
 FieldIndex &nbsp; &nbsp; Indeks pola, dla którego ma zostać zwrócona treść. Jest to ten sam indeks, co wartość FieldIndex w FsContentGetSupportedField. Jest to ustawione na -1, aby zasygnalizować koniec atrybutów zmiany (patrz uwagi poniżej).
 
-UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. Przykład:
+UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. '''Przykład:'''
 :::: Jeśli wtyczka zwróciła następujący ciąg jednostkowy w FsContentGetSupportedField:
-bajty|kbajty|MBajty
+:::: bajty|kbajty|MBajty
 :::: Wtedy UnitIndex równy 0 oznacza bajty, 1 oznacza kbajty, a 2 oznacza MByty
 :::: Jeśli nie zwrócono żadnego ciągu jednostkowego, UnitIndex wynosi 0.
-ft_fulltext nie jest obecnie obsługiwany.
+:::: ft_fulltext nie jest obecnie obsługiwany.
 
 FieldType &nbsp; &nbsp; Typ danych przekazywanych do wtyczki w FieldValue. Jest to ten sam typ, jaki zwraca wtyczka poprzez FsContentGetSupportedField. Jeśli wtyczka zwróciła inny typ poprzez FsContentGetValue, FieldType _może_ również być tego typu.
 
@@ -1687,9 +1687,9 @@ FieldValue &nbsp; &nbsp; Tutaj wtyczka otrzymuje dane do zmiany. Format danych z
 
 
 flags &nbsp; &nbsp; Obecnie zdefiniowane są następujące flagi:
-setflags_first_attribute: Jest to pierwszy atrybut ustawiany dla tego pliku za pomocą tej wtyczki. Można wykorzystać do optymalizacji.
-setflags_last_attribute: Jest to ostatni atrybut, który można ustawić dla tego pliku za pomocą tej wtyczki.
-setflags_only_date: Tylko dla pola typu ft_datetime: Użytkownik wprowadził tylko datę, nie zmieniaj godziny
+:::: setflags_first_attribute: Jest to pierwszy atrybut ustawiany dla tego pliku za pomocą tej wtyczki. Można wykorzystać do optymalizacji.
+:::: setflags_last_attribute: Jest to ostatni atrybut, który można ustawić dla tego pliku za pomocą tej wtyczki.
+:::: setflags_only_date: Tylko dla pola typu ft_datetime: Użytkownik wprowadził tylko datę, nie zmieniaj godziny
 
 '''Wartość zwracana:'''
 
