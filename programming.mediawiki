@@ -1544,37 +1544,203 @@ Total Commander akceptuje fakt, że FsContentGetValue zwraca dla tego samego pol
 
 ====FsContentStopGetValue====
 
-...
+FsContentStopGetValue jest wywoływany, aby poinformować wtyczkę, że nastąpiła zmiana w katalogu i wtyczka powinna przestać ładować wartość.
+
+'''Deklaracja:'''
+
+ void __stdcall FsContentStopGetValue(char* FileName);
+
+'''Opis parametrów:'''
+
+FileName &nbsp; &nbsp; Nazwa pliku, dla którego aktualnie wywoływana jest funkcja FsContentGetValue.
+
+'''Wartość zwracana:'''
+
+Funkcja nie ma wartości zwracanej.
+
+'''Notatka:'''
+
+Tę funkcję należy zaimplementować tylko w przypadku obsługi bardzo wolnych pól, np. obliczenie całkowitego rozmiaru wszystkich plików w katalogu. Zostanie wywołane tylko wtedy, gdy wywołanie FsContentGetValue jest aktywne w wątku w tle.
+Wtyczka mogłaby obsłużyć ten mechanizm w następujący sposób:
+# Po wywołaniu funkcji FsContentGetValue ustaw zmienną GetAborted na wartość false
+# Po wywołaniu funkcji FsContentStopGetValue ustaw opcję GetAborted na wartość true
+# Sprawdź GetAborted podczas długotrwałej operacji i jeśli okaże się prawdą, zwróć ft_fieldempty 
 <br /><br />
 
 
 ====FsContentGetDefaultSortOrder====
 
-...
+Funkcja FsContentGetDefaultSortOrder jest wywoływana, gdy użytkownik kliknie nagłówek sortowania nad kolumnami.
+
+'''Deklaracja:'''
+
+ int __stdcall FsContentGetDefaultSortOrder(int FieldIndex);
+
+'''Opis parametrów:'''
+
+FieldIndex &nbsp; &nbsp; Indeks pola, dla którego powinien zostać zwrócony porządek sortowania.
+
+'''Wartość zwracana:'''
+
+Zwróć 1 dla wartości rosnącej (a..z, 1..9) lub -1 dla wartości malejącej (z..a, 9..0).
+
+'''Notatka:'''
+
+Możesz zaimplementować tę funkcję, jeśli istnieją pola, które są zwykle posortowane w kolejności malejącej, np. pole rozmiaru (najpierw największy plik) lub pola daty/godziny (najpierw najnowsze). Jeśli funkcja nie jest zaimplementowana, ustawieniem domyślnym będzie rosnąco.
 <br /><br />
 
 
 ====FsContentPluginUnloading====
 
-...
+FsContentPluginUnloading wywoływany jest tuż przed wyładowaniem wtyczki, np. do zamykania buforów, przerywania operacji itp.
+
+'''Deklaracja:'''
+
+ void __stdcall FsContentPluginUnloading(void);
+
+'''Opis parametrów:'''
+
+Nie ma żadnych parametrów.
+ 
+'''Wartość zwracana:'''
+
+Nie ma wartości zwracanej.
+
+'''Notatka:'''
+
+Ta funkcja została dodana na żądanie użytkownika, który musi zwolnić GDI+. Wygląda na to, że GDI+ ma błąd, który powoduje awarię podczas wyładowywania go w funkcji rozładowywania biblioteki DLL, dlatego potrzebna jest osobna funkcja rozładowywania. Funkcja jest wywoływana tylko wtedy, gdy używana jest część wtyczki treściowej wtyczki systemu plików!
 <br /><br />
 
 
 ====FsContentGetSupportedFieldFlags====
 
-...
+FsContentGetSupportedFieldFlags jest wywoływany w celu uzyskania różnych informacji o zmiennej wtyczki. Najpierw jest wywoływana z FieldIndex=-1, aby dowiedzieć się, czy wtyczka w ogóle obsługuje jakieś specjalne flagi, a następnie dla każdego pola osobno.
+
+'''Deklaracja:'''
+
+ int __stdcall FsContentGetSupportedFieldFlags(int FieldIndex);
+
+'''Opis parametrów:'''
+
+FieldIndex &nbsp; &nbsp; Indeks pola, dla którego powinien zostać zwrócony porządek sortowania.
+-1: Zwraca kombinację (lub) wszystkich obsługiwanych flag, np. contflags_edit | contflags_substmask
+>=0: Zwraca flagi specyficzne dla pola
+
+'''Wartość zwracana:'''
+
+Funkcja musi zwrócić kombinację następujących flag:
+
+contflags_edit &nbsp; &nbsp; Wtyczka umożliwia edycję (modyfikację) tego pola poprzez opcję Pliki - Zmień atrybuty. Należy to zwrócić tylko dla pól, w których ma to sens, np. data pliku.
+
+Tylko JEDNA z następujących flag: (Zobacz opis i przykład w sekcji „Uwaga”).
+contflags_substsize &nbsp; &nbsp; użyj rozmiaru pliku
+contflags_substdatetime &nbsp; &nbsp; użyj daty i godziny pliku (ft_datetime)
+contflags_substdate &nbsp; &nbsp; użyj daty pliku (fd_date)
+contflags_substtime &nbsp; &nbsp; użyj czasu pliku (fd_time)
+contflags_substattributes &nbsp; &nbsp; używają atrybutów pliku (numerycznych)
+contflags_substattributestr &nbsp; &nbsp; użyj ciągu atrybutów pliku w postaci -a--
+contflags_substmask &nbsp; &nbsp; Kombinacja wszystkich powyższych flag podstawień. Powinien zostać zwrócony dla indeksu -1, jeśli wtyczka treści zawiera DOWOLNE z podstawionych pól.
+
+
+'''Notatka:'''
+
+Zwrócenie jednej z flag contflags_subst* nakazuje Total Commanderowi zastąpienie (podstawienie) zwróconej zmiennej wskazaną domyślną wartością wewnętrzną, jeśli to pole jest wyświetlane poza kontekstem wtyczki. Można go również wykorzystać do określenia domyślnej kolejności sortowania.
 <br /><br />
 
 
 ====FsContentSetValue====
 
-...
+FsContentSetValue wywoływany jest w celu ustawienia wartości konkretnego pola dla danego pliku, np. aby zmienić pole daty pliku.
+
+'''Deklaracja:'''
+
+ int __stdcall FsContentSetValue(char* FileName,int FieldIndex,int UnitIndex,int FieldType,
+                void* FieldValue,int flags);
+
+'''Opis parametrów:'''
+
+FileName &nbsp; &nbsp; Nazwa pliku (w przestrzeni nazw wtyczki), dla którego wtyczka ma zmienić dane w polu.
+:::: Jest ustawione na '''NULL''', aby wskazać koniec atrybutów zmiany (patrz uwagi poniżej).
+
+FieldIndex &nbsp; &nbsp; Indeks pola, dla którego ma zostać zwrócona treść. Jest to ten sam indeks, co wartość FieldIndex w FsContentGetSupportedField. Jest to ustawione na -1, aby zasygnalizować koniec atrybutów zmiany (patrz uwagi poniżej).
+
+UnitIndex &nbsp; &nbsp; Indeks używanej jednostki. Przykład:
+:::: Jeśli wtyczka zwróciła następujący ciąg jednostkowy w FsContentGetSupportedField:
+bajty|kbajty|MBajty
+:::: Wtedy UnitIndex równy 0 oznacza bajty, 1 oznacza kbajty, a 2 oznacza MByty
+:::: Jeśli nie zwrócono żadnego ciągu jednostkowego, UnitIndex wynosi 0.
+ft_fulltext nie jest obecnie obsługiwany.
+
+FieldType &nbsp; &nbsp; Typ danych przekazywanych do wtyczki w FieldValue. Jest to ten sam typ, jaki zwraca wtyczka poprzez FsContentGetSupportedField. Jeśli wtyczka zwróciła inny typ poprzez FsContentGetValue, FieldType _może_ również być tego typu.
+
+FieldValue &nbsp; &nbsp; Tutaj wtyczka otrzymuje dane do zmiany. Format danych zależy od typu pola:
+:::: ft_numeric_32: FieldValue wskazuje na 32-bitową zmienną całkowitą ze znakiem.
+:::: ft_numeric_64: FieldValue wskazuje na 64-bitową zmienną całkowitą ze znakiem.
+:::: ft_numeric_floating: FieldValue wskazuje na 64-bitową zmienną zmiennoprzecinkową (podwójna precyzja w standardzie ISO)
+:::: ft_date: FieldValue wskazuje strukturę zawierającą rok, miesiąc, dzień w postaci wartości 2-bajtowych.
+:::: ft_time: FieldValue wskazuje strukturę zawierającą godzinę, minuty i sekundy w postaci wartości 2-bajtowych.
+:::: ft_boolean: FieldValue wskazuje liczbę 32-bitową. 0 neans fałsz, wszystko inne oznacza prawdę.
+:::: ft_string lub ft_multiplechoice: FieldValue jest wskaźnikiem do łańcucha zakończonego zerem.
+:::: ft_fulltext: Obecnie nieobsługiwany.
+:::: ft_datetime: Znacznik czasu typu FILETIME, zwracany np. przez: przez FindFirstFile(). Jest to 64-bitowa wartość reprezentująca liczbę 100-nanosekundowych odstępów od 1 stycznia 1601 roku. Czas MUSI być względny w stosunku do czasu uniwersalnego (średniego czasu Greenwich) zwracanego przez system plików, a nie czasu lokalnego!
+:::: ft_delayed, ft_ondemand: Możesz zwrócić ciąg znaków zakończony zerem, jak w ft_string, który będzie wyświetlany do momentu wyodrębnienia rzeczywistej wartości. Wymaga wersji wtyczki>=1.4.
+
+
+flags &nbsp; &nbsp; Obecnie zdefiniowane są następujące flagi:
+setflags_first_attribute: Jest to pierwszy atrybut ustawiany dla tego pliku za pomocą tej wtyczki. Można wykorzystać do optymalizacji.
+setflags_last_attribute: Jest to ostatni atrybut, który można ustawić dla tego pliku za pomocą tej wtyczki.
+setflags_only_date: Tylko dla pola typu ft_datetime: Użytkownik wprowadził tylko datę, nie zmieniaj godziny
+
+'''Wartość zwracana:'''
+
+ft_setsuccess &nbsp; &nbsp;Zmiana powiodła się
+ft_fileerror &nbsp; &nbsp; Błąd dostępu do określonego pliku FileName lub nie można ustawić podanej wartości
+ft_nosuchfield &nbsp; &nbsp; Podany indeks pola był nieprawidłowy
+
+'''Uwagi:'''
+
+'''Informacje o buforowaniu danych:''' Total Commander nie wywoła kombinacji FsContentSetValue dla różnych plików, wywoła ją tylko dla następnego pliku, gdy będzie można zamknąć poprzedni. Dlatego pojedyncza pamięć podręczna na uruchomiony program Total Commander powinna wystarczyć.
+
+'''Informacje o flagach:''' Jeśli flagi setflags_first_attribute i setflags_last_attribute są ustawione, to jest to jedyny atrybut tej wtyczki, który jest zmieniany dla tego pliku.
+
+'''[[programming#FsSetAttr|FsSetAttr]]''' również musi zostać zaimplementowany, w przeciwnym razie okno dialogowe zmiany atrybutów (które jest również używane do zmiany niestandardowych atrybutów wtyczki) nie może być użyte dla tej funkcji.
+
+'''FileName''' jest ustawione na NULL, a '''FieldIndex''' na -1, aby zasygnalizować wtyczce, że operacja zmiany atrybutów została zakończona. Można to wykorzystać do opróżnienia niezapisanych danych na dysk, np. podczas ustawiania komentarzy dla wielu plików.
 <br /><br />
 
 
 ====FsContentGetDefaultView====
 
-...
+FsContentGetDefaultView jest wywoływany w celu uzyskania widoku domyślnego, do którego Total Commander powinien się przełączyć po wejściu do tej wtyczki systemu plików.
+
+'''Deklaracja:'''
+
+ BOOL __stdcall FsContentGetDefaultView(char* ViewContents, char* ViewHeaders, char* ViewWidths, char* ViewOptions, int maxlen);
+
+'''Opis parametrów:'''
+
+ViewContents &nbsp; &nbsp;Zwróć tutaj domyślne pola dla tej wtyczki, np.
+[=<nowiki><</nowiki>fs>.size.bkM2]\n[=fs.writetime]
+Zauważ, że w C musisz napisać \\n, aby zwrócić ukośnik odwrotny i 'n' zamiast znaku nowej linii!
+
+ViewHeaders &nbsp; &nbsp;Zwraca domyślne nagłówki pokazane na pasku nagłówka sortowania, np.
+"Rozmiar\nData/godzina"
+
+ViewWidths &nbsp; &nbsp;Zwraca domyślne szerokości kolumn pokazane na pasku nagłówka sortowania, np.
+"148,23,-35,-35"
+Wartości ujemne oznaczają, że pole jest wyrównane do prawej. Pierwsze dwie szerokości dotyczą nazwy i rozszerzenia
+
+ViewOptions &nbsp; &nbsp; Dwie wartości oddzielone pionową linią oznaczają:
+*- automatyczna regulacja szerokości lub -1 w przypadku braku regulacji
+*- flaga poziomego paska przewijania
+
+'''Wartość zwracana:'''
+
+Zwróć wartość true, jeśli zwróciłeś widok domyślny, wartość false, jeśli nie powinien być wyświetlany żaden widok domyślny.
+
+'''Uwagi:'''
+
+Najlepiej jest utworzyć niestandardowy widok kolumn w Total Commander, zapisać go, a następnie skopiować definicje z pliku Wincmd.ini do swojej wtyczki. Wartości w ViewContents i ViewHeaders są oddzielone ukośnikiem odwrotnym i małą literą 'n'. Zauważ, że w C musisz napisać \\n, aby zwrócić ukośnik odwrotny i 'n' zamiast znaku nowej linii!
 <br /><br />
 
 
