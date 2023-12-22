@@ -6,7 +6,7 @@ Copyright © 2000-2003 by Christian Ghisler, C. Ghisler & Co. Wszelkie prawa zas
 
 [[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]
 
-Ten plik pomocy dotyczy pisania wtyczek pakujących dla menedżera plików Total Commander, dostępnego na stronie [https://ghisler.github.io/ Total Commander Plugin Interface Documentation]. Opisuje funkcje, które należy zaimplementować, aby dodać określony program pakujący do Total Commander. Powinieneś także spojrzeć na dostępne programy pakujące próbki (ze źródłem), które dają pewien wgląd w programowanie wtyczek. Istnieją próbki dla Microsoft Visual C++ i Delphi.
+Ten plik pomocy dotyczy pisania wtyczek pakujących dla menedżera plików Total Commander, dostępnego na stronie [https://ghisler.github.io/ Dokumentacja interfejsu wtyczki T.C.]. Opisuje funkcje, które należy zaimplementować, aby dodać określony program pakujący do Total Commander. Powinieneś także spojrzeć na dostępne programy pakujące próbki (ze źródłem), które dają pewien wgląd w programowanie wtyczek. Istnieją próbki dla Microsoft Visual C++ i Delphi.
 
 WCX (WCX64) to nic innego jak (64)32-bitowa biblioteka DLL systemu Windows, której nazwa została zmieniona na ''*.WCX'', która obsługuje listę określonych funkcji. Total Commander ładuje tę bibliotekę dynamicznie w czasie wykonywania za pomocą <tt>LoadLibrary()</tt> i ładuje wszystkie dostępne funkcje za pomocą <code>GetProcAddress()</code>. Oznacza to, że nie wszystkie opisane tutaj funkcje muszą być zaimplementowane (patrz poniżej). Wszystkie funkcje używają konwencji wywoływania '' STDCALL '' bez zniekształcania nazw C++ (patrz poniżej), dokładnie tak, jak w większości standardowych bibliotek systemowych w Windows.
 
