@@ -2,11 +2,11 @@
 
 [[https://www.ghisler.ch/wiki/images/a/ac/Bar1.png]]
 
-Strony tej Wiki są oparte na pliku pomocy "Packers plugin writer guide" v2.21 SE, częściowo napisanym przez Jiriego Bartona. Najnowsza wersja tego pliku oraz niektóre wtyczki pakujące (część ze źródłami w C lub Delphi) powinny być dostępne na www.ghisler.com <sub>[https://www.ghisler.com/addons.htm 1]</sub>, sekcja addons.
+Strony tej Wiki są oparte na pliku pomocy "Packers plugin writer guide" v2.21 SE, częściowo napisanym przez Jiriego Bartona. Najnowsza wersja tego pliku oraz niektóre wtyczki pakujące (część ze źródłami w C lub Delphi) powinny być dostępne na ghisler.com <sub>[https://www.ghisler.com/addons.htm 1]</sub>, sekcja addons.
 
 Copyright © 2000-2003 by Christian Ghisler, C. Ghisler & Co. Wszelkie prawa zastrzeżone.
 
-Ten plik pomocy dotyczy pisania wtyczek pakujących dla menedżera plików Total Commander, dostępnego na stronie www.ghisler.com. Opisuje funkcje, które należy zaimplementować, aby dodać określony program pakujący do Total Commander. Powinieneś także spojrzeć na dostępne programy pakujące próbki (ze źródłem), które dają pewien wgląd w programowanie wtyczek. Istnieją próbki dla Microsoft Visual C++ i Delphi.
+Ten plik pomocy dotyczy pisania wtyczek pakujących dla menedżera plików Total Commander, dostępnego na stronie [https://ghisler.github.io/ Total Commander Plugin Interface Documentation]. Opisuje funkcje, które należy zaimplementować, aby dodać określony program pakujący do Total Commander. Powinieneś także spojrzeć na dostępne programy pakujące próbki (ze źródłem), które dają pewien wgląd w programowanie wtyczek. Istnieją próbki dla Microsoft Visual C++ i Delphi.
 
 WCX (WCX64) to nic innego jak (64)32-bitowa biblioteka DLL systemu Windows, której nazwa została zmieniona na ''*.WCX'', która obsługuje listę określonych funkcji. Total Commander ładuje tę bibliotekę dynamicznie w czasie wykonywania za pomocą <tt>LoadLibrary()</tt> i ładuje wszystkie dostępne funkcje za pomocą <code>GetProcAddress()</code>. Oznacza to, że nie wszystkie opisane tutaj funkcje muszą być zaimplementowane (patrz poniżej). Wszystkie funkcje używają konwencji wywoływania '' STDCALL '' bez zniekształcania nazw C++ (patrz poniżej), dokładnie tak, jak w większości standardowych bibliotek systemowych w Windows.
 
