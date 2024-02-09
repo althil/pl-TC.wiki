@@ -1,8 +1,14 @@
 <!--== Pisanie wtyczek dla Total Commander ==-->
 
-==Przesyłanie na TC w połączeniu notebook'a do tabletu z systemem Android==
+==Przesyłanie na TC bez wtyczek ==
 
-** bezprzewodowo / kabel [[https://www.ghisler.com/cables/delock.jpg]] & adapter microUSB <!--[[https://fostertechnologies.pl/pl/blog/Co-to-jest-kabel-otg/7]]--><!--[[https://fostertechnologies.pl/public/assets/blog/kabel%20otg.jpg]]-->
+** w połączeniu notebook & laptop przez tzw.USB data cable [[https://www.ghisler.com/cables/delock.jpg]]  <!--[[https://fostertechnologies.pl/pl/blog/Co-to-jest-kabel-otg/7]]--><!--[[https://fostertechnologies.pl/public/assets/blog/kabel%20otg.jpg]]-->
+
+** bezprzewodowo od tabletu z systemem Android do innego systemu np. Windows 8.1
+
+# Po stronie odbiorcy ◄ ikona 'bluetooth' i kliknięcie w "Odbierz plik". Uruchomi się 'Transfer plików Bluetooth' ('Oczekiwanie na połączenie' - opis do przeczytania)
+# Po stronie nadawcy ► w TC wybranie pliku i "Wyślij przez BLUETOOTH". Opcjonalne potwierdzenie włączenia sparowania bezprzewodowego .
+# Po skończeniu zamknięcie okien . 
 
 <!--<br />-->&nbsp;
 
