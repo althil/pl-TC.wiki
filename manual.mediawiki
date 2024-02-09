@@ -1,6 +1,6 @@
 <!--== Pisanie wtyczek dla Total Commander ==-->
 
-==Przesyłanie na TC bez wtyczek ==
+==Przesyłanie danych na TC bez wtyczek ==
 
 ** w połączeniu notebook & laptop przez tzw.USB data cable [[https://www.ghisler.com/cables/delock.jpg]]  <!--[[https://fostertechnologies.pl/pl/blog/Co-to-jest-kabel-otg/7]]--><!--[[https://fostertechnologies.pl/public/assets/blog/kabel%20otg.jpg]]-->
 
