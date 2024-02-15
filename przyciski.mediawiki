@@ -1213,11 +1213,11 @@ Po otwarciu okna dialogowego, Total Commander będzie wykonywał automatycznie k
 
 :: '''Czcionka Wybiera''' &nbsp; czcionkę dla dwóch okien listy.
 
-:: <!--[[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES.gif]]-->[[https://www.ghisler.ch/help/image/tota0002.gif]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
+:: [[https://www.ghisler.ch/help/image/tota0002.gif]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
 
-:: <!--[[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES2.gif]]-->[[https://www.ghisler.ch/help/image/tota0003.gif]] &nbsp; Kontynuuje wyszukiwanie
+:: [[https://www.ghisler.ch/help/image/tota0003.gif]] &nbsp; Kontynuuje wyszukiwanie
 
-:: <!--[[https://github.com/althil/pl-TC/blob/main/doc/ONTOP.gif]]-->[[https://www.ghisler.ch/help/image/tota0004.gif]] &nbsp; Pokazuje dwa okna nad sobą
+:: [[https://www.ghisler.ch/help/image/tota0004.gif]] &nbsp; Pokazuje dwa okna nad sobą
 
 :: [[https://github.com/althil/pl-TC/blob/main/doc/COMPSAVE.gif]] &nbsp; Otwiera okno dialogowe w celu zapisania zmienionego pliku(ów).
 
@@ -1253,7 +1253,7 @@ Po otwarciu okna dialogowego, Total Commander będzie wykonywał automatycznie k
 
 Okno dialogowe można zamknąć za pomocą '''ESC''', '''ALT+F4''' lub przycisku Zamknij na pasku tytułu. Nawet w przeglądarce, wielokrotnie porównywane dialogi mogą pozostać otwarte, a Total Commander może być nadal używany!
 
-'''Ważna uwaga:''' Podczas porównywanie w trybie tekstowym, wiele miejsc kolejnych znaków odstępu lub tabulatorów jest traktowane tak, jakby były jedną spacją, np. "a     b" jest takie same jak "a b". Jeżeli nie chcesz, proszę wyłączyć powyższą opcję "Ignoruj powtarzające się spacje".
+'''Ważna uwaga:''' Podczas porównywanie w trybie tekstowym, wiele miejsc kolejnych znaków odstępu lub tabulatorów jest traktowane tak, jakby były jedną spacją, np. "a &nbsp;	b" jest takie same jak "a b". Jeżeli nie chcesz, proszę wyłączyć powyższą opcję "Ignoruj powtarzające się spacje".
 
 '''Następujące skróty pracują w tym oknie:'''
 :: Ctrl+C, Ctrl+Insert &nbsp; Kopiuje zaznaczony tekst
