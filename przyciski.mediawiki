@@ -1213,18 +1213,18 @@ Po otwarciu okna dialogowego, Total Commander będzie wykonywał automatycznie k
 
 :: '''Czcionka Wybiera''' &nbsp; czcionkę dla dwóch okien listy.
 
-:: [[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES.gif]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
+:: <!--[[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES.gif]]-->[[https://www.ghisler.ch/help/image/tota0002.gif]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
 
-:: [[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES2.gif]] &nbsp; Kontynuuje wyszukiwanie
+:: <!--[[https://github.com/althil/pl-TC/blob/main/doc/GOGGLES2.gif]]-->[[https://www.ghisler.ch/help/image/tota0003.gif]] &nbsp; Kontynuuje wyszukiwanie
 
-:: [[https://github.com/althil/pl-TC/blob/main/doc/ONTOP.gif]] &nbsp; Pokazuje dwa okna nad sobą
+:: <!--[[https://github.com/althil/pl-TC/blob/main/doc/ONTOP.gif]]-->[[https://www.ghisler.ch/help/image/tota0004.gif]] &nbsp; Pokazuje dwa okna nad sobą
 
 :: [[https://github.com/althil/pl-TC/blob/main/doc/COMPSAVE.gif]] &nbsp; Otwiera okno dialogowe w celu zapisania zmienionego pliku(ów).
 
 :: '''Tryb edycji''' &nbsp; Umożliwia bezpośrednie edytowanie plików. Obsługiwane są pliki tekstowe oraz unicode. Oba pliki są automatycznie synchronizowane. Nowo dodane i zmienione linie otrzymują numer 0, a pozostałe linie zachowują swoją oryginalną numerację. Przy zamykaniu lub wykonywaniu ponownego porównywania, wyświetlane jest pytanie o zapisanie zmienionych plików. Przy zapisywaniu, typ końca wiersza (Windows, Unix, Mac) jest określony przez większość końców wiersza oryginalnego pliku, np. jeśli oryginalny plik zawierał końce wiersza Windows i tylko kilka końców wiersza Unix, zapisany plik zawiera tylko końce wiersza Windows. Przejście do trybu edycji umożliwia klawisz F6.
 
 '''Pokaż tylko różnice, z dodatkowymi liniami:'''
-:: &nbsp; &nbsp; Pokaż tylko linie, które różnią się między dwoma plikami lub zostały zmienione przez wewnętrzny edytor. Funkcja pozwala pokazać dodatkowe linie powyżej i poniżej różnicy, aby zrozumieć kontekst. To pole wyboru jest ukryte w trybie edycji. Możliwe jest tymczasowe opuszczenie trybu edycji, aby przełączyć tę opcję.
+:: &nbsp; &nbsp; Pokazuje tylko linie, które różnią się między dwoma plikami lub zostały zmienione przez wewnętrzny edytor. Funkcja pozwala pokazać dodatkowe linie powyżej i poniżej różnicy, aby zrozumieć kontekst. To pole wyboru jest ukryte w trybie edycji. Możliwe jest tymczasowe opuszczenie trybu edycji, aby przełączyć tę opcję.
 
 :: '''Kopiuj ->''' &nbsp; Kopiuje wybrany tekst z lewego do prawego panela (lub z górnego do dolnego panela), zastępując odpowiadające wiersze w drugim panelu. Opcja jest przydatna w połączeniu z przyciskami "Następna różnica" i "Poprzednia różnica". Jeśli nie wybrano tekstu, kopiowany jest cały wiersz.
 
