@@ -1542,8 +1542,9 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : Dodatkowy czasownik (tutaj: Widok), który będzie wyświetlany po kliknięciu prawym przyciskiem w menu kontekstowym
 |-
 |Filter1.icon=notepad.exe,-1 ||&nbsp; Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
-: Filter2=*.ini Drugi filtr zdefiniowany przez użytkownika
-: etc.
+|-
+|: Filter2=*.ini ||Drugi filtr zdefiniowany przez użytkownika
+ etc.
 |}
 
 <br />
