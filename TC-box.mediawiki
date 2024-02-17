@@ -1485,13 +1485,25 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Powrót do części 1: [Configuration] ]]
 
-: '''[shortcuts]''' <br /> Definiuje skróty klawiaturowe zastępujące skróty domyślne
-CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję wewnętrzną cm_renameonly.
+{|
+!: '''[shortcuts]''' !!Definiuje skróty klawiaturowe zastępujące skróty domyślne
+|-
+|: CAS+F2=cm_renameonly ||W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję wewnętrzną cm_renameonly.
 (C=Ctrl, A=Alt, S=Shift)
-: '''[shortcutswin]''' <br /> Tak samo jak [shortcuts], ale razem z kluczem Windows.
+|}
 
-: '''[packerplugins]''' <br /> Listy wszystkich skonfigurowanych wtyczek pakujących (zobacz konfiguracja - paker)
-: bz2=27,c:\totalcmd\bzip2dll.dll Wtyczka dla pakera bzip2. 27 jest sumą wszystkich możliwości DLL:
+<br />
+
+{|
+!: '''[shortcutswin]''' !!Tak samo jak [shortcuts], ale razem z kluczem Windows.
+|}
+
+<br />
+
+{|
+!: '''[packerplugins]''' !! Listy wszystkich skonfigurowanych wtyczek pakujących (zobacz konfiguracja - paker)
+|-
+|: bz2=27,c:\totalcmd\bzip2dll.dll ||Wtyczka dla pakera bzip2. 27 jest sumą wszystkich możliwości DLL:
 : 1: Może tworzyć nowe archiwa
 : 2: Może modyfikować istniejące archiwa
 : 4: Może obsługiwać wiele plików w jednym archiwum
@@ -1503,73 +1515,143 @@ CAS+F2=cm_renameonly W tym przykładzie, Ctrl+Alt+Shift+F2 wywołuje funkcję we
 : 256: Nie otwiera klawiszem Enter, tylko za pomocą Ctrl+PgDn
 : 512: Obsługuje szyfrowanie
 : NIE dodaje się tej liczby, Total Commander będzie ją dodawać podczas pierwszego ładowania DLL.
+|}
 
-: '''[Alias]''' <br />: Definicje poleceń aliasu w konfiguracji - Różne
+<br />
 
-: '''[AllResolutions]''' <br />: Używane kiedy ResolutionSpecific=0. Zobacz sekcję [1024x768 (10x20)]
+{|
+!: '''[Alias]''' !!Definicje poleceń aliasu w konfiguracji - Różne
+|}
+
+<br />
+
+{|
+!: '''[AllResolutions]''' !!: Używane kiedy ResolutionSpecific=0. Zobacz sekcję [1024x768 (10x20)]
 : Będzie również używany do bieżących czcionek, gdy nie ma sekcji specyficznej dla rozdzielczości
+|}
 
-: '''[Associations]''' <br />: Pozwala zastąpić skojarzenia plików systemu operacyjnego w Total Commanderze, głównie za pomocą programu z pamięci USB.
-: Filtr1=*.txt &nbsp; Skojarzenie pierwszego filtru zdefiniowane przez użytkownika. Filtry są stosowane w ponumerowanej kolejności, aż zostaną znalezione
+<br />
+
+{|
+!: '''[Associations]''' !!: Pozwala zastąpić skojarzenia plików systemu operacyjnego w Total Commanderze, głównie za pomocą programu z pamięci USB.
+|-
+|: Filtr1=*.txt &nbsp; ||Skojarzenie pierwszego filtru zdefiniowane przez użytkownika. Filtry są stosowane w ponumerowanej kolejności, aż zostaną znalezione
 : Filter1_open=""%windir%\notepad.exe" "%1""
 : Domyślny czasownik (otwórz) dla tego filtra, będzie używany, gdy użytkownik naciśnie klawisz Enter. Czasowniki rozdzielono w filtrze poprzez podkreślenie "_".
 : Filter1_View=""%commander_path%\totalcmd.exe" /S=L "%1""
 : Dodatkowy czasownik (tutaj: Widok), który będzie wyświetlany po kliknięciu prawym przyciskiem w menu kontekstowym
-: Filter1.icon=notepad.exe,-1 &nbsp; Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
+|-
+|: Filter1.icon=notepad.exe,-1 &nbsp; ||Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
 : Filter2=*.ini Drugi filtr zdefiniowany przez użytkownika
 : etc.
+|}
 
-: '''[1024x768 (10x20)]''' <br />: Dane zależne od rozdzielczości
-: x= położenie-x Total Commandera
-: y= y-position
-: dx= Szerokość
-: dy= Wysokość
-: Divider=500 &nbsp; Położenie separatora paneli w promilach (0..1000)
-: DividerComments=500 &nbsp; Położenie separatora paneli w promilach w widoku komentarzy (Ctrl+Shift+F2)
-: DividerQuickView=500 &nbsp; Położenie separatora paneli w promilach jest pokazane w panelu szybkiego widoku (Ctrl+Q). Dwa separatory można ustawić oddzielnie, wybierając opcję "Zapisz położenie" w odpowiednim trybie (z lub bez panela szybkiego podglądu).
-: CompareDivider=500 &nbsp; Pozycja dzielnika okna w permille w "Porównaj według treścit"
-: Fontname=(varies) &nbsp; Czcionka w polu listy plików. Wartość domyślna:
+<br />
+
+{|
+!: '''[1024x768 (10x20)]''' !!: Dane zależne od rozdzielczości
+|-
+|: x= ||położenie-x Total Commandera
+|-
+|: y= ||y-position
+|-
+|: dx= ||Szerokość
+|-
+|: dy= ||Wysokość
+|-
+|: Divider=500 &nbsp; ||Położenie separatora paneli w promilach (0..1000)
+|-
+|: DividerComments=500 &nbsp; ||Położenie separatora paneli w promilach w widoku komentarzy (Ctrl+Shift+F2)
+|-
+|: DividerQuickView=500 &nbsp; ||Położenie separatora paneli w promilach jest pokazane w panelu szybkiego widoku (Ctrl+Q). Dwa separatory można ustawić oddzielnie, wybierając opcję "Zapisz położenie" w odpowiednim trybie (z lub bez panela szybkiego podglądu).
+
+|-
+|: CompareDivider=500 &nbsp; ||Pozycja dzielnika okna w permille w "Porównaj według treścit"
+
+|-
+|: Fontname=(varies) &nbsp; ||Czcionka w polu listy plików. Wartość domyślna:
 : Windows Vista lub nowszy: Segoe UI półgruba
 : Starsze systemy oparte na systemie Windows NT: Microsoft Sans Serif
 : Windows 9x/ME: MS Sans Serif
-: Fontsize=8 &nbsp; Rozmiar czcionki. Domyślna Segoe UI półgruba: 9
-: FontWeight=700 &nbsp; Waga czcionki (400=normalna, 600=półgruba, 700=pogrubiona)
-: FontCharset=1 &nbsp; Zestaw znaków czcionki (Zachodni, Cyrylica itp.) czcionka okna listy
-: FontNameWindow= &nbsp; Czcionka dla pozostałej części okna głównego
-: FontSizeWindow= &nbsp; Rozmiar czcionki dla pozostałej części okna głównego
-: FontWeightWindow= &nbsp; Waga czcionki dla pozostałej części okna głównego
-: FontCharsetWindow=1 &nbsp; Zestaw znaków czcionki dla czcionki okna głównego
-: FontNameDialog= &nbsp; Czcionka dla okien dialogowych
-: FontSizeDialog= &nbsp; Rozmiar czcionki dla okien dialogowych
-: FontWeightDialog= &nbsp; Waga czcionki dla okien dialogowych
-: FontCharsetDialog=1 &nbsp; Zestaw znaków czcionki dla okien dialogowych
-: FontNameTip= &nbsp; Czcionka dla podpowiedzi
-: FontSizeTip= &nbsp; Rozmiar czcionki dla podpowiedzi
-: FontWeightTip= &nbsp; Waga czcionki dla podpowiedzi
-: FontCharsetTip=1 &nbsp; Zestaw znaków czcionki dla podpowiedzi
-: CompFontName= &nbsp; Czcionka dla "Porównaj według zawartości"
-: CompFontSize= &nbsp; Rozmiar czcionki  dla "Porównaj według zawartości"
-: CompFontStyle= &nbsp; Waga czcionki dla "Porównaj według zawartości"
-: CompCharSet= &nbsp; Zestaw znaków czcionki dla "Porównaj według zawartości"
 
-: Iconsize=10 &nbsp; Rozmiar ikony dla wersji 16-bitowej (w punktach)
-: Iconsize32=16 &nbsp; Rozmiar ikony dla wersji 32-bitowei i 64-bitowej (w pikselach)
-: maximized=0 &nbsp; Rozmiar 0=normalny, 1=maksymalny
-: Tabstops=104,109,158,58,374,93 Położenie zakładki
+|-
+|: Fontsize=8 &nbsp; ||Rozmiar czcionki. Domyślna Segoe UI półgruba: 9
+|-
+|: FontWeight=700 &nbsp; ||Waga czcionki (400=normalna, 600=półgruba, 700=pogrubiona)
+|-
+|: FontCharset=1 &nbsp; ||Zestaw znaków czcionki (Zachodni, Cyrylica itp.) czcionka okna listy
+|-
+|: FontNameWindow= &nbsp; ||Czcionka dla pozostałej części okna głównego
+|-
+|: FontSizeWindow= &nbsp; ||Rozmiar czcionki dla pozostałej części okna głównego
+|-
+|: FontWeightWindow= &nbsp; ||Waga czcionki dla pozostałej części okna głównego
+|-
+|: FontCharsetWindow=1 &nbsp; ||Zestaw znaków czcionki dla czcionki okna głównego
+|-
+|: FontNameDialog= &nbsp; ||Czcionka dla okien dialogowych
+|-
+|: FontSizeDialog= &nbsp; ||Rozmiar czcionki dla okien dialogowych
+|-
+|: FontWeightDialog= &nbsp; ||Waga czcionki dla okien dialogowych
+|-
+|: FontCharsetDialog=1 &nbsp; ||Zestaw znaków czcionki dla okien dialogowych
+|-
+|: FontNameTip= &nbsp; ||Czcionka dla podpowiedzi
+|-
+|: FontSizeTip= &nbsp; ||Rozmiar czcionki dla podpowiedzi
+|-
+|: FontWeightTip= &nbsp; ||Waga czcionki dla podpowiedzi
+|-
+|: FontCharsetTip=1 &nbsp; ||Zestaw znaków czcionki dla podpowiedzi
+|-
+|: CompFontName= &nbsp; ||Czcionka dla "Porównaj według zawartości"
+|-
+|: CompFontSize= &nbsp; ||Rozmiar czcionki  dla "Porównaj według zawartości"
+|-
+|: CompFontStyle= &nbsp; ||Waga czcionki dla "Porównaj według zawartości"
+|-
+|: CompCharSet= &nbsp; ||Zestaw znaków czcionki dla "Porównaj według zawartości"
 
-: Btm*= &nbsp; Współrzędne i inne opcje dla zarządzania przesyłaniem w tle (F5-F2)
-: CmdSel*= &nbsp; Tak samo dla okna wyboru polecenia
-: Compare*= &nbsp; Tak samo dla okna porównywania
-: Connect*= &nbsp; Tak samo w oknie dialogowym połączenia
-: CustColumn*= &nbsp; Tak samo dla zmiany okna dialogowego kolumny niestandardowej
-: DriveSel*= &nbsp; Tak samo dla okna dialogowego wyboru napędu w wyszukiwaniu. Uwaga: x i y są określane względem lewego górnego rogu okna wyszukiwania.
-: MenuChange*= &nbsp; Dla okna dialogowego zmiany menu start
-: Print*= &nbsp; Dla podglądu wydruku
-: Rename*= &nbsp; Okno dialogowe zmiany nazwy
-: Search*= &nbsp; Okno dialogowe wyszukiwania
-: SelectDuplicates*= &nbsp; Okno dialogowe do wyboru duplikatu plików
-: Sync*= &nbsp; Synchronizacja katalogów
-: TreeDlg*= &nbsp; Widok drzewa
+|-
+|: Iconsize=10 &nbsp; ||Rozmiar ikony dla wersji 16-bitowej (w punktach)
+|-
+|: Iconsize32=16 &nbsp; ||Rozmiar ikony dla wersji 32-bitowei i 64-bitowej (w pikselach)
+
+|-
+|: maximized=0 &nbsp; ||Rozmiar 0=normalny, 1=maksymalny
+|-
+|: Tabstops=104,109,158,58,374,93 ||Położenie zakładki
+
+|-
+|: Btm*= &nbsp; ||Współrzędne i inne opcje dla zarządzania przesyłaniem w tle (F5-F2)
+|-
+|: CmdSel*= &nbsp; ||Tak samo dla okna wyboru polecenia
+|-
+|: Compare*= &nbsp; ||Tak samo dla okna porównywania
+|-
+|: Connect*= &nbsp; ||Tak samo w oknie dialogowym połączenia
+|-
+|: CustColumn*= &nbsp; ||Tak samo dla zmiany okna dialogowego kolumny niestandardowej
+|-
+|: DriveSel*= &nbsp; ||Tak samo dla okna dialogowego wyboru napędu w wyszukiwaniu. Uwaga: x i y są określane względem lewego górnego rogu okna wyszukiwania.
+|-
+|: MenuChange*= &nbsp; ||Dla okna dialogowego zmiany menu start
+|-
+|: Print*= &nbsp; ||Dla podglądu wydruku
+|-
+|: Rename*= &nbsp; ||Okno dialogowe zmiany nazwy
+|-
+|: Search*= &nbsp; ||Okno dialogowe wyszukiwania
+|-
+|: SelectDuplicates*= &nbsp; ||Okno dialogowe do wyboru duplikatu plików
+|-
+|: Sync*= &nbsp; ||Synchronizacja katalogów
+|-
+|: TreeDlg*= &nbsp; ||Widok drzewa
+|}
+
+<br />
 
 : '''[left]''' <br />
 : Lewe okno (Tak samo dla prawego okna)
