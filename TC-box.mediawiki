@@ -118,8 +118,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|Idź do części 2]]
 
-{|
-!'''[Configuration]''' !!Ustawienia ogólne
+{| 
+!'''[Configuration]''' !!style="width: 75%;"|Ustawienia ogólne
 |-
 |1hourdif=0 &nbsp; ||1: Pomija przy porównywaniu plików różnicę czasu dokładnie jedną godzinę. Jest to przydatne przy  porównywaniu pomiędzy woluminem NTFS i FAT (obowiązuje czas letni!).
 |-
