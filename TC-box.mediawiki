@@ -119,7 +119,7 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|Idź do części 2]]
 
 {| 
-!'''[Configuration]''' !!style="width: 75%;"|Ustawienia ogólne
+!'''[Configuration]''' !!Ustawienia ogólne
 |-
 |1hourdif=0 &nbsp; ||1: Pomija przy porównywaniu plików różnicę czasu dokładnie jedną godzinę. Jest to przydatne przy  porównywaniu pomiędzy woluminem NTFS i FAT (obowiązuje czas letni!).
 |-
@@ -1046,8 +1046,8 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : 2: Pamiętaj ostatnią opcję podczas uruchamiania TC 
 : 4: Pamiętaj ostatnią opcję również po zamknięciu TC
 : -1: ukryj opcję (nie jako suma)
-|-
-|RememberTransferManagerPos=0 ||0: &nbsp; Menedżer transferu plików (F5-F2) jest wyświetlany w górnej części ekranu, zmiany lewego położenia przy każdym otwarciu
+|- 
+| valign="top" |RememberTransferManagerPos=0 ||: 0: Menedżer transferu plików (F5-F2) jest wyświetlany w górnej części ekranu, zmiany lewego położenia przy każdym otwarciu
 : 1: Położenie zarządzaniem przesyłania plików i rozmiar są zapamiętywane (można ustawić za pośrednictwem menu systemowego)
 |-
 |RenameEditUnicode=0 &nbsp; ||Ustawienia narzędzia wielokrotnej zmiany nazw: Edycja nazw
