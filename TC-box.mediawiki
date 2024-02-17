@@ -1541,7 +1541,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : Filter1_View=""%commander_path%\totalcmd.exe" /S=L "%1""
 : Dodatkowy czasownik (tutaj: Widok), który będzie wyświetlany po kliknięciu prawym przyciskiem w menu kontekstowym
 |-
-|: Filter1.icon=notepad.exe,-1 &nbsp; ||Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
+|Filter1.icon=notepad.exe,-1 ||&nbsp; Określa ikonę pierwszego filtra. Liczby ujemne oznaczają indeks ikony, liczby dodatnie numer zasobu ikony
 : Filter2=*.ini Drugi filtr zdefiniowany przez użytkownika
 : etc.
 |}
