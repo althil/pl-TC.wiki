@@ -120,10 +120,10 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 
 <table style="width:50%;">
   <tr>
-    <th>Nagłówek 1    Nagłówek 2    Nagłówek 3</th>
+    <th>Nagłówek 1    </th><th>Nagłówek 2    Nagłówek 3</th>
   </tr>
   <tr>
-    <td>Komórka 1, wiersz 1    Komórka 2, wiersz 1    Komórka 3, wiersz 1  Komórka 1, wiersz 2    Komórka 2, wiersz 2    Komórka 3, wiersz 2</td>
+    <td>Komórka 1, wiersz 1    Komórka 2, wiersz 1    </td><td>Komórka 3, wiersz 1  Komórka 1, wiersz 2    Komórka 2, wiersz 2    Komórka 3, wiersz 2</td>
   </tr>
 </table>
 
