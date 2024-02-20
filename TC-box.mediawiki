@@ -119,12 +119,12 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 [[TC-box#ustawienia w pliku wincmd.ini - część 2|Idź do części 2]]
 
 <table style="width:50%;">
-  <tr>
-    <th>Nagłówek 1    </th><th>Nagłówek 2    Nagłówek 3</th>
-  </tr>
-  <tr>
-    <td>Komórka 1, wiersz 1    Komórka 2, wiersz 1    </td><td>Komórka 3, wiersz 1  Komórka 1, wiersz 2    Komórka 2, wiersz 2    Komórka 3, wiersz 2</td>
-  </tr>
+<tr>
+<th>123456789101112131415161718192021222324252627282930 </th> <th>12345678910 11121314151617181920 21222324252627282930 31323334353637383940 </th>
+</tr>
+<tr>
+<td>123456789101112131415161718192021222324252627282930 </td> <td>12345678910 11121314151617181920 21222324252627282930 31323334353637383940 </td>
+</tr>
 </table>
 
 {| <!--class="wikitable"--> style="width:75%;"
