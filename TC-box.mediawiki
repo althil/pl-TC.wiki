@@ -1654,128 +1654,229 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 
 <br />
 
-: '''[left]''' <br />
-: Lewe okno (Tak samo dla prawego okna)
-: path=D:\TPW\ &nbsp; Ostatnio aktywny katalog
-: ShowAllDetails=1 &nbsp; 0=tylko nazwy pliku, 1=wszystkie dane, 2=drzewo
-: show=1 &nbsp; 1=wszystko, 2=tylko programy, 3=zdefiniowane przez użytkownika
-: SpecialView= &nbsp; Widok ilości kolumn niestandardowych, nadpisuje pokaż= wartość. Przechowywane w oddzielnej zmiennej,  aby uniknąć problemów ze starszymi wersjami Total Commandera.
-: sortorder=0 &nbsp; Sortuj według 0=nazwy, 1=rozszerzenia, 2=rozmiaru, 3=daty, 4=niesortowane
-: customsortorder=0 &nbsp; Sortuj według niestandardowych kolumn (w trybie tylko niestandardowych kolumn), 100=pierwsze niestandardowe kolumny, 101=drugie itd.
-: negative Sortorder=0 &nbsp;Odwrotna kolejność sortowania
-: AddSortOrders= &nbsp; Dodatkowa kolejności sortowania. Przykład: 1,-3,2 oznacza dodatkowe sortowanie w pierwszej kolumnie w kolejności rosnącej, trzecia kolumna malejąco, a druga kolumna rosnąco (liczenie kolumn rozpoczyna się od 1).
-: userspec=*.wav &nbsp; Zdefiniowane przez użytkownika symbole wieloznaczne
-: AutoViewMode=-1 &nbsp; Automatycznie określony tryb przeglądania (tryb automatycznego przełączania), gdy użytkownik zmienił tryb ręcznie po włączeniu automatycznego przełączania. Tryb ustawiony przez użytkownika jest przechowywany w "ViewMode". Ten tryb będzie przechowywany tak długo, jak tryb automatycznego określania pozostaje taki, jak tutaj zapisano.
+{|
+!: '''[left]''' !!: Lewe okno (Tak samo dla prawego okna)
+|-
+|: path=D:\TPW\ &nbsp; ||Ostatnio aktywny katalog
+|-
+|: ShowAllDetails=1 &nbsp; ||0=tylko nazwy pliku, 1=wszystkie dane, 2=drzewo
+|-
+|: show=1 &nbsp; ||1=wszystko, 2=tylko programy, 3=zdefiniowane przez użytkownika
+|-
+|: SpecialView= &nbsp; ||Widok ilości kolumn niestandardowych, nadpisuje pokaż= wartość. Przechowywane w oddzielnej zmiennej,  aby uniknąć problemów ze starszymi wersjami Total Commandera.
+|-
+|: sortorder=0 &nbsp; ||Sortuj według 0=nazwy, 1=rozszerzenia, 2=rozmiaru, 3=daty, 4=niesortowane
+|-
+|: customsortorder=0 &nbsp; ||Sortuj według niestandardowych kolumn (w trybie tylko niestandardowych kolumn), 100=pierwsze niestandardowe kolumny, 101=drugie itd.
+|-
+|: negative Sortorder=0 &nbsp; ||Odwrotna kolejność sortowania
+|-
+|: AddSortOrders= &nbsp; ||Dodatkowa kolejności sortowania. Przykład: 1,-3,2 oznacza dodatkowe sortowanie w pierwszej kolumnie w kolejności rosnącej, trzecia kolumna malejąco, a druga kolumna rosnąco (liczenie kolumn rozpoczyna się od 1).
+|-
+|: userspec=*.wav &nbsp; ||Zdefiniowane przez użytkownika symbole wieloznaczne
+|-
+|: AutoViewMode=-1 &nbsp; ||Automatycznie określony tryb przeglądania (tryb automatycznego przełączania), gdy użytkownik zmienił tryb ręcznie po włączeniu automatycznego przełączania. Tryb ustawiony przez użytkownika jest przechowywany w "ViewMode". Ten tryb będzie przechowywany tak długo, jak tryb automatycznego określania pozostaje taki, jak tutaj zapisano.
+|}
 
-: [Colors] Ustawienia kolorów dla okna głównego
-: InverseCursor=0 &nbsp; Wyświetl kursor jako pole stałe (1)
-: InverseSelection=0 &nbsp; Wyświetl wybrane pliki jako pola stałe (1)
-: BackColor=16777215 &nbsp; Kolor tła (RGB: czerwony+256*zielony+65536*niebieski, każda wartość w zakresie 0..255, lub w formie szesnastkowej (hex) $BBGGRR)
-: ForeColor=-1 &nbsp; Kolor pierwszego planu (-1=domyślny)
-: MarkColor=255 &nbsp; Wybrany kolor
-: ActiveTabColor=-1 &nbsp; Kolor aktywnej zakładki, Wartość RGB, -1=wyłączona
-: CursorColor=8421504 &nbsp; Kolor kursora
-: CursorText=16777215 &nbsp; Kolor tekstu kursora (tylko dla stałego kursora)
-: ActiveTitle= &nbsp; Kolor paska tytułu aktywnego panela
-: ActiveTitleText= &nbsp; Kolor tekstu paska tytułowego aktywnego panela
-: InactiveTitle= &nbsp; Kolor nieaktywnego paska tytułowego panela
-: InactiveTitleText= &nbsp; Kolor nieaktywnego paska tytułowego panela
-: ThumbnailFrame=-1 &nbsp; Ustawia kolor ramki wokół miniatur: Wartość RGB, lub -1=domyślna, lub -2=niewidoczna
-: TreeLineColor=-1 &nbsp; Ustawia kolor przewodów łączących w drzewie wewnątrz paneli plików, oddzielnych drzew, okna drzewa Alt+F10 i okna dialogowego Połączenie FTP. Wartości: rgb-value, lub -1=domyślny, lub -2=niewidoczny
-: TreeTriangles=-1 &nbsp; Ikony do rozwijania/zwijania drzewa:
+<br>
+
+{|
+!: [Colors] !!Ustawienia kolorów dla okna głównego
+|-
+|: InverseCursor=0 &nbsp; ||Wyświetl kursor jako pole stałe (1)
+|-
+|: InverseSelection=0 &nbsp; ||Wyświetl wybrane pliki jako pola stałe (1)
+BackColor=16777215
+|-
+|: BackColor=16777215 &nbsp; ||Kolor tła (RGB: czerwony+256*zielony+65536*niebieski, każda wartość w zakresie 0..255, lub w formie szesnastkowej (hex) $BBGGRR)
+|-
+|: ForeColor=-1 &nbsp; ||Kolor pierwszego planu (-1=domyślny)
+|-
+|: MarkColor=255 &nbsp; ||Wybrany kolor
+|-
+|: ActiveTabColor=-1 &nbsp; ||Kolor aktywnej zakładki, Wartość RGB, -1=wyłączona
+|-
+|: CursorColor=8421504 &nbsp; ||Kolor kursora
+|-
+|: CursorText=16777215 &nbsp; ||Kolor tekstu kursora (tylko dla stałego kursora)
+|-
+|: ActiveTitle= &nbsp; ||Kolor paska tytułu aktywnego panela
+|-
+|: ActiveTitleText= &nbsp; ||Kolor tekstu paska tytułowego aktywnego panela
+|-
+|: InactiveTitle= &nbsp; ||Kolor nieaktywnego paska tytułowego panela
+|-
+|: InactiveTitleText= &nbsp; ||Kolor nieaktywnego paska tytułowego panela
+|-
+|: ThumbnailFrame=-1 &nbsp; ||Ustawia kolor ramki wokół miniatur: Wartość RGB, lub -1=domyślna, lub -2=niewidoczna
+|-
+|: TreeLineColor=-1 &nbsp; ||Ustawia kolor przewodów łączących w drzewie wewnątrz paneli plików, oddzielnych drzew, okna drzewa Alt+F10 i okna dialogowego Połączenie FTP. Wartości: rgb-value, lub -1=domyślny, lub -2=niewidoczny
+|-
+|: TreeTriangles=-1 &nbsp; ||Ikony do rozwijania/zwijania drzewa:
 : 0: Pokaż [+]
 : 1: Pokaż trójkąt, jeżeli jest obsługiwany
 : -1: Niech TC decyduje
-: ColorFilterN= &nbsp; Szukaj łańcuch filtrów, np *.txt
-: ColorFilterNColor= &nbsp; Filtr koloru (RGB: red+256*green+65536*blue)
-: CompareText Porównanie plików, tryb tekstowy: Kolor różnic
-: CompareTextSel taki sam, ale zaznaczony tekst
-: CompareBinary Porównanie plików, tryb binarny: Kolor różnic
-: CompareBinarySel taki sam, ale zaznaczony tekst
-: CompareDifferenceBack=-2 Kolor tła dla linii o różnicy:
+|-
+|: ColorFilterN= &nbsp; ||Szukaj łańcuch filtrów, np *.txt
+|-
+|: ColorFilterNColor= &nbsp; ||Filtr koloru (RGB: red+256*green+65536*blue)
+|-
+|: CompareText ||Porównanie plików, tryb tekstowy: Kolor różnic
+|-
+|: CompareTextSel ||taki sam, ale zaznaczony tekst
+|-
+|: CompareBinary ||Porównanie plików, tryb binarny: Kolor różnic
+|-
+|: CompareBinarySel ||taki sam, ale zaznaczony tekst
+|-
+|: CompareDifferenceBack=-2 ||Kolor tła dla linii o różnicy:
 : -1=podobnie ten sam kolor, co linie bez różnicy
 : -2=nieco ciemniejszy/jaśniejszy (w zależności od koloru tła)
 : other=Wartość RGB
-: CompareNormalBack=-1 &nbsp; Kolor tła dla linii bez różnic. -1=domyślne: COLOR_WINDOW
-: CompareNormalText=-1 &nbsp; Kolor tekstu dla linii bez różnic. -1=domyślne: COLOR_WINDOWTEXT
-: CompareSelBack=-1 &nbsp; Kolor tła dla wybranego tekstu. -1=domyślny: COLOR_HIGHLIGHT
-: CompareSelText=-1 &nbsp; Kolor tekstu dla wybranego tekstu. -1=domyślny: COLOR_HIGHLIGHTTEXT
-: SyncSelBack=-1 &nbsp; Kolor tła zaznaczonych elementów w Synchronizuj katalogów
+|-
+|: CompareNormalBack=-1 &nbsp; ||Kolor tła dla linii bez różnic. -1=domyślne: COLOR_WINDOW
+|-
+|: CompareNormalText=-1 &nbsp; ||Kolor tekstu dla linii bez różnic. -1=domyślne: COLOR_WINDOWTEXT
+|-
+|: CompareSelBack=-1 &nbsp; ||Kolor tła dla wybranego tekstu. -1=domyślny: COLOR_HIGHLIGHT
+|-
+|: CompareSelText=-1 &nbsp; ||Kolor tekstu dla wybranego tekstu. -1=domyślny: COLOR_HIGHLIGHTTEXT
+|-
+|: SyncSelBack=-1 &nbsp; ||Kolor tła zaznaczonych elementów w Synchronizuj katalogów
+|}
 
-: [IgnoreMenuExtensions] Odfiltrowywanie niektórych rozszerzeń menu kontekstowego podczas korzystania z x64 (64-bitowego), podmenu.
+<br>
+
+{|
+!: [IgnoreMenuExtensions] !!Odfiltrowywanie niektórych rozszerzeń menu kontekstowego podczas korzystania z x64 (64-bitowego), podmenu.
 : 0=Rozszerzenie Nazwa1
 : 1=Rozszerzenie Nazwa2
+|}
 
-: [Layout] Wpisy poniżej tego tytułu określają, która część interfejsu użytkownika Total Commandera jest pokazana.  Wszystkie wpisy można zmienić w oknie dialogowym konfiguracji głównej, z wyjątkiem tych:
-: TabHeaderThemed=1 0: Wyłącza kategoryzację nagłówków tabulatorów
-: TabHeaderBoldArrow=1 0: Wyłącza pogrubione strzałki w nagłówku tabulatora (domyślnie: tak samo jak TabHeaderThemed)
+<br>
 
-: [Packer] Wszystko dotyczące pakerów
-: ZIP=c:\utils\zip\pkzip.exe Ścieżka/nazwa_pliku dla PKzip
-: UnZIP=c:\utils\zip\pkunzip.exe Ścieżka/nazwa pliku dla PKunzip
-: ACE=c:\utils\arj\ace.exe Ścieżka/nazwa pliku dla pakera ACE
-: ARJ=c:\utils\arj\arj.exe Ścieżka/nazwa pliku dla ARJ
-: LHA=c:\utils\lha\lha.exe Ścieżka/nazwa pliku dla LHA
-: RAR=c:\utils\rar\rar.exe Ścieżka/nazwa pliku dla RAR
-: UC2=c:\utils\uc2\uc.exe Ścieżka/nazwa pliku dla UC2
+{|
+!: [Layout] !!Wpisy poniżej tego tytułu określają, która część interfejsu użytkownika Total Commandera jest pokazana.  Wszystkie wpisy można zmienić w oknie dialogowym konfiguracji głównej, z wyjątkiem tych:
+|-
+|: TabHeaderThemed=1 ||0: Wyłącza kategoryzację nagłówków tabulatorów
+|-
+|: TabHeaderBoldArrow=1 ||0: Wyłącza pogrubione strzałki w nagłówku tabulatora (domyślnie: tak samo jak TabHeaderThemed)
+|}
 
-: ARJlongnames=0 &nbsp; Przekazuje długie nazwy do ARJ podczas pakowania
-: DefPlugin=cab &nbsp; Ostatnio używana wtyczka pakera
-: ExpertMode=1 &nbsp; 1: uruchamia pliki bezpośrednio wewnątrz archiwów poprzez ENTER; 0: pokazuje arkusz właściwości
-: ExtractPathInZIP=1 &nbsp; Rozpakowuje również ścieżki zapisane w plikach
-: InternalUnzip=1 &nbsp; Używa wewnętrznego dekompresora (unzip)
-: InternalUnarj=1 &nbsp; Tak samo dla ARJ
-: InternalUnlzh=1 &nbsp; Tak samo dla LHA
-: InternalUnace=1 &nbsp; Tak samo dla ACE
-: InternalUnrar=1 &nbsp; Tak samo dla RAR
-: InternalZIP=1 Użyj wewnętrznego kompresora ZIP
-: InternalZipRate=6 Szybkość pakowania dla wewnętrznego kompresora ZIP (0=bez kompresji, 1=najszybsza, 9=najlepsza)
-: InternalzipTemp=c:\temp Tymczasowa ścieżka dla wewnętrznego kompresora ZIP
-: KeepPackerPassword=0 Używane razem z opcją "RememberLastPassword". Pozwala na zachowanie ostatniego hasła archiwum podczas:
+<br>
+
+{|
+!: [Packer] !!Wszystko dotyczące pakerów
+|-
+|: ZIP=c:\utils\zip\pkzip.exe ||Ścieżka/nazwa_pliku dla PKzip
+|-
+|: UnZIP=c:\utils\zip\pkunzip.exe ||Ścieżka/nazwa pliku dla PKunzip
+|-
+|: ACE=c:\utils\arj\ace.exe ||Ścieżka/nazwa pliku dla pakera ACE
+|-
+|: ARJ=c:\utils\arj\arj.exe ||Ścieżka/nazwa pliku dla ARJ
+|-
+|: LHA=c:\utils\lha\lha.exe ||Ścieżka/nazwa pliku dla LHA
+|-
+|: RAR=c:\utils\rar\rar.exe ||Ścieżka/nazwa pliku dla RAR
+|-
+|: UC2=c:\utils\uc2\uc.exe ||Ścieżka/nazwa pliku dla UC2
+
+|-
+|: ARJlongnames=0 &nbsp; ||Przekazuje długie nazwy do ARJ podczas pakowania
+|-
+|: DefPlugin=cab &nbsp; ||Ostatnio używana wtyczka pakera
+|-
+|: ExpertMode=1 &nbsp; ||1: uruchamia pliki bezpośrednio wewnątrz archiwów poprzez ENTER; 0: pokazuje arkusz właściwości
+|-
+|: ExtractPathInZIP=1 &nbsp; ||Rozpakowuje również ścieżki zapisane w plikach
+|-
+|: InternalUnzip=1 &nbsp; ||Używa wewnętrznego dekompresora (unzip)
+|-
+|: InternalUnarj=1 &nbsp; ||Tak samo dla ARJ
+|-
+|: InternalUnlzh=1 &nbsp; ||Tak samo dla LHA
+|-
+|: InternalUnace=1 &nbsp; ||Tak samo dla ACE
+|-
+|: InternalUnrar=1 &nbsp; ||Tak samo dla RAR
+|-
+|: InternalZIP=1 ||Użyj wewnętrznego kompresora ZIP
+|-
+|: InternalZipRate=6 ||Szybkość pakowania dla wewnętrznego kompresora ZIP (0=bez kompresji, 1=najszybsza, 9=najlepsza)
+|-
+|: InternalzipTemp=c:\temp ||Tymczasowa ścieżka dla wewnętrznego kompresora ZIP
+|-
+|: KeepPackerPassword=0 ||Używane razem z opcją "RememberLastPassword". Pozwala na zachowanie ostatniego hasła archiwum podczas:
 : 1: Program jest zminimalizowany
 : 2: Uruchamia wygaszacz ekranu
 : 3: oba
-: LastUsedPacker=1 &nbsp; Ostatnio używany paker
-: LastUsedPacker64=1 &nbsp; Podobnie jak LastUsedPacker, ale dla 64-bitowego Total Commandera. Konieczne, ponieważ nie wszystkie wtyczki pakietu są dostępne w wersji 64-bitowej.
-: LinuxCompatible=1 &nbsp; 1: Utwórz kompatybilne z Linuxem archiwa TAR
+|-
+|: LastUsedPacker=1 &nbsp; ||Ostatnio używany paker
+|-
+|: LastUsedPacker64=1 &nbsp; ||Podobnie jak LastUsedPacker, ale dla 64-bitowego Total Commandera. Konieczne, ponieważ nie wszystkie wtyczki pakietu są dostępne w wersji 64-bitowej.
+|-
+|: LinuxCompatible=1 &nbsp; ||1: Utwórz kompatybilne z Linuxem archiwa TAR
 : 0: Utwórz kompatybilne z SunOS archiwa TAR
-: LzmaAllowed=0 &nbsp; 1: Paker ZIP: Umożliwia kompresję LZMA (nie zalecane, wymagany WinZip >=12 do rozpakowania). Kiedy jest włączona, można wybrać szybkość pakowania z 10 dla LZMA.
-: NoDelete=0 &nbsp; 1: Nie usuwa plików wypakowanych ze złą sumą kontrolną CRC
-: OpenPartial=0 &nbsp; 1: Otwiera częściowe archiwa ZIP, np. częściowo pobrane ZIP
-: PackEncrypted=1 &nbsp; Określa, kiedy należy sprawdzić opcję "Szyfrowanie" w oknie dialogowym pakowania:
+|-
+|: LzmaAllowed=0 &nbsp; ||1: Paker ZIP: Umożliwia kompresję LZMA (nie zalecane, wymagany WinZip >=12 do rozpakowania). Kiedy jest włączona, można wybrać szybkość pakowania z 10 dla LZMA.
+|-
+|: NoDelete=0 &nbsp; 1: ||Nie usuwa plików wypakowanych ze złą sumą kontrolną CRC
+|-
+|: OpenPartial=0 &nbsp; 1: ||Otwiera częściowe archiwa ZIP, np. częściowo pobrane ZIP
+|-
+|: PackEncrypted=1 &nbsp; ||Określa, kiedy należy sprawdzić opcję "Szyfrowanie" w oknie dialogowym pakowania:
 : 0: nigdy
 : 1: kiedy docelowy istnieje i zawiera jeden lub więcej zaszyfrowanych plików
 : 2: zawsze
-: PluginOverrideZip=0 &nbsp; 1: Zezwala na wtyczki pakera dla formatu ZIP
+|-
+|: PluginOverrideZip=0 &nbsp; ||1: Zezwala na wtyczki pakera dla formatu ZIP
 : 0: Wewnętrzne rozpakowanie zawsze ma pierwszeństwo
-: RememberLastPassword=0 &nbsp; Ustawione na 1, aby pamiętać ostatnio używane hasło archiwum dla wszystkich innych archiwów (pakowanie+rozpakowywanie) dopóki TC jest zamknięty, zminimalizowany lub Windows przechodzi w stan uśpienia
-: RemovableInTemp=0 &nbsp; 1: Total Commander modyfikuje pliki ZIP na dyskach wymiennych, takich jak ten:
+|-
+|: RememberLastPassword=0 &nbsp; ||Ustawione na 1, aby pamiętać ostatnio używane hasło archiwum dla wszystkich innych archiwów (pakowanie+rozpakowywanie) dopóki TC jest zamknięty, zminimalizowany lub Windows przechodzi w stan uśpienia
+|-
+|: RemovableInTemp=0 &nbsp; ||1: Total Commander modyfikuje pliki ZIP na dyskach wymiennych, takich jak ten:
 : tworzy nowe archiwum w katalogu TEMP, usuwa stare archiwum, kopiuje nowy dysk wymienny
 : 0: Dla dyskietek jest 1, dla większych nośników (ZIP, JAZ) bezpośrednio na nośniku bez katalogu TEMP
-: SkipFirstDir=0 &nbsp; Ustawia początkową wartość opcji "Pomijaj katalog podstawowy podczas pakowania folderów". Opcja nie jest automatycznie zapisywana, ale pamiętana podczas uruchamiania TC
-: UnZIPOverwrite=0 &nbsp; Podczas rozpakowywania zawsze nadpisuj
-: UnZIPSeparateSubdirs=-1 &nbsp; Zapisuje stan opcji "Rozpakuj każde archiwum do oddzielnego podkatalogu":
+|-
+|: SkipFirstDir=0 &nbsp; ||Ustawia początkową wartość opcji "Pomijaj katalog podstawowy podczas pakowania folderów". Opcja nie jest automatycznie zapisywana, ale pamiętana podczas uruchamiania TC
+|-
+|: UnZIPOverwrite=0 &nbsp; ||Podczas rozpakowywania zawsze nadpisuj
+|-
+|: UnZIPSeparateSubdirs=-1 &nbsp; ||Zapisuje stan opcji "Rozpakuj każde archiwum do oddzielnego podkatalogu":
 : 0: Opcja wyłączona, zmiany będą zapamiętane
 : 1: Opcja włączona, zmiany będą zapamiętane
 : -1: Opcja wyłączona, zmiany NIE będą zapamiętane (domyślne)
 : -2: Opcja włączona, zmiany NIE będą zapamiętane
 : -3: Tak jak -2, ale tylko wtedy, gdy jest więcej niż jedno wybrane archiwum
-: VerifyZIP=1 &nbsp; 1=Testuj plik ZIP po zapakowaniu, 0=nie testuj
-: WarnTooBig=1 &nbsp; Ostrzega, że niektóre pakery nie mogą rozpakować pliku zip, jeżeli jest większy niż > 2GB po spakowaniu
-: WipeEncrypted=1 &nbsp; Jeżeli plik z zaszyfrowanego archiwum jest wyświetlany/edytowany/uruchamiany/porównywany, nieszyfrowane dane są przechowywane tymczasowo w folderze TEMP. Domyślnie ten plik tymczasowy ze względów bezpieczeństwa jest zastępowany zerowymi bajtami, zanim zostanie usunięty. Przy WipeEncrypted=0, można to wyłączyć, aby zaoszczędzić czas.
-: Zip83Name=0 &nbsp; Spakowane pliki z ich alternatywnymi nazwami plików (8 znaków nazwy i 3 znaki rozszerzenia), i nie używają długich nazw.
-: ZipAES=0 &nbsp; Ustawia format szyfrowania:
+|-
+|: VerifyZIP=1 &nbsp; ||1=Testuj plik ZIP po zapakowaniu, 0=nie testuj
+|-
+|: WarnTooBig=1 &nbsp; ||Ostrzega, że niektóre pakery nie mogą rozpakować pliku zip, jeżeli jest większy niż > 2GB po spakowaniu
+|-
+|: WipeEncrypted=1 &nbsp; ||Jeżeli plik z zaszyfrowanego archiwum jest wyświetlany/edytowany/uruchamiany/porównywany, nieszyfrowane dane są przechowywane tymczasowo w folderze TEMP. Domyślnie ten plik tymczasowy ze względów bezpieczeństwa jest zastępowany zerowymi bajtami, zanim zostanie usunięty. Przy WipeEncrypted=0, można to wyłączyć, aby zaoszczędzić czas.
+|-
+|: Zip83Name=0 &nbsp; ||Spakowane pliki z ich alternatywnymi nazwami plików (8 znaków nazwy i 3 znaki rozszerzenia), i nie używają długich nazw.
+|-
+|: ZipAES=0 &nbsp; ||Ustawia format szyfrowania:
 : 0: Szyfrowanie ZIP2.0
 : 1: AES z 128 bitowym kluczem
 : 2: AES 192 bitowe
 : 3: AES 256 bitowe
-: ZipAnsiNames=0  &nbsp; 1:Zapisuje nazwy pliku w ANSI (Windows), a nie znaki OEM (DOS) w zip. Zauważ, że niektóre dekompresory nie obsługują w tym przypadku archiwów z akcentami.
-: ZIPDirectoryOfFile=1  &nbsp; Ścieżka pakowania z plików
-: ZIPlikeDirectory=1  &nbsp; Traktowanie spakowanych plików, tak jak katalogów
-: zipnt=0  Użyj Info-zip dla NT (0 = nie, 1 = Zip-NT 2.0.1 (poprawione przez Total Commander), 2 = nierozpoznana wersja)
-: ZIPRecurseSubdirs=1  &nbsp; Pakowanie katalogów w katalogach
-: ZipSetDateToNewest=0  &nbsp; Podczas pakowania w pakerze wewnętrznym ZIP, ustawiona data archiwum jest datą najnowszego pliku w archiwum.
-: ZipUnicode=0  &nbsp; Określa, jak zapakować nazwy Unicode do archiwów ZIP:
+|-
+|: ZipAnsiNames=0 &nbsp; ||1:Zapisuje nazwy pliku w ANSI (Windows), a nie znaki OEM (DOS) w zip. Zauważ, że niektóre dekompresory nie obsługują w tym przypadku archiwów z akcentami.
+|-
+|: ZIPDirectoryOfFile=1 &nbsp; ||Ścieżka pakowania z plików
+|-
+|: ZIPlikeDirectory=1 &nbsp; ||Traktowanie spakowanych plików, tak jak katalogów
+|-
+|: zipnt=0 ||Użyj Info-zip dla NT (0 = nie, 1 = Zip-NT 2.0.1 (poprawione przez Total Commander), 2 = nierozpoznana wersja)
+|-
+|: ZIPRecurseSubdirs=1 &nbsp; ||Pakowanie katalogów w katalogach
+|-
+|: ZipSetDateToNewest=0 &nbsp; ||Podczas pakowania w pakerze wewnętrznym ZIP, ustawiona data archiwum jest datą najnowszego pliku w archiwum.
+|-
+|: ZipUnicode=0 &nbsp; ||Określa, jak zapakować nazwy Unicode do archiwów ZIP:
 : 0: Pytaj za każdym razem, jeżeli napotkano nazwy Unicode
 : 1: Przechowuje nazwy Unicode jako UTF-8 (Pkzip 4.5/metoda Winzip 11.2)
 : 2: Wszystko jako UTF-8, jeżeli co najmniej jedna zawiera Unicode
@@ -1783,141 +1884,296 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : 4: Przechowuje wszystkie zawierające nazwy inne niż angielskie w dodatkowym polu
 : 5: Przechowuje znaki Unicode, takie jak '?'
 : 6: Zachowaj znaki Unicode jako '?'
+|}
 
-: '''[Buttonbar]'''
-: BarLimitLines=0  &nbsp; Ogranicza ilość linii (wierszy) w pasku przycisków. 0 oznacza brak ograniczenia
-: Buttonbar=d:\tpw\exetpu\chris.bar Domyślny pasek przycisku
-: Buttonheight=29  &nbsp;Wysokość paska
-: DefaultLib=wcmicons.dll &nbsp; Standardowa biblioteka symboli w paskach przycisków i menu głównym
-: FlatIcons=1  &nbsp; 1: Ikony bez efektu 3D 0: z efektem 3D
-: PopupIconSize= &nbsp; Rozmiar ikony w menu rozwijanym, gdy pokazano plik .bar jako menu. Domyślnie: Tak samo jak rozmiar ikony na aktualnie wyświetlanym pasku przycisków.
-: PopupOverlay=1 &nbsp; 1: Pokazuje małą ikonę strzałki jako nakładkę na przyciski, które otwierają podmenu
-: SmallIcons=1 &nbsp; 1: Używa małych ikon 16x16 0: ikony mają określony przez użytkownika rozmiar
-: SmallIconSize=16 &nbsp; Rozmiar ikony w programie Small Icons=1
-: XPstyle=1 &nbsp; Użyj motywu do narysowania przycisków (XP lub nowszy)
+<br>
 
-: '''[ButtonbarCache]'''
-: IconDll_default.bar= &nbsp; Ostatnia używana biblioteka ikon podczas ładowania pliku paska narzędziowego default.bar
-: IconDll_vertical.bar= &nbsp; Ostatnia używana biblioteka ikon podczas ładowania pliku paska vertical.bar
+{|
+!: '''[Buttonbar]''' !! Ustawienia paska przycisków
+|-
+|: BarLimitLines=0  &nbsp; ||Ogranicza ilość linii (wierszy) w pasku przycisków. 0 oznacza brak ograniczenia
+|-
+|: Buttonbar=d:\tpw\exetpu\chris.bar ||Domyślny pasek przycisku
+|-
+|: Buttonheight=29 &nbsp; ||Wysokość paska
+|-
+|: DefaultLib=wcmicons.dll &nbsp; ||Standardowa biblioteka symboli w paskach przycisków i menu głównym
+|-
+|: FlatIcons=1  &nbsp; ||1: Ikony bez efektu 3D 0: z efektem 3D
+|-
+|: PopupIconSize= &nbsp; ||Rozmiar ikony w menu rozwijanym, gdy pokazano plik .bar jako menu. Domyślnie: Tak samo jak rozmiar ikony na aktualnie wyświetlanym pasku przycisków.
+|-
+|: PopupOverlay=1 &nbsp; ||1: Pokazuje małą ikonę strzałki jako nakładkę na przyciski, które otwierają podmenu
+|-
+|: SmallIcons=1 &nbsp; ||1: Używa małych ikon 16x16 0: ikony mają określony przez użytkownika rozmiar
+|-
+|: SmallIconSize=16 &nbsp; ||Rozmiar ikony w programie Small Icons=1
+|-
+|: XPstyle=1 &nbsp; ||Użyj motywu do narysowania przycisków (XP lub nowszy)
+|}
 
-: [ButtonbarVertical] Różne opcje charakterystyczne dla drugiego (pionowego) paska przycisków
+<br>
+
+{|
+!: '''[ButtonbarCache]''' 
+|-
+|: IconDll_default.bar= &nbsp; ||Ostatnia używana biblioteka ikon podczas ładowania pliku paska narzędziowego default.bar
+|-
+|: IconDll_vertical.bar= &nbsp; ||Ostatnia używana biblioteka ikon podczas ładowania pliku paska vertical.bar
+|}
+
+<br>
+
+{|
+!: [ButtonbarVertical] !!Różne opcje charakterystyczne dla drugiego (pionowego) paska przycisków
 : ButtonHeight=, FlatIcons=, Zobacz sekcję [Buttonbar]
 : SmallIcons=, SmallIconSize=,
 : XPstyle=, Buttonbar=
+|}
 
-: [Command line history] Lista ostatnio używanych poleceń
+<br>
+
+{|
+!: [Command line history] !!Lista ostatnio używanych poleceń
 : 0=regedit 0 ostatnie polecenie itd.
 : 1=calc
+|}
 
-: [DriveHints] Opis napędu dla wybranego napędu
+<br>
+
+{|
+!: [DriveHints] !!Opis napędu dla wybranego napędu
 : E=ZIP drive Jeden wiersz z literą napędu dla każdego dysku, którego nazwę chcesz zmienić
+|}
 
-: [Lister] Ustawienia dla przeglądarki
-: Maximized=1 &nbsp; Pełny ekran
-: QuickMaximized=1 &nbsp; Pełny ekran dla osobnego szybkiego podglądu (Ctrl+Shift+Q)
-: x=54 Położenien (x)
-: y=-1 Położenie (y)
-: dx=587 Szerokość
-: dy=483 Wysokość
-: QuickX,QuickY,QuickDx,QuickDy Jak wyżej, ale dla osobnego szybkiego podglądu (Ctrl+Shift+Q)
-: TextWidth=81 &nbsp; Szerokość tekstu (w znakach))
-: binwidth=75 &nbsp; Szerokość do wyświetlania binarnego
-: BmpStartup=1 &nbsp; 1: Zawsze próbuj załadować i wyświetlać pliki obrazu
+<br>
+
+{|
+!: [Lister] !!Ustawienia dla przeglądarki
+|-
+|: Maximized=1 &nbsp; ||Pełny ekran
+|-
+|: QuickMaximized=1 &nbsp; ||Pełny ekran dla osobnego szybkiego podglądu (Ctrl+Shift+Q)
+|-
+|: x=54 ||Położenien (x)
+|-
+|: y=-1 ||Położenie (y)
+|-
+|: dx=587 ||Szerokość
+|-
+|: dy=483 ||Wysokość
+|-
+|: QuickX,QuickY,QuickDx,QuickDy ||Jak wyżej, ale dla osobnego szybkiego podglądu (Ctrl+Shift+Q)
+|-
+|: TextWidth=81 &nbsp; ||Szerokość tekstu (w znakach))
+|-
+|: binwidth=75 &nbsp; ||Szerokość do wyświetlania binarnego
+|-
+|: BmpStartup=1 &nbsp; ||1: Zawsze próbuj załadować i wyświetlać pliki obrazu
 : 0: Załaduj jako binarny, ale wyświetlaj, jeżeli użytkownik wybiera tryb 'obraz'
-: AutoRotate=1 &nbsp; Automatyczne obracanie zdjęć JPG zgodnie z danymi EXIF z aparatu
-: Caret=1 &nbsp; Pokaż daszek (kursor tekstowy), np. aby wybrać tekst za pomocą klawiatury.
-: CenterBitmap=0 &nbsp; Wyświetlana środkowa bitmapa w przeglądarce
-: Codepage=-1 &nbsp; Strona kodowa zdefiniowana przez użytkownika z podmenu "Kodowanie". -1: Definiowana przez aktualną czcionkę
+|-
+|: AutoRotate=1 &nbsp; ||Automatyczne obracanie zdjęć JPG zgodnie z danymi EXIF z aparatu
+|-
+|: Caret=1 &nbsp; ||Pokaż daszek (kursor tekstowy), np. aby wybrać tekst za pomocą klawiatury.
+|-
+|: CenterBitmap=0 &nbsp; ||Wyświetlana środkowa bitmapa w przeglądarce
+|-
+|: Codepage=-1 &nbsp; ||Strona kodowa zdefiniowana przez użytkownika z podmenu "Kodowanie". -1: Definiowana przez aktualną czcionkę
 : Contextmenu1=Wyszukaj wybrany tekst za pomocą Google|http://www.google.com/search?q=%s
 : Definiowanie niestandardowych elementów menu kontekstowego. %s zostanie zastąpione wybranym tekstem. Jeżeli część za | zawiera znak http:// lub https://, Znaki zabronione w adresach URL zostaną zastąpione przez %hexvalue. Jest to również uruchomienie programów o parametrach. Jeżeli ścieżka programu zawiera spacje, musi być ona umieszczona w podwójnych cudzysłowach "".
-: FgColor= &nbsp; Kolor tekstu. Domyślne dla okna domyślny kolor tekstu.
-: BgColor= &nbsp; Kolor tła. Domyślne dla okna domyślny kolor tła.
-: FgSelColor= &nbsp; Wybór koloru pierwszoplanowego. Ustawienie domyślne na kolor tła.
-: BgSelColor= &nbsp; Kolor tła wyboru. Domyślne ustawienia koloru tekstu.
-: LinkColor=8388608 &nbsp; Kolor łączy. Ustawienie domyślne na ciemnoniebieski (128*65536)
-: Font1=Arial,-15,b Czcionka (jeżeli nie jest domyślną czcionką)
-: Font2=Arial,-15,b
-: Font3=Arial,-15,b
-: Font4=Courier New,18,b &nbsp; Czcionka drukarki (stała szerokość)
-: Font5=Arial,20 &nbsp; Czcionka drukarki (zmienna szerokość)
-: GifMinDelay=80 &nbsp; Minimalne opóźnienie między ramkami w ms (animowane GIF)
-: HTMLAsText=1 &nbsp; Automatyczna konwersja HTML do tekstu z łączami
-: IView=1 &nbsp; Użyj Irfanview/Xnview do ładowania innych plików graficznych, takich jak JPG itp.
-: IviewAdditionalTypes= &nbsp; Dodatkowe typy plików, które powinny być przekazywane do Irfanview/Xnview w celu konwersji
+|-
+|: FgColor= &nbsp; ||Kolor tekstu. Domyślne dla okna domyślny kolor tekstu.
+|-
+|: BgColor= &nbsp; ||Kolor tła. Domyślne dla okna domyślny kolor tła.
+|-
+|: FgSelColor= &nbsp; ||Wybór koloru pierwszoplanowego. Ustawienie domyślne na kolor tła.
+|-
+|: BgSelColor= &nbsp; ||Kolor tła wyboru. Domyślne ustawienia koloru tekstu.
+|-
+|: LinkColor=8388608 &nbsp; ||Kolor łączy. Ustawienie domyślne na ciemnoniebieski (128*65536)
+|-
+|: Font1=Arial,-15,b ||Czcionka (jeżeli nie jest domyślną czcionką)
+|-
+|: Font2=Arial,-15,b ||
+|-
+|: Font3=Arial,-15,b ||
+|-
+|: Font4=Courier New,18,b &nbsp; ||Czcionka drukarki (stała szerokość)
+|-
+|: Font5=Arial,20 &nbsp; ||Czcionka drukarki (zmienna szerokość)
+|-
+|: GifMinDelay=80 &nbsp; ||Minimalne opóźnienie między ramkami w ms (animowane GIF)
+|-
+|: HTMLAsText=1 &nbsp; ||Automatyczna konwersja HTML do tekstu z łączami
+|-
+|: IView=1 &nbsp; ||Użyj Irfanview/Xnview do ładowania innych plików graficznych, takich jak JPG itp.
+|-
+|: IviewAdditionalTypes= &nbsp; ||Dodatkowe typy plików, które powinny być przekazywane do Irfanview/Xnview w celu konwersji
 : Przykład: *.xyz *.abc
 : Jeżeli wcześniej obsługiwany typ został tutaj wymieniony, np. *.tif, i plik nie jest również wykrywany według zawartości. Następujące typy plików są wysyłane do Irfanview/Xnview nawet bez tej opcji:
 : jfif, tga, tif, tiff, pcx, ani, acr, cam, clp, cpt, cur, dcx, dib, eps, g3, iff, img, lbm, lwf, pbm, pgm, pcd, ppm, psd, psp, ps, ras, rle, sfw, iw44, djvu, rgb, dcm, acr, wbmp, mos, kdc, xbm, xpm, swf, fpx, sgi, jp2, j2k
-: IViewPath= &nbsp; Ścieżka do pliku EXE Irfanview/Xnview.
-: LinkBraces=1 &nbsp; Widok HTML: Pokaż nawiasy klamrowe {} wokół łączy
-: Multimedia=1 &nbsp; 1: Zawsze staraj się załadować i odtwarzać pliki dźwiękowe i wideo
+|-
+|: IViewPath= &nbsp; ||Ścieżka do pliku EXE Irfanview/Xnview.
+|-
+|: LinkBraces=1 &nbsp; ||Widok HTML: Pokaż nawiasy klamrowe {} wokół łączy
+|-
+|: Multimedia=1 &nbsp; ||1: Zawsze staraj się załadować i odtwarzać pliki dźwiękowe i wideo
 : 0: Załaduj jako binarne, ale wyświetlaj, jeżeli użytkownik wybierze tryb 'obraz'
-: NoMediaFileTypes= &nbsp; Nie ładuj określonych typów plików, video, audio, obraz, lub z wtyczką, z wyjątkiem przypadków, gdy wyraźnie wybrano w Menu Opcje - 4
+|-
+|: NoMediaFileTypes= &nbsp; ||Nie ładuj określonych typów plików, video, audio, obraz, lub z wtyczką, z wyjątkiem przypadków, gdy wyraźnie wybrano w Menu Opcje - 4
 : Przykład: NoMediaFileTypes=*.jpg *.avi
-: NoPluginFileTypes= &nbsp; Nie ładuj określonych typów plików z wtyczką (ale mogą być ładowane z wewnętrznej przeglądarki obrazów), z wyjątkiem przypadków, gdy wyraźnie wybrano w menu Opcje - 4
-: RTF=1 &nbsp; Automatyczne wykrywanie plików RTF
-: SearchGoBack=3 &nbsp; Ilość wierszy, które powinny być pokazane w oknie przeglądarki, powyżej znalezionego tekstu podczas wyszukiwania
-: ShrinkBitmap=0 &nbsp; 1: Zmniejsza/Powiększa obraz do rozmiaru okna
+|-
+|: NoPluginFileTypes= &nbsp; ||Nie ładuj określonych typów plików z wtyczką (ale mogą być ładowane z wewnętrznej przeglądarki obrazów), z wyjątkiem przypadków, gdy wyraźnie wybrano w menu Opcje - 4
+|-
+|: RTF=1 &nbsp; ||Automatyczne wykrywanie plików RTF
+|-
+|: SearchGoBack=3 &nbsp; ||Ilość wierszy, które powinny być pokazane w oknie przeglądarki, powyżej znalezionego tekstu podczas wyszukiwania
+|-
+|: ShrinkBitmap=0 &nbsp; ||1: Zmniejsza/Powiększa obraz do rozmiaru okna
 : 2: Tylko zmniejsza zbyt duże, nie powiększa obrazów, które są zbyt małe
 : Startup=0 Tryb przechowywania oraz czcionki używane w przeglądarce, jeżeli jest otwarta:
 : 0=auto, 1=tekstowy, 2=binarny, 3=hex 
 : 0=automatycznie, 16=ansi, 32=ascii, 48=zmienne
-: TabWidth=8 &nbsp; Szerokość tabulacji (domyślnie: 8)
-: Uniscribe=1 &nbsp; Używa Uniscribe dla Unicode i zagranicznych stron kodowych w przeglądarce. Uniscribe jest biblioteką, która pozwala obsługiwać tekst od prawej do lewej (arabski, hebrajski) w sposób prawidłowy
-: UserEncodings= &nbsp; Kodowania zdefiniowane przez użytkownika przechowywane w formacie "Nazwa kodowania (Numer kodowania)" rozdzielone pionową linią |
-: Wrap=1 Włącza zawijanie wiersza wł (1) lub wył (0)
-: LeftMargin=200 Marginesy dla drukowania (w calach 1/10 w mm)
-: RightMargin=0
-: TopMargin=200
-: BottomMargin=200
+|-
+|: TabWidth=8 &nbsp; ||Szerokość tabulacji (domyślnie: 8)
+|-
+|: Uniscribe=1 &nbsp; ||Używa Uniscribe dla Unicode i zagranicznych stron kodowych w przeglądarce. Uniscribe jest biblioteką, która pozwala obsługiwać tekst od prawej do lewej (arabski, hebrajski) w sposób prawidłowy
+|-
+|: UserEncodings= &nbsp; ||Kodowania zdefiniowane przez użytkownika przechowywane w formacie "Nazwa kodowania (Numer kodowania)" rozdzielone pionową linią |
+|-
+|: Wrap=1 ||Włącza zawijanie wiersza wł (1) lub wył (0)
+|-
+|: LeftMargin=200 ||Marginesy dla drukowania (w calach 1/10 w mm)
+|-
+|: RightMargin=0 ||
+|-
+|: TopMargin=200 ||
+|-
+|: BottomMargin=200 ||
+|}
 
-: [Confirmation] Potwierdzenia
-: deleteDirs=1 &nbsp; Pytaj przed nie pustymi katalogami
-: MouseActions=1 &nbsp; Zapytaj kiedy upuszczasz pliki
-: OverwriteFiles=1 &nbsp; Zapytaj przed nadpisaniem plików
-: OverwriteHidSys=1 &nbsp; Zapytaj przed nadpisaniem/usunięciem ukrytych/plików systemowych
-: OverwriteReadonly=1 &nbsp; Zapytaj przed nadpisaniem/usunięciem plików tylko do odczytu
-: SyncConfirmOverwrite=1 &nbsp; Ustaw na 0, aby wyłączyć nadpisywanie potwierdzenia w "Synchronizacji katalogów"
+<br>
 
-: [ContentPlugins] Zainstalowana zawartości wtyczki
-: 0=<nowiki><</nowiki>pluginpath> &nbsp; Ścieżka do pierwszej wtyczki
-: 0_detect=<nowiki><</nowiki>detect string> &nbsp; Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy  wtyczka obsługuje plik bez wczytywania wtyczki.
+{|
+!: [Confirmation] !!Potwierdzenia
+|-
+|: deleteDirs=1 &nbsp; ||Pytaj przed nie pustymi katalogami
+|-
+|: MouseActions=1 &nbsp; ||Zapytaj kiedy upuszczasz pliki
+|-
+|: OverwriteFiles=1 &nbsp; ||Zapytaj przed nadpisaniem plików
+|-
+|: OverwriteHidSys=1 &nbsp; ||Zapytaj przed nadpisaniem/usunięciem ukrytych/plików systemowych
+|-
+|: OverwriteReadonly=1 &nbsp; ||Zapytaj przed nadpisaniem/usunięciem plików tylko do odczytu
+|-
+|: SyncConfirmOverwrite=1 &nbsp; ||Ustaw na 0, aby wyłączyć nadpisywanie potwierdzenia w "Synchronizacji katalogów"
+|}
 
-: [CustomFields] Zapisane konfiguracje niestandardowych kolumn
-: Titles= &nbsp; Tytuły niestandardowych widoków, oddzielone |
-: Headersx= &nbsp; Nagłówki kolumn (tytuły), oddzielone tekstem "\n"
-: Contentsx= &nbsp; Wartość kolumny, oddzielona przez "\n"
-: Widthsx= &nbsp; Szerokość kolumn. Negatywny, jeśli jest wyrównywany
-: Optionsx= &nbsp; Szerokość okna dla automatycznego określania kolumn 1 dla poziomego paska przewijania
+<br>
 
-: [CustomFields_PluginName] Zapisano konfiguracje kolumn niestandardowych dla wtyczek systemowych
+{|
+!: [ContentPlugins] !!Zainstalowana zawartości wtyczki
+|-
+|: 0=<nowiki><</nowiki>pluginpath> &nbsp; ||Ścieżka do pierwszej wtyczki
+|-
+|: 0_detect=<nowiki><</nowiki>detect string> &nbsp; ||Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy  wtyczka obsługuje plik bez wczytywania wtyczki.
+|}
 
-: [Extensions] Powiązania dla ALT+F3
-: pif=c:\windows\pifedit.exe ^.pif np. edytor Pif z *.pif
+<br>
 
-: [FileSystemPlugins] Zainstalowane wtyczki systemu plików
-: <nowiki><</nowiki>pluginname>=<nowiki><</nowiki>pluginpath> &nbsp; Ścieżka do wtyczki systemu plików (zapisana według nazwy)
+{|
+!: [CustomFields] !!Zapisane konfiguracje niestandardowych kolumn
+|-
+|: Titles= &nbsp; ||Tytuły niestandardowych widoków, oddzielone |
+|-
+|: Headersx= &nbsp; ||Nagłówki kolumn (tytuły), oddzielone tekstem "\n"
+|-
+|: Contentsx= &nbsp; ||Wartość kolumny, oddzielona przez "\n"
+|-
+|: Widthsx= &nbsp; ||Szerokość kolumn. Negatywny, jeśli jest wyrównywany
+|-
+|: Optionsx= &nbsp; ||Szerokość okna dla automatycznego określania kolumn 1 dla poziomego paska przewijania
+|}
 
-: [HintsCustomField] Niestandardowe pola wyświetlane w plikach podpowiedzi
-: xexts= &nbsp; Znaki wieloznaczne do dopasowywania nazw plików
-: xfields= &nbsp; Pola we wtyczkach wyświetlane, jeżeli nazwa pasuje
+<br>
 
-: [LeftHistory], [RightHistory] Lista ostatnio odwiedzonych katalogów na lewym lub prawym panelu. Zapisywanie można  wyłączyć poprzez SaveHistory=0
+{|
+!: [CustomFields_PluginName] !!Zapisano konfiguracje kolumn niestandardowych dla wtyczek systemowych
+|}
 
-: [LeftTabs], [RightTabs] Konfiguracja zakładek folderów na lewym i prawym panelu. Aktywna konfiguracja zakładki nie jest tutaj zapisana, ale w sekcjach [left] and [right].
+<br>
 
-: [ListerPlugins] Zainstalowane wtyczki do przeglądarki
-: 0=<nowiki><</nowiki>pluginname> &nbsp; Ścieżka do pierwszej wtyczki
-: 0_detect=<nowiki><</nowiki>detect string> &nbsp; Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy wtyczka obsługuje plik bez wczytywania wtyczki.
+{|
+!: [Extensions] !!Powiązania dla ALT+F3
+|-
+|: pif=c:\windows\pifedit.exe ^.pif ||np. edytor Pif z *.pif
+|}
 
-: [MkDirHistory] Lista ostatnio utworzonych katalogów (z F7)
+<br>
 
-: [NewFileHistory] Lista ostatnio utworzonych plików (z Shift+F4)
+{|
+!: [FileSystemPlugins] !!Zainstalowane wtyczki systemu plików
+|-
+|: <nowiki><</nowiki>pluginname>=<nowiki><</nowiki>pluginpath> &nbsp; ||Ścieżka do wtyczki systemu plików (zapisana według nazwy)
+|}
 
-: [SyncOptions] Zapisane opcje dla "Synchronizacji katalogów"
-: <nowiki><</nowiki>name>_L=D:\ &nbsp; Lewa ścieżka
-: <nowiki><</nowiki>name>_R=E:\ &nbsp; Prawa ścieżka
-: <nowiki><</nowiki>name>_Wcs=*.* &nbsp; Znaki wieloznaczne
-: <nowiki><</nowiki>name>_Flags=11|63|-8 &nbsp; Opcje. Trzy bloki oznaczają:
+<br>
+
+{|
+!: [HintsCustomField] !!Niestandardowe pola wyświetlane w plikach podpowiedzi
+|-
+|: xexts= &nbsp; ||Znaki wieloznaczne do dopasowywania nazw plików
+|-
+|: xfields= &nbsp; ||Pola we wtyczkach wyświetlane, jeżeli nazwa pasuje
+|}
+
+<br>
+
+{|
+!: [LeftHistory], [RightHistory] !!Lista ostatnio odwiedzonych katalogów na lewym lub prawym panelu. Zapisywanie można  wyłączyć poprzez SaveHistory=0
+|}
+
+<br>
+
+{|
+!: [LeftTabs], [RightTabs] !!Konfiguracja zakładek folderów na lewym i prawym panelu. Aktywna konfiguracja zakładki nie jest tutaj zapisana, ale w sekcjach [left] and [right].
+|}
+
+<br>
+
+{|
+!: [ListerPlugins] !!Zainstalowane wtyczki do przeglądarki
+|-
+|: 0=<nowiki><</nowiki>pluginname> &nbsp; ||Ścieżka do pierwszej wtyczki
+|-
+|: 0_detect=<nowiki><</nowiki>detect string> &nbsp; ||Opcjonalne wykrycie ciągu pierwszej wtyczki. Pozwala TC sprawdzić, czy wtyczka obsługuje plik bez wczytywania wtyczki.
+|}
+
+<br>
+
+{|
+!: [MkDirHistory] !!Lista ostatnio utworzonych katalogów (z F7)
+|}
+
+<br>
+
+{|
+!: [NewFileHistory] !!Lista ostatnio utworzonych plików (z Shift+F4)
+|}
+
+<br>
+
+{|
+!: [SyncOptions] !!Zapisane opcje dla "Synchronizacji katalogów"
+|-
+|: <nowiki><</nowiki>name>_L=D:\ &nbsp; ||Lewa ścieżka
+|-
+|: <nowiki><</nowiki>name>_R=E:\ &nbsp; ||Prawa ścieżka
+|-
+|: <nowiki><</nowiki>name>_Wcs=*.* &nbsp; ||Znaki wieloznaczne
+|-
+|: <nowiki><</nowiki>name>_Flags=11<nowiki>|</nowiki>63<nowiki>|</nowiki>-8 &nbsp; ||Opcje. Trzy bloki oznaczają:
 : Blok 1: Porównaj opcje. Suma
 ::    1: Podkatalogi
 ::    2: Według zawartości
@@ -1932,72 +2188,168 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 ::    16: Dupes
 ::    32: Pojedyczy
 : Blok 3: Kolejność sortowania (negatywna, jeśli jest odwrócona)
+|}
 
-: [Tabstops] Punkt tabulacji dla okna plików (używany tylko wtedy, gdy nie jest przechowywany dla aktualnej rozdzielczości ekranu!)
-: 0=90 Rozmiar
-: 1=93 Data/Godzina
-: 2= Nie uywany
-: 3=152 Atrybuty
-: 4=42 Rozszerzenie
-: 5=93 Komentarz
-: 6=<nowiki><</nowiki>Window width> &nbsp; Szerokość referencyjna (używana w trybie AdjustWidth)
-: AdjustWidth=1 &nbsp; Automatycznie dostosuj szerokość nazwy po zmianie rozmiaru okna
+<br>
 
-: [user] Menu zdefiniowane przez użytkownika
-: menu1=Dir: Root of C Tytuł
-: cmd1=cd c:\ Polecenie
-: param1= &nbsp; Parametry
-: path1= &nbsp; Ścieżka uruchamiania
-: iconic1= &nbsp; 1=Uruchom jako ikonę
-: key1= &nbsp; Skrót klawiaturowy
+{|
+!: [Tabstops] !!Punkt tabulacji dla okna plików (używany tylko wtedy, gdy nie jest przechowywany dla aktualnej rozdzielczości ekranu!)
+|-
+|: 0=90 ||Rozmiar
+|-
+|: 1=93 ||Data/Godzina
+|-
+|: 2= ||Nie używany
+|-
+|: 3=152 ||Atrybuty
+|-
+|: 4=42 ||Rozszerzenie
+|-
+|: 5=93 ||Komentarz
+|-
+|: 6=<nowiki><</nowiki>Window width> &nbsp; ||Szerokość referencyjna (używana w trybie AdjustWidth)
+|-
+|: AdjustWidth=1 &nbsp; ||Automatycznie dostosuj szerokość nazwy po zmianie rozmiaru okna
+|}
 
-: [attrplugin] Okno dialogowe atrybutów: Zapisane opcje wtyczki
+<br>
 
-: [dirmenu] Katalog gorącej listy zdefiniowanej przez użytkownika (CTRL+D)
-: podelementy są takie same jak dla [user]
+{|
+!: [user] !!Menu zdefiniowane przez użytkownika
+|-
+|: menu1=Dir: Root of C ||Tytuł
+|-
+|: cmd1=cd c:\ ||Polecenie
+|-
+|: param1= &nbsp; ||Parametry
+|-
+|: path1= &nbsp; ||Ścieżka uruchamiania
+|-
+|: iconic1= &nbsp; ||1=Uruchom jako ikonę
+|-
+|: key1= &nbsp; ||Skrót klawiaturowy
+|}
 
-: [DirSelection] Ostatnie wzorce używane w oknie dialogowym "Wybierz zduplikowane pliki" w "Wybierz według folderu" - : "Wybierz foldery według wzorca"
+<br>
 
-: [OverwriteCustomField] Niestandardowe pola wyświetlane w oknie dialogowym zastępowania
+{|
+!: [attrplugin] !!Okno dialogowe atrybutów: Zapisane opcje wtyczki
+|}
 
-: [PluginDuplicates] Historia opcji "te same pola wtyczki" w oknie dialogowym "Polecenia" - "Szukaj" (Strona  "Zaawansowane")")
+<br>
 
-: [rename] Zapisane opcje narzędzia wielokrotnej zamiany
+{|
+!: [dirmenu] !!Katalog gorącej listy zdefiniowanej przez użytkownika (CTRL+D)
+|-
+|: podelementy są takie same jak dla [user] ||
+|}
 
-: [Searches] Zapisane opcje okna dialogowego wyszukiwania
+<br>
 
-: [SearchName] Te trzy sekcje zawierają wcześniejsze wyszukiwania
-: '''[SearchIn]'''
-: '''[SearchText]'''
+{|
+!: [DirSelection] !!Ostatnie wzorce używane w oknie dialogowym "Wybierz zduplikowane pliki" w "Wybierz według folderu" - : "Wybierz foldery według wzorca"
+|}
 
-: [Selection] Zapisuje ostatnio używane znaki wieloznaczne do zaznaczenia (Num +)
+<br>
 
-: [SplitPerFile] Przechowuje zdefiniowane przez użytkownika rozmiary używane w plikach - Podział i podczas tworzenia archiwów wielowoluminowych.
+{|
+!: [OverwriteCustomField] !!Niestandardowe pola wyświetlane w oknie dialogowym zastępowania
+|}
 
-: [RenameTemplates] Ostatnio użyte ciągi zmiany nazwy w narzędziu wielokrotnej zmiany nazwy
+<br>
 
-: [RenameSearchFind] Ostatnio używane ciągi wyszukiwania w narzędziu wielokrotnej zmiany nazwy (dla szukaj+zastąp)
-: [RenameSearchReplace] Ostatnio używane ciągi zastępowania w narzędziu wielokrotnej zmiany nazwy (dla szukaj+zastąp)
-: [PrintDir] Automatycznie zapisane ustawienia okna dialogowego drukuj
+{|
+!: [PluginDuplicates] !! Historia opcji "te same pola wtyczki" w oknie dialogowym "Polecenia" - "Szukaj" (Strona  "Zaawansowane")
+|}
 
-: [ViewModes] Zapisane tryby wyświetlania zdefiniowane przez użytkownika
-: x_name= &nbsp; Nazwa trybu
-: x_icon= &nbsp; Ikona trybu dla zakładki
-: x_options= &nbsp; Opcje: widok, kolejność sortowania, odwrócenie, dodatkowe kolejności sortowania, kolor zakładki, tło, tło 2
-: x_commands= &nbsp; Polecenia automatycznego uruchamiania
+<br>
 
-: [ViewModeSwitch] Ustawienia trybu automatycznego przełączania
-: Enabled=1 &nbsp; Włczony/wyłączony
-: x_rules= &nbsp; Reguły: Podreguły połączone with  |& (AND) and || (OR)
-: x_mode= &nbsp; Tryb, który ma być ustawiony, gdy ma zastosowanie reguła
+{|
+!: [rename] !!Zapisane opcje narzędzia wielokrotnej zamiany
+|}
 
-: [packerplugins64], Indeks wszystkich wtyczek, które również mają odpowiednik 64-bitowy
-: '''[ContentPlugins64]''',
-: '''[FileSystemPlugins64]''',
-: [ListerPlugins64]  $checksum$ Suma kontrolna odpowiedniej sekcji bez części nazwy "64". Używa algorytmu sumy kontrolnej Adler32 na całej sekcji ładowanej za pomocą GetPrivateProfileSection. Służy do określania, kiedy dodano lub usunięto wtyczki, aby można było odtworzyć odpowiednią sekcję 64-bitową
+<br>
+
+{|
+!: [Searches] !!Zapisane opcje okna dialogowego wyszukiwania
+|-
+|: [SearchName] ||Te trzy sekcje zawierają wcześniejsze wyszukiwania
+|-
+|: '''[SearchIn]''' ||
+|-
+|: '''[SearchText]''' || Tekst uwzględniony w poprzednich wyszukiwaniach
+|}
+
+<br>
+
+{|
+!: [Selection] !!Zapisuje ostatnio używane znaki wieloznaczne do zaznaczenia (Num +)
+|}
+
+<br>
+
+{|
+!: [SplitPerFile] !!Przechowuje zdefiniowane przez użytkownika rozmiary używane w plikach - Podział i podczas tworzenia archiwów wielowoluminowych.
+|}
+
+<br>
+
+{|
+!: [RenameTemplates] !!Ostatnio użyte ciągi zmiany nazwy w narzędziu wielokrotnej zmiany nazwy
+|}
+
+<br>
+
+{|
+!: [RenameSearchFind] !!Ostatnio używane ciągi wyszukiwania w narzędziu wielokrotnej zmiany nazwy (dla szukaj+zastąp)
+|-
+|: [RenameSearchReplace] ||Ostatnio używane ciągi zastępowania w narzędziu wielokrotnej zmiany nazwy (dla szukaj+zastąp)
+|}
+
+<br>
+
+{|
+!: [PrintDir] !!Automatycznie zapisane ustawienia okna dialogowego drukuj
+|}
+
+<br>
+
+{|
+!: [ViewModes] !!Zapisane tryby wyświetlania zdefiniowane przez użytkownika
+|-
+|: x_name= &nbsp; ||Nazwa trybu
+|-
+|: x_icon= &nbsp; ||Ikona trybu dla zakładki
+|-
+|: x_options= &nbsp; ||Opcje: widok, kolejność sortowania, odwrócenie, dodatkowe kolejności sortowania, kolor zakładki, tło, tło 2
+|-
+|: x_commands= &nbsp; ||Polecenia automatycznego uruchamiania
+|}
+
+<br>
+
+{|
+!: [ViewModeSwitch] !!Ustawienia trybu automatycznego przełączania
+|-
+|: Enabled=1 &nbsp; ||Włczony/wyłączony
+|-
+|: x_rules= &nbsp; ||Reguły: Podreguły połączone z <nowiki>|</nowiki>& (AND) lub <nowiki>||</nowiki> (OR)
+|-
+|: x_mode= &nbsp; ||Tryb, który ma być ustawiony, gdy ma zastosowanie reguła
+|}
+
+{|
+!: [packerplugins64], !!Indeks wszystkich wtyczek, które również mają odpowiednik 64-bitowy
+|-
+|: '''[ContentPlugins64]''',||
+|-
+|: '''[FileSystemPlugins64]''',||
+|-
+|: [ListerPlugins64] || $checksum$ Suma kontrolna odpowiedniej sekcji bez części nazwy "64". Używa algorytmu sumy kontrolnej Adler32 na całej sekcji ładowanej za pomocą GetPrivateProfileSection. Służy do określania, kiedy dodano lub usunięto wtyczki, aby można było odtworzyć odpowiednią sekcję 64-bitową
 : exts= Tylko w [packerplugins64]:Lista rozszerzeń o wersji 64-bitowej
 : 0=1 Tylko [ContentPlugins64] i [Lister Plugins 64]: Wtyczki według indeksu, które mają wersję 64-bitową
 : name=1 Tylko w [FileSystemPlugins64]: Wtyczki według nazwy, które mają wersję 64-bitową
+|}
 
 [[TC-box#ustawienia pliku wincmd.ini (część 1)|Wróć do części 1: [Configuration] ]]
 <br /><br />
