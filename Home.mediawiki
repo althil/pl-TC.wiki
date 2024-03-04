@@ -11,7 +11,7 @@
 |-
 | developer :       || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
 |-
-| ostatnie wydanie: || [https://www.ghisler.com/download.htm 11.02] / 9 XI 2023
+| ostatnie wydanie: || [https://www.ghisler.com/download.htm 11.03] / 21 II 2024
 <!--| latest beta      = [https://www.ghisler.com/1100_beta.htm 11.00rc3] / 26&nbsp;Jul&nbsp;2023-->
 |-
 | licencja:         || Shareware
