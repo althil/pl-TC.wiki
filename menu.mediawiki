@@ -1460,7 +1460,7 @@ Szybki podgląd jest bardzo ograniczony w tej wersji Total Commandera. W rzeczyw
 
 Jeżeli dokonasz powiększenia panela szybkiego podglądu i wybierzesz 'Zapisz położenie'. Total Commander będzie używał tej szerokości panela szybkiego podglądu niezależnie od normalnego położenia linii oddzielającej.
 
-CTRL+SHIFT+Q otwiera osobne okno szybkiego podglądu, które również jest oparte na Listerze. Jego pozycję można zapisać oddzielnie z Listera (F3) poprzez Opcje - Zapisz Pozycję.. ( TC>=9 )
+CTRL+SHIFT+Q otwiera osobne okno szybkiego podglądu, które również jest oparte na Listerze. Jego pozycję można zapisać oddzielnie z Listera (F3) poprzez Opcje - Zapisz Pozycję.. ( TC >= wersja 9 )
 <br /><br />
 
 
