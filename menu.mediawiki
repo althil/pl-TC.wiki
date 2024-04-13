@@ -1455,13 +1455,13 @@ Miniatury obecnie działają w trybie normalnego pliku, ale nie archiwa lub poł
 =====Szybki podgląd=====
 
 To polecenie włącza tryb szybkiego podglądu, w którym zawartość pliku pod kursorem jest pokazywana w drugim panelu. Pasek nad zawartością pliku pokazuje nazwę pliku, a następnie nazwę użytej wtyczki Lister lub, w przypadku utworów muzycznych, nazwę utworu i wykonawcę. Gdy kursor znajduje się na folderze, wyświetlana jest informacja o zajętym miejscu.
- 
+
 Klawisz skrótu umożliwiający włączenie szybkiego podglądu to CTRL+Q. Aby wyłączyć Szybki podgląd, naciśnij ponownie CTRL+Q lub wybierz inny dysk w panelu Szybki podgląd.
- 
+
 Panel szybkiego podglądu jest w rzeczywistości oknem Listera, więc gdy panel Szybki podgląd jest aktywny, możesz używać tych samych skrótów klawiaturowych, co w Listerze. Na przykład CTRL+F (lub F7), aby wyszukać.
- 
+
 Jeśli powiększysz panel szybkiego podglądu i wybierzesz opcję menu Konfiguracja/zapisz pozycję, Total Commander użyje tej szerokości dla panelu szybkiego podglądu niezależnie od rozmiarów paneli, gdy tryb szybkiego podglądu jest wyłączony.
- 
+
 CTRL+SHIFT+Q wyświetla osobne okno szybkiego podglądu, które również jest oparte na Listerze. Na pasku tytułu oddzielnego okna szybkiego podglądu, po tekście "Lister" wyświetlana jest gwiazdka (*), aby odróżnić je od zwykłych okien Listera. Położenie okna można zapisać wybierając opcję menu Opcje/Zapisz pozycję. Spowoduje to zapisanie pozycji okna tylko dla oddzielnych okien szybkiego podglądu, a nie dla normalnych okien Listera.
 <br /><br />
 
