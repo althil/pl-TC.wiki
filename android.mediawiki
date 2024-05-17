@@ -138,25 +138,26 @@ Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
 
 Umożliwia zmianę ustawień programu Total Commander.
 
-'''Informacje o/wersji''' <br>&nbsp;&nbsp; Pokazuje informacje o aplikacji <br>
+'''Informacje o/wersji''' &nbsp; <br>
+:: Pokazuje informacje o aplikacji <br>
 '''Pomoc/Licencje''' <br>
-&nbsp;&nbsp; Wyświetla tę pomoc <br>
+:: Wyświetla tę pomoc <br>
 '''Język''' <br>
-&nbsp; Wybierz język interfejsu użytkownika niezależny od Androida <br>
+:: Wybór języka interfejsu użytkownika niezależny od Androida <br>
 '''Pokaż ukryte pliki/foldery''' <br>
-&nbsp;&nbsp; Pokaż pliki/foldery, których nazwa zaczyna się od kropki <br>
+:: Pokazuje pliki/foldery, których nazwa zaczyna się od kropki <br>
 '''Ukryj pliki (ignoruj)''' <br>
-&nbsp;&nbsp; Ukryj pliki w zależności od ich nazwy, w całym systemie (podana jest tylko nazwa) lub tylko w określonych folderach <br>
+:: Ukrywa pliki w zależności od ich nazwy, w całym systemie (podana jest tylko nazwa) lub tylko w określonych folderach <br>
 '''Czcionki i kolory''' <br>
-&nbsp;&nbsp; Wybierz czcionkę, kolor pierwszego planu i tła dla list plików. Możesz także zwiększyć minimalną wysokość linii, jeśli masz problemy z dotknięciem plików <br>
+:: Wybór czcionki, koloru pierwszego planu i tła dla list plików. Można także zwiększyć minimalną wysokość linii, jeśli masz problemy z dotknięciem plików <br>
 '''Miniatury''' <br>
-&nbsp;&nbsp; Włącz/wyłącz miniatury plików jpg/gif/png/bmp. Wybierz, czy chcesz używać pamięci podręcznej, czy nie, wyczyszczenie pamięci podręcznej <br>
+:: Włącza/wyłącza miniatury plików jpg/gif/png/bmp. Wybór do używania pamięci podręcznej, czy nie, wyczyszczenie pamięci podręcznej <br>
 '''Rozmieszczenie okien listy''' <br>
-&nbsp;&nbsp; Pokaż dwie listy obok siebie lub dwa wirtualne panele. Pokaż jeden lub dwa paski przycisków <br>
+:: Pokazuje dwie listy obok siebie lub dwa wirtualne panele. Pokazuje jeden lub dwa paski przycisków <br>
 '''Side scroll''' <br>
-&nbsp;&nbsp; W trybie z tylko jednym widocznym panelem plików możesz użyć gestu wycierania, aby zamienić dwa panele, gdy ta opcja jest zaznaczona. W przeciwnym razie można użyć tylko przycisku ze strzałką <br>
+:: W trybie z tylko jednym widocznym panelem plików można użyć gestu wycierania, aby zamienić dwa panele, gdy ta opcja jest zaznaczona. W przeciwnym razie można użyć tylko przycisku ze strzałką <br>
 '''Wyjdź przyciskiem BACK''' <br>
-&nbsp;&nbsp; Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
+:: Określa, czy przycisk BACK służy do przechodzenia do katalogu nadrzędnego, czy też do zamykania programu
 <br /><br />
 
 
