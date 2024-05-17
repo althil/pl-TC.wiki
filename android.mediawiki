@@ -48,8 +48,8 @@ Interfejs użytkownika jest podzielony na następujące elementy:
 * Bieżąca ścieżka aktualnie wyświetlanego folderu
 * Jeden lub dwa panele plików (konfigurowalne) pokazujące listę plików/folderów
 * W trybie panelu wirtualnego dwa przyciski na krawędzi ekranu:
-: Przycisk strzałki, aby zamienić panele
-: Przycisk Znak równości, aby ustawić ten sam folder w innym panelu, co w aktywnym panelu
+:: Przycisk strzałki, aby zamienić panele
+:: Przycisk Znak równości, aby ustawić ten sam folder w innym panelu, co w aktywnym panelu
 * Górna pozycja na liście pozwala przejść do katalogu nadrzędnego, roota lub ponownie załadować bieżący katalog
 * Pasek przycisków (pasek narzędzi), który zawiera przyciski dla niektórych poleceń wewnętrznych, ale także umożliwia dodawanie zewnętrznych programów.
 * Menu główne, które jest wyświetlane po naciśnięciu przycisku menu.
