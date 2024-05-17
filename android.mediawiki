@@ -136,11 +136,11 @@ Umożliwia utworzenie nowego podfolderu w bieżącym katalogu.
 
 === Konfiguracja ===
 
-Umożliwia zmianę ustawień programu Total Commander.
+Umożliwia zmianę ustawień programu Total Commander. <!-- &nbsp; -->
 
-'''Informacje o/wersji''' &nbsp; <br>
-:: Pokazuje informacje o aplikacji <br>
-'''Pomoc/Licencje''' <br>
+'''Informacje o<nowiki>/</nowiki>wersji'''
+:: Pokazuje informacje o aplikacji <br clear=all>
+'''Pomoc/Licencje''' 
 :: Wyświetla tę pomoc <br>
 '''Język''' <br>
 :: Wybór języka interfejsu użytkownika niezależny od Androida <br>
@@ -178,8 +178,8 @@ Jeśli okno ''źródło'' zawiera listę zawartości wtyczki, wybrane pliki zost
 
 Jeśli okno ''target'' zawiera listę zawartości wtyczki, wybrane pliki zostaną przesłane.
 
-<!--<a id="Przemianować"></a>-->
-<a id="https://github.com/althil/pl-TC/wiki/android#Przemianowac" name="https://github.com/althil/pl-TC/wiki/android#Przemianowac"> &nbsp; </a>
+<!--<a id="Przemianować">&nbsp;</a>-->
+<a id="https://github.com/althil/pl-TC/wiki/android#Przemianowac" name="https://github.com/althil/pl-TC/wiki/android#Przemianowac"> </a>
 === Przemianować === 
 
 Pozwala zmienić nazwę pojedynczego pliku w miejscu: Przytrzymaj palec/pióro na pliku, aż pojawi się menu kontekstowe, a następnie dotknij "Zmień nazwę".
