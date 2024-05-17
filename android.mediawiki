@@ -559,7 +559,7 @@ Pliki ustawień (xml) znajdują się w tym folderze: /data/data/com.ghisler.andr
 
 Jeśli nie masz uprawnień administratora:
 
-- utwórz nową zakładkę ze ścieżką /data/data/com.ghisler.android.TotalCommander, lub
+- utwórz nową zakładkę ze ścieżką /data/data/com.ghisler.android.TotalCommander, lub <br />
 - utwórz nowy przycisk typu "Zmień katalog" za pomocą polecenia /data/data/com.ghisler.android.TotalCommander
 <br />
 
@@ -639,7 +639,7 @@ Możesz zastąpić niektóre domyślne skróty na ekranie głównym (karta SD, z
 ;Wtyczki
 * [https://www.totalcommander.ch/android/plugins.htm Strona pobierania wtyczek Total Commander for Android]
 * [https://www.ghisler.com/androidplugins/googleplay/ Wtyczki Total Commander dla Androida w Google Play]
-;Beta
+;Betas
 * [https://github.com/chrisgch/tcabeta/tree/master/fdroid/repo Total Commander dla Androida do pobrania w wersji beta na GitHub]
 
 
