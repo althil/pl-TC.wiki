@@ -527,9 +527,9 @@ Aby móc połączyć się, potrzebujesz rzeczywistego połączenia LAN z siecią
 
 Umożliwia wysyłanie plików i adresów URL między dwoma urządzeniami z Androidem lub z jednego urządzenia z Androidem na dowolny PC, tablet lub smartfon z przeglądarką internetową.
 
-'''Wysłanie:''' Wybierz niektóre pliki, dotknij [[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png|Copybtn.png]] - Kopiuj  a następnie "przez WiFi".
+'''Wysyłanie:''' Wybierz niektóre pliki, dotknij [[https://www.ghisler.ch/wiki/images/0/00/Copybtn.png|Copybtn.png]] - Kopiuj  a następnie "przez WiFi".
 
-'''Otrzymanie:''' Stuknij w "Transfer WiFi" w folderze <span title=Home>''Domowym''</span> ⌂ . Następnie zeskanuj kod QR lub wprowadź adres URL manualnie.
+'''Otrzymywanie:''' Stuknij w "Transfer WiFi" w folderze <span title=Home>''Domowym''</span> ⌂ . Następnie zeskanuj kod QR lub wprowadź adres URL manualnie.
 <br /><br />
 
 :'''Wysłanie przez Wi-Fi'''
