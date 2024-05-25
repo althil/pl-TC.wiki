@@ -15,17 +15,18 @@ __NOTOC__
 
 === Połączenie bezprzewodowe urządzeń mobilnych np. smartfon & laptop  ===
 
-''Android'' -
-::: dla TC nie zawierającego pluginu , wystarczy tylko w tzw. folderze domowym TC nacisnąć zielony przycisk "+"  i wybrać [https://www.ghisler.com/androidplugins/wifi/ wtyczkę transferu Wi-Fi] , a zostanie to pobrane i zainstalowane. 
-Do ustanowienia połączenia jako nadawca:
-: w TC wybranie pliku i ikony [[https://www.ghisler.com/android/img/copybtn.png]], "PRZEZ WiFi"
+''Android'' 
+::: dla TC nie zawierającego pluginu , wystarczy tylko w tzw. folderze domowym TC nacisnąć zielony przycisk "+"  i wybrać [https://www.ghisler.com/androidplugins/wifi/ wtyczkę transferu Wi-Fi] , a zostanie to pobrane i zainstalowane.
+
+: Do ustanowienia połączenia jako nadawca:
+: - w TC wybranie pliku i ikony [[https://www.ghisler.com/android/img/copybtn.png]], "PRZEZ WiFi" <br /><br />
 
 *** Połączenie (opcjonalnie) jako odbiorca :
 :::::: w folderze domowym przez dotknięcie "Transfer Wi-Fi", a następnie zeskanowanie kodu QR i można przeglądać pliki na urządzeniu docelowym
 
-''Windows'' -
+''Windows'' 
 ::: dla TC nie zawierającego pluginu , wystarczy tylko po pobraniu [https://plugins.ghisler.com/fsplugins/webdav.zip wtyczki WebDAV] dla TC kliknąć dwukrotnie w plik webdav.zip w programie Total Commander i zainstaluje się automatycznie postępując zgodnie z instrukcjami.
-Ustanowienie połączenia jako odbiorca: 
+: Ustanowienie połączenia jako odbiorca: 
 # w Total Commander otworzyć Otoczenie sieciowe (dysk "\").
 # w panelu kliknięcie dwukrotnie "WebDAV".
 # jeśli jest kamerka internetowa, to kliknąć dwukrotnie ikonę kodu QR. W przeciwnym razie utworzyć nowe połączenie i wprowadzić adres URL z drugiego urządzenia
