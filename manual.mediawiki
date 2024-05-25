@@ -10,6 +10,10 @@
 # Po stronie nadawcy ► w TC wybranie pliku i "Wyślij przez BLUETOOTH". Opcjonalne potwierdzenie włączenia sparowania bezprzewodowego .
 # Po skończeniu zamknięcie okien . 
 
+== Przesyłanie danych z TC używając dedykowanych modułów połączenia bezprzewodowego ==
+
+https://www.ghisler.com/wifitools.htm
+
 <!--<br />-->&nbsp;
 
 
