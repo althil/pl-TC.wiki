@@ -11,7 +11,7 @@ __NOTOC__
 # Po stronie nadawcy ► w TC wybranie pliku i "Wyślij przez BLUETOOTH". Opcjonalne potwierdzenie włączenia sparowania bezprzewodowego .
 # Po skończeniu zamknięcie okien . 
 
-== Przesyłanie danych z TC używając dedykowanych modułów ==
+== Przesył danych z TC używając dedykowanych modułów ==
 
 === Połączenie bezprzewodowe urządzeń mobilnych np. smartfon & laptop  ===
 
