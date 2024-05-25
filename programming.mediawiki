@@ -2778,7 +2778,7 @@ Po prostu weź plik wtyczki, który odpowiada wersji Perla (TotalCmdPerlFSplugin
 
 <!--Pisanie wtyczek 'listera' dla Total Commander -->
 
-<div align=center> <sub> ciąg dalszy nastąpi ... </sub> </div>
+<div align=center> <sub> ciąg dalszy nastąpi . . . </sub> </div>
  
 <!--<br />-->&nbsp;
 
