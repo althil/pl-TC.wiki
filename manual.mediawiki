@@ -26,7 +26,7 @@ Do ustanowienia połączenia jako nadawca:
 ''Windows'' -
 ::: dla TC nie zawierającego pluginu , wystarczy tylko po pobraniu [https://plugins.ghisler.com/fsplugins/webdav.zip wtyczki WebDAV] dla TC kliknąć dwukrotnie w plik webdav.zip w programie Total Commander i zainstaluje się automatycznie postępując zgodnie z instrukcjami.
 Ustanowienie połączenia jako odbiorca: 
-# w Total Commander otworzyć Otoczenie sieciowe (dysk „\”).
+# w Total Commander otworzyć Otoczenie sieciowe (dysk "\").
 # w panelu kliknięcie dwukrotnie "WebDAV".
 # jeśli jest kamerka internetowa, to kliknąć dwukrotnie ikonę kodu QR. W przeciwnym razie utworzyć nowe połączenie i wprowadzić adres URL z drugiego urządzenia
 
