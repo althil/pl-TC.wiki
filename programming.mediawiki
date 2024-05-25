@@ -2772,7 +2772,7 @@ Plugin pozwala na pisanie wtyczek systemu plików dla Total Commandera w języku
 Po prostu weź plik wtyczki, który odpowiada wersji Perla (TotalCmdPerlFSplugin.ActivePerl5.6.wfx lub TotalCmdPerlFSplugin.ActivePerl5.8.wfx), zmień jego nazwę (np. MyPlugin.wfx) i utwórz nowy plik o tej samej nazwie i rozszerzeniu .pl (MyPlugin.pl), który będzie zawierał twój kod Perla.
 
 
-* 
+** 
 
 ;<tt>                                              </tt>
 
