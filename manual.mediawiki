@@ -8,8 +8,7 @@ __NOTOC__
 
 === Bezprzewodowo od tabletu z systemem Android do innego systemu np. Windows 8.1  ===
 # Po stronie odbiorcy ◄ ikona 'bluetooth' i kliknięcie w "Odbierz plik". Uruchomi się 'Transfer plików Bluetooth' ('Oczekiwanie na połączenie' - opis do przeczytania)
-# Po stronie nadawcy ► w TC wybranie pliku i "Wyślij przez BLUETOOTH". Opcjonalne potwierdzenie włączenia sparowania bezprzewodowego .
-# Po skończeniu zamknięcie okien . 
+# Po stronie nadawcy ► w TC wybranie pliku i "Wyślij przez BLUETOOTH". Opcjonalne potwierdzenie włączenia sparowania bezprzewodowego , zamknięcie okien po skończeniu . 
 
 == Przesył danych z TC używając dedykowanych modułów ==
 
