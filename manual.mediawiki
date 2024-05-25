@@ -17,7 +17,7 @@ __NOTOC__
 
 ''Android'' -
 ::: dla TC nie zawierającego pluginu , wystarczy tylko w tzw. folderze domowym TC nacisnąć zielony przycisk "+"  i wybrać [https://www.ghisler.com/androidplugins/wifi/ wtyczkę transferu Wi-Fi] , a zostanie to pobrane i zainstalowane. 
-Do ustanowienie połączenia jako nadawca:
+Do ustanowienia połączenia jako nadawca:
 : w TC wybranie pliku i ikony [[https://www.ghisler.com/android/img/copybtn.png]] "PRZEZ WiFi"
 
 *** Połączenie (opcjonalnie) jako odbiorca :
