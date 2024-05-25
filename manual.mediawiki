@@ -1,18 +1,34 @@
 <!--== Pisanie wtyczek dla Total Commander ==-->
+__NOTOC__
 
 ==Przesyłanie danych na TC bez wtyczek ==
 
-** w połączeniu notebook & laptop przez tzw.USB data cable [[https://www.ghisler.com/cables/delock.jpg]]  <!--[[https://fostertechnologies.pl/pl/blog/Co-to-jest-kabel-otg/7]]--><!--[[https://fostertechnologies.pl/public/assets/blog/kabel%20otg.jpg]]-->
+=== w połączeniu notebook & laptop przez tzw.USB data cable [[https://www.ghisler.com/cables/delock.jpg]]  ===<!--[[https://fostertechnologies.pl/pl/blog/Co-to-jest-kabel-otg/7]]--><!--[[https://fostertechnologies.pl/public/assets/blog/kabel%20otg.jpg]]-->
+<br />
 
-** bezprzewodowo od tabletu z systemem Android do innego systemu np. Windows 8.1 :
-
+=== Bezprzewodowo od tabletu z systemem Android do innego systemu np. Windows 8.1  ===
 # Po stronie odbiorcy ◄ ikona 'bluetooth' i kliknięcie w "Odbierz plik". Uruchomi się 'Transfer plików Bluetooth' ('Oczekiwanie na połączenie' - opis do przeczytania)
 # Po stronie nadawcy ► w TC wybranie pliku i "Wyślij przez BLUETOOTH". Opcjonalne potwierdzenie włączenia sparowania bezprzewodowego .
 # Po skończeniu zamknięcie okien . 
 
-== Przesyłanie danych z TC używając dedykowanych modułów połączenia bezprzewodowego ==
+== Przesyłanie danych z TC używając dedykowanych modułów ==
 
-https://www.ghisler.com/wifitools.htm
+=== Połączenie bezprzewodowe urządzeń mobilnych np. smartfon & laptop  ===
+
+''Android'' -
+::: dla TC nie zawierającego pluginu , wystarczy tylko w tzw. folderze domowym TC nacisnąć zielony przycisk "+"  i wybrać [https://www.ghisler.com/androidplugins/wifi/ wtyczkę transferu Wi-Fi] , a zostanie to pobrane i zainstalowane. 
+Do ustanowienie połączenia ''jako nadawca:''
+: w TC wybranie pliku i ikony [[https://www.ghisler.com/android/img/copybtn.png]] "PRZEZ WiFi"
+
+*** Połączenie (opcjonalnie) jako odbiorca :
+:::::: w folderze domowym przez dotknięcie "Transfer Wi-Fi", a następnie zeskanowanie kodu QR i można przeglądać pliki na urządzeniu docelowym
+
+''Windows'' -
+::: dla TC nie zawierającego pluginu , wystarczy tylko po pobraniu [https://plugins.ghisler.com/fsplugins/webdav.zip wtyczki WebDAV] dla TC kliknąć dwukrotnie w plik webdav.zip w programie Total Commander i zainstaluje się automatycznie postępując zgodnie z instrukcjami.
+Ustanowienie połączenia jako odbiorca: 
+# w Total Commander otworzyć Otoczenie sieciowe (dysk „\”).
+# w panelu kliknięcie dwukrotnie "WebDAV".
+# jeśli jest kamerka internetowa, to kliknąć dwukrotnie ikonę kodu QR. W przeciwnym razie utworzyć nowe połączenie i wprowadzić adres URL z drugiego urządzenia
 
 <!--<br />-->&nbsp;
 
