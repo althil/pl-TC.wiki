@@ -17,8 +17,8 @@ __NOTOC__
 
 ''Android'' 
 ::: dla TC nie zawierającego pluginu , wystarczy tylko w tzw. folderze domowym TC nacisnąć zielony przycisk "+"  i wybrać [https://www.ghisler.com/androidplugins/wifi/ wtyczkę transferu Wi-Fi] , a zostanie to pobrane i zainstalowane.
-: Do ustanowienia połączenia jako nadawca:
-:- w TC wybranie pliku i ikony <span title=przenoszenie>[[https://www.ghisler.com/android/img/copybtn.png]]</span>, "PRZEZ WiFi" generujące kod QR.<br /><br />
+: Do ustanowienia połączenia jako nadawca z wygenerowaniem kodu QR:
+:- w TC wybranie pliku i ikony <span title=przenoszenie>[[https://www.ghisler.com/android/img/copybtn.png]]</span>, "PRZEZ WiFi" .<br /><br />
 
 *** Połączenie (opcjonalnie) jako odbiorca : 
 :::::: w folderze domowym przez dotknięcie "Transfer Wi-Fi", a następnie zeskanowanie kodu QR i można przeglądać pliki na urządzeniu docelowym.
