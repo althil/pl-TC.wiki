@@ -25,7 +25,7 @@ __NOTOC__
 <br />
 
 ''Windows'' 
-::: dla TC nie zawierającego pluginu , wystarczy tylko po pobraniu [https://plugins.ghisler.com/fsplugins/webdav.zip wtyczki WebDAV] dla TC kliknąć dwukrotnie w plik webdav.zip w programie Total Commander i zainstaluje się automatycznie postępując zgodnie z instrukcjami.
+::: dla TC nie zawierającego pluginu , wystarczy tylko po pobraniu <span title=link>[https://plugins.ghisler.com/fsplugins/webdav.zip wtyczki WebDAV]</span> dla TC kliknąć dwukrotnie w plik webdav.zip w programie Total Commander i zainstaluje się automatycznie postępując zgodnie z instrukcjami.
 : Ustanowienie połączenia jako odbiorca: 
 # w Total Commander otworzyć Otoczenie sieciowe (dysk "\")
 # w panelu kliknięcie dwukrotnie "WebDAV"
