@@ -455,8 +455,8 @@ Możesz także wybrać, czy rozszerzenie powinno być dołączone bezpośrednio 
 
 </div><br />
 
-
-<a id="Konfiguracja---Zakładki-folderów">'''Konfiguracja -''' '''''Zakładki folderów'''''</a><!--Folder-Zakładki-->                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#zakładki folderów|Wstecz]]
+<a id = "konfiguracja---folder-zakładki"></a>
+<a id="Konfiguracja---Zakładki-folderów">'''Konfiguracja -''' '''''Zakładki folderów'''''</a><!--Folder Zakładki-->                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#zakładki folderów|Wstecz]]
 
 Ustawienia zakładek folderów powyżej paneli pliku:
 
