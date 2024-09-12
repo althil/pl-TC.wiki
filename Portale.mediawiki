@@ -5,7 +5,7 @@ Zawarto linki do '''portali społecznościowych''' i wszelkiego rodzaju zasobów
 * [https://www.ghisler.com/ Total Commander Website]
 * [https://www.ghisler.ch/board/index.php Total Commander Forum]
 * [https://www.ghisler.ch/wiki/index.php/Main_Page Total Commander Wiki]
-* [https://ghisler.ch/help/ Total Commander Pomoc Online (dla Total Commander 6.53)]
+<!--* [https://ghisler.ch/help/ Total Commander Pomoc Online (dla Total Commander 6.53)]-->
 
 ==Wiki==
 * [https://github.com/althil/pl-TC/discussions Dyskusje na tej wiki]
