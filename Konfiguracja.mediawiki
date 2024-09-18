@@ -665,7 +665,7 @@ Użyj tej opcji, aby wybrać inny język dla przycisków okien dialogowych oraz 
 
 : '''>>''' &nbsp; Otwiera okno dialogowe, aby przeglądać menu w innym pliku.
 
-: '''Edycja''' &nbsp; Ładuje określony plik menu do notatnika w celu edycji. Prosimy przeczytać [https://www.ghisler.ch/help/totalcmd/main_menu_file_layout.htm opis układu menu Plik] jeżeli chcesz napisać własne menu.
+: '''Edycja''' &nbsp; Ładuje określony plik menu do notatnika w celu edycji. Prosimy przeczytać [http://marmouset.atspace.com/helptc/wcm-en13.htm#desc-menus opis układu menu Plik] jeżeli chcesz napisać własne menu.
 
 : '''Pobierz''' &nbsp; Otwiera domyślną przeglądarkę systemu z dodatkowej strony językowej
 
