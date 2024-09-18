@@ -1451,7 +1451,7 @@ Zobacz także: [[przyciski#praca z archiwami (zip, arj, lzh, rar, uc2, cab, ace)
 '''Rozpakowywanie''' <br /> '''ZIP''' &nbsp; WPROWADŹ swoją nazwę '''ZIP'''-Unpacker ('''pkunzip.exe'''), łącznie ze ścieżką.
 
 '''Użyj wewnętrznego rozpakowywania'''
-: &nbsp; Total Commander posiada wewnętrzny unzip zapisany przez [https://www.ghisler.ch/help/totalcmd/what_is_info_zip_.htm Info-ZIP], który pozwala rozpakować nie wymagająć PKunzip. Aby go użyć, należy zaznaczyć to pole wyboru. Jeżeli zaznaczono to pole wyboru zawsze jest użyty wewnętrzny unzip.
+: &nbsp; Total Commander posiada wewnętrzny unzip zapisany przez [http://marmouset.atspace.com/helptc/wcm-en11.htm#info-zip Info-ZIP], który pozwala rozpakować nie wymagająć PKunzip. Aby go użyć, należy zaznaczyć to pole wyboru. Jeżeli zaznaczono to pole wyboru zawsze jest użyty wewnętrzny unzip.
 
 ____<br />
 
