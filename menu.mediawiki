@@ -97,7 +97,7 @@ Jeżeli katalog źródłowy pokazuje zawartość archiwum, funkcja ta nie jest d
 
 Zobacz [[menu#okno dialogowe: zmiana atrybutów|okno dialogowe <b>Zmiana atrybutów</b>]]
 
-Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [https://www.ghisler.ch/help/totalcmd/dialog_box__change_unix_attributes.htm okno dialogowe '''Zmień atrybuty UNIX'''].
+Jeżeli Total Commander jest podłączony do serwera '''FTP, wyświetlane jest,''' [http://marmouset.atspace.com/helptc/wcm-en13.htm#unix-attr okno dialogowe '''Zmień atrybuty UNIX'''].
 <br /><br />
 
 
