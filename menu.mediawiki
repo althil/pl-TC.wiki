@@ -459,7 +459,7 @@ To okno dialogowe pozwala na ustawianie i/lub zmianę komentarza dla pliku. Moż
 
 ======Drukuj Listę plików======
 
-Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print.htm okno dialogowe] podglądu wydruku, aby wydrukować listę wszystkich wybranych plików. W zależności od aktualnego trybu wyświetlania, tylko nazwy plików, pełne dane pliku lub drzewo katalogów jest drukowane. Podczas drukowania listy plików, tylko wybrane pliki są drukowane, podczas drukowania drzewa, drukowane jest całe wyświetlane drzewo.
+Otwiera [http://marmouset.atspace.com/helptc/wcm-en06.htm#print-dir okno dialogowe] podglądu wydruku, aby wydrukować listę wszystkich wybranych plików. W zależności od aktualnego trybu wyświetlania, tylko nazwy plików, pełne dane pliku lub drzewo katalogów jest drukowane. Podczas drukowania listy plików, tylko wybrane pliki są drukowane, podczas drukowania drzewa, drukowane jest całe wyświetlane drzewo.
 <br /><br />
 
 
