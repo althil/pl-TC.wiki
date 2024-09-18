@@ -834,7 +834,7 @@ Jako trzecia możliwość, można użyć jednej lub wielu przeglądarek zewnętr
 
 : '''Przeglądarka zewnętrzna''' &nbsp; Można wybrać dowolną inną Przeglądarkę(i), jeżeli nie chcesz używać wbudowanej przeglądarki.
 
-: '''Skojarzenia''' &nbsp; Tutaj można wybrać inną przeglądarkę dla każdego rozszerzenia pliku. Wybór działa tak samo jak w oknie dialogowym [https://www.ghisler.ch/help/totalcmd/dialog_box__associate.htm skojarzenia]. Niemniej jednak skojarzenia są zapisywane w pliku '''Wincmd.ini'''.
+: '''Skojarzenia''' &nbsp; Tutaj można wybrać inną przeglądarkę dla każdego rozszerzenia pliku. Wybór działa tak samo jak w oknie dialogowym [http://marmouset.atspace.com/helptc/wcm-en09.htm#asso-box skojarzenia]. Niemniej jednak skojarzenia są zapisywane w pliku '''Wincmd.ini'''.
 
 : '''Domyślnie''' &nbsp; Tutaj można wybrać przeglądarkę plików, która będzie uruchomiona, jeżeli '''nie''' istnieje skojarzenie dla określonego pliku. Jeżeli '''nie określono''' przeglądarki, będzie używana przeglądarka wewnętrzna.
 
