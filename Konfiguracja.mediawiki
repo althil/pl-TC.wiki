@@ -349,7 +349,7 @@ Dzięki tej stronie można kontrolować kolor tekstu, kolor tła i kolor kursora
 : &nbsp; Wybrane pliki są wyświetlane w postaci stałego paska koloru wybieranego pod "kolorem zaznaczenia". Nie mogą być uruchamiane w tym samym czasie co poprzednie opcje.
 
 '''Definiowanie kolorów według typu pliku'''
-: &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__define_colors_by_file_type.htm okno dialogowe] które pozwala na zdefiniowanie różnych kolorów dla różnych typów plików, np. jeden kolor dla archiwów ZIP a inny kolor dla plików systemowych.
+: &nbsp; Otwiera [http://marmouset.atspace.com/helptc/wcm-en11.htm#def-color okno dialogowe] które pozwala na zdefiniowanie różnych kolorów dla różnych typów plików, np. jeden kolor dla archiwów ZIP a inny kolor dla plików systemowych.
 
 : '''Przykład''' &nbsp; To pokazuje przykładowy tekst z wybranym kolorem tekstu i tła.
 <br />
