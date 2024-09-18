@@ -69,7 +69,7 @@ lub:
 '''/d=<nowiki><</nowiki>x>''' &nbsp; 
 :::: Opóźnia uruchomienie Total Commandera o <nowiki><</nowiki>x> sekund (przeznaczone dla foldera startowego, jeżeli są problemy z innymi programami, które uruchamiają się w tym samym czasie)
 '''/INSTALLDRIVER''' &nbsp; 
-:::: Systemy oparte na systemie Windows NT) Zainstaluj sterownik portu równoległego - wystarczy, jeżeli chcesz używać [https://www.ghisler.ch/help/totalcmd/direct_cable_connection_through_parallel_port.htm połączenia portu równoległego] jako zwykły użytkownik, a nie jako administrator. Musi być uruchamiany jako administrator 
+:::: Systemy oparte na systemie Windows NT) Zainstaluj sterownik portu równoległego - wystarczy, jeżeli chcesz używać [http://marmouset.atspace.com/helptc/wcm-en09.htm#port połączenia portu równoległego] jako zwykły użytkownik, a nie jako administrator. Musi być uruchamiany jako administrator 
 '''/INSTALLDRIVERQ''' &nbsp; 
 :::: Tak jak /INSTALLDRIVER, ale cicha instalacja
 '''/REMOVEDRIVER''' &nbsp; 
