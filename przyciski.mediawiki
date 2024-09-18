@@ -91,7 +91,7 @@ Z tego okna dialogowego można wybrać ścieżkę docelową do której chcesz sk
 
 :: '''Szybkie szukanie''' &nbsp; Jeżeli jest aktywne okno z drzewem katalogu, można wpisać kilka pierwszych liter żądanego katalogu. Są one następnie pokazywane w tym polu. Kursor zostanie automatycznie ustawiony na następnym katalogu zaczynającym się od tych liter. Obsługuje symbole wieloznaczne * oraz ? tak jak w normalnym szybkim wyszukiwaniu. Naciśnij '''CTRL+ENTER''' lub '''CTRL+Down''' aby przesunąć kursor do następnego dopasowania, lub '''CTRL+Up''', aby przejść do poprzedniego dopasowania.
 
-:: '''Drukuj...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print.htm okno dialogowe] drukowania w drzewie katalogu.
+:: '''Drukuj...''' &nbsp; Otwiera [http://marmouset.atspace.com/helptc/wcm-en06.htm#print-dir okno dialogowe] drukowania w drzewie katalogu.
 
 :: '''OK''' &nbsp; &nbsp; &nbsp; &nbsp; Zamyka okno i kopiuje wybraną ścieżkę do pola edycji.
 
