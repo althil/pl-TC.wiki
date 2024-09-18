@@ -400,7 +400,7 @@ Dzięki tej stronie można kontrolować kolor tekstu, kolor tła i kolor kursora
 <a id="Konfiguracja---Stała-szerokość-okien">'''Konfiguracja -''' '''''Stała szerokość okien'''''</a>                            &nbsp; &nbsp; &nbsp; [[Konfiguracja#kolumny / formaty danych|Wstecz]]<!-Tabulator-->
 
 Użyj tej strony, aby ustawić stałą szerokość dla dwóch okien plików.
-Możesz także wybrać, czy rozszerzenie powinno być dołączone bezpośrednio do nazwy pliku (oddzielone tylko kropką), lub czy powinno być także wyrównane. Można również zmienić stałą szerokość [https://www.ghisler.ch/help/totalcmd/tabstop_header.htm nagłówka zakładki] bezpośrednio nad oknem pliku. Musisz wybrać 'Konfiguracja' - '[https://www.ghisler.ch/help/totalcmd/configuration__save_position.htm zapisz ustawienia]', aby zachować aktualne położenie.
+Możesz także wybrać, czy rozszerzenie powinno być dołączone bezpośrednio do nazwy pliku (oddzielone tylko kropką), lub czy powinno być także wyrównane. Można również zmienić stałą szerokość [https://www.ghisler.ch/help/totalcmd/tabstop_header.htm nagłówka zakładki] bezpośrednio nad oknem pliku. Musisz wybrać 'Konfiguracja' - '<!--[https://www.ghisler.ch/help/totalcmd/configuration__save_position.htm zapisz ustawienia]-->[http://marmouset.atspace.com/helptc/wcm-en03.htm#save-p zapisz ustawienia]', aby zachować aktualne położenie.
 
 : '''Pole''' &nbsp; &nbsp; '''Opis'''
 
