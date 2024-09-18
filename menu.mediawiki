@@ -1,6 +1,6 @@
 == Lista funkcji wbudowanych ==
 
-<!--[[https://www.ghisler.ch/wikide/images/b/be/MENU.png]]-->
+<!--[[https://www.ghisler.ch/wiPołączenie poprzez port równoległykide/images/b/be/MENU.png]]-->
 
 Menu główne programu Total Commander jest opisane w zwykłym pliku tekstowym. Plik ten zwykle znajduje się w podfolderze ''Language'' katalogu programu. 
 
@@ -1209,7 +1209,7 @@ Total Commander obsługuje bezpośrednie połączenie za pośrednictwem kabla US
 
 [[menu#połączenie poprzez usb|Połączenie poprzez USB]]
 
-[https://www.ghisler.ch/help/totalcmd/direct_cable_connection_through_parallel_port.htm Połączenie poprzez port równoległy]
+[http://marmouset.atspace.com/helptc/wcm-en09.htm#port Połączenie poprzez port równoległy]
 <br /><br />
 
 
