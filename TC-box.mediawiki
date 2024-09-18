@@ -2668,7 +2668,7 @@ Opis menu przeglądarki:
 : '''Drukuj...''' &nbsp; Drukuje wyświetlany tekst z pliku w trybie binarnym i szesnastkowym, w zależności od aktualnych ustawień wyświetlania. Co więcej, można drukować również obrazy. W trybie 'Zmniejsz bitmapy' obraz zostaje zmniejszony do wielkości dostępnego obszaru wydruku i '''zostaje powiększony''', gdyby był mniejszy. W przeciwnym razie jest on drukowany w rozmiarze 1:1.
 : &nbsp; W trybie tekstowym, binarnym lub szesnastkowym, można wydrukować cały plik, zaznaczony tekst lub określony zakres stron.
 
-: '''Opcje drukowania...''' &nbsp; Otwiera [https://www.ghisler.ch/help/totalcmd/dialog_box__print_options__lister_.htm okno dialogowe] <sup><nowiki>www.ghisler.ch/help/totalcmd/dialog_box__print_options__lister_.htm </nowiki></sup> do ustawienia czcionki drukarki i obramowania.
+: '''Opcje drukowania...''' &nbsp; Otwiera [http://marmouset.atspace.com/helptc/wcm-en02.htm#print-op okno dialogowe] <sup><nowiki> </nowiki></sup> do ustawienia czcionki drukarki i obramowania.
 
 : '''Przeładuj plik''' &nbsp; Przeładowuje aktualnie wyświetlany plik. Klawisz skrótu: '''F2'''
 
