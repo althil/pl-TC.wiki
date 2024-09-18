@@ -1165,7 +1165,7 @@ Total Commander zawiera wbudowanego klienta FTP. Klient ten umożliwia jednoczes
 Klawisz skrótu: '''CTRL + N'''
 :: &nbsp; &nbsp; Po rozłączeniu będziesz mieć możliwość zapisania bieżącego połączenia, abyś mógł uzyskać do niego dostęp za pośrednictwem "FTP Connect" przy następnym logowaniu do tej witryny.
 :: &nbsp; &nbsp; '''(v>=9.12):''' Jeśli wprowadzisz adres internetowy, na przykład <code>http://www.someserver.com/somefile.htm</code>, program Total Commander spróbuje pobrać plik z protokołem http używanym w WEB.
-<br /><br />
+<br /><!--<br />-->
 
 
 =====FTP Rozłącz=====
