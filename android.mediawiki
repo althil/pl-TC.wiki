@@ -41,7 +41,7 @@ Osobna wersja Androida istniała dla smartfonów BlackBerry. Obsługiwane były 
 -->
 
 Total Commander w wersji 3.50 działa także na zwykłym Laptopie z systemem Android-x86 9 . <br />
-Nowsza wersja T.C. może obsługiwać też monitor smart z systemem Android 11 .
+Nowsza wersja T.C. może obsługiwać też monitor smart z Androidem 11 .
 
 == Interfejs użytkownika ==
 
