@@ -40,6 +40,9 @@ Total Commander na Androida działał również na [https://en.wikipedia.org/wik
 Osobna wersja Androida istniała dla smartfonów BlackBerry. Obsługiwane były BlackBerry z BlackBerry 10 lub BlackBerry Playbook. W tej wersji Androida pliki biblioteki binarnej zostały pominięte, ponieważ nie są obsługiwane w BlackBerry. Dlatego nie było obsługiwane szyfrowanie w telefonie BlackBerry. Ponadto plik .apk został ponownie spakowany do pliku .bar (instalator BlackBerry). [[https://totalcommander.ch/android/tcandroid2041.bar Ostatnia wersja] to 2.041 / 12 luty 2014.
 -->
 
+Total Commander w wersji 3.50 działa także na zwykłym Laptopie z systemem Android-x86 9 .
+Nowsza wersja T.C. może obsługiwać też monitor smart z systemem Android 11 .
+
 == Interfejs użytkownika ==
 
 Interfejs użytkownika jest podzielony na następujące elementy:
