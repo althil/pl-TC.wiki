@@ -18,14 +18,14 @@ lub:
 '''/O''' &nbsp; 
 :::: Jeżeli Total Commander jest już uruchomiony, aktywuj go i przekaż ścieżkę(i) w wierszu poleceń do tej instancji (zastępuje ustawienia w oknie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm dialogowym konfiguracji] <sup><tt>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</tt></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|dialogowym konfiguracji]], aby mieć wiele okien).
 ::::Obsługiwane są dodatkowe parametry:
-::::::'''0''' 
+::::'''0''' 
 ::::::W żadnym wypadku nie otwieraj nowej instancji. Jeśli żaden z nich nie jest uruchomiony, nie rób nic.
-::::::'''numer''' 
+::::'''numer''' 
 ::::::Taka sama jak wartość OnlyOnce= w wincmd.ini (wartość dodatnia lub ujemna)
 <br />
-::::::'''-''' 
+::::'''-''' 
 ::::::To samo co -1
-::::::'''Nota:''' Ten parametr jest ignorowany podczas korzystania z parametru /S=
+::::'''Nota:''' Ten parametr jest ignorowany podczas korzystania z parametru /S=
 '''/N''' &nbsp; 
 :::: Otwiera w każdym przypadku nowe okno Total Commandera (nadpisuje ustawienia w oknie <!--[https://www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm dialogowym konfiguracji] <sup><tt>www.ghisler.ch/help/totalcmd/dialog_box__configuration__display.htm</tt></sup>-->[[Konfiguracja#konfiguracja - wyświetlanie|dialogowym konfiguracji]] w celu umożliwienia uruchomienia tylko jednej kopii Total Commandera w tym samym czasie)
 '''/L=''' &nbsp; 
