@@ -1213,11 +1213,11 @@ Po otwarciu okna dialogowego, Total Commander będzie wykonywał automatycznie k
 
 :: '''Czcionka Wybiera''' &nbsp; czcionkę dla dwóch okien listy.
 
-:: [[https://www.ghisler.ch/help/image/tota0002.gif]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
+:: <!--[[https://www.ghisler.ch/help/image/tota0002.gif]]-->[[http://marmouset.atspace.com/helptc/img/goggles.png]] &nbsp; Rozpoczyna wyszukiwanie tekstu równocześnie w OBU plikach
 
-:: [[https://www.ghisler.ch/help/image/tota0003.gif]] &nbsp; Kontynuuje wyszukiwanie
+:: <!--[[https://www.ghisler.ch/help/image/tota0003.gif]]-->[[http://marmouset.atspace.com/helptc/img/goggles2.png]] &nbsp; Kontynuuje wyszukiwanie
 
-:: [[https://www.ghisler.ch/help/image/tota0004.gif]] &nbsp; Pokazuje dwa okna nad sobą
+:: <!--[[https://www.ghisler.ch/help/image/tota0004.gif]]-->[[http://marmouset.atspace.com/helptc/img/ontop.png]] &nbsp; Pokazuje dwa okna nad sobą
 
 :: [[https://github.com/althil/pl-TC/blob/main/doc/COMPSAVE.gif]] &nbsp; Otwiera okno dialogowe w celu zapisania zmienionego pliku(ów).
 
