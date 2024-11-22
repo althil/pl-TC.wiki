@@ -500,7 +500,29 @@ Ta funkcja jest wywoływana tylko w Total Commander 5.51 i nowszych wersjach. We
 
 ===PkSetCryptCallback===
 
-...
+PkSetCryptCallback wywoływany jest podczas ładowania wtyczki. Przekazane wartości należy zapisać we wtyczce do późniejszego wykorzystania. Ta funkcja jest potrzebna tylko wtedy, gdy chcesz używać bezpiecznego magazynu haseł w Total Commander.
+
+'''Deklaracja:'''
+
+<code>
+void __stdcall PkSetCryptCallback(tPkCryptProc pPkCryptProc, int CryptoNr, int Flags);
+</code>
+
+'''Opis parametrów:'''
+
+pPkCryptProc &nbsp; &nbsp; Wskaźnik do funkcji wywołania zwrotnego kryptowalut. Zobacz PkCryptProc, aby zapoznać się z opisem tej funkcji
+
+CryptoNr &nbsp; &nbsp; &nbsp; Parametr, który należy przekazać do funkcji wywołania zwrotnego
+
+Flags &nbsp; &nbsp; &nbsp; &nbsp; Flagi dotyczące połączenia kryptograficznego. Obecnie zdefiniowano tylko PK_CRYPTOPT_MASTERPASS_SET. Jest ustawiane, gdy użytkownik zdefiniował hasło główne.
+
+'''Wartość zwracana:'''
+
+Ta funkcja nie zwraca żadnej wartości.
+
+'''Uwagi:'''
+
+Możesz użyć tej funkcji wywołania zwrotnego do przechowywania haseł w bezpiecznym magazynie haseł Total Commander. Użytkownik zostanie automatycznie poproszony o podanie hasła głównego.
 <br /><br />
 
 
