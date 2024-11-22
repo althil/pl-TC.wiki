@@ -512,13 +512,66 @@ Słowo kluczowe lub stała __stdcall muszą być ustawione zgodnie z kompilatore
 
 ===tChangeVolProc===
 
-...
+tChangeVolProc jest typem def funkcji, która prosi użytkownika o zmianę głośności.
+
+<code>
+typedef int (__stdcall *tChangeVolProc)(char *ArcName, int Mode);
+</code>
+
+'''Opis'''
+
+[[programming#SetChangeVolProc|SetChangeVolProc]] dostarczył wskaźnik do funkcji z tą deklaracją. Jeżeli chcesz, aby użytkownik był pytany o zmianę głośności, wywołaj tę funkcję z odpowiednimi parametrami. Sama funkcja jest częścią Totalcmd - podajesz tylko pytanie. Następnie Totalcmd zadaje pytanie użytkownikowi, a odpowiedź otrzymasz w wyniku wywołania tej funkcji. Jeżeli użytkownik przerwał operację, funkcja zwraca zero. <br />
+''ArcName'' określa nazwę pliku przetwarzanego archiwum i otrzyma nazwę następnego woluminu.
+Ustaw ''Mode'' na jedną z następujących wartości, w zależności od tego, o co Totalcmd ma zapytać użytkownika: <br />
+'''Constant'''           &nbsp; &nbsp; &nbsp; '''Wartość''' &nbsp; '''Opis''' <br />
+PK_VOL_ASK           &nbsp; &nbsp; &nbsp; &nbsp; 0 &nbsp; &nbsp; Zapytaj użytkownika o lokalizację następnego tomu <br />
+PK_VOL_NOTIFY        &nbsp; 1 &nbsp; &nbsp; Powiadom aplikację, że następny tom zostanie rozpakowany <br />
+Notatka: <br />
+Słowo kluczowe lub stała __stdcall muszą być ustawione zgodnie z kompilatorem, którego będziesz używać do tworzenia biblioteki. Na przykład jest to STDCALL dla cygwin i __stdcall dla MSC.
 <br /><br />
 
 
 ===PkCryptProc===
 
-...
+PkCryptProc to funkcja wywołania zwrotnego, którą wtyczka może wywołać w celu przechowywania haseł w bezpiecznym magazynie haseł, odczytywania ich lub kopiowania do nowego połączenia.
+
+'''Deklaracja:'''
+
+<code>
+int __stdcall PkCryptProc(int CryptoNumber, int mode, char* ArchiveName, char* Password, int maxlen);
+</code>
+
+'''Opis parametrów:'''
+
+CryptoNumber &nbsp; &nbsp; Tutaj wtyczka musi przekazać numer kryptograficzny otrzymany przez funkcję PkSetCryptCallback.
+
+mode &nbsp; &nbsp; Tryb działania:
+::::PK_CRYPT_SAVE_PASSWORD: Zapisz hasło w magazynie haseł
+::::PK_CRYPT_LOAD_PASSWORD: Załaduj hasło z magazynu haseł
+::::PK_CRYPT_LOAD_PASSWORD_NO_UI: Załaduj hasło tylko wtedy, gdy zostało już wprowadzone hasło główne
+::::PK_CRYPT_COPY_PASSWORD: Skopiuj hasło do nowego połączenia. Tutaj drugi parametr ciągu „Hasło” nie jest hasłem, ale nazwą docelowej nazwy archiwum
+::::PK_CRYPT_MOVE_PASSWORD: Jak wyżej, ale usuń hasło źródłowe
+::::PK_CRYPT_DELETE_PASSWORD: Usuń hasło do podanej nazwy archiwum
+
+ArchiveName &nbsp; &nbsp; Nazwa archiwum dla tej operacji. Wtyczka może nadać tutaj dowolną nazwę, którą można zapisać w plikach ini systemu Windows. Wtyczka powinna kodować nazwy, których nie można zapisać w plikach ini, lub podawać kod referencyjny lub coś takiego zamiast nazwy pliku.
+
+Password &nbsp; &nbsp; &nbsp; Specyficzne dla operacji, zwykle hasło do przechowywania/odzyskania lub nazwa docelowa podczas kopiowania/przenoszenia połączenia
+
+maxlen &nbsp; &nbsp; &nbsp; &nbsp; Maksymalna długość (w znakach), jaką bufor haseł może przechowywać podczas wywoływania jednej z funkcji ładowania
+
+'''Wartość zwracana:'''
+
+Total Commander zwraca jedną z następujących wartości: <br />
+FS_FILE_OK &nbsp; &nbsp; Sukces <br />
+E_ECREATE &nbsp; &nbsp; Szyfrowanie/odszyfrowywanie nie powiodło się <br />
+E_EWRITE &nbsp; &nbsp; &nbsp; Nie można zapisać hasła w magazynie haseł <br />
+E_EREAD &nbsp; &nbsp; &nbsp; &nbsp; Nie znaleziono hasła w magazynie haseł <br />
+E_NO_FILES &nbsp; &nbsp; Nie wprowadzono jeszcze hasła głównego
+
+'''Notatka:'''
+
+Pokazując szczegóły istniejącego archiwum, należy najpierw wywołać PK_CRYPT_LOAD_PASSWORD_NO_UI. W przypadku błędu E_NO_FILES pokaż przycisk „Edytuj hasło”. Wywołuj PK_CRYPT_LOAD_PASSWORD tylko wtedy, gdy użytkownik kliknie ten przycisk lub spróbuje odszyfrować archiwum. W ten sposób użytkownik nie musi wpisywać hasła głównego, jeśli chce tylko dokonać innych zmian w ustawieniach archiwum.
+
 
 <a id="Error-Codes"></a>
 <!--==Kody błędów==
