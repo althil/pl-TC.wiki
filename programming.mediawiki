@@ -442,7 +442,21 @@ PackToMem to najbardziej złożona funkcja wtyczki pakującej. Jest wywoływany 
 
 ===DoneMemPack===
 
-...
+DoneMemPack kończy pakowanie do pamięci. Ta funkcja jest używana razem z StartMemPack i PackToMem.
+
+<code>
+int __stdcall DoneMemPack (int hMemPack);
+</code>
+
+'''Opis pól:'''
+
+''Wartość zwracana:'' DoneMemPack powinien zwrócić zero, jeśli operacja się powiedzie, lub jeden z kodów błędów w przeciwnym razie. <br />
+''hMemPack'' to uchwyt zwracany przez StartMemPack.
+
+Można go wywołać w dwóch różnych przypadkach:
+# Funkcje pakowania zostały pomyślnie zakończone lub
+# Użytkownik przerwał operację pakowania.
+Wtyczka powinna zwolnić wszystkie dane przydzielone podczas pakowania.
 <br /><br />
 
 
