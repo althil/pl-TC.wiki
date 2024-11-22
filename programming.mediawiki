@@ -405,7 +405,17 @@ CanYouHandleThisFile powinien zwrócić wartość true (różną od zera), jeśl
 
 ===ReadHeaderEx===
 
-...
+Totalcmd wywołuje ReadHeaderEx, aby dowiedzieć się, jakie pliki znajdują się w archiwum. Ta funkcja jest zawsze wywoływana zamiast ReadHeader, jeśli jest obecna. Należy go zaimplementować tylko wtedy, gdy obsługiwany typ archiwum może zawierać pliki > 2 GB. W tym przypadku powinieneś zaimplementować zarówno ReadHeader, jak i ReadHeaderEx, aby zapewnić kompatybilność ze starszymi wersjami Total Commander.
+
+<code>
+int __stdcall ReadHeaderEx (HANDLE hArcData, tHeaderDataEx *HeaderDataEx);
+</code>
+
+'''Opis'''
+
+ReadHeaderEx jest wywoływany tak długo, jak zwraca zero (o ile poprzednie wywołanie tej funkcji zwróciło zero). Przy każdym wywołaniu ''HeaderDataEx'' ma dostarczyć Totalcmd informację o kolejnym pliku zawartym w archiwum. Kiedy wszystkie pliki w archiwum zostaną zwrócone, ReadHeaderEx powinien zwrócić E_END_ARCHIVE, co zapobiegnie ponownemu wywołaniu ReaderHeaderEx. Jeśli wystąpi błąd, ReadHeaderEx powinien zwrócić jedną z [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędu] lub 0 w przypadku braku błędu. <br />
+''hArcData'' zawiera uchwyt zwrócony przez [[programming#OpenArchive|OpenArchive]]. Zachęcamy programistę do przechowywania innych informacji w lokalizacji, do której można uzyskać dostęp za pomocą tego uchwytu. Na przykład możesz chcieć zapisać pozycję w archiwum podczas zwracania informacji o plikach w ReadHeaderEx. <br />
+Krótko mówiąc, powinieneś ustawić co najmniej elementy PackSize, PackSizeHigh, UnpSize, UnpSizeHigh, FileTime i FileName tHeaderDataEx. Totalcmd użyje tych informacji do wyświetlenia zawartości archiwum, gdy archiwum będzie przeglądane jako katalog.
 <br /><br />
 
 
