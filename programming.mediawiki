@@ -399,8 +399,33 @@ Możesz zdecydować się nie implementować tej funkcji. Następnie upewnij się
 
 ===PackToMem===
 
-...
-<br /><br />
+PackToMem pakuje kolejną porcję przekazanych mu danych i/lub zwraca skompresowane dane do programu wywołującego. Jest realizowany razem z StartMemPack i DoneMemPack
+
+<code>
+int __stdcall PackToMem (int hMemPack, char* BufIn, int InLen, int* Taken, char* BufOut, int OutLen, int* Written, int SeekBy);
+</code>
+
+'''Opis pól'''
+
+PackToMem powinien zwrócić MEMPACK_OK (=0) w przypadku powodzenia, MEMPACK_DONE (=1) po zakończeniu lub jedną z wartości błędu w przeciwnym razie. <br />
+''hMemPack'' to uchwyt zwracany przez StartMemPack() <br />
+''BufIn'' jest wskaźnikiem do danych, które należy spakować <br />
+''InLen'' zawiera liczbę bajtów wskazywanych przez BufIn <br />
+''Taken'' musi otrzymać liczbę bajtów pobranych z bufora. Jeżeli nie zostanie zajęty cały bufor, program wywołujący przekaże pozostałe bajty do wtyczki w późniejszym wywołaniu. <br />
+''BufOut'' jest wskaźnikiem do bufora, który może odbierać spakowane dane <br />
+''OutLen'' zawiera rozmiar bufora wskazywanego przez BufOut <br />
+''Written'' Zapisany musi otrzymać liczbę bajtów umieszczonych w buforze wskazanym przez BufOut <br />
+''SeekBy'' można ustawić na przesunięcie w stosunku do bieżącej pozycji wyjściowej, o które należy przesunąć wskaźnik pliku PRZED przyjęciem danych w BufOut. Dzięki temu wtyczka może modyfikować nagłówek pliku także PO spakowaniu, np. aby zapisać CRC w nagłówku.
+'''Opis funkcji'''
+
+PackToMem to najbardziej złożona funkcja wtyczki pakującej. Jest wywoływany przez Total Commander w pętli tak długo, jak długo są dane do spakowania i gdy są dane do pobrania. Wtyczka powinna wykonywać następujące czynności:
+# Dopóki przez BufIn są przesyłane dane, pobierz je i dodaj do swoich wewnętrznych buforów (jeśli jest wystarczająco dużo miejsca).
+# Gdy tylko w wewnętrznych buforach wejściowych będzie wystarczająca ilość danych, rozpocznij pakowanie do buforów wyjściowych.
+# Gdy tylko w wewnętrznych buforach wyjściowych pojawi się wystarczająca ilość danych, rozpocznij wysyłanie danych do BufOut.
+# Gdy InLen wynosi 0, nie ma już danych do skompresowania, więc zakończ wysyłanie danych do BufOut, aż w buforze wyjściowym nie będzie już więcej danych.
+# Gdy nie ma już dostępnych danych, zwróć 1.
+# Nie ma obowiązku pobierania jakichkolwiek danych za pośrednictwem BufIn ani przesyłania ich za pośrednictwem BufOut. Total Commander będzie wywoływał tę funkcję, dopóki nie zwróci 1 lub nie zwróci błędu.
+<br />
 
 
 ===DoneMemPack===
