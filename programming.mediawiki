@@ -460,7 +460,7 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 
 ...
 
-<a id="Error Codes"></a>
+<a id="Error-Codes"></a>
 ==Kody błędów==
 
 ...
