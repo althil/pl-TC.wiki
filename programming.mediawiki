@@ -248,7 +248,7 @@ ProcessFile powinien rozpakować określony plik lub przetestować integralnoś�
 
  int __stdcall ProcessFile (UCHWYT hArcData, int Operacja, char *DestPath, char *DestName);
 
-Opis
+'''Opis'''
 
 ProcessFile powinien zwrócić zero w przypadku sukcesu lub jedną z [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędów] w przeciwnym razie.
 ''hArcData'' zawiera uchwyt zwrócony wcześniej przez Ciebie w [[programming#OpenArchive|OpenArchive]]. Korzystając z tego, powinieneś być w stanie znaleźć informacje (takie jak nazwa pliku archiwum), które są potrzebne do wyodrębnienia plików z archiwum.
@@ -268,7 +268,7 @@ CloseArchive powinien wykonać wszystkie niezbędne operacje, gdy archiwum ma zo
 
  int __stdcall CloseArchive (HANDLE hArcData);
 
-Opis
+'''Opis'''
 
 CloseArchive powinno zwrócić zero w przypadku sukcesu lub jedną z <span title="error values">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędu]</span> w przeciwnym razie. Powinno zwolnić wszystkie zasoby związane z otwartym archiwum.
 Parametr ''hArcData'' odnosi się do wartości zwracanej przez programistę w ramach poprzedniego wywołania [[programming#OpenArchive|OpenArchive]].
@@ -283,7 +283,7 @@ Funkcja ta umożliwia powiadamianie użytkownika o zmianie woluminu podczas pako
 int __stdcall ReadHeader (HANDLE hArcData, </code> [[programming#tHeaderData|tHeaderData]] <code> *HeaderData);
 </code>
 
-Opis
+'''Opis'''
 
 CloseArchive powinno zwrócić zero w przypadku powodzenia lub jedną z wartości błędu w przeciwnym razie. Powinno zwolnić wszystkie zasoby powiązane z otwartym archiwum. <br />
 Parametr hArcData odnosi się do wartości zwróconej przez programistę w ramach poprzedniego wywołania [[programming#OpenArchive|OpenArchive]].
@@ -292,7 +292,15 @@ Parametr hArcData odnosi się do wartości zwróconej przez programistę w ramac
 
 ===SetProcessDataProc===
 
-...
+Funkcja ta umożliwia powiadamianie użytkownika o postępie rozpakowywania/pakowania plików.
+
+<code>
+void __stdcall SetProcessDataProc (HANDLE hArcData, </code> [[programming#tProcessDataProc|tProcessDataProc]] <code> pProcessDataProc);
+</code>
+
+'''Opis'''
+
+pProcessDataProc zawiera wskaźnik do funkcji, którą możesz chcieć wywołać, powiadamiając użytkownika o postępie podczas pakowania lub wyodrębniania plików z archiwum. Jeśli chcesz z niej skorzystać, musisz przechowywać tę wartość w jakimś miejscu; możesz użyć hArcData zwróconego przez [[programming#OpenArchive|OpenArchive]], aby zidentyfikować to miejsce.
 
 
 == Funkcje opcjonalne ==
