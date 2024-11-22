@@ -393,7 +393,19 @@ Możesz zdecydować się nie implementować tej funkcji. Następnie upewnij się
 
 ===StartMemPack===
 
-...
+StartMemPack rozpoczyna pakowanie do pamięci. Ta funkcja jest potrzebna tylko wtedy, gdy chcesz tworzyć archiwa w połączeniu z TAR-em, np. TAR.BZ2. Umożliwia Totalcmd utworzenie pliku TAR.Plugin w jednym kroku.
+
+<code>
+int __stdcall StartMemPack (int Options, char *FileName);
+</code>
+
+'''Opis'''
+
+StartMemPack powinien zwrócić uchwyt zdefiniowany przez użytkownika (np. wskaźnik do struktury) w przypadku powodzenia, w przeciwnym razie zero. <br />
+''FileName'' odnosi się do nazwy pakowanego pliku - niektóre programy pakujące przechowują tę nazwę w lokalnym nagłówku. <br />
+''Options'' opcje mogą zawierać kombinację następujących wartości: <br />
+'''Constant'''                  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Wartość''' &nbsp; '''Opis''' <br />
+MEM_OPTIONS_WANTHEADERS     &nbsp; 1 &nbsp; Strumień wyjściowy powinien zawierać pełne nagłówki (początek + koniec)
 <br /><br />
 
 
