@@ -250,10 +250,10 @@ ProcessFile powinien rozpakować określony plik lub przetestować integralnoś�
 
 '''Opis'''
 
-ProcessFile powinien zwrócić zero w przypadku sukcesu lub jedną z [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędów] w przeciwnym razie.
-''hArcData'' zawiera uchwyt zwrócony wcześniej przez Ciebie w [[programming#OpenArchive|OpenArchive]]. Korzystając z tego, powinieneś być w stanie znaleźć informacje (takie jak nazwa pliku archiwum), które są potrzebne do wyodrębnienia plików z archiwum.
-W przeciwieństwie do [[programming#PackFiles|PackFiles]], ProcessFile przekazuje tylko jedną nazwę pliku. Albo ''DestName'' zawiera pełną ścieżkę i nazwę pliku, a ''DestPath'' ma wartość NULL, albo ''DestName'' zawiera tylko nazwę pliku, a ''DestPath'' ścieżkę do pliku. Odbywa się to w celu zapewnienia zgodności z plikiem unrar.dll.
-Kiedy Total Commander po raz pierwszy otwiera archiwum, skanuje wszystkie nazwy plików z OpenMode==PK_OM_LIST, więc ReadHeader() jest wywoływana w pętli z wywołaniem ProcessFile(...,PK_SKIP,...). Kiedy użytkownik wybierze jakieś pliki i zacznie je dekompresować, Total Commander ponownie wywołuje ReadHeader() w pętli. Dla każdego pliku, który ma zostać wyodrębniony, Total Commander wywołuje ProcessFile() z Operation==PK_EXTRACT natychmiast po wywołaniu ReadHeader() dla tego pliku. Jeśli plik musi zostać pominięty, wywołuje go za pomocą Operation==PK_SKIP.
+ProcessFile powinien zwrócić zero w przypadku sukcesu lub jedną z [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors wartości błędów] w przeciwnym razie. <br />
+''hArcData'' zawiera uchwyt zwrócony wcześniej przez Ciebie w [[programming#OpenArchive|OpenArchive]]. Korzystając z tego, powinieneś być w stanie znaleźć informacje (takie jak nazwa pliku archiwum), które są potrzebne do wyodrębnienia plików z archiwum. <br />
+W przeciwieństwie do [[programming#PackFiles|PackFiles]], ProcessFile przekazuje tylko jedną nazwę pliku. Albo ''DestName'' zawiera pełną ścieżkę i nazwę pliku, a ''DestPath'' ma wartość NULL, albo ''DestName'' zawiera tylko nazwę pliku, a ''DestPath'' ścieżkę do pliku. Odbywa się to w celu zapewnienia zgodności z plikiem unrar.dll. <br />
+Kiedy Total Commander po raz pierwszy otwiera archiwum, skanuje wszystkie nazwy plików z OpenMode==PK_OM_LIST, więc ReadHeader() jest wywoływana w pętli z wywołaniem ProcessFile(...,PK_SKIP,...). Kiedy użytkownik wybierze jakieś pliki i zacznie je dekompresować, Total Commander ponownie wywołuje ReadHeader() w pętli. Dla każdego pliku, który ma zostać wyodrębniony, Total Commander wywołuje ProcessFile() z Operation==PK_EXTRACT natychmiast po wywołaniu ReadHeader() dla tego pliku. Jeśli plik musi zostać pominięty, wywołuje go za pomocą Operation==PK_SKIP. <br />
 Za każdym razem ''DestName'' jest ustawione tak, aby zawierało nazwę pliku do wyodrębnienia, przetestowania lub pominięcia. Aby dowiedzieć się, jaką operację z tych trzech ostatnich należy zastosować do bieżącego pliku w archiwum, Operacja jest ustawiona na jedną z następujących czynności: <br />
 <tt>Constant</tt> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Opis wartości''' <br />
 <code>PK_SKIP</code> &nbsp; &nbsp; <code>0</code> &nbsp; &nbsp; Pomiń ten plik <br />
@@ -378,7 +378,16 @@ Możesz zdecydować się nie implementować tej funkcji. Następnie upewnij się
 
 ===CanYouHandleThisFile===
 
-...
+CanYouHandleThisFile umożliwia wtyczce obsługę plików o innych rozszerzeniach niż to zdefiniowane w Total Commander. Jest wywoływana, gdy wtyczka definiuje PK_CAPS_BY_CONTENT, a użytkownik próbuje otworzyć archiwum za pomocą Ctrl+PageDown.
+
+<code>
+BOOL __stdcall CanYouHandleThisFile (char *FileName);
+</code>
+
+'''Opis'''
+
+CanYouHandleThisFile powinien zwrócić wartość true (różną od zera), jeśli wtyczka rozpozna plik jako archiwum, które może obsłużyć. Wykrywanie musi odbywać się na podstawie treści, a NIE rozszerzenia. Jeżeli ta funkcja nie jest zaimplementowana, Totalcmd zakłada, że ​​wtyczka może obsługiwać tylko pliki z danym rozszerzeniem.
+''Nazwa pliku'' zawiera pełną nazwę (ścieżka+nazwa) sprawdzanego pliku.
 <br /><br />
 
 
