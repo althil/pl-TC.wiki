@@ -477,7 +477,24 @@ CanYouHandleThisFile powinien zwrócić wartość true (różną od zera), jeśl
 
 ===PackSetDefaultParams===
 
-...
+PackSetDefaultParams jest wywoływany natychmiast po załadowaniu biblioteki DLL, przed jakąkolwiek inną funkcją. Ta funkcja jest nowością w wersji 2.1. Wymaga programu Total Commander >=5,51, ale jest ignorowany przez starsze wersje.
+
+'''Deklaracja:'''
+<code>
+void __stdcall PackSetDefaultParams(PackDefaultParamStruct* dps);
+</code>
+
+'''Opis parametrów:'''
+
+dps &nbsp; &nbsp; &nbsp; &nbsp; Ta struktura typu [[programming#PackDefaultParamStruct|PackDefaultParamStruct]] zawiera obecnie numer wersji interfejsu wtyczki oraz sugerowaną lokalizację pliku ustawień (plik ini). Zaleca się przechowywanie wszelkich informacji specyficznych dla wtyczki bezpośrednio w tym pliku lub w tym katalogu pod inną nazwą. Upewnij się, że używasz unikalnego nagłówka podczas przechowywania danych w tym pliku, ponieważ jest on współdzielony przez inne wtyczki systemu plików! Jeśli Twoja wtyczka potrzebuje więcej niż 1 kilobajt danych, powinieneś użyć własnego pliku ini, ponieważ pliki ini są ograniczone do 64 KB.
+
+'''Wartość zwracana:'''
+
+Funkcja nie zwraca wartości:
+
+'''Ważna uwaga:'''
+
+Ta funkcja jest wywoływana tylko w Total Commander 5.51 i nowszych wersjach. Wersja wtyczki będzie >= 2.1.
 <br /><br />
 
 
