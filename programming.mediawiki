@@ -331,7 +331,17 @@ Nazwa w AddList="subdir2\filename.ext" <br />
 
 ===DeleteFiles===
 
-...
+DeleteFiles powinien usunąć określone pliki z archiwum
+
+<code>
+int __stdcall DeleteFiles (char *PackedFile, char *DeleteList);
+</code>
+
+'''Opis'''
+
+DeleteFiles powinien zwrócić zero w przypadku powodzenia lub jeden z [https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors kodów błędów] w przeciwnym razie. <br />
+''PackedFile'' zawiera pełną ścieżkę i nazwę archiwum. <br />
+''DeleteList'' zawiera listę plików, które należy usunąć z archiwum. Format tego ciągu jest taki sam jak AddList w PackFiles.
 <br /><br />
 
 
