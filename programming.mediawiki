@@ -386,7 +386,7 @@ BOOL __stdcall CanYouHandleThisFile (char *FileName);
 
 '''Opis'''
 
-CanYouHandleThisFile powinien zwrócić wartość true (różną od zera), jeśli wtyczka rozpozna plik jako archiwum, które może obsłużyć. Wykrywanie musi odbywać się na podstawie treści, a NIE rozszerzenia. Jeżeli ta funkcja nie jest zaimplementowana, Totalcmd zakłada, że ​​wtyczka może obsługiwać tylko pliki z danym rozszerzeniem.
+CanYouHandleThisFile powinien zwrócić wartość true (różną od zera), jeśli wtyczka rozpozna plik jako archiwum, które może obsłużyć. Wykrywanie musi odbywać się na podstawie treści, a NIE rozszerzenia. Jeżeli ta funkcja nie jest zaimplementowana, Totalcmd zakłada, że ​​wtyczka może obsługiwać tylko pliki z danym rozszerzeniem. <br />
 ''Nazwa pliku'' zawiera pełną nazwę (ścieżka+nazwa) sprawdzanego pliku.
 <br /><br />
 
@@ -411,7 +411,28 @@ CanYouHandleThisFile powinien zwrócić wartość true (różną od zera), jeśl
 
 ===GetBackgroundFlags===
 
-...
+Funkcja GetBackgroundFlags jest wywoływana w celu ustalenia, czy wtyczka obsługuje pakowanie lub rozpakowywanie w tle.
+
+<code>
+int __stdcall GetBackgroundFlags(void);
+</code>
+
+'''Opis'''
+
+GetBackgroundFlags powinien zwrócić jedną z następujących wartości: <br />
+'''Constant''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Wartość''' &nbsp; &nbsp; '''Opis''' <br />
+BACKGROUND_UNPACK        &nbsp; 1 &nbsp; Wywołania OpenArchive, ReadHeader(Ex), ProcessFile i CloseArchive są bezpieczne dla wątków (rozpakowywanie w tle) <br />
+BACKGROUND_PACK          &nbsp; &nbsp; &nbsp; &nbsp; 2 &nbsp; Wywołania PackFiles są bezpieczne dla wątków (pakowanie w tle) <br />
+BACKGROUND_MEMPACK       &nbsp; 4 &nbsp; Wywołania StartMemPack, PackToMem i DoneMemPack są bezpieczne dla wątków
+
+'''Notatki'''
+Aby wtyczka pakująca była bezpieczna dla wątków, powinieneś usunąć wszelkie zmienne globalne, które nie są takie same dla wszystkich operacji pakowania i rozpakowywania. Na przykład ścieżka do nazwy pliku ini może pozostać globalna, ale współczynnik kompresji lub uchwyty plików muszą być przechowywane osobno.
+
+'''Pakowanie:''' Funkcja PackFiles to tylko pojedyncze wywołanie, więc możesz przechowywać wszystkie zmienne na stosie (zmienne lokalne tej funkcji).
+
+'''Rozpakowywanie:''' Możesz przydzielić strukturę zawierającą wszystkie potrzebne zmienne pomiędzy wywołaniami funkcji, takimi jak metoda i współczynnik kompresji oraz zmienne stanu, a następnie zwrócić wskaźnik do tej struktury do OpenArchive. Wskaźnik ten zostanie następnie przekazany do wszystkich innych funkcji, takich jak ReadHeader, jako parametr hArcData.
+
+'''Spakuj do pamięci:''' Możesz zrobić to samo w StartMemPack, jak opisano w Rozpakowywanie.
 
 
 == Struktury ==
@@ -445,7 +466,7 @@ tOpenArchiveData jest używany w [[programming#OpenArchive|OpenArchive]].
      int CmtState;
    } tOpenArchiveData;
 
-Opis
+'''Opis'''
 
 ''ArcName'' zawiera nazwę archiwum do otwarcia.
 ''OpenMode'' jest ustawiona na jedną z następujących wartości:
