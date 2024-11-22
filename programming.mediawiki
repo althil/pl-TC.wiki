@@ -442,7 +442,48 @@ Aby wtyczka pakująca była bezpieczna dla wątków, powinieneś usunąć wszelk
 
 ===tHeaderData===
 
-...
+tHeaderData to struktura używana w ReaderHeader.
+
+<code>
+typedef struct {
+    char ArcName[260];
+    char FileName[260];
+    int Flags;
+    int PackSize;
+    int UnpSize;
+    int HostOS;
+    int FileCRC;
+    int FileTime;
+    int UnpVer;
+    int Method;
+    int FileAttr;
+    char* CmtBuf;
+    int CmtBufSize;
+    int CmtSize;
+    int CmtState;
+  } tHeaderData;</code>
+
+'''Opis'''
+
+''ArcName, FileName, PackSize, UnpSize'' zawierają odpowiednio nazwę archiwum, nazwę pliku w archiwum, rozmiar pliku po spakowaniu i rozmiar pliku po rozpakowaniu. <br />
+''HostOS'' zapewnia zgodność tylko z plikiem unrar.dll i powinien być ustawiony na zero. <br />
+''FileCRC'' to 32-bitowa suma kontrolna CRC (cykliczna kontrola nadmiarowa) pliku. Jeśli nie jest dostępny, ustaw na zero. <br />
+Wartości ''Cmt''* można używać do przesyłania informacji o komentarzach do pliku. Nie są one obecnie używane w Total Commander, więc można je ustawić na zero. <br />
+''FileAttr'' można ustawić na dowolną kombinację następujących wartości: <br />
+'''Wartość''' &nbsp; '''Opis''' <br />
+0x1 &nbsp; &nbsp; &nbsp; &nbsp; Plik tylko do odczytu <br />
+0x2 &nbsp; &nbsp; &nbsp; &nbsp; Ukryty plik <br />
+0x4 &nbsp; &nbsp; &nbsp; &nbsp; Plik systemowy <br />
+0x8 &nbsp; &nbsp; &nbsp; &nbsp; Plik identyfikacyjny woluminu <br />
+0x10 &nbsp; &nbsp; &nbsp; informator katalogu <br />
+0x20 &nbsp; &nbsp; &nbsp; Plik archiwum <br />
+0x3F &nbsp; &nbsp; &nbsp; Dowolny plik <br />
+''FileTime'' zawiera datę i godzinę ostatniej aktualizacji pliku. Aby ustawić wartość, użyj następującego algorytmu: <br />
+FileTime = (rok - 1980) << 25 | miesiąc << 21 | dzień << 16 | godzina << 11 | minuta << 5 | sekunda/2; <br />
+Upewnij się, że: <br />
+''rok'' jest w formacie czterocyfrowym pomiędzy 1980 a 2100 <br />
+''miesiąc'' to liczba z zakresu od 1 do 12 <br />
+''godzina'' jest w formacie 24-godzinnym
 <br /><br />
 
 
