@@ -277,7 +277,16 @@ Parametr ''hArcData'' odnosi się do wartości zwracanej przez programistę w ra
 
 ===SetChangeVolProc===
 
-...
+Funkcja ta umożliwia powiadamianie użytkownika o zmianie woluminu podczas pakowania plików.
+
+<code>
+int __stdcall ReadHeader (HANDLE hArcData, </code> [[programming#tHeaderData|tHeaderData]] <code> *HeaderData);
+</code>
+
+Opis
+
+CloseArchive powinno zwrócić zero w przypadku powodzenia lub jedną z wartości błędu w przeciwnym razie. Powinno zwolnić wszystkie zasoby powiązane z otwartym archiwum. <br />
+Parametr hArcData odnosi się do wartości zwróconej przez programistę w ramach poprzedniego wywołania [[programming#OpenArchive|OpenArchive]].
 <br /><br />
 
 
@@ -451,6 +460,10 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 
 ...
 
+<a id=Error Codes></a>
+==Kody błędów==
+
+...
 
 ==Nagłówek dla C(++)==
  
