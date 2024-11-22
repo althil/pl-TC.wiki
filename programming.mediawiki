@@ -347,7 +347,30 @@ DeleteFiles powinien zwrócić zero w przypadku powodzenia lub jeden z [https://
 
 ===GetPackerCaps===
 
-...
+GetPackerCaps informuje Totalcmd, jakie funkcje obsługuje Twoja wtyczka pakująca.
+
+<code>
+int __stdcall GetPackerCaps();
+</code>
+
+'''Opis'''
+
+Zaimplementuj GetPackerCaps, aby zwrócić kombinację następujących wartości: <br />
+'''Constant'''                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Wartość'''  &nbsp; &nbsp;'''Opis''' <br />
+PK_CAPS_NEW               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1 &nbsp; Może tworzyć nowe archiwa <br />
+PK_CAPS_MODIFY            &nbsp; &nbsp; &nbsp; &nbsp; 2 &nbsp; Może modyfikować istniejące archiwa <br />
+PK_CAPS_MULTIPLE          &nbsp; &nbsp; &nbsp; 4 &nbsp; Archiwum może zawierać wiele plików <br />
+PK_CAPS_DELETE            &nbsp; &nbsp; &nbsp; &nbsp; 8 &nbsp; Może usuwać pliki <br />
+PK_CAPS_OPTIONS          &nbsp; &nbsp; 16 &nbsp; Zawiera okno dialogowe opcji <br />
+PK_CAPS_MEMPACK          &nbsp; &nbsp; 32 &nbsp; Obsługuje pakowanie w pamięci <br />
+PK_CAPS_BY_CONTENT       &nbsp; &nbsp; 64 &nbsp; Wykryj typ archiwum według zawartości <br />
+PK_CAPS_SEARCHTEXT      &nbsp; 128 &nbsp; Zezwalaj na wyszukiwanie tekstu w archiwach utworzonych za pomocą tej wtyczki <br />
+PK_CAPS_HIDE            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 256 &nbsp; Nie pokazuj ikony programu pakującego, nie otwieraj za pomocą Enter, ale za pomocą Ctrl+PgDn <br />
+PK_CAPS_ENCRYPT         &nbsp; 512 &nbsp; Wtyczka obsługuje szyfrowanie.
+
+Pominięcie PK_CAPS_NEW i PK_CAPS_MODIFY oznacza, że ​​[[programming#PackFiles|PackFiles]] nigdy nie zostanie wywołane, więc nie musisz implementować [[programming#PackFiles|PackFiles]]. Pominięcie PK_CAPS_MULTIPLE oznacza, że ​​[[programming#PackFiles|PackFiles]] zostanie dostarczony tylko z jednym plikiem. Pominięcie PK_CAPS_DELETE oznacza, że [[programming#DeleteFiles|​​DeleteFiles]] nigdy nie zostanie wywołane; pominięcie PK_CAPS_OPTIONS oznacza, że ​​ConfigurePacker nie zostanie wywołany. PK_CAPS_MEMPACK włącza funkcje [[programming#StartMemPack|StartMemPack]], PackToMem i [[programming#DoneMemPack|DoneMemPack]]. Jeśli zwrócony zostanie PK_CAPS_BY_CONTENT, Totalcmd wywołuje funkcję [[programming#CanYouHandleThisFile|CanYouHandleThisFile]], gdy użytkownik naciśnie Ctrl+PageDown w przypadku nieznanego typu archiwum. Na koniec, jeśli zwrócony zostanie PK_CAPS_SEARCHTEXT, Total Commander będzie wyszukiwał tekst w plikach spakowanych z tą wtyczką. Może to nie być dobry pomysł w przypadku niektórych wtyczek, takich jak wtyczka discdir, gdzie zawartość pliku może nie być dostępna. Jeśli ustawiono PK_CAPS_HIDE, wtyczka nie będzie wyświetlać typu pliku jako pakującego. Jest to przydatne w przypadku wtyczek, które służą głównie do tworzenia plików, np. do tworzenia plików wsadowych, plików avi itp. W tym przypadku plik należy otworzyć za pomocą Ctrl+PgDn, ponieważ Enter uruchomi powiązaną aplikację. <br />
+'''Ważna uwaga:''' <br />
+Jeśli zmienisz wartości zwracane przez tę funkcję, np. dodaj obsługę pakowania, musisz ponownie zainstalować wtyczkę pakującą w Total Commander, w przeciwnym razie nie wykryje nowych możliwości.
 <br /><br />
 
 
