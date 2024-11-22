@@ -494,7 +494,19 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 
 ===tProcessDataProc===
 
-...
+tProcessDataProc to typedef funkcji powiadamiającej użytkownika o postępie rozpakowywania/pakowania plików.
+
+<code>
+typedef int (__stdcall *tProcessDataProc)(char *FileName, int Size);
+</code>
+
+'''Opis'''
+
+[[programming#SetProcessDataProc|SetProcessDataProc]] dostarczył wskaźnik do funkcji z tą deklaracją. Jeżeli chcesz powiadamiać użytkownika o postępie rozpakowywania plików, wywołaj tę funkcję z odpowiednimi parametrami. Sama funkcja jest częścią Totalcmd - określasz tylko, co Totalcmd ma wyświetlać. Dodatkowo Totalcmd wyświetla przycisk Anuluj, który pozwala użytkownikowi przerwać proces rozpakowywania/pakowania. Jeśli użytkownik kliknął Anuluj, funkcja zwraca zero. <br />
+''FileName'' może służyć do przekazywania wskaźnika do aktualnie przetwarzanej nazwy pliku (ciąg zakończony 0) lub NULL, jeśli nie jest dostępny. <br />
+Ustaw Size na liczbę bajtów przetworzonych od poprzedniego wywołania funkcji. Dla wtyczek rozpakowanych w CloseArchive: Ustaw rozmiar na ujemną wartość procentową (-1..-100), aby bezpośrednio ustawić pierwszy słupek procentowy, -1000..-1100 dla drugiego słupka procentowego (-1000=0%). <br />
+'''Notatka''' <br />
+Słowo kluczowe lub stała __stdcall muszą być ustawione zgodnie z kompilatorem, którego będziesz używać do tworzenia biblioteki. Na przykład jest to STDCALL dla cygwin i __stdcall dla MSC.
 <br /><br />
 
 
