@@ -484,7 +484,27 @@ Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</t
 
 ===PackDefaultParamStruct===
 
-...
+PackDefaultParamStruct jest przekazywany do [[programming#PackSetDefaultParams|PackSetDefaultParams]] w celu poinformowania wtyczki o aktualnej wersji interfejsu wtyczki i lokalizacji pliku ini.
+
+'''Deklaracja:'''
+
+<code>
+typedef struct {
+    int size;
+    DWORD PluginInterfaceVersionLow;
+    DWORD PluginInterfaceVersionHi;
+    char DefaultIniName[MAX_PATH];
+} PackDefaultParamStruct;</code>
+
+'''Opis elementów struktury:'''
+
+size &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Rozmiar struktury w bajtach. Późniejsze wersje interfejsu wtyczki mogą dodać więcej elementów struktury i odpowiednio dostosować to pole rozmiaru.
+
+PluginInterfaceVersionLow &nbsp; Niska wartość wersji interfejsu wtyczki. To jest wartość po przecinku pomnożona przez 100! Przykład. W przypadku interfejsu wtyczki w wersji 2.1 najniższy DWORD to 10, a wysoki DWORD to 2.
+
+PluginInterfaceVersionHi &nbsp; Wysoka wartość wersji interfejsu wtyczki.
+
+DefaultIniName &nbsp; &nbsp; Sugerowana lokalizacja+nazwa pliku ini, w którym wtyczka może przechowywać swoje dane. Jest to w pełni kwalifikowana ścieżka + nazwa pliku, która będzie znajdować się w tym samym katalogu, co plik wincmd.ini. Zalecane jest przechowywanie danych wtyczki w tym pliku lub przynajmniej w tym katalogu, ponieważ katalog wtyczek lub katalog Windows może nie nadawać się do zapisu
 
 
 == Callbacks ==
@@ -554,7 +574,7 @@ mode &nbsp; &nbsp; Tryb działania:
 ::::PK_CRYPT_DELETE_PASSWORD: Usuń hasło do podanej nazwy archiwum
 
 ArchiveName &nbsp; &nbsp; Nazwa archiwum dla tej operacji. Wtyczka może nadać tutaj dowolną nazwę, którą można zapisać w plikach ini systemu Windows. Wtyczka powinna kodować nazwy, których nie można zapisać w plikach ini, lub podawać kod referencyjny lub coś takiego zamiast nazwy pliku.
-
+<br /><br />
 Password &nbsp; &nbsp; &nbsp; Specyficzne dla operacji, zwykle hasło do przechowywania/odzyskania lub nazwa docelowa podczas kopiowania/przenoszenia połączenia
 
 maxlen &nbsp; &nbsp; &nbsp; &nbsp; Maksymalna długość (w znakach), jaką bufor haseł może przechowywać podczas wywoływania jednej z funkcji ładowania
