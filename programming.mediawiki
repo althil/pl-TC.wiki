@@ -510,11 +510,11 @@ void __stdcall PkSetCryptCallback(tPkCryptProc pPkCryptProc, int CryptoNr, int F
 
 '''Opis parametrów:'''
 
-pPkCryptProc &nbsp; &nbsp; Wskaźnik do funkcji wywołania zwrotnego kryptowalut. Zobacz PkCryptProc, aby zapoznać się z opisem tej funkcji
+pPkCryptProc &nbsp; Wskaźnik do funkcji wywołania zwrotnego kryptowalut. Zobacz PkCryptProc, aby zapoznać się z opisem tej funkcji
 
-CryptoNr &nbsp; &nbsp; &nbsp; Parametr, który należy przekazać do funkcji wywołania zwrotnego
+CryptoNr &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Parametr, który należy przekazać do funkcji wywołania zwrotnego
 
-Flags &nbsp; &nbsp; &nbsp; &nbsp; Flagi dotyczące połączenia kryptograficznego. Obecnie zdefiniowano tylko PK_CRYPTOPT_MASTERPASS_SET. Jest ustawiane, gdy użytkownik zdefiniował hasło główne.
+Flags &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Flagi dotyczące połączenia kryptograficznego. Obecnie zdefiniowano tylko PK_CRYPTOPT_MASTERPASS_SET. Jest ustawiane, gdy użytkownik zdefiniował hasło główne.
 
 '''Wartość zwracana:'''
 
