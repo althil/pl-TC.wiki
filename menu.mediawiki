@@ -956,11 +956,11 @@ Aby przenieść elementy menu do innego wiersza, umieścić pasek kursora na ż�
 :: '''Zmień <u>T</u>ytuł...''' &nbsp; Zmienia tytuł wpisu w menu.
 
 :: '''Pole<u>c</u>enie:''' &nbsp; To okno zawiera polecenie do zmiany katalogu źródłowego. Wygląda to tak:
-:: &nbsp; &nbsp;  cd:\Katalog
+: &nbsp; &nbsp;  cd Napęd:\Katalog
 :: &nbsp; &nbsp; (v>=5.51): Można również wybrać jedno z wewnętrznych poleceń Total Commandera z okna rozwijalnego, np. cm_OpenDesktop, aby przełączyć się do pulpitu.
 
 :: '''Ścieżka docelowa:''' &nbsp; Wówczas ścieżka podana w tym polu edycyjnym jest ustawiona w oknie '''docelowym''' Pozwala to na ustawienie obu ścieżek (źródłowj i docelowej) w tym samym czasie. Można albo podać tylko ścieżkę, lub polecenia
-:: &nbsp; &nbsp; cd:\Katalog docelowy
+: &nbsp; &nbsp; cd Napęd:\Katalog docelowy
 
 :: '''Ukryj pozycje menu zaczynające się od tego znaku:''' &nbsp; 
 ::::Gdy ta opcja jest zaznaczona, możliwe jest ukrycie niektórych pozycji menu lub nawet całych podmenu poprzez umieszczenie na początku tytułu znaku konfigurowalnego przez użytkownika. Możesz wybrać znak za pomocą pola edycji znajdującego się za tą opcją (dowolny znak z wyjątkiem myślnika „-”). Domyślnie jest to znak zapytania „?”. Możesz dwukrotnie kliknąć pozycję menu, aby dodać/usunąć wybrany znak i ukryć/pokazać tę pozycję menu.
