@@ -1861,7 +1861,7 @@ Aby przenieść elementy menu do innego wiersza, umieść pasek kursora na żąd
 :: '''>>''' &nbsp; Otwiera okno dialogowe, aby wyszukać żądaną nazwę pliku.
 
 :: '''Uruchom ścieżkę:''' &nbsp; Określa ścieżkę do ustawienia przed uruchomieniem programu. Jeżeli ścieżka nie jest podana, wtedy ścieżka jest ustawiana oknie źródłowym.
-:: &nbsp; &nbsp; '''''Ważne:''''' Jeżeli poleceniem (podanym w oknie poleceń) jest napęd cd:\katalog, wtedy ścieżka podana w tym polu edycyjnym jest ustawiana w innym oknie! Pozwala to na jednoczesne ustawienie obu ścieżek (źródłowej i docelowej).
+:: &nbsp; &nbsp; '''''Ważne:''''' Jeżeli poleceniem (podanym w oknie poleceń) jest  cd Napęd:\katalog, wtedy ścieżka podana w tym polu edycyjnym jest ustawiana w innym oknie! Pozwala to na jednoczesne ustawienie obu ścieżek (źródłowej i docelowej).
 
 :: '''Klawisz skrótu:''' &nbsp; Tutaj możesz wybrać klawisz skrótu dla polecenia.
 
