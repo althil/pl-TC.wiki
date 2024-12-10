@@ -963,7 +963,7 @@ Aby przenieść elementy menu do innego wiersza, umieścić pasek kursora na ż�
 : &nbsp; &nbsp; cd Napęd:\Katalog docelowy
 
 :: '''Ukryj pozycje menu zaczynające się od tego znaku:''' &nbsp; 
-::::Gdy ta opcja jest zaznaczona, możliwe jest ukrycie niektórych pozycji menu lub nawet całych podmenu poprzez umieszczenie na początku tytułu znaku konfigurowalnego przez użytkownika. Możesz wybrać znak za pomocą pola edycji znajdującego się za tą opcją (dowolny znak z wyjątkiem myślnika „-”). Domyślnie jest to znak zapytania „?”. Możesz dwukrotnie kliknąć pozycję menu, aby dodać/usunąć wybrany znak i ukryć/pokazać tę pozycję menu.
+::::Gdy ta opcja jest zaznaczona, możliwe jest ukrycie niektórych pozycji menu lub nawet całych podmenu poprzez umieszczenie na początku tytułu znaku konfigurowalnego przez użytkownika. Możesz wybrać znak za pomocą pola edycji znajdującego się za tą opcją (dowolny znak z wyjątkiem myślnika '-'). Domyślnie jest to znak zapytania '?'. Możesz dwukrotnie kliknąć pozycję menu, aby dodać/usunąć wybrany znak i ukryć/pokazać tę pozycję menu.
 
 :: '''OK''' &nbsp; &nbsp; Zapisuje zmiany wprowadzone w pliku [[TC-box#ustawienia pliku wincmd.ini (część 1)|wincmd.ini]].
 
