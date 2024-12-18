@@ -52,7 +52,7 @@ lub:
 :::: '''A''' &nbsp; Tekst ANSI/Windows
 :::: '''S''' &nbsp; Tekst ASCII/DOS
 :::: '''V''' &nbsp; Zmienna szerokość tekstu
-:::: '''T1..T7''' &nbsp; Tryb widoku 1-7 (1: Tekst, 2: Binarny, 3: Szesnastkowy, 4: Multimedia, 5: HTML, 6: Unicode, 7: UTF-8)
+:::: '''T1..T7''' &nbsp; Tryb widoku 1-7 (1: Tekst, 2: Binarny, 3: Szesnastkowy, 4: Multimedia, 5: HTML, 6: Unicode, 7: UTF-8 , 8: Podgląd Eksploratora)
 :::: '''C<nowiki><</nowiki>nr>''' &nbsp; Strona Kodowa, np. C1251 dla Cyrylicy
 :::: '''N''' &nbsp; Automatyczne wykrywanie, ale nie multimediów lub dozwolonych wtyczek
 :::: '''P<nowiki><</nowiki>x>''' &nbsp; Jako OSTATNI parametr: Wybierz wtyczkę, np. /S=L:Piclview dla wtyczki iclview (jak pokazano w tytule przeglądarki)
