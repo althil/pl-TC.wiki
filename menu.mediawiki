@@ -795,7 +795,7 @@ Zobacz również: [[przyciski#okno dialogowe: drzewo katalogu|Okno dialogowe Drz
 =====Szukaj=====
 
 Wyszukuje pliki i katalogi określone przez użytkownika. Może być również używane do wyszukiwania zawartości pliku. <br /> 
-Zobacz również <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_search.htm Okno dialogowe '''Znajdź pliki''']-->[[przyciski#znajdź pliki: ogólne|Okno dialogowe '''Znajdź pliki''']]
+Zobacz również <!--[https://www.ghisler.ch/help/totalcmd.htm#totalcmd/dlg_search.htm Okno dialogowe '''Znajdź pliki''']-->[[przyciski#znajdź pliki: ogólne|Okno dialogowe <b>Znajdź pliki</b>]]
 <br /><br />
 
 
