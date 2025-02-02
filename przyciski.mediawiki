@@ -649,8 +649,8 @@ Ta strona pozwala na wyszukiwanie nazw plików, części nazw plików oraz tekst
 |-
 |colspan="2"|
 |-
-|valign="top"|''''Everything'''' &nbsp; ||Używa programu "Wszystko" do wyszukiwania dysków formatowanych przez NTFS. Narzędzie uzyskuje dostęp do wewnętrznego indeksu plików (Master File Table, MFT) dysków formatowanych-NTFS. Dlatego działa bez własnego czasochłonnego tworzenia wskaźnika wyszukiwania. Jednak MFT zawiera tylko nazwy plików. Wyszukiwanie według rozmiaru i daty od/do/to jest przyspieszone tylko wtedy, gdy używane jest 'Everything' 1,4 lub nowsze, które buforuje te pola. Wyszukiwanie innych atrybutów plików, takich jak atrybuty, pola wtyczki zawartości lub zawartość plików nie są przyspieszane. <br>
-Nota: Gdy pliki z ukrytym i / lub atrybutem systemowym nie są wyświetlane, Everything nadal znajdzie pliki w podfolderach ukrytych / systemowych, ale zwykłe wyszukiwanie nie będzie.
+|valign="top"|''''Everything'''' &nbsp; ||Używa programu [https://www.ghisler.com/everything.htm "Wszystko"] do wyszukiwania dysków formatowanych przez NTFS. Narzędzie uzyskuje dostęp do wewnętrznego indeksu plików (Master File Table, MFT) dysków formatowanych-NTFS. Dlatego działa bez własnego czasochłonnego tworzenia wskaźnika wyszukiwania. Jednak MFT zawiera tylko nazwy plików. Wyszukiwanie według rozmiaru i daty od/do/to jest przyspieszone tylko wtedy, gdy używane jest 'Everything' 1,4 lub nowsze, które buforuje te pola. Wyszukiwanie innych atrybutów plików, takich jak atrybuty, pola wtyczki zawartości lub zawartość plików nie są przyspieszane. <br>
+Nota: Gdy pliki z ukrytym i / lub atrybutem systemowym nie są wyświetlane, 'Everything' nadal znajdzie pliki w podfolderach ukrytych / systemowych, ale zwykłe wyszukiwanie nie będzie.
 |-
 |colspan="2"|
 |-
