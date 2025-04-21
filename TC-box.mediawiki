@@ -270,8 +270,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 : Zobacz również: CopyOverwriteDefault. Jeżeli nie jest ustawione (lub ustawione na 1), flagi bierze się z okna dialogowego rozszerzonego kopiowania za każdym razem, kiedy są dodawane pliki. Jeżeli ustawione na 0, flagi nie są resetowane.
 
 |-
-|BitlockerAlwaysDecrypt=0  &nbsp; ||1:zawsze stara się odszyfrować zaszyfrowany dysk Bitlocker bez pytania użytkownika, gdy użytkownik przełączy się na niego.
-<br><br>
+|BitlockerAlwaysDecrypt=0  &nbsp; ||:1:zawsze stara się odszyfrować zaszyfrowany dysk Bitlocker bez pytania użytkownika, gdy użytkownik przełączy się na niego.
+<!--<br><br>-->
 : -1: zawsze zgłaszaj błąd (tak jak Total Commander 8.x)
 
 |-
@@ -361,8 +361,8 @@ Preferowany format komentarza=4 Preferowany format plików descript.ion:
 : 0: Wykryj inną ilość spacji jako różnicę
 
 |-
-|CompareSaveOriginal=1 &nbsp; ||1: Podczas zapisywania plik, jest kopiowany do nazwa_pliku.bak, a dane są zapisywane do nazwa_pliku. Zalety: zachowywane są dodatkowe strumienie, atrybuty specjalne.
-<br><br>
+|CompareSaveOriginal=1 &nbsp; ||:1: Podczas zapisywania plik, jest kopiowany do nazwa_pliku.bak, a dane są zapisywane do nazwa_pliku. Zalety: zachowywane są dodatkowe strumienie, atrybuty specjalne.
+<!--<br><br>-->
 : 0: Podczas zapisu dane są zapisywane do nazwy pliku .tmp, a następnie plik jest zmieniany na nazwę pliku .bak i wreszcie nazwa pliku .tmp jest zmieniana na nazwę pliku. Zaleta: plik powinien być zapisany tylko raz i pozostaje nienaruszony w przypadku błędu zapisu.
 
 |-
@@ -440,8 +440,8 @@ Preferowany format komentarza=4 Preferowany format plików descript.ion:
 : Uwaga: Funkcja NIE sprawdza, czy istnieje miejsce docelowe łącza, czy nie.
 
 |-
-|CopyOverwriteDefault=1 &nbsp; ||1..8: Ustawia domyślną opcję wybraną po kliknięciu na przycisk "Opcje" w oknie dialogowym kopiowania F5 (używane tylko po otwarciu rozszerzonego okna kopiowania!). Liczby odpowiadają opcjom w oknie dialogowym.
-<br><br>
+|CopyOverwriteDefault=1 &nbsp; ||:1..8: Ustawia domyślną opcję wybraną po kliknięciu na przycisk "Opcje" w oknie dialogowym kopiowania F5 (używane tylko po otwarciu rozszerzonego okna kopiowania!). Liczby odpowiadają opcjom w oknie dialogowym.
+<!--<br><br>-->
 : 0: tak samo jak 1, ale nie resetuje opcji potwierdzania nadpisywania podczas dodawania plików do okna dialogowego kopiowania w tle
 
 |-
@@ -735,14 +735,14 @@ Ustaw na -1, aby nie pokazywać w ogóle tego okna dialogowego (np. gdy plik zos
 |-
 |HistoryMaxWidth=120	|| Maksymalna szerokość panelu historii katalogu, mierzona średniej szerokości znaku wybranej czcionki
 |-
-|HistoryScrollTo=0	|| Jeśli lista historii i niedawno odwiedzonych katalogów jest dłuższa niż dostępna przestrzeń, możesz określić tę opcję, która część powinna być widoczna na początku. Jeśli wybrana lokalizacja znajduje się między dwiema listami częściowymi, kursor również zostanie tam ustawiony. Dostępne opcje: <br><br>
+|HistoryScrollTo=0	|| Jeśli lista historii i niedawno odwiedzonych katalogów jest dłuższa niż dostępna przestrzeń, możesz określić tę opcję, która część powinna być widoczna na początku. Jeśli wybrana lokalizacja znajduje się między dwiema listami częściowymi, kursor również zostanie tam ustawiony. Dostępne opcje: 
 
-0: do ostatniego odwiedzanego folderu <br>
-::	1: do najczęściej używanego folderu <br>
-::	2: na górę <br>
-::	3: Na dole <br>
-::	4: do środka, na liście historii <br>
-::	5: do środka, na często używanych folderach <br>
+:0: do ostatniego odwiedzanego folderu 
+:	1: do najczęściej używanego folderu 
+:	2: na górę 
+:	3: Na dole 
+:	4: do środka, na liście historii 
+:	5: do środka, na często używanych folderach 
 |-
 |HistoryThinning=1	|| Dodaj katalog do historii, jeśli użytkownik pozostał tam przez x sekund, lub wykonał dowolną operację pliku w tej lokalizacji
 |-
@@ -1430,7 +1430,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |VirtualFolderDetails=1 &nbsp; ||Pokaż/ukryj rozmiary pliku oraz znaczniki czasu w wirtualnych folderach, takich jak urządzenia MTP lub biblioteki (ładowanie może być powolne)
 |-
-|VistaDelete=-1 &nbsp; ||1: Używa nowej metody usuwania w Windows Vista lub nowszym, aby usuwać pliki do kosza. Przenosi całe katalogi do kosza, zamiast pojedynczych plików. Ostrzeżenie: Ta metoda nie ostrzega o plikach tylko do odczytu, ukrytych lub systemowych oraz niepustych katalogach, tak jak w Eksploratorze!
+|VistaDelete=-1 &nbsp; ||:1: Używa nowej metody usuwania w Windows Vista lub nowszym, aby usuwać pliki do kosza. Przenosi całe katalogi do kosza, zamiast pojedynczych plików. Ostrzeżenie: Ta metoda nie ostrzega o plikach tylko do odczytu, ukrytych lub systemowych oraz niepustych katalogach, tak jak w Eksploratorze!
 : 0: Użyj starej metody usuwania (powolna)
 : -1: Używa nowej metody, jeżeli jest dostępna, jednak pokazuje własne potwierdzenia usuwania, jeżeli jest wyłączona w Eksploratorze.
 |-
