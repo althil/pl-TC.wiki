@@ -723,8 +723,8 @@ Ustaw na -1, aby nie pokazywać w ogóle tego okna dialogowego (np. gdy plik zos
 |HistoryCut=1		|| 1 = lista historii cięcia w bieżącej pozycji podczas zmiany katalogu, a pozycja historii nie na końcu
 |-
 |HistoryFont=0		|| Ustawia czcionkę do historii katalogu: <br>
-	0 = same jak listy plików, <br>
-	1 = to samo co menu główne <br>
+	0 = taka sama jak listy plików, <br>
+	1 = taka sama jak w menu głównym <br>
 	Inne: Niestandardowa nazwa czcionki
 |-
 |HistoryIcons=1		|| Pokaż ikony w historii katalogów
@@ -1860,7 +1860,7 @@ BackColor=16777215
 |-
 |: LastUsedPacker64=1 &nbsp; ||Podobnie jak LastUsedPacker, ale dla 64-bitowego Total Commandera. Konieczne, ponieważ nie wszystkie wtyczki pakietu są dostępne w wersji 64-bitowej.
 |-
-|: LinuxCompatible=1 &nbsp; ||1: Utwórz kompatybilne z Linuxem archiwa TAR
+|: LinuxCompatible=1 &nbsp; ||:1: Utwórz kompatybilne z Linuxem archiwa TAR
 : 0: Utwórz kompatybilne z SunOS archiwa TAR
 |-
 |: LzmaAllowed=0 &nbsp; ||1: Paker ZIP: Umożliwia kompresję LZMA (nie zalecane, wymagany WinZip >=12 do rozpakowania). Kiedy jest włączona, można wybrać szybkość pakowania z 10 dla LZMA.
@@ -2061,7 +2061,7 @@ BackColor=16777215
 |-
 |: LinkBraces=1 &nbsp; ||Widok HTML: Pokaż nawiasy klamrowe {} wokół łączy
 |-
-|: Multimedia=1 &nbsp; ||1: Zawsze staraj się załadować i odtwarzać pliki dźwiękowe i wideo
+|: Multimedia=1 &nbsp; ||:1: Zawsze staraj się załadować i odtwarzać pliki dźwiękowe i wideo
 : 0: Załaduj jako binarne, ale wyświetlaj, jeżeli użytkownik wybierze tryb 'obraz'
 |-
 |: NoMediaFileTypes= &nbsp; ||Nie ładuj określonych typów plików, video, audio, obraz, lub z wtyczką, z wyjątkiem przypadków, gdy wyraźnie wybrano w Menu Opcje - 4
