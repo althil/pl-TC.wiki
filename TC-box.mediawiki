@@ -715,15 +715,41 @@ Ustaw na -1, aby nie pokazywać w ogóle tego okna dialogowego (np. gdy plik zos
 : Ta funkcja może być bardzo powolna z niektórymi dyskami, więc wyłącz ją jeżeli zauważy się spowolnienie.
 
 |-
-|HistoryAppend=1 &nbsp; ||1= Dołącza wybrany katalog z listy historii (ALT+Kursor w dół) do zakończenia listy historii (domyślnie)
-<br><br>
+|HistoryAppend=1 &nbsp; ||:1= Dołącza wybrany katalog z listy historii (ALT+Kursor w dół) do zakończenia listy historii (domyślnie)
+<!--<br><br>-->
 : 0= Przenosi aktualną pozycję na liście historii do wybranego elementu
 
 |-
+|HistoryCut=1		|| 1 = lista historii cięcia w bieżącej pozycji podczas zmiany katalogu, a pozycja historii nie na końcu
+|-
+|HistoryFont=0		|| Ustawia czcionkę do historii katalogu: <br>
+	0 = same jak listy plików, <br>
+	1 = to samo co menu główne <br>
+	Inne: Niestandardowa nazwa czcionki
+|-
+|HistoryIcons=1		|| Pokaż ikony w historii katalogów
+|-
 |HistoryLen=26 &nbsp; ||Maksymalna ilość wpisów w katalogu listy historii (ALT+Kursor w dół). Maksymalnie możliwe: 100
 |-
-|IconClickSelection=1 &nbsp; ||1: Wybierz pliki/foldery z lewej strony i kliknij na ich ikony
-<br><br>
+|HistoryLenStored=	|| Maksymalna liczba wpisów w historii, które mają być przechowywane na Wincmd.ini. Domyślnie = 200 w systemach opartych na NT, tak samo jak Historylen na 9x/me. Maksymalne możliwe: 200
+|-
+|HistoryMaxWidth=120	|| Maksymalna szerokość panelu historii katalogu, mierzona średniej szerokości znaku wybranej czcionki
+|-
+|HistoryScrollTo=0	|| Jeśli lista historii i niedawno odwiedzonych katalogów jest dłuższa niż dostępna przestrzeń, możesz określić tę opcję, która część powinna być widoczna na początku. Jeśli wybrana lokalizacja znajduje się między dwiema listami częściowymi, kursor również zostanie tam ustawiony. Dostępne opcje: <br><br>
+
+0: do ostatniego odwiedzanego folderu <br>
+::	1: do najczęściej używanego folderu <br>
+::	2: na górę <br>
+::	3: Na dole <br>
+::	4: do środka, na liście historii <br>
+::	5: do środka, na często używanych folderach <br>
+|-
+|HistoryThinning=1	|| Dodaj katalog do historii, jeśli użytkownik pozostał tam przez x sekund, lub wykonał dowolną operację pliku w tej lokalizacji
+|-
+|HistoryThinningDelta=5000	|| Liczba milisekund, aby pozostać w katalogu, aby utrzymać go w historii. 0 = tylko dla operacji plików.
+|-
+|IconClickSelection=1 &nbsp; ||:1: Wybierz pliki/foldery z lewej strony i kliknij na ich ikony
+<!--<br><br>-->
 : 2: tak samo jak 1, ale tylko wtedy, gdy plik jest wybrany na ekranie dotykowym, a nie za pomocą myszki
 
 |-
@@ -878,8 +904,8 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |LoadDriveIconsInBackground=1 ||&nbsp; Wstępne załadowanie ikon dysku z Eksploratora w tle wątku. Ustaw na value>500 do ustawienia opóźnienie wstępnego w milisekundach (domyślnie 500).
 |-
-|LockedGoToDriveRoot=0 &nbsp; ||0: Kliknięcie na [ \ ] przełącza do katalogu głównego z zablokowanej zakładki
-<br><br>
+|LockedGoToDriveRoot=0 &nbsp; ||:0: Kliknięcie na [ \ ] przełącza do katalogu głównego z zablokowanej zakładki
+<!--<br><br>-->
 : 1: Kliknięcie na [ \ ] przełącza do katalogu głównego z dysku
 
 |-
