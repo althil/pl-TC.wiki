@@ -149,7 +149,7 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 |-
 |AdminTimeout=180 &nbsp; ||Określa, po ilu sekundach bezczynności tcmadmin.exe (używany do kopiowania/usuwania itp. jako administrator) jest zakańczany. Wartości specjalne: <br><br>
 
-: 0: bez czasu oczekiwania
+:  0: bez czasu oczekiwania
 
 : -1: wyłącz całkowicie kopię jako administrator
 
@@ -158,8 +158,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 |-
 |AlignNumberFix=1 &nbsp; ||Naprawia rozbieżności liczb w kolumnach rozmiar/data/godzina, podczas używania niektórych czcionek : OpenType, takich jak Segoe UI w Windows 8 (0 wyłącza naprawę)
 |-
-|AllHiddenNetNames=1 &nbsp; ||0: Pokazuje tylko dyski ukryte jak C$ przy wyborze "pokaż udziały administratora"
-<br><br>
+|AllHiddenNetNames=1 &nbsp; ||:0: Pokazuje tylko dyski ukryte jak C$ przy wyborze "pokaż udziały administratora"
+<!--<br><br>-->
 : 1: Pokaż wszystkie ukryte udziały
 
 |-
@@ -191,13 +191,13 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 |-
 |AlwaysAsAdmin=0 &nbsp; ||1: Zajmij się wszystkimi dalszymi operacjami jako administrator po potwierdzeniu pierwszego jako "Wszystko jako administrator"
 |-
-|AlwaysCopyInBackground=0 &nbsp; ||1: Total Commander zawsze kopiuje w tle
-<br><br>
+|AlwaysCopyInBackground=0 &nbsp; ||:1: Total Commander zawsze kopiuje w tle
+<!--<br><br>-->
 : 2: Zawsze używaj menedżera przesyłania w tle
 
 |-
-|AlwaysPackInBackground=0 &nbsp; ||1: zip w tle
-<br><br>
+|AlwaysPackInBackground=0 &nbsp; ||:1: zip w tle
+<!--<br><br>-->
 : 2: zip+zewnętrzne pakery w tle
 
 : 3: jak 2, ale zminimalizowane są zewnętrzne pakery
@@ -205,8 +205,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 |-
 |AlwaysToRoot=0 &nbsp; ||Jeżeli ustawiono na 1, Total Commander zawsze będzie przełączał się do katalogu głównego podczas zmiany dysków (np. Win95/98 Explorer)).
 |-
-|AlwaysUnPackInBackground=0 &nbsp; ||1: unzip w tle
-<br><br>
+|AlwaysUnPackInBackground=0 &nbsp; ||:1: unzip w tle
+<!--<br><br>-->
 : 2: zip+zewnętrzne pakery w tle
 
 : 3: Tak jak 2, lecz uruchomia pakery zewnętrzne zminimalizowane
@@ -230,8 +230,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 : 2: Automatycznie dodaj aktualnie sugerowaną nazwę
 
 |-
-|AutoCompleteTab=0 &nbsp; ||0: Zakładka przełącza się na aktywną listę plików
-<br><br>
+|AutoCompleteTab=0 &nbsp; ||:0: Zakładka przełącza się na aktywną listę plików
+<!--<br><br>-->
 : 1: Pokaż autouzupełnianie listy rozwijanej
 
 : 2: Automatyczne dołączanie aktualnie sugerowanej nazwy
@@ -250,8 +250,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 |-
 |Autotreechange=0 &nbsp; ||Jeśli ustawiono na 1, w jednym z katalogów w w widoku drzewa przełącza się do tego katalogu w innym oknie.
 |-
-|AutoUpdateCheck=0 &nbsp; ||1: Sprawdź, czy są dostępne opublikowane aktualizacje i wersje beta
-<br><br>
+|AutoUpdateCheck=0 &nbsp; ||:1: Sprawdź, czy są dostępne opublikowane aktualizacje i wersje beta
+<!--<br><br>-->
 : 2: Sprawdź, czy są dostępne aktualizacje, tylko wersje wydań
 
 |-
@@ -311,8 +311,8 @@ Proszę zauważyć: większość ustawień w wincmd.ini można również zmieni�
 |-
 |CheckUsbHdd=1 &nbsp; ||Sprawdź, czy dysk twardy jest podłączony poprzez USB (używa ikony dysku wymiennego)
 |-
-|ClearListBackground=1 &nbsp; ||0: Zmniejsza migotanie podczas zmiany katalogów (po raz pierwszy tło nie jest usuwane)
-<br><br>
+|ClearListBackground=1 &nbsp; ||:0: Zmniejsza migotanie podczas zmiany katalogów (po raz pierwszy tło nie jest usuwane)
+<!--<br><br>-->
 : 1: Tło jest wymazywane (domyślnie)
 
 |-
@@ -338,26 +338,26 @@ Preferowany format komentarza=4 Preferowany format plików descript.ion:
 : 6: Zwykły tekst, jeżeli to możliwe, UTF-8 w inny sposób
 
 |-
-|CompareAlwaysSaveWithBom=0 ||1: &nbsp; Porównywanie według zawartości edytora, zawsze dodaje znacznik kolejności bajtów (BOM) podczas zapisywania plików UTF-8/16
-<br><br>
+|CompareAlwaysSaveWithBom=0 ||:1: &nbsp; Porównywanie według zawartości edytora, zawsze dodaje znacznik kolejności bajtów (BOM) podczas zapisywania plików UTF-8/16
+<!--<br><br>-->
 : 0: BOM jest zapisywany tylko wtedy, gdy plik zawiera jeden od początku
 
 |-
-|CompareCaseSensitive=0 &nbsp; ||1: Porównywanie według rozróżniania zawartości dużych/małych liter
-<br><br>
+|CompareCaseSensitive=0 &nbsp; ||:1: Porównywanie według rozróżniania zawartości dużych/małych liter
+<!--<br><br>-->
 : 0: Ignoruj (a i A uważa się za równy)
 
 |-
 |CompareDeleteBak=0 &nbsp; ||1: Usuń pliki .bak podczas zamykania narzędzia porównywania
 |-
-|CompareIgnoreRepeatedLines=1 ||1: &nbsp; Porównaj przez zawartość ignoruj wiersze wielokrotnie powtarzane (np. : : Początek/koniec). Przydatne głównie do porównywania kodu źródłowego i innych plików z powtórzonym tekstem, co jest nieistotne dla porównania.
-<br><br>
+|CompareIgnoreRepeatedLines=1 ||:1: &nbsp; Porównaj przez zawartość ignoruj wiersze wielokrotnie powtarzane (np. : : Początek/koniec). Przydatne głównie do porównywania kodu źródłowego i innych plików z powtórzonym tekstem, co jest nieistotne dla porównania.
+<!--<br><br>-->
 : 0: Funkcja wyłączona . Użyteczne dla list, w których również istotne wiersze są często powtarzane, np. listy części.
 
 |-
-|CompareIgnoreRepSpace=1 &nbsp; ||1: Ignoruje różną ilość spacji, np. "a b" jest takie same, jak "a   &nbsp;    b"
+|CompareIgnoreRepSpace=1 &nbsp; ||:1: Ignoruje różną ilość spacji, np. "a b" jest takie same, jak "a   &nbsp;    b"
 
-<br><br>
+<!--<br><br>-->
 : 0: Wykryj inną ilość spacji jako różnicę
 
 |-
@@ -377,15 +377,15 @@ Preferowany format komentarza=4 Preferowany format plików descript.ion:
 : 2=wykryto jako UTF-8, jeżeli nie ma żadnych nieprawidłowych (nie-UTF-8) aktualnie sekwencji bajtów
 
 |-
-|CompareVertical=0 &nbsp; ||1: Pokaż porównanie porzez zawartości innego okna nad sobą
-<br><br>
+|CompareVertical=0 &nbsp; ||:1: Pokaż porównanie porzez zawartości innego okna nad sobą
+<!--<br><br>-->
 : 0: Obok siebie
 
 |-
 |ContextProgress=1 &nbsp; ||Pokazuje pasek postępu, gdy przytrzymywany jest prawy przycisk myszki, aby uzyskać menu kontekstowe
 |-
-|CopyAllTimes=0 &nbsp; ||0: Skopiuj tylko ostatnią datę/godzinę
-<br><br>
+|CopyAllTimes=0 &nbsp; ||:0: Skopiuj tylko ostatnią datę/godzinę
+<!--<br><br>-->
 : 1: Kopiuj również datę/godzinę utworzenia i ostatnią datę/godzinę dostępu
 
 |-
@@ -447,8 +447,8 @@ Preferowany format komentarza=4 Preferowany format plików descript.ion:
 |-
 |CopyToDirWarn=1 &nbsp; ||1: F5 kopiuj: Ostrzega użytkownika, gdy ten wejdzie w miejsce docelowe dla pliku a nazwa katalogu już istnieje
 |-
-|CopyStreams=1 &nbsp; ||1: Strumienie NTFS będą kopiowane
-<br><br>
+|CopyStreams=1 &nbsp; ||:1: Strumienie NTFS będą kopiowane
+<!--<br><br>-->
 : 0: Strumienie NTFS będą ignorowane
 
 : '''Uwaga:''' Strumienie są zawsze kopiowane przy użyciu domyślnej metody kopiowania.
@@ -470,20 +470,20 @@ Zalecane wartości (spróbuj innych dls siebie):
 |SamePartitions=drives,drives ||&nbsp; Pozwala na ustawienie, które dyski logiczne (partycje) należą do tego samego dysku twardego. Przykład: Pozwala na ustawienie, które dyski logiczne (partycje) należą do tego samego dysku. Przykład: Masz dwa dyski twarde, jeden z dysków C,E i F, a drugi z D,G i H. wpisem musi być SamePartitions=CEF,DGH <br>
 Podczas kopiowania pomiędzy E i F (ten sam dysk fizyczny) zostaną użyte dwie pierwsze wartości, podczas kopiowania pomiędzy C a D (inny dysk) wartości z "Inne" w nazwie.
 |-
-|CountMarked=1 &nbsp; ||1: Ilość plików w podkatalogach przed kopiowaniem/usuwaniem, aby wyświetlić drugi pasek procentowy
-<br><br>
+|CountMarked=1 &nbsp; ||:1: Ilość plików w podkatalogach przed kopiowaniem/usuwaniem, aby wyświetlić drugi pasek procentowy
+<!--<br><br>-->
 : 0: Nie zliczaj plików (szybciej)
 
 |-
-|CountMarkedBackground=1 &nbsp; ||1: Zlicza pliki w podkatalogach przed kopiowaniem/usuwaniem w tle w Zarządzaniu przesyłaniem
-<br><br>
+|CountMarkedBackground=1 &nbsp; ||:1: Zlicza pliki w podkatalogach przed kopiowaniem/usuwaniem w tle w Zarządzaniu przesyłaniem
+<!--<br><br>-->
 : 0: Nie zliczaj plików (szybciej)
 
 : '''Uwaga:''' Jeżeli CountMarked jest ustawiony, ale CountMarkedBackground nie jest, to wartość z CountMarked jest używana.
 
 |-
-|CountSpace=1 &nbsp; ||1: Ilość plików po wybraniu za pomocą spacji
-<br><br>
+|CountSpace=1 &nbsp; ||:1: Ilość plików po wybraniu za pomocą spacji
+<!--<br><br>-->
 : 0: Nie zliczaj plików (szybciej)
 
 |-
@@ -508,8 +508,8 @@ Podczas kopiowania pomiędzy E i F (ten sam dysk fizyczny) zostaną użyte dwie 
 : 1: Utwórz oddzielne pliki sumy kontrolnej, po jednym w każdym folderze, w którym suma kontrolna dla pliku jest obliczana
 
 |-
-|CtrlArrow=1 &nbsp; ||1: Użyj metody wewnętrznej ruchu klawiszy Ctrl+Strzałka w polach edycji, jak w wierszu poleceń
-<br><br>
+|CtrlArrow=1 &nbsp; ||:1: Użyj metody wewnętrznej ruchu klawiszy Ctrl+Strzałka w polach edycji, jak w wierszu poleceń
+<!--<br><br>-->
 : 0: Użyj domyślnej metody system Windows
 
 |-
@@ -1000,7 +1000,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : 0: Użyj własnego pasek postępu TC (domyślnie dla wszystkich starszych wersji Windows)
 : 2: Podobnie jak 1, ale z nie posegmentowanym paskiem (obsługiwane tylko w klasycznym motywie)
 |-
-|NewTimeZoneMethod= &nbsp; ||1 Styl Windows 7 metoda czasowa (domyślnie w Windows 7)
+|NewTimeZoneMethod= &nbsp; ||:1 Styl Windows 7 metoda czasowa (domyślnie w Windows 7)
 : 0: Stara metoda (domyślnie w starszych Windows)
 
 |-
@@ -1012,12 +1012,12 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |OldCmdLineCount=20 &nbsp; ||Ilość starych wierszy poleceń przechowywanych w [Command Line History]
 |-
-|OldDriveIcons=0 &nbsp; ||1: Użyj starych ikon dysków z TC 6.5x na pasku przycisków napędu
+|OldDriveIcons=0 &nbsp; ||:1: Użyj starych ikon dysków z TC 6.5x na pasku przycisków napędu
 : 2: Uźyj ikon napędu z TC 7.x / 8.x
 : 0:: Użyj nowych ikon dysków
 : Uwaga: Ignorowane, gdy jest ustawiona opcja DriveLib.
 |-
-|OldListIcons=0 &nbsp; ||1: Użyj pliku/folderu ikony z TC 7.x / 8.x dla list plików
+|OldListIcons=0 &nbsp; ||:1: Użyj pliku/folderu ikony z TC 7.x / 8.x dla list plików
 : 0: Użyj pliku/folderu ikony z Explorera
 : Uwaga: Ignorowane gdy jest ustawiona opcja IconLib.
 |-
@@ -1034,12 +1034,12 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : 2: Tylko komentarze Eksploratora
 : 3: Żadne z powyższych (tylko z wtyczek, jeżeli zdefiniowano)
 |-
-|Onlyonce=0 &nbsp; ||1: Uruchom tylko jedno wystąpienie Total Commandera na użytkownika (np. uruchomiony poprzez RunAs)
+|Onlyonce=0 &nbsp; ||:1: Uruchom tylko jedno wystąpienie Total Commandera na użytkownika (np. uruchomiony poprzez RunAs)
 : -1: Uruchom tylko jedno wystąpienie Total Commandera na tym komputerze (dla wszystkich użytkowników)
 : x>0: Tak samo jak 1, ale wiele pozwoleń na użytkownika
 : x<nowiki><</nowiki>0: Tak samo jak -1, ale wiele pozwoleń na tym komputerze (wspólnie dla wszystkich użytkowników)
 |-
-|OpenOnSameMonitor=1 &nbsp; ||1: Poinstruuj Windows, aby otworzył uruchomiony program na tym samym monitorze, na którym jest uruchomiony program Total Commander. Może być ignorowane przez uruchomiony program.
+|OpenOnSameMonitor=1 &nbsp; ||:1: Poinstruuj Windows, aby otworzył uruchomiony program na tym samym monitorze, na którym jest uruchomiony program Total Commander. Może być ignorowane przez uruchomiony program.
 : 0: Brak instrukcji, najprawdopodobniej otwarte okno na monitorze podstawowym
 |-
 |OpenUrls=1 &nbsp; ||Otwarte wewnętrznie pliki .url, jeżeli wskazują katalog w systemie plików
@@ -1053,29 +1053,29 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |PopupDelay=500 &nbsp; ||Tryb wyboru prawego przycisku myszki: Opóźnienie w milisekundach, aż pojawi się menu kontekstowe prawego przycisku myszki. Krótsze kliknięcia lub kliknięcie+przeciągnięcie po prostu wybiera plik(s).
 |-
-|PortInDriver=1 &nbsp; ||1: przesyłanie całych bloków wewnątrz napędów (domyślne) -> szybsze, ale komputer zablokowany podczas przesyłania
+|PortInDriver=1 &nbsp; ||:1: przesyłanie całych bloków wewnątrz napędów (domyślne) -> szybsze, ale komputer zablokowany podczas przesyłania
 : 0: tworzy przesyłanie w trybie użytkownika -> wolniej, ale lepsza wielozadaniowość
 : To ustawienie dotyczy tylko Win95/98/ME. W WinNT/2000, wszystkie przesyłania muszą być w napędach.
 |-
-|PreloadThumbnails=0 &nbsp; ||1: Ładuje miniatury przy otwieraniu katalogu, nie tylko podczas przewijania do tego wiersza.
+|PreloadThumbnails=0 &nbsp; ||:1: Ładuje miniatury przy otwieraniu katalogu, nie tylko podczas przewijania do tego wiersza.
 : 2: Tak samo jak 1, ale również z uwzględnieniem widoku gałęzi
 : 3: Wstępne ładowanie tylko kolejnych dwóch wierszy poniżej widocznych miniaturek
 : 0: Wyłączone, ładowanie miniaturki tylko wtedy, gdy przewija do widoku
 |-
-|PromptForUser=0 &nbsp; ||0: Przy podłączeniu do dysku sieciowego, ustawia tylko parametr CONNECT_INTERACTIVE
+|PromptForUser=0 &nbsp; ||:0: Przy podłączeniu do dysku sieciowego, ustawia tylko parametr CONNECT_INTERACTIVE
 : 1: Ustawia również parametr CONNECT_PROMPT, więc użytkownik jest zawsze pytany
 |-
 |QuickSearchAutoFilter=0 &nbsp; ||0: Filtr automatycznego wyszukiwania (Ctrl+S) wyłączony
 |-
-|QuickSearchExactMatch=0 &nbsp; ||0: Wpisanie kropki działa jak *. , win.i znajduje również wincmd.ini
+|QuickSearchExactMatch=0 &nbsp; ||:0: Wpisanie kropki działa jak *. , win.i znajduje również wincmd.ini
 : 1: Filtr automatycznego wyszukiwania (Ctrl+S) włączony
 : -1:Podobnie jak 0, ale nie zapisuje stanu po zamknięciu TC (filtr zawsze wyłączony podczas uruchamiania)
 : 2: Podobnie jak 1, ale nie zapisuje stanu albo (filtruj zawsze podczas uruchamiania TC)
 |-
-|QuickSearchExactMatch=0 &nbsp; ||0: Wpisanie kropki działa jak *. , win.i znajduje również wincmd.ini
+|QuickSearchExactMatch=0 &nbsp; ||:0: Wpisanie kropki działa jak *. , win.i znajduje również wincmd.ini
 : 1: Dokładne dopasowanie: wpisanie win.i znajduje tylko win.ini, ale nie znajduje wincmd.ini
 |-
-|QuickSearchMatchBeginning=1 ||0: &nbsp; Ciąg jak win będzie odczytywana jako *win
+|QuickSearchMatchBeginning=1 ||:0: &nbsp; Ciąg jak win będzie odczytywana jako *win
 : 1: Dokładne dopasowanie: wpisanie win znajduje tylko win.ini, ale nie inne win.ini
 |-
 |QuickViewUnzipReadMe=1 &nbsp; ||Pokaż pliki readme w archiwach za pomocą Ctrl+Q w archiwum
@@ -1105,7 +1105,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |ReplacePhotoApp=1 &nbsp; ||Zastępuje aplikację Windows Photo (kafelek aplikacji) przez Windows Photo Viewer (program pulpitu) przy podwójnym kliknięciu pliku obrazu.
 |-
-|ResolutionSpecific=1 &nbsp; ||0: Specyficzne dane dla rozdzielczości, takie jak styl czcionki+rozmiar są przechowywane w jednej sekcji o nazwie [AllResolutions]
+|ResolutionSpecific=1 &nbsp; ||:0: Specyficzne dane dla rozdzielczości, takie jak styl czcionki+rozmiar są przechowywane w jednej sekcji o nazwie [AllResolutions]
 : 1: Dane specyficznych rozdzielczości są przechowywane w sekcjach takich jak [1024x768 (10x20)]
 |-
 |RestrictInterface= &nbsp; ||Wyłączenie części interfejsu użytkownika. Wystarczy zbudować sumę następujących opcji:
@@ -1175,7 +1175,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |ShowHiddenSystemOverlay=1  ||Pokaż pliki ukryte i systemowe z wykrzyknikiem nakładki
 |-
-|ShowHiddenSystem=0 ||0: nie pokazu
+|ShowHiddenSystem=0 ||:0: nie pokazu
 : 1: pokaż oba pliki ukryte+systemowe
 : 2: pokaż tylko ukryte
 : 3: pokaż tylko systemowe
@@ -1190,7 +1190,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |SimulateUpdate=0 &nbsp; ||Ustaw wartość 1 na symulację dostępności aktualizacji programu
 |-
-|SingleClickStart=0 &nbsp; ||0: Dwukrotne kliknięcie uruchamia programy (domyślnie)
+|SingleClickStart=0 &nbsp; ||:0: Dwukrotne kliknięcie uruchamia programy (domyślnie)
 : 1: Pojedyncze kliknięcie uruchamia programy i otwiera pliki (styl Win98 WEB)
 : 2: Pojedyncze kliknięcie otwiera tylko foldery. Dla plików niezbędne jest podwójne kliknięcie
 : 4 Dodano: kursor tekstowy nie podąża za kursorem myszy
@@ -1203,7 +1203,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |SizeStyle=0 &nbsp; ||Styl wyświetlania rozmiaru w liście plików:
 : 0=bajty, 1=kilobajty, 2=dynamiczne, 3=dynamicznie z 1 cyfrą części ułamkowej, 4/5= jak 2/3, ale bez GBajtów (rozmiary plików > 1GB nadal będzie pokazany w MB), 6/7=jak 2/3, ale w TBajtach, 8/9=jak 3/7, ale z 2 cyframi części ułamkowej.
 |-
-|SizeStyle1000=0 &nbsp; ||0: Użyj jednostek binarnych: 1k=1024bajty, 1M=1024k, 1G=1024M, 1T=1024G
+|SizeStyle1000=0 &nbsp; ||:0: Użyj jednostek binarnych: 1k=1024bajty, 1M=1024k, 1G=1024M, 1T=1024G
 : 1: Użyj jednostek dziesiętnych: 1k=1000bajtów, 1M=1000k, 1G=1000M, 1T=1000G
 : Uwaga: Nie ma wpływu na "Właściwości", które są częścią Windows i zawsze używają jednostek binarnych.
 |-
@@ -1212,7 +1212,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : 3:przenosi kursor, jak gdyby nie było żadnego wyboru (standard Windows).
 : 1/2: tak samo jak 3, ale tylko kolejno dla kursora lewego lub prawego
 |-
-|SkippedFileCopy=1 &nbsp; ||1: Najpierw kopiuje wszystkie pliki, w których użytkownik nie musi być pytany oraz pomija wszystkie z błędami, po zakończeniu zapyta
+|SkippedFileCopy=1 &nbsp; ||:1: Najpierw kopiuje wszystkie pliki, w których użytkownik nie musi być pytany oraz pomija wszystkie z błędami, po zakończeniu zapyta
 : 0: Kopiuj wszystkie pliki w kolejności, zapytaj o potwierdzenie, gdy jest wymagane
 : >=100: Jak 1, ale ustawia liczbę milisekund na początku, podczas którego użytkownik będzie również zapytany  (domyślnie 5000)
 |-
@@ -1222,7 +1222,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |SortDirsByName=1 &nbsp; ||Zawsze sortuj katalogi według nazwy
 |-
-|SortUpper=0 &nbsp; ||0: Domyślna metoda sortowania
+|SortUpper=0 &nbsp; ||:0: Domyślna metoda sortowania
 : 1: Podczas sortowania plików, umieść pliki zaczynające się od underscore _ last
 : 2: Używa sortowania mieszanego, literowego i numerycznego np. plik10.txt przechodzi PÓŹNIEJ do plik1.txt
 : 3: Takie jak 2, ale używa StrCmpLogicalW dla porównania. 3 wymaga zainstalowanego IE 6.x!
@@ -1270,11 +1270,11 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : 2: Ukryj, jeśli któryś z tych dwóch plików ma atrybut ukryty lub systemowy
 : Dodaj 4: Rozważ flagę ukryte/systemowe w programie głównym
 |-
-|SyncIgnoreJunctions=0 ||0: Śledzi również węzły (punkty ponownej analizy) podczas synchronizacji katalogów
+|SyncIgnoreJunctions=0 ||:0: Śledzi również węzły (punkty ponownej analizy) podczas synchronizacji katalogów
 : 1: Wyklucz z synchronizacji krzyżowania katalogów
 : Ostrzeżenie: Jeżeli katalog o tej samej nazwie istnieje po drugiej stronie, pliki w nim zawarte istnieją tylko na tej stronie, ponieważ skrzyżowanie z pierwszą stroną jest wykluczone!
 |-
-|SyncRecompareAfterCopy=1 ||1: Automatyczne ponowne porównywanie dwóch stron po synchronizacji pomiędzy nimi
+|SyncRecompareAfterCopy=1 ||:1: Automatyczne ponowne porównywanie dwóch stron po synchronizacji pomiędzy nimi
 : 0: Wystarczy wyczyścić listę wyników. Użytkownik musi kliknąć "Porównaj" poprzez samego siebie
 |-
 |SyncWarnErrors=1 ||Synchronizacja katalogów: Kontrola, gdy użytkownik jest ostrzegany o błędach odczytu katalogu:
@@ -1292,7 +1292,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |TabSeparator=: &nbsp; ||Ustawia separator pomiędzy wyświetlaną literą dysku a aktualnym folderem w zakładkach
 |-
-|TabSwitchMode=0 &nbsp; ||0: Ctrl+Tab przełącza zakładki tylko po zwolnieniu klawisza CTRL
+|TabSwitchMode=0 &nbsp; ||:0: Ctrl+Tab przełącza zakładki tylko po zwolnieniu klawisza CTRL
 : 1: Ctrl+Tab przełącza zakładki natychmiast po naciśnięciu klawisza TAB.
 |-
 |tcmatch= ||Ustaw ręcznie lokalizację tcmatch.dll. Musi zawierać pełną ścieżkę+nazwa pliku, obsługuje env. vars.  tcmatch.dll jest używany do szybkiego wyszukiwania niestandardowego, np. chińskich znaków.
@@ -1404,7 +1404,7 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |UseLongNames=1 &nbsp; ||Użyj długich nazw pliku
 |-
-|UseNewDefFont=-1 &nbsp; ||1: Użyj czcionki "Segoe UI Semibold" jeżeli jest dostępna
+|UseNewDefFont=-1 &nbsp; ||:1: Użyj czcionki "Segoe UI Semibold" jeżeli jest dostępna
 : 0: Używa czcionki "Microsoft Sans Serif", lub "MS Sans Serif" jeżeli pierwsza jest niedostępna
 : -1: Jeżeli sekcja [Configuration] nie istnieje, tak jak 1 (nowe instalacje), w przeciwnym razie 0 (istniejące instalacje)
 |-
@@ -1484,8 +1484,8 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 : Ignoruj, jeżeli nie zawiera $wc lub (w TC7) \_tc
 
 |-
-|WmfAllowed=-1 &nbsp; ||0: Wyświetlania plików WMF wyłączone. Wyłącza również wyświetlanie miniaturek wszystkich folderów.
-<br><br>
+|WmfAllowed=-1 &nbsp; ||:0: Wyświetlania plików WMF wyłączone. Wyłącza również wyświetlanie miniaturek wszystkich folderów.
+<!--<br><br>-->
 : 1: Pozwól, aby wyświetlić obrazy WMF (Windows Metafile) w Przeglądarce wbudowanej i miniaturki.
 
 : 2: Pozwól, aby wyświetlić miniatury folderów (które mogą zawierać pliki wmf)
@@ -1503,8 +1503,8 @@ Dodaj $1000000 = myślniki, $2000000=myślniki/kropki, $3000000=ramki stałe
 |-
 |X64WaitTime=15 &nbsp; ||Maksymalny czas oczekiwania dopóki tcmdx64 powinnno odesłać podmenu X64 w 64-bitowym systemie Windows, dopóki TC pokazuje błąd. Należy pamiętać, że wartość ta nie obejmuje czasu potrzebnego do rozpoczęcia tcmdx64.exe.
 |-
-|XPMoveMethod= &nbsp; ||1: Podczas przenoszenia plików w napędzie, używane są uprawnienia foldera docelowego
-<br><br>
+|XPMoveMethod= &nbsp; ||:1: Podczas przenoszenia plików w napędzie, używane są uprawnienia foldera docelowego
+<!--<br><br>-->
 : 2: Jak 1, ale przy przenoszeniu folderów, wszystkie pliki i podfoldery w nich są zmieniane również na uprawnienia docelowe
 
 : 0: Uprawnienia przechowywanych plików
@@ -1874,12 +1874,12 @@ BackColor=16777215
 : 1: kiedy docelowy istnieje i zawiera jeden lub więcej zaszyfrowanych plików
 : 2: zawsze
 |-
-|: PluginOverrideZip=0 &nbsp; ||1: Zezwala na wtyczki pakera dla formatu ZIP
+|: PluginOverrideZip=0 &nbsp; ||:1: Zezwala na wtyczki pakera dla formatu ZIP
 : 0: Wewnętrzne rozpakowanie zawsze ma pierwszeństwo
 |-
 |: RememberLastPassword=0 &nbsp; ||Ustawione na 1, aby pamiętać ostatnio używane hasło archiwum dla wszystkich innych archiwów (pakowanie+rozpakowywanie) dopóki TC jest zamknięty, zminimalizowany lub Windows przechodzi w stan uśpienia
 |-
-|: RemovableInTemp=0 &nbsp; ||1: Total Commander modyfikuje pliki ZIP na dyskach wymiennych, takich jak ten:
+|: RemovableInTemp=0 &nbsp; ||:1: Total Commander modyfikuje pliki ZIP na dyskach wymiennych, takich jak ten:
 : tworzy nowe archiwum w katalogu TEMP, usuwa stare archiwum, kopiuje nowy dysk wymienny
 : 0: Dla dyskietek jest 1, dla większych nośników (ZIP, JAZ) bezpośrednio na nośniku bez katalogu TEMP
 |-
@@ -2073,7 +2073,7 @@ BackColor=16777215
 |-
 |: SearchGoBack=3 &nbsp; ||Ilość wierszy, które powinny być pokazane w oknie przeglądarki, powyżej znalezionego tekstu podczas wyszukiwania
 |-
-|: ShrinkBitmap=0 &nbsp; ||1: Zmniejsza/Powiększa obraz do rozmiaru okna
+|: ShrinkBitmap=0 &nbsp; ||:1: Zmniejsza/Powiększa obraz do rozmiaru okna
 : 2: Tylko zmniejsza zbyt duże, nie powiększa obrazów, które są zbyt małe
 : Startup=0 Tryb przechowywania oraz czcionki używane w przeglądarce, jeżeli jest otwarta:
 : 0=auto, 1=tekstowy, 2=binarny, 3=hex 
