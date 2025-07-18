@@ -697,8 +697,8 @@ tOpenArchiveData jest używany w [[programming#OpenArchive|OpenArchive]].
 <code>PK_OM_EXTRACT</code> &nbsp; <tt>1</tt> &nbsp; &nbsp; Otwórz plik do przetworzenia (wyciąg lub test)
 
 ''OpenResult'' używany do zwracania jednej z <span title=wartości błędów">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors error values]</span>, jeśli wystąpi błąd.
-Zmienne ''Cmt*'' dotyczą komentarza do pliku. Obecnie nie są używane przez Total Commander, więc mogą być ustawione na NULL.
-'''Nota:'''
+Zmienne ''Cmt*'' dotyczą komentarza do pliku. Obecnie nie są używane przez Total Commander, więc mogą być ustawione na NULL. <br />
+'''Nota:''' <br />
 Jeśli plik zostanie otwarty z <tt>OpenMode==PK_OM_LIST</tt>, [[programming#ProcessFile|ProcessFile]] nigdy nie zostanie wywołany przez Total Commander.
 Wersja tej funkcji [[programming#Obsługa Unicode|Unicode]] używa <tt>WCHAR*</tt> zamiast char* dla pól tekstowych.
 <br /><br />
