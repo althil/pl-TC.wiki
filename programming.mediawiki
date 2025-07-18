@@ -255,10 +255,10 @@ ProcessFile powinien zwrócić zero w przypadku sukcesu lub jedną z [https://ww
 W przeciwieństwie do [[programming#PackFiles|PackFiles]], ProcessFile przekazuje tylko jedną nazwę pliku. Albo ''DestName'' zawiera pełną ścieżkę i nazwę pliku, a ''DestPath'' ma wartość NULL, albo ''DestName'' zawiera tylko nazwę pliku, a ''DestPath'' ścieżkę do pliku. Odbywa się to w celu zapewnienia zgodności z plikiem unrar.dll. <br />
 Kiedy Total Commander po raz pierwszy otwiera archiwum, skanuje wszystkie nazwy plików z OpenMode==PK_OM_LIST, więc ReadHeader() jest wywoływana w pętli z wywołaniem ProcessFile(...,PK_SKIP,...). Kiedy użytkownik wybierze jakieś pliki i zacznie je dekompresować, Total Commander ponownie wywołuje ReadHeader() w pętli. Dla każdego pliku, który ma zostać wyodrębniony, Total Commander wywołuje ProcessFile() z Operation==PK_EXTRACT natychmiast po wywołaniu ReadHeader() dla tego pliku. Jeśli plik musi zostać pominięty, wywołuje go za pomocą Operation==PK_SKIP. <br />
 Za każdym razem ''DestName'' jest ustawione tak, aby zawierało nazwę pliku do wyodrębnienia, przetestowania lub pominięcia. Aby dowiedzieć się, jaką operację z tych trzech ostatnich należy zastosować do bieżącego pliku w archiwum, Operacja jest ustawiona na jedną z następujących czynności: <br />
-<tt>Constant</tt> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Opis wartości''' <br />
-<code>PK_SKIP</code> &nbsp; &nbsp; <code>0</code> &nbsp; &nbsp; Pomiń ten plik <br />
-<code>PK_TEST</code> &nbsp; &nbsp; <code>1</code> &nbsp; &nbsp; Test integralności pliku <br />
-<code>PK_EXTRACT</code> &nbsp; &nbsp; <code>2</code> &nbsp; &nbsp; Wypakuj na dysk
+'''Constant''' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; '''Opis wartości''' <br />
+<code>PK_SKIP</code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0 &nbsp; Pomiń ten plik <br />
+<code>PK_TEST</code> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 1 &nbsp; Test integralności pliku <br />
+<code>PK_EXTRACT</code> &nbsp; &nbsp;&nbsp; 2 &nbsp; Wypakuj na dysk
 <br /><br />
 
 
