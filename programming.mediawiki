@@ -246,7 +246,7 @@ Krótko mówiąc, powinieneś ustawić przynajmniej elementy PackSize, UnpSize, 
 
 ProcessFile powinien rozpakować określony plik lub przetestować integralność archiwum.
 
- int __stdcall ProcessFile (UCHWYT hArcData, int Operacja, char *DestPath, char *DestName);
+ int __stdcall ProcessFile (HANDLE hArcData, int Operation, char *DestPath, char *DestName);
 
 '''Opis'''
 
