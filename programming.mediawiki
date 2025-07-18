@@ -691,10 +691,10 @@ tOpenArchiveData jest używany w [[programming#OpenArchive|OpenArchive]].
 '''Opis'''
 
 ''ArcName'' zawiera nazwę archiwum do otwarcia.
-''OpenMode'' jest ustawiona na jedną z następujących wartości:
-<tt>Constant</tt> &nbsp; &nbsp; <tt>Value</tt> &nbsp; &nbsp; '''Opis'''
-<code>PK_OM_LIST</code>         <code>0</code> &nbsp; &nbsp; Otwórz plik tylko do odczytu nazw plików
-<code>PK_OM_EXTRACT</code>     <code>1</code> &nbsp; &nbsp; Otwórz plik do przetworzenia (wyciąg lub test)
+''OpenMode'' jest ustawiona na jedną z następujących wartości: <br />
+'''Constant''' &nbsp; &nbsp; &nbsp; '''Value''' &nbsp; &nbsp; '''Opis''' <br />
+<code>PK_OM_LIST</code> &nbsp; &nbsp;&nbsp; &nbsp; <tt>0</tt> &nbsp; &nbsp; Otwórz plik tylko do odczytu nazw plików <br />
+<code>PK_OM_EXTRACT</code> &nbsp; <tt>1</tt> &nbsp; &nbsp; Otwórz plik do przetworzenia (wyciąg lub test)
 
 ''OpenResult'' używany do zwracania jednej z <span title=wartości błędów">[https://www.ghisler.ch/wiki/index.php?title=Packer_plugins_developer_errors error values]</span>, jeśli wystąpi błąd.
 Zmienne ''Cmt*'' dotyczą komentarza do pliku. Obecnie nie są używane przez Total Commander, więc mogą być ustawione na NULL.
