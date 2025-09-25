@@ -1128,7 +1128,7 @@ Puste katalogi Synchronizuj także puste katalogi, nie tylko pliki:
 :: &nbsp; &nbsp; Podczas porównywania dwóch plików z systemu plików (nie z FTP lub archiwów) pojawia się przycisk, który pozwala wybrać wtyczki zawartości do porównania:
 :: &nbsp; '''[++]''' Tryb porównywania wtyczek jest włączony
 :: &nbsp; '''[>>]''' Tryb porównywania wtyczek jest nieaktywny, ale można go używać
-Tryb wewnętrznego porównania [=tc.compare as text] porównuje dwa pliki jako zwykły tekst, jak w przypadku „Porównaj według zawartości”. Różne rodzaje podziałów wierszy (Windows, Unix, MacOS) będą ignorowane.
+:: Tryb wewnętrznego porównania [=tc.compare as text] porównuje dwa pliki jako zwykły tekst, jak w przypadku „Porównaj według zawartości”. Różne rodzaje podziałów wierszy (Windows, Unix, MacOS) będą ignorowane.
 :: '''zignoruj datę''' &nbsp; &nbsp; Jeśli ta opcja jest zaznaczona, pliki o tym samym rozmiarze i nazwie są uważane za identyczne. Jeśli dodatkowo wybrana zostanie opcja „według zawartości”, pliki o tym samym rozmiarze są porównywane również pod względem zawartości. Wynik takiego porównania daje tylko wynik „równy” lub „nierówny” - kierunek kopiowania musi być ustawiony przez użytkownika. Modyfikacja tej opcji powoduje konieczność nowego porównania.
 
 :: '''Pokaż:''' &nbsp; &nbsp; Opcje wyświetlania plików: Te opcje działają natychmiast, bez ponownego wyszukiwania. Symbol filtra i liczba ukrytych plików są wyświetlane po prawej stronie paska stanu, jeśli którakolwiek z tych opcji ukrywa pliki.
