@@ -1122,7 +1122,7 @@ Oto opis elementów okna dialogowego:
 :: &nbsp; &nbsp; 2. W trybie asymetrycznym katalogi, których brakuje po lewej stronie, zostaną usunięte po prawej stronie, a katalogi, których brakuje po prawej stronie, zostaną skopiowane z lewej strony.
 
 '''Asymetryczny''' &nbsp; &nbsp; Jeżeli ta opcja jest zaznaczona, to przyjmuje się, że kopia lewej strony powinna zostać utworzona po prawej stronie. Pliki, które '''nie istnieją''' po lewej stronie zostaną oznaczone do '''usunięcia''' po prawej stronie. Ta opcja jest przeznaczona do tworzenia kopii zapasowych. NIE używaj tej opcji do synchronizacji komputera stacjonarnego i notebooka! <br>
-'''Podkatalogi''' &nbsp; &nbsp; Porównuje również podkatalogi dwóch wybranych katalogów. Modyfikacja tej opcji powoduje konieczność nowego porównania.
+'''Podkatalogi''' &nbsp; &nbsp; Porównuje również podkatalogi dwóch wybranych katalogów. Modyfikacja tej opcji powoduje konieczność nowego porównania. <br>
 '''według treści''' &nbsp; &nbsp; Porównuje zawartość plików, które mają ten sam rozmiar i datę. Sprawdza, czy pliki mają również tę samą zawartość. Modyfikacja tej opcji powoduje konieczność nowego porównania.
 :: &nbsp; &nbsp; Porównanie zawartości przez FTP jest obsługiwane tylko wtedy, gdy serwer obsługuje jedno z następujących poleceń (i ogłasza to za pomocą polecenia FEAT): XCRC, XMD5, MD5, XSHA1. Total Commander następnie oblicza ten sam typ sumy kontrolnej lokalnie, gdy serwer zwraca, a następnie porównuje te dwa.
 :: &nbsp; &nbsp; Podczas porównywania dwóch plików z systemu plików (nie z FTP lub archiwów) pojawia się przycisk, który pozwala wybrać wtyczki zawartości do porównania:
