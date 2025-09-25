@@ -1121,7 +1121,7 @@ Oto opis elementów okna dialogowego:
 :: &nbsp; &nbsp; 1. W trybie normalnym (symetrycznym) brakujące katalogi po jednej stronie zostaną skopiowane z drugiej strony.
 :: &nbsp; &nbsp; 2. W trybie asymetrycznym katalogi, których brakuje po lewej stronie, zostaną usunięte po prawej stronie, a katalogi, których brakuje po prawej stronie, zostaną skopiowane z lewej strony.
 
-'''Asymetryczny''' &nbsp; &nbsp; Jeżeli ta opcja jest zaznaczona, to przyjmuje się, że kopia lewej strony powinna zostać utworzona po prawej stronie. Pliki, które '''nie istnieją''' po lewej stronie zostaną oznaczone do '''usunięcia''' po prawej stronie. Ta opcja jest przeznaczona do tworzenia kopii zapasowych. NIE używaj tej opcji do synchronizacji komputera stacjonarnego i notebooka!
+'''Asymetryczny''' &nbsp; &nbsp; Jeżeli ta opcja jest zaznaczona, to przyjmuje się, że kopia lewej strony powinna zostać utworzona po prawej stronie. Pliki, które '''nie istnieją''' po lewej stronie zostaną oznaczone do '''usunięcia''' po prawej stronie. Ta opcja jest przeznaczona do tworzenia kopii zapasowych. NIE używaj tej opcji do synchronizacji komputera stacjonarnego i notebooka! <br>
 '''Podkatalogi''' &nbsp; &nbsp; Porównuje również podkatalogi dwóch wybranych katalogów. Modyfikacja tej opcji powoduje konieczność nowego porównania.
 '''według treści''' &nbsp; &nbsp; Porównuje zawartość plików, które mają ten sam rozmiar i datę. Sprawdza, czy pliki mają również tę samą zawartość. Modyfikacja tej opcji powoduje konieczność nowego porównania.
 :: &nbsp; &nbsp; Porównanie zawartości przez FTP jest obsługiwane tylko wtedy, gdy serwer obsługuje jedno z następujących poleceń (i ogłasza to za pomocą polecenia FEAT): XCRC, XMD5, MD5, XSHA1. Total Commander następnie oblicza ten sam typ sumy kontrolnej lokalnie, gdy serwer zwraca, a następnie porównuje te dwa.
@@ -1129,7 +1129,7 @@ Oto opis elementów okna dialogowego:
 :: &nbsp; '''[++]''' Tryb porównywania wtyczek jest włączony
 :: &nbsp; '''[>>]''' Tryb porównywania wtyczek jest nieaktywny, ale można go używać
 :: Tryb wewnętrznego porównania [=tc.compare as text] porównuje dwa pliki jako zwykły tekst, jak w przypadku „Porównaj według zawartości”. Różne rodzaje podziałów wierszy (Windows, Unix, MacOS) będą ignorowane.
-'''zignoruj datę''' &nbsp; &nbsp; Jeśli ta opcja jest zaznaczona, pliki o tym samym rozmiarze i nazwie są uważane za identyczne. Jeśli dodatkowo wybrana zostanie opcja „według zawartości”, pliki o tym samym rozmiarze są porównywane również pod względem zawartości. Wynik takiego porównania daje tylko wynik „równy” lub „nierówny” - kierunek kopiowania musi być ustawiony przez użytkownika. Modyfikacja tej opcji powoduje konieczność nowego porównania.
+'''zignoruj datę''' &nbsp; &nbsp; Jeśli ta opcja jest zaznaczona, pliki o tym samym rozmiarze i nazwie są uważane za identyczne. Jeśli dodatkowo wybrana zostanie opcja „według zawartości”, pliki o tym samym rozmiarze są porównywane również pod względem zawartości. Wynik takiego porównania daje tylko wynik „równy” lub „nierówny” - kierunek kopiowania musi być ustawiony przez użytkownika. Modyfikacja tej opcji powoduje konieczność nowego porównania. <br><br>
 
 '''Pokaż:''' &nbsp; &nbsp; Opcje wyświetlania plików: Te opcje działają natychmiast, bez ponownego wyszukiwania. Symbol filtra i liczba ukrytych plików są wyświetlane po prawej stronie paska stanu, jeśli którakolwiek z tych opcji ukrywa pliki.
 
