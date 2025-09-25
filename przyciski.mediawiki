@@ -1121,6 +1121,10 @@ Puste katalogi Synchronizuj także puste katalogi, nie tylko pliki:
 :: &nbsp; &nbsp; 1. W trybie normalnym (symetrycznym) brakujące katalogi po jednej stronie zostaną skopiowane z drugiej strony.
 :: &nbsp; &nbsp; 2. W trybie asymetrycznym katalogi, których brakuje po lewej stronie, zostaną usunięte po prawej stronie, a katalogi, których brakuje po prawej stronie, zostaną skopiowane z lewej strony.
 
+:: '''Puste katalogi''' &nbsp; &nbsp; Również synchronizuj puste katalogi, a nie tylko pliki:
+:: &nbsp; &nbsp; 1. W normalnym (symetrycznym) trybie, katalogi brakujące po jednej stronie będą kopiowane z drugiej strony.
+:: &nbsp; &nbsp; 2. W trybie asymetrycznym, katalogi brakujące po lewej stronie będą usuwane po prawej stronie, a katalogi brakujące po prawej będą kopiowane z lewej strony.
+
 :: '''Asymetryczny''' &nbsp; &nbsp; Jeżeli ta opcja jest zaznaczona, to przyjmuje się, że kopia lewej strony powinna zostać utworzona po prawej stronie. Pliki, które '''nie istnieją''' po lewej stronie zostaną oznaczone do '''usunięcia''' po prawej stronie. Ta opcja jest przeznaczona do tworzenia kopii zapasowych. NIE używaj tej opcji do synchronizacji komputera stacjonarnego i notebooka!
 :: '''Podkatalogi''' &nbsp; &nbsp; Porównuje również podkatalogi dwóch wybranych katalogów. Modyfikacja tej opcji powoduje konieczność nowego porównania.
 :: '''według treści''' &nbsp; &nbsp; Porównuje zawartość plików, które mają ten sam rozmiar i datę. Sprawdza, czy pliki mają również tę samą zawartość. Modyfikacja tej opcji powoduje konieczność nowego porównania.
