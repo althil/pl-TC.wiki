@@ -626,6 +626,7 @@ Tworzenie nowego pliku TXT: przytrzymując ".." (katalog nadrzędny) na górze p
 
 Możesz zastąpić niektóre domyślne skróty na ekranie głównym (karta SD, zdjęcia, pobrane pliki), przytrzymując palec na łączu, aż pojawi się menu kontekstowe z opcją <span title='Change location'>"Zmień lokalizację"</span>. Nie można zmienić ikony.
 
+[https://www.ghisler.ch/board/viewtopic.php?t=86600#p476796 Opcja eksportu/importu zakładek na Androida]
 
 ==Linki zewnętrzne==
 
