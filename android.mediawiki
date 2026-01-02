@@ -15,9 +15,9 @@
 | | Licencja: || <sub>chronione prawem autorskim</sub><br>Freeware ([https://www.ghisler.com/android/license.htm widok licencji])
 |-
 |valign="top"| Linki:    || <!--
--->[https://www.ghisler.com/android.htm Strona główna]<br><!-- https://www.ghisler.ch/board/viewforum.php?f=22
--->[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]<br><!--
--->[http://ghisler.fileburst.com/android/history2.txt Lista zmian]<br><!--
+-->[https://www.ghisler.com/android.htm Strona główna]<br><!-- --> [https://www.ghisler.ch/board/viewforum.php?f=22 Forum]
+<!-- --><!--[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]--><br><!--
+-->[https://www.totalcommander.ch/android/history2.txt Lista zmian]<br><!--
 --><!--[http://ghisler.fileburst.com/android/history2beta.txt List of changes beta]<br>--><!--
 -->[https://www.ghisler.com/android/help.htm Pomoc]<br><!--
 -->[https://www.ghisler.com/fdroid.htm Repozytoria F-Droid]
