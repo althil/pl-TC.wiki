@@ -7,7 +7,7 @@
 |-
 | Developer :            || [https://www.ghisler.ch/wiki/index.php?title=Christian_Ghisler Christian Ghisler]
 |-
-| Najnowsze wydanie:      || [https://www.ghisler.ch/board/viewtopic.php?t=86731 3.60] / 24 XI 2025
+| Najnowsze wydanie:      || [https://www.ghisler.ch/board/viewtopic.php?t=86730 3.61] / 29 XII 2025
 <!--| latest beta        || [https://github.com/chrisgch/tcabeta/raw/master/fdroid/repo/tcandroid-down342beta5d-universal.apk 3.42beta5] / {{Nowrap|6 Apr 2023}}-->
 |-
 | <span title="Platform">S.O.:</span>             || Android
