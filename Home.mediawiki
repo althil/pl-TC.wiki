@@ -22,7 +22,7 @@
 -->[https://www.ghisler.ch/board/viewforum.php?f=37 SubForum PL]<br /><!--
 -->[https://www.ghisler.ch/wiki/index.php?title=List_of_changes Lista zmian]<br /><!--
 --> <!--[https://www.ghisler.com/history1050.txt History.txt (beta)]<br /> --> <!--
--->[https://ghisler.fileburst.com/polish/polishhelp.zip Plik pomocy po polsku (.chm)]<br /><!--
+-->[https://www.ghisler.com/languages.htm Plik pomocy po polsku (.chm)]<br /><!--
 --><!--[https://www.totalcommander.ch/help/tcmde1103_hlp.zip Pomoc EN (.hlp)]-->[https://www.ghisler.com/tools.htm#other Pomoc EN (.hlp)]
 <!--| product family   = [[:Category:Total Commander family|Total Commander family]]-->
 |}
